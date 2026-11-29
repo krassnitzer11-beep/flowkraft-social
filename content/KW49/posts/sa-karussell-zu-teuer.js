@@ -17,7 +17,7 @@ window.POST = {
     { layout: 'bottom', num: '03', title: 'Dazu kommt deine eigene', script: 'Zeit.', p: 'Für die Einführung, später fürs Prüfen und Anpassen. Die zählt mit.',
       scene: 'team', props: { seats: [[540, 160]],
         icon: '<circle cx="9" cy="8" r="3.5"/><path d="M3 20c.6-3.4 2.9-5.4 6-5.4"/><circle cx="17" cy="16" r="4.5"/><path d="M17 13.6V16l1.6 1.1"/>' }, sceneScale: .8, dy: -60 },
-    { layout: 'center', title: 'Frisst die Gebühr die Ersparnis? Dann ist es zu', script: 'teuer.', p: 'Die gesparte Zeit muss mehr wert sein als die Kosten.', scene: 'none' },
+    { layout: 'center', title: 'Frisst die Rechnung die Ersparnis? Dann ist es zu', script: 'teuer.', p: 'Die gesparte Zeit muss mehr wert sein als die Kosten.', scene: 'none' },
     { layout: 'stack', title: 'Die Zeitseite der', script: 'Waage.', p: 'Wie viel Zeit bei dir drin ist, schätzt der KI-ROI-Check.',
       cta_instagram: 'Kommentiere ROI', cta: 'KI-ROI-Check auf flowkraft.at',
       scene: 'roiform', props: { title: 'KI-ROI-Check', fields: ['Branche', 'Zeitfresser', 'Stunden pro Woche'], result: 'Deine Zeitseite', value: '✓' }, sceneScale: .9, dy: -40 },
