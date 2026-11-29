@@ -1,6 +1,7 @@
 // Di 01.12. · Reel (Drohnenflug, flight.py Modus split) · Säule 2 Vorher/Nachher · Dunkel · vier Stationen
 // LinkedIn-Video = diese Slides als 4:5 (neutrale Fassung mit cta). Instagram/Facebook-Reel mit --kanal instagram.
 // Eigene Icons: Gespräch (Pin), Mikrofon, Notiz mit Liste, Person mit Haken (flowpanel)
+// Runde 1: Station 4 flowpanel kleiner (sceneScale .68, damit es eine Station statt Panel-Fahrt ist) und heroPad 260 (Blick mittig, nichts angeschnitten).
 window.POST = {
   name: 'kw49-di-vereinbarungen', theme: 'dark', depth: .04, label: 'VORHER / NACHHER',
   slides: [
@@ -13,7 +14,7 @@ window.POST = {
       scene: 'extract', props: { fields: ['Was', 'Wer', 'Bis wann'], file: 'Notiz als Entwurf' }, dy: -20 },
     { layout: 'side', title: 'Die Notiz prüfst und bestätigst', script: 'du.',
       cta_instagram: 'Kommentiere ROI', cta: 'KI-ROI-Check auf flowkraft.at',
-      scene: 'flowpanel', dy: -360, props: { status: 'Entwurf geprüft', nodes: [
+      scene: 'flowpanel', sceneScale: .68, dy: -300, heroPad: 260, props: { status: 'Entwurf geprüft', nodes: [
         ['<rect x="9" y="2.5" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0"/><path d="M12 17.5V21M8.5 21h7"/>', 'Sprachnotiz'],
         [null, 'flowkraft'],
         ['<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8.5 8h1M12 8h3.5M8.5 12h1M12 12h3.5M8.5 16h1M12 16h3.5"/>', 'Notiz'],

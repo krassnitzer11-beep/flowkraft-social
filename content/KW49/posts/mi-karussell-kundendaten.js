@@ -1,5 +1,6 @@
 // Mi 02.12. · Karussell · Säule 3 Haltung · Navy · 7 Slides
 // Neue Szene „datenweg“ (Slide 1). retype statt roiform auf Slide 5 (mündlich → schriftlich), damit roiform am Sa frei ist.
+// Runde 1: Slide 4 nur zwei Punkte, gestrichen aber lesbar (fade). Slide 5 und 7 Fließtext laut Prüfbericht.
 // calculator mit blank: Display ohne Zahlen, kein Euro, kein Ergebnis. Eigene Icons: Kundenkarte, KI-Dienst (Wolke)
 window.POST = {
   name: 'kw49-mi-kundendaten', theme: 'navy', label: 'HALTUNG',
@@ -14,11 +15,11 @@ window.POST = {
     { layout: 'center', num: '01', title: 'Wo liegen die', script: 'Daten?', p: 'In der EU oder außerhalb? Das fragst du, bevor du etwas eingibst.',
       scene: 'folders', props: { out: 'Wo liegen sie?' }, sceneScale: .9, dy: -10 },
     { layout: 'stack', num: '02', title: 'Wird damit', script: 'trainiert?', p: 'Frag, ob deine Eingaben zum Trainieren dienen und ob du das abschalten kannst.',
-      scene: 'beforeafter', props: { before: ['Training an', 'Unklar', 'Nicht abschaltbar'], leftTitle: 'Willst du nicht', rightTitle: 'Training aus' }, dy: 10 },
-    { layout: 'center', num: '03', title: 'Gibt es das', script: 'schriftlich?', p: 'Ein Anbieter, der Daten in deinem Auftrag verarbeitet, braucht dafür oft einen Vertrag mit dir.',
+      scene: 'beforeafter', props: { before: ['Training an', 'Nicht abschaltbar'], fade: .28, leftTitle: 'Willst du nicht', rightTitle: 'Training aus' }, dy: 10 },
+    { layout: 'center', num: '03', title: 'Gibt es das', script: 'schriftlich?', p: 'Verarbeitet der Dienst Daten in deinem Auftrag, braucht es einen Vertrag. Bei Cloud-KI häufig.',
       scene: 'retype', props: { left: 'Mündlich', right: 'Schriftlich', messy: true, checks: true }, dy: -500 },
     { layout: 'stack', title: 'Was ungeklärt ist, kommt nicht', script: 'hinein.', p: 'Namen streichen reicht oft nicht. Auch der Zusammenhang verrät Personen.', scene: 'none' },
-    { layout: 'bottom', title: 'Erst klären, dann', script: 'rechnen.', p: 'Welcher Ablauf es bei dir wert ist, schätzt der KI-ROI-Check.',
+    { layout: 'bottom', title: 'Erst klären, dann', script: 'rechnen.', p: 'Wo bei dir am meisten Zeit drin ist, schätzt der KI-ROI-Check.',
       cta_instagram: 'Kommentiere ROI', cta: 'KI-ROI-Check auf flowkraft.at',
       scene: 'calculator', props: { steps: ['Klären', 'Wählen', 'Schätzen'], blank: true }, sceneScale: .9, dy: -40 },
   ],

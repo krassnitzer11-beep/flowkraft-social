@@ -1,9 +1,10 @@
 // Mo 30.11. · Post (Standbild, clean) · Säule 1 Zeitfresser · Mist (dunkle Schrift)
-// dochub: drei Programme als Kürzel-Chips laufen auf ein Blatt zu. Keine Zahl im Bild. Nicht aus KW 48 Sa (Nachbar).
+// dochub mit sources (Erweiterung KW 49): drei Programme als Chips in der Szene, jeder mit eigener Linie zum selben Blatt
+// (keine Pfeil-Kette mehr). contrast: bläulich-graue Kacheln, Blatt auf abgesetzter Unterlage, kein Weiß auf Weiß. Keine Zahl im Bild.
 window.POST = {
-  name: 'kw49-mo-monatsueberblick', theme: 'mist', label: 'ZEITFRESSER', clean: true,
+  name: 'kw49-mo-monatsueberblick', theme: 'mist', contrast: true, label: 'ZEITFRESSER', clean: true,
   slides: [
     { layout: 'bottom', size: 140, title: 'Wie lief der Monat? Frag deine', script: 'Programme.',
-      chips: ['Kasse', 'Buch', 'Bank'], scene: 'dochub', dy: 60 },
+      scene: 'dochub', props: { sources: ['Kasse', 'Buchhaltung', 'Bank'] }, dy: 140 },
   ],
 };
