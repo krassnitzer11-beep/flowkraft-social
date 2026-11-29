@@ -19,7 +19,7 @@ A stellt die Frage, die sich jeder Chef am Monatsletzten stellt, und endet trock
 
 **Bild (Standbild, `clean: true`, Variante `mist`: Schrift und Icons dunkel)**
 
-title „Wie lief der Monat? Frag deine“, script „Programme.“ Szene `dochub` mit Kürzel-Chips „Kasse“, „Buch“, „Bank“, deren Linien auf ein einzelnes Blatt zulaufen. Kein Text außer der Headline, keine Zahl im Bild.
+title „Wie lief der Monat? Frag deine“, script „Programme.“ Szene `dochub` mit Chips „Kasse“, „Buchhaltung“, „Bank“, keine Pfeile zwischen den Chips: Jeder Chip läuft mit einer eigenen Linie auf ein einzelnes Blatt zu, keine Kette. Kacheln und Blatt vom hellen Grund abgesetzt, kein Weiß auf Weiß. Kein Text außer der Headline, keine Zahl im Bild.
 
 **Caption Instagram**
 
@@ -99,8 +99,8 @@ Mach den kostenlosen KI-ROI-Check: https://www.flowkraft.at/ki-check/
 
 **LinkedIn: Video am Di 01.12. um 18:00** (dieses Reel, Slides als 4:5-Videos hintereinander, neutrale Fassung mit `cta`)
 
-160 Minuten im Monat für Nacharbeit nach Gesprächen, die eigentlich schon erledigt sind.
-Das ist eine Beispielrechnung, und die Annahmen stehen gleich hier.
+Beispielrechnung: 160 Minuten im Monat für Nacharbeit nach Kundengesprächen.
+Die Annahmen stehen gleich hier.
 
 4 Kundengespräche pro Woche mit Vereinbarungen. Aus dem Gedächtnis nacharbeiten, mit Notiz und einer Rückfrage beim Kunden, dauert je 15 Minuten. Eine Notiz prüfen, die aus einer Sprachnachricht entstanden ist, dauert je 5 Minuten. Macht 40 Minuten pro Woche, bei 4 Wochen 160 Minuten.
 
@@ -131,9 +131,9 @@ A nimmt die Sorge auf und gibt sofort eine ruhige Antwort, endet auf „fragen.�
 2. Problem. title „Da stehen Namen deiner Kunden“, script „drin.“, p „Du willst Zeit sparen, weißt aber nicht, wohin die Daten gehen.“ Szene `mailscan` mit Tag „Kundendaten“. Animation: Die Scanlinie stoppt auf einer Zeile mit Namen.
 3. num „01“, title „Wo liegen die“, script „Daten?“, p „In der EU oder außerhalb? Das fragst du, bevor du etwas eingibst.“ Szene `folders` mit out „Wo liegen sie?“. Animation: Ein Fach öffnet sich, ein Ortsschild „EU?“ dreht sich.
 4. num „02“, title „Wird damit“, script „trainiert?“, p „Frag, ob deine Eingaben zum Trainieren dienen und ob du das abschalten kannst.“ Szene `beforeafter`. Animation: Ein Pfeil von der Eingabe zum Training wird durchgestrichen, ein Schalter springt auf „aus“.
-5. num „03“, title „Gibt es das“, script „schriftlich?“, p „Ein Anbieter, der Daten in deinem Auftrag verarbeitet, braucht dafür oft einen Vertrag mit dir.“ Szene `roiform` als Formular ohne Euro, Feld „Vertrag?“ mit `value` ✓. Animation: Das Feld bekommt einen Haken, erst danach erscheint ein Unterschriftsstrich.
+5. num „03“, title „Gibt es das“, script „schriftlich?“, p „Verarbeitet der Dienst Daten in deinem Auftrag, braucht es einen Vertrag. Bei Cloud-KI häufig.“ Szene `retype` mit links „Mündlich“, rechts „Schriftlich“, kein Formular. Animation: Links stehen ungeordnete, mündliche Zusagen, rechts tippt sich die schriftliche Fassung ein und bekommt Haken.
 6. Ergebnis. title „Was ungeklärt ist, kommt nicht“, script „hinein.“, p „Namen streichen reicht oft nicht. Auch der Zusammenhang verrät Personen.“ Szene `none`. Animation: Die Schrift baut sich Wort für Wort auf, der F-Ball rollt unter „hinein.“
-7. Nächster Schritt. title „Erst klären, dann“, script „rechnen.“, p „Welcher Ablauf es bei dir wert ist, schätzt der KI-ROI-Check.“ cta_instagram „Kommentiere ROI“, cta „KI-ROI-Check auf flowkraft.at“. Szene `calculator` ohne Euro und ohne Ergebnis. Animation: Die Tasten leuchten nacheinander auf, das Display bleibt leer, dann kommt der Button.
+7. Nächster Schritt. title „Erst klären, dann“, script „rechnen.“, p „Wo bei dir am meisten Zeit drin ist, schätzt der KI-ROI-Check.“ cta_instagram „Kommentiere ROI“, cta „KI-ROI-Check auf flowkraft.at“. Szene `calculator` ohne Euro und ohne Ergebnis. Animation: Die Tasten leuchten nacheinander auf, das Display bleibt leer, dann kommt der Button.
 
 **Caption Instagram**
 
@@ -141,7 +141,7 @@ Kundendaten in die KI? Erst fragen.
 
 Ein KI-Dienst könnte dir Mails und Texte abnehmen. Nur stehen darin Namen und Daten deiner Kunden. Dann stellst du dem Anbieter vorher ein paar Fragen.
 
-Wo werden die Daten verarbeitet, in der EU oder außerhalb? Werden deine Eingaben zum Trainieren verwendet, und kannst du das abschalten? Gibt es einen Vertrag zur Auftragsverarbeitung, also eine schriftliche Regel, was der Anbieter mit Daten darf, die er für dich verarbeitet? Bei KI-Diensten aus der Cloud braucht es ihn häufig. Verantwortlich bleibst du, auch wenn der Dienst von einem Anbieter kommt.
+Wo werden die Daten verarbeitet, in der EU oder außerhalb? Werden deine Eingaben zum Trainieren verwendet, und kannst du das abschalten? Gibt es einen Vertrag zur Auftragsverarbeitung, also eine schriftliche Regel, was der Anbieter mit Daten darf, die er für dich verarbeitet? Verarbeitet der Dienst Daten in deinem Auftrag, braucht es ihn. Bei KI-Diensten aus der Cloud ist das häufig. Verantwortlich bleibst du, auch wenn der Dienst von einem Anbieter kommt.
 
 In der EU gilt die DSGVO, in der Schweiz das Datenschutzgesetz. Das ist keine Rechtsberatung.
 
@@ -156,7 +156,7 @@ Kundendaten in die KI? Erst fragen.
 
 Ein KI-Dienst könnte dir Mails und Texte abnehmen. Nur stehen darin Namen und Daten deiner Kunden. Dann stellst du dem Anbieter vorher ein paar Fragen.
 
-Wo werden die Daten verarbeitet, in der EU oder außerhalb? Werden deine Eingaben zum Trainieren verwendet, und kannst du das abschalten? Gibt es einen Vertrag zur Auftragsverarbeitung, also eine schriftliche Regel, was der Anbieter mit Daten darf, die er für dich verarbeitet? Bei KI-Diensten aus der Cloud braucht es ihn häufig. Verantwortlich bleibst du, auch wenn der Dienst von einem Anbieter kommt.
+Wo werden die Daten verarbeitet, in der EU oder außerhalb? Werden deine Eingaben zum Trainieren verwendet, und kannst du das abschalten? Gibt es einen Vertrag zur Auftragsverarbeitung, also eine schriftliche Regel, was der Anbieter mit Daten darf, die er für dich verarbeitet? Verarbeitet der Dienst Daten in deinem Auftrag, braucht es ihn. Bei KI-Diensten aus der Cloud ist das häufig. Verantwortlich bleibst du, auch wenn der Dienst von einem Anbieter kommt.
 
 In der EU gilt die DSGVO, in der Schweiz das Datenschutzgesetz. Das ist keine Rechtsberatung.
 
@@ -186,7 +186,7 @@ title „Wo im Kleingedruckten steht, was“, script „zählt?“ Szene `pile` 
 
 Wo im Kleingedruckten steht, was zählt?
 
-Der Lieferant schickt neue Lieferbedingungen. Die Versicherung schickt geänderte Bedingungen. Alles lang. Wichtig sind ein paar Stellen, etwa Fristen oder wer wofür haftet. Weil die Zeit fehlt, unterschreibst du oft, ohne genau diese Stellen gelesen zu haben.
+Der Lieferant schickt neue Lieferbedingungen. Die Versicherung schickt geänderte Bedingungen. Alles lang. Wichtig sind ein paar Stellen, etwa Fristen oder wer wofür haftet. Weil die Zeit fehlt, bleibt genau diese Stelle oft ungelesen.
 
 KI kann dir zeigen, wo du genau lesen solltest. Sie markiert die Stellen, lesen und entscheiden tust du. Bist du unsicher, fragst du jemanden, der sich auskennt. Und auch eine KI kann eine Stelle übersehen.
 
@@ -199,7 +199,7 @@ Kommentiere ROI und du bekommst den Link zum kostenlosen KI-ROI-Check.
 
 Wo im Kleingedruckten steht, was zählt?
 
-Der Lieferant schickt neue Lieferbedingungen. Die Versicherung schickt geänderte Bedingungen. Alles lang. Wichtig sind ein paar Stellen, etwa Fristen oder wer wofür haftet. Weil die Zeit fehlt, unterschreibst du oft, ohne genau diese Stellen gelesen zu haben.
+Der Lieferant schickt neue Lieferbedingungen. Die Versicherung schickt geänderte Bedingungen. Alles lang. Wichtig sind ein paar Stellen, etwa Fristen oder wer wofür haftet. Weil die Zeit fehlt, bleibt genau diese Stelle oft ungelesen.
 
 KI kann dir zeigen, wo du genau lesen solltest. Sie markiert die Stellen, lesen und entscheiden tust du. Bist du unsicher, fragst du jemanden, der sich auskennt. Und auch eine KI kann eine Stelle übersehen.
 
@@ -213,7 +213,7 @@ Mach den kostenlosen KI-ROI-Check: https://www.flowkraft.at/ki-check/
 KI prüft keine Verträge.
 Sie zeigt dir, wo du selbst genau lesen solltest.
 
-Lieferbedingungen, Versicherungsbedingungen, Rahmenverträge: Die Unterlagen sind lang, wichtig sind meist wenige Stellen, etwa Fristen oder Haftung. Wer wenig Zeit hat, unterschreibt oft, bevor er genau diese Stellen gelesen hat.
+Lieferbedingungen, Versicherungsbedingungen, Rahmenverträge: Die Unterlagen sind lang, wichtig sind meist wenige Stellen, etwa Fristen oder Haftung. Wenn die Zeit fehlt, bleiben genau diese Stellen oft ungelesen.
 
 Hier hat KI eine klare, begrenzte Rolle. Sie geht das Dokument durch und markiert die Absätze, die du dir ansehen solltest. Lesen und entscheiden tust du. Bei Zweifel fragst du jemanden, der sich auskennt.
 
@@ -249,7 +249,7 @@ Der Kunde ist zufrieden. Keiner fragt.
 
 Der Auftrag ist fertig, der Kunde sagt dir, dass er zufrieden ist. Du freust dich, er fährt heim. Eine Bewertung schreibt er nie, weil ihn niemand darum gebeten hat. Ein paar Tage später ist der Moment vorbei.
 
-Nachher: Nach dem Auftrag liegt eine freundliche Bitte vorbereitet da, mit dem Link zu deinem Profil. Du schickst sie selbst ab, und zwar nicht nur an die Kunden, von denen du Lob erwartest. Du bittest um eine ehrliche Bewertung, ohne Geschenk und ohne Vorgabe. Gekaufte oder erfundene Bewertungen sind verboten.
+Nachher: Nach dem Auftrag liegt eine freundliche Bitte vorbereitet da, mit dem Link zu deinem Profil. Du schickst sie selbst ab, und zwar nicht nur an die Kunden, von denen du Lob erwartest. Am einfachsten gibst du den Link beim Abschluss mit, etwa als QR-Code. Du bittest um eine ehrliche Bewertung, ohne Geschenk und ohne Vorgabe. Erfundene Bewertungen sind verboten, und die Plattformen erlauben auch keine Gegenleistung.
 
 Welche Abläufe nach dem Auftrag sich bei dir automatisieren lassen, schätzt der KI-ROI-Check.
 Kommentiere ROI und du bekommst den Link zum kostenlosen KI-ROI-Check.
@@ -262,7 +262,7 @@ Der Kunde ist zufrieden. Keiner fragt.
 
 Der Auftrag ist fertig, der Kunde sagt dir, dass er zufrieden ist. Du freust dich, er fährt heim. Eine Bewertung schreibt er nie, weil ihn niemand darum gebeten hat. Ein paar Tage später ist der Moment vorbei.
 
-Nachher: Nach dem Auftrag liegt eine freundliche Bitte vorbereitet da, mit dem Link zu deinem Profil. Du schickst sie selbst ab, und zwar nicht nur an die Kunden, von denen du Lob erwartest. Du bittest um eine ehrliche Bewertung, ohne Geschenk und ohne Vorgabe. Gekaufte oder erfundene Bewertungen sind verboten.
+Nachher: Nach dem Auftrag liegt eine freundliche Bitte vorbereitet da, mit dem Link zu deinem Profil. Du schickst sie selbst ab, und zwar nicht nur an die Kunden, von denen du Lob erwartest. Am einfachsten gibst du den Link beim Abschluss mit, etwa als QR-Code. Du bittest um eine ehrliche Bewertung, ohne Geschenk und ohne Vorgabe. Erfundene Bewertungen sind verboten, und die Plattformen erlauben auch keine Gegenleistung.
 
 Welche Abläufe nach dem Auftrag sich bei dir automatisieren lassen, schätzt der KI-ROI-Check.
 Mach den kostenlosen KI-ROI-Check: https://www.flowkraft.at/ki-check/
@@ -285,12 +285,12 @@ A nimmt den Einwand ernst und verspricht nur, was das Karussell hält: die Koste
 **Slides (7)**
 
 1. Hook. outline „Zu teuer?“, title „Dann zerlegen wir die“, script „Rechnung.“ Szene `waage` (neu, Ersatz `none` mit großem Hook). Animation: Eine Waage pendelt, links „Kosten“, rechts „Zeit“, sie kommt nicht zur Ruhe.
-2. Problem. title „Teuer klingt es schon vor dem ersten“, script „Gespräch.“, p „Woraus die Kosten bestehen, bleibt dabei offen.“ Szene `chaos` mit `count: false`, Etikett „Was kostet das?“. Animation: Preisschilder ohne Zahl wirbeln durcheinander.
-3. num „01“, title „Einmal: einrichten und“, script „testen.“, p „Dein Ablauf wird aufgenommen, gebaut und ausprobiert, bevor er im Alltag läuft.“ Szene `ranking`. Animation: Drei Kostenarten stellen sich untereinander auf, die erste leuchtet.
-4. num „02“, title „Laufend: Gebühren jeden“, script „Monat.“, p „Für die Dienste im Hintergrund, oft nach Menge. Eventuell dazu Betreuung.“ Szene `calendar`, keine Termine, keine Mails, `itemIcon` neu gestaltet (Münze). Animation: Jeder Monat bekommt ein gleiches kleines Symbol.
-5. num „03“, title „Dazu kommt deine eigene“, script „Zeit.“, p „Für die Einführung, später fürs Prüfen und Anpassen. Die zählt mit.“ Szene `none`. Animation: Die Schrift baut sich ruhig auf, der F-Ball legt sich unter „Zeit.“
-6. Ergebnis. title „Frisst die Gebühr die Ersparnis? Dann ist es zu“, script „teuer.“, p „Die gesparte Zeit muss mehr wert sein als die Kosten.“ Szene `none`. Animation: Die Waage aus Slide 1 kippt kurz zur Kostenseite, dann bleibt die Frage stehen.
-7. Nächster Schritt. title „Die Zeitseite der“, script „Waage.“, p „Wie viel Zeit bei dir drin ist, schätzt der KI-ROI-Check.“ cta_instagram „Kommentiere ROI“, cta „KI-ROI-Check auf flowkraft.at“. Szene `team` oder `none` (Designer). Animation: Die rechte Waagschale füllt sich mit Uhren ohne Zahl, dann kommt der Button.
+2. Problem. title „Teuer klingt es schon vor dem ersten“, script „Gespräch.“, p „Woraus die Kosten bestehen, bleibt dabei offen.“ Szene `chaos` mit `count: false`, Etiketten „Einmal?“ und „Laufend?“, keine Zahl. Animation: Preisschilder ohne Zahl wirbeln durcheinander.
+3. num „01“, title „Einmal: einrichten und“, script „testen.“, p „Dein Ablauf wird aufgenommen, gebaut und ausprobiert, bevor er im Alltag läuft.“ Szene `ranking` mit drei gleich langen Balken „Einmal“, „Laufend“, „Deine Zeit“, Vermerk „ohne Preis“. Animation: Die drei Kostenarten stellen sich untereinander auf, die erste leuchtet. Keine Größenordnung behauptet.
+4. num „02“, title „Laufend: Gebühren jeden“, script „Monat.“, p „Für die Dienste im Hintergrund, oft nach Menge. Eventuell dazu Betreuung.“ Szene ohne Wochenraster: drei Monate („Monat 1“, „Monat 2“, „Monat 3“), keine Wochentage, keine Termine, `itemIcon` neu gestaltet (Münzstapel). Animation: Jeder Monat bekommt dasselbe kleine Münzsymbol.
+5. num „03“, title „Dazu kommt deine eigene“, script „Zeit.“, p „Für die Einführung, später fürs Prüfen und Anpassen. Die zählt mit.“ Szene `team` mit nur einem Platz „du“, Icon Person mit Uhr. Animation: Der eine Platz erscheint, die kleine Uhr neben der Person läuft an.
+6. Ergebnis. title „Frisst die Gebühr die Ersparnis? Dann ist es zu“, script „teuer.“, p „Die gesparte Zeit muss mehr wert sein als die Kosten.“ Szene `none`. Animation: Die Schrift baut sich Zeile für Zeile auf, der F-Ball legt sich unter „teuer.“
+7. Nächster Schritt. title „Die Zeitseite der“, script „Waage.“, p „Wie viel Zeit bei dir drin ist, schätzt der KI-ROI-Check.“ cta_instagram „Kommentiere ROI“, cta „KI-ROI-Check auf flowkraft.at“. Szene `roiform` als Check ohne Euro, Titel „KI-ROI-Check“, Felder „Branche“, „Zeitfresser“, „Stunden pro Woche“, Ergebnis „Deine Zeitseite“ mit ✓. Animation: Die drei Felder füllen sich nacheinander, das Ergebnis bekommt einen Haken, dann kommt der Button.
 
 **Caption Instagram**
 
@@ -300,7 +300,7 @@ Der Gedanke kommt oft, bevor überhaupt jemand über deinen Ablauf gesprochen ha
 
 Einmal fällt an: den Ablauf aufnehmen, einrichten und testen. Laufend kommen Gebühren für die Dienste dazu, die im Hintergrund arbeiten, oft nach Menge. Und deine eigene Zeit zählt mit, für die Einführung und später fürs Prüfen und Anpassen.
 
-Auf der anderen Seite steht die Zeit, die du sparst. Die ist in jedem Betrieb anders. Ehrliche Grenze: Frisst die laufende Gebühr die gesparte Zeit auf, ist es zu teuer. Dann bleibt der Ablauf, wie er ist.
+Auf der anderen Seite steht die Zeit, die du sparst. Die ist in jedem Betrieb anders. Ehrliche Grenze: Fressen Gebühr und Einrichtung die gesparte Zeit auf, ist es zu teuer. Dann bleibt der Ablauf, wie er ist.
 
 Wie viel Zeit auf deiner Seite der Waage liegt, schätzt der KI-ROI-Check. Kosten nennt er keine.
 Kommentiere ROI und du bekommst den Link zum kostenlosen KI-ROI-Check.
@@ -315,7 +315,7 @@ Der Gedanke kommt oft, bevor überhaupt jemand über deinen Ablauf gesprochen ha
 
 Einmal fällt an: den Ablauf aufnehmen, einrichten und testen. Laufend kommen Gebühren für die Dienste dazu, die im Hintergrund arbeiten, oft nach Menge. Und deine eigene Zeit zählt mit, für die Einführung und später fürs Prüfen und Anpassen.
 
-Auf der anderen Seite steht die Zeit, die du sparst. Die ist in jedem Betrieb anders. Ehrliche Grenze: Frisst die laufende Gebühr die gesparte Zeit auf, ist es zu teuer. Dann bleibt der Ablauf, wie er ist.
+Auf der anderen Seite steht die Zeit, die du sparst. Die ist in jedem Betrieb anders. Ehrliche Grenze: Fressen Gebühr und Einrichtung die gesparte Zeit auf, ist es zu teuer. Dann bleibt der Ablauf, wie er ist.
 
 Wie viel Zeit auf deiner Seite der Waage liegt, schätzt der KI-ROI-Check. Kosten nennt er keine.
 Mach den kostenlosen KI-ROI-Check: https://www.flowkraft.at/ki-check/
@@ -329,7 +329,7 @@ Mach den kostenlosen KI-ROI-Check: https://www.flowkraft.at/ki-check/
 ## Offene Punkte für Prüfer und Daniel
 
 - Mi: Die Hinführung verweist auf die Datenschutzerklärung des Checks. Dort steht, dass Daten des KI-Anbieters in den USA verarbeitet werden können; die Caption behauptet deshalb nicht, beim Check bleibe alles in der EU.
-- Fr: Kein Paragraf im Post, nur „gekaufte oder erfundene Bewertungen sind verboten“ (DE belegt, AT aus Suchergebnis, CH unbelegt, siehe `recherche.md`). Die Bitte schickst du selbst, keine automatische Massen-Mail.
+- Fr: Kein Paragraf im Post. Gesetzlich behauptet wird nur „erfundene Bewertungen sind verboten“ (DE belegt, AT aus Suchergebnis, CH unbelegt, siehe `recherche.md`); die Gegenleistung ist als Plattformregel formuliert. Die Bitte schickst du selbst, bevorzugt als Link oder QR-Code beim Abschluss, keine automatische Massen-Mail.
 - Sa: Keine Preise, keine Euro, kein Förderhinweis. Die Caption sagt offen, dass der Check keine Kosten nennt.
 - Di: Einzige Beispielrechnung der Woche (160 Minuten im Monat), Annahmen aus `recherche.md`.
-- Sa Slide 7: Szene offen (`team` ist noch frei, sonst `none`).
+- Sa Slide 7: `roiform` mit den echten Feldern des Checks (Branche, Zeitfresser, Stunden pro Woche), kein Euro.
