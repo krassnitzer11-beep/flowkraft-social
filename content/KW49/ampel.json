@@ -1,0 +1,24 @@
+[
+  {"tag": "Mo", "thema": "Monatsüberblick", "ampel": "rot", "grund": "Weiße Kacheln auf hellem Grund", "punkte": [
+    {"was": "Im hellen Bild liegen das weiße Blatt und die weiße F-Kachel auf fast weißem Grund, das ist Weiß auf Weiß.", "vorschlag": "Bild wie am Freitag mit abgesetzten, bläulich-grauen Kacheln neu rendern oder auf dunkel wechseln."},
+    {"was": "Die Chips stehen als Kette Kasse, Pfeil, Buch, Pfeil, Bank da, als würde eins ins andere fließen, die Caption sagt aber: alle drei laufen auf ein Blatt.", "vorschlag": "Pfeile zwischen den Chips weglassen und alle drei Chips mit einer Linie zum Blatt verbinden."},
+    {"was": "Der Chip „Buch“ liest sich wie ein Buch, nicht wie Buchhaltung.", "vorschlag": "Chip in „Buchhaltung“ ändern."}
+  ]},
+  {"tag": "Di", "thema": "Vereinbarungen als Sprachnotiz", "ampel": "gelb", "grund": "Letzte Station im Reel angeschnitten", "punkte": [
+    {"was": "Im Reel ist an Station 4 die Ablauf-Karte links abgeschnitten („wkraft“), der F-Ball liegt über dem Notiz-Symbol und „Du prüfst“ ist nicht zu sehen.", "vorschlag": "Karte an Station 4 kleiner und weiter rechts setzen, bis Sprachnotiz, Notiz und „Du prüfst“ ganz im Bild sind."},
+    {"was": "An Station 2 im Reel sieht man vom Sanduhr-Bild nur einen Rand neben dem Wort „Eine“, die Frage „Wer weiß es noch?“ fehlt.", "vorschlag": "Sanduhr-Szene an Station 2 so verschieben, dass sie neben dem Text ganz sichtbar ist."}
+  ]},
+  {"tag": "Mi", "thema": "Kundendaten und KI", "ampel": "gelb", "grund": "Slide 5 verdreht die Vertragspflicht", "punkte": [
+    {"was": "Slide 5 sagt, ein Anbieter, der in deinem Auftrag verarbeitet, braucht „oft“ einen Vertrag; laut Beleg braucht er ihn dann immer, nur ob ein KI-Dienst so ein Anbieter ist, gilt „häufig“.", "vorschlag": "Slide 5 Fließtext: „Verarbeitet der Dienst Daten in deinem Auftrag, braucht es einen Vertrag. Bei Cloud-KI häufig.“"},
+    {"was": "Slide 7 sagt, der Check schätzt, welcher Ablauf es „wert ist“; er schätzt aber nur Zeit und Aufwand, keine Kosten.", "vorschlag": "Slide 7 Fließtext: „Wo bei dir am meisten Zeit drin ist, schätzt der KI-ROI-Check.“"}
+  ]},
+  {"tag": "Do", "thema": "Kleingedrucktes lesen", "ampel": "gruen", "grund": "", "punkte": []},
+  {"tag": "Fr", "thema": "Bewertungen", "ampel": "gelb", "grund": "Rechtssatz geht weiter als der Beleg", "punkte": [
+    {"was": "Die Caption sagt „Gekaufte oder erfundene Bewertungen sind verboten“; gesetzlich belegt ist nur das Verbot gefälschter Bewertungen, das Verbot von Gegenleistungen ist eine Plattformregel.", "vorschlag": "Satz ersetzen durch: „Erfundene Bewertungen sind verboten, und die Plattformen erlauben auch keine Gegenleistung.“"},
+    {"was": "„Du schickst sie selbst ab“ lässt offen, ob per Mail; eine Bewertungsbitte per Mail ohne Zustimmung kann in Deutschland unerlaubte Werbung sein.", "vorschlag": "Caption ergänzen: „Am einfachsten gibst du den Link beim Abschluss mit, etwa als QR-Code.“"}
+  ]},
+  {"tag": "Sa", "thema": "Einwand zu teuer", "ampel": "gelb", "grund": "Check-Formular im Bild stimmt nicht", "punkte": [
+    {"was": "Slide 7 zeigt den KI-ROI-Check mit den Feldern Ablauf, Wie oft, Wie lange; der echte Check fragt Branche, Zeitfresser, Stunden pro Woche und Programme.", "vorschlag": "Felder auf Slide 7 in „Branche“, „Zeitfresser“ und „Stunden pro Woche“ ändern."},
+    {"was": "Slide 4 sagt „Gebühren jeden Monat“, das Bild zeigt aber eine Woche Mo bis Fr mit drei markierten Freitagen.", "vorschlag": "Auf Slide 4 die Wochentage durch Monate ersetzen oder eine andere Szene ohne Wochenraster nehmen."}
+  ]}
+]
