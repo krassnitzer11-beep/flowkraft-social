@@ -26,7 +26,14 @@ Alle Szenen laufen in Navy, Dunkel und Mist. `Layout` ist das Layout, für das d
 | `team` (KW 48) | Mitsprache, Team: sechs Figuren am Tisch, Zettel kommt in die Mitte, Linien zu allen, Haken | bottom | `icon` (Figur), `seats` [[x,y], …] |
 | `waechter` (KW 48) | Überwachung, Stillstand: Ablauf-Linie, ein Punkt bleibt grau, Auge öffnet sich und schaut hin | top | `steps` 5, `gap` 3 (Index des grauen Punkts) |
 | `zuerst` (KW 48) | Wer erfährt es zuerst: Zeitachse, Meldung mit Glocke kommt bei dir an, zweite Station bleibt leer/gestrichen | stack | `a` 'Du', `b` 'Kunde', `icon` (Glocke) |
+| `datenweg` (KW 49) | Datenweg, Datenschutz: ein Blatt wandert von Station zu Station, an der letzten steht ein Fragezeichen, das Blatt bleibt davor stehen | top | `stations` [[icon, label], [icon, label], [null, label]] (null = gestrichelte Station mit „?“) |
+| `sterne` (KW 49) | Bewertungen, Feedback: Karte mit Kundenaussage, fünf leere Sterne, leeres Eingabefeld mit Cursor | bottom | `say` 'Passt super, danke!', `icon` (Kunde), `field` 'Bewertung schreiben …' |
+| `waage` (KW 49) | Abwägen, Kosten gegen Nutzen: Balkenwaage, der Ball stößt beide Schalen an, sie pendelt weiter (keine Zahl) | center | `left` 'Kosten', `right` 'Zeit' |
 | `none` | Reine Textslide | beliebig | keine |
+
+Erweiterungen KW 49 (alle optional, alte Posts unverändert): `hourglass` mit längerem `text` (> 7 Zeichen) wird kleiner und zweizeilig · `calculator` `blank: true` (Display ohne Zahlen, am Ende nur Haken) · `ranking` `labels` [3 Texte] im Balken · `zuerst` `reach: true` + `iconB` (deine Freigabe schickt es, es kommt beim Zweiten an, nichts gestrichen) · `chaos` `badge: false` (ganz ohne Zähler/Haken).
+
+Hinweis Layout: `stack` ohne `p` setzt die Headline in die Mitte (Flex-Verteilung). Für Reel-Stationen ohne Fließtext lieber `top`, `bottom`, `side` oder `center`.
 
 Ist die Headline lang (3 Zeilen und mehr), bei `stack` Szenen mit `dy` nach unten schieben oder `size` senken, und im Kontrollbild prüfen.
 
