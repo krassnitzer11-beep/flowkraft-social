@@ -1,0 +1,32 @@
+{
+  "kw": 49,
+  "jahr": 2026,
+  "theme_default": "dark",
+  "posts": [
+    {"tag": "Mo", "datum": "2026-11-30", "zeit": "18:00", "format": "post", "saeule": "1 Zeitfresser",
+     "thema": "Monatsende: der Überblick über deinen Betrieb steckt in mehreren Programmen",
+     "post": "posts/mo-post-monatsueberblick.js", "texte": "Mo 30.11.", "story": 1,
+     "linkedin": null},
+    {"tag": "Di", "datum": "2026-12-01", "zeit": "18:00", "format": "reel", "saeule": "2 Vorher/Nachher",
+     "thema": "Nach dem Gespräch beim Kunden: Vereinbarungen als Sprachnotiz festhalten statt im Kopf behalten",
+     "post": "posts/di-reel-vereinbarungen.js", "texte": "Di 01.12.", "story": 2,
+     "linkedin": {"datum": "2026-12-01", "zeit": "18:00", "typ": "video", "quelle": "Di", "texte": "Di 01.12."}},
+    {"tag": "Mi", "datum": "2026-12-02", "zeit": "18:00", "format": "karussell", "saeule": "3 Haltung",
+     "thema": "Kundendaten und KI: was du klärst, bevor du einen KI-Dienst nutzt",
+     "post": "posts/mi-karussell-kundendaten.js", "texte": "Mi 02.12.", "story": 3,
+     "linkedin": null},
+    {"tag": "Do", "datum": "2026-12-03", "zeit": "18:00", "format": "post", "saeule": "1 Zeitfresser",
+     "thema": "Lange Unterlagen lesen: Vertrag, Bedingungen, Kleingedrucktes",
+     "post": "posts/do-post-kleingedrucktes.js", "texte": "Do 03.12.", "story": 4,
+     "linkedin": {"datum": "2026-12-03", "zeit": "18:00", "typ": "bild", "quelle": "Do", "texte": "Do 03.12."}},
+    {"tag": "Fr", "datum": "2026-12-04", "zeit": "18:00", "format": "reel", "saeule": "2 Vorher/Nachher",
+     "thema": "Bewertungen: zufriedene Kunden, aber niemand bittet sie darum",
+     "post": "posts/fr-reel-bewertungen.js", "texte": "Fr 04.12.", "story": 5,
+     "linkedin": null},
+    {"tag": "Sa", "datum": "2026-12-05", "zeit": "18:00", "format": "karussell", "saeule": "4 Rechnet sich das?",
+     "thema": "Einwand „zu teuer“: woraus die Kosten einer Automatisierung bestehen",
+     "post": "posts/sa-karussell-zu-teuer.js", "texte": "Sa 05.12.", "story": 6,
+     "linkedin": null}
+  ],
+  "storys": "posts/storys.js"
+}
