@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Persona-Check für die Wochenposts: drei simulierte Zielkunden (docs/personas/flowkraft_personas.json).
+"""Persona-Check für die Wochenposts: fünf simulierte Zielkunden (docs/personas/flowkraft_personas.json).
 
   python3 tools/woche/persona.py prompt wolfgang [instagram_post|linkedin|story]
       gibt den ausgefüllten Rollen-Prompt für den Agenten aus (Persona-Prompt + Hook-Auswahl)

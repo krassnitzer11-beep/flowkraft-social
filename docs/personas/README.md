@@ -1,20 +1,23 @@
 # Persona-Check (nur Social Media)
 
-Drei simulierte Zielkunden lesen die Wochentexte, bevor sie gerendert werden, und geben ihren Senf dazu.
+Fünf simulierte Zielkunden lesen die Wochentexte, bevor sie gerendert werden, und geben ihren Senf dazu.
 Daniel hat das am 02.12.2026 eingeführt. Hier wird es nur für Social Media genutzt, nicht für Cold Mails, Angebote oder die Landingpage.
 
-| | Werkstatt-Wolfgang | Salon-Sabine | Handwerks-Harald |
-|---|---|---|---|
-| Betrieb | KFZ-Werkstatt, 12 MA, Villach | Friseursalon, 6 MA, Klagenfurt | Elektro/Installateur, 25 MA, Wolfsberg |
-| Größter Schmerz | Telefon, Terminchaos, Abende im Büro | WhatsApp-Anfragen um 22 Uhr, No-Shows | Angebote am Wochenende, Regieberichte |
-| Überzeugt durch | Zahl in Euro/Stunden, live sehen | echte Beispiele, Vorher-Nachher | Rechnung, Branchen-Referenz, Förderung |
-| Kanal | Facebook, WhatsApp, WKO | Instagram | Facebook, WKO, Messen |
+| | Werkstatt-Wolfgang | Salon-Sabine | Handwerks-Harald | Solo-Andrea | Verwaltungs-Katrin |
+|---|---|---|---|---|---|
+| Betrieb | KFZ-Werkstatt, 12 MA, Villach | Friseursalon, 6 MA, Klagenfurt | Elektro/Installateur, 25 MA, Wolfsberg | Physiotherapie-Einzelpraxis, allein, Linz | Hausverwaltung, 9 MA, Augsburg (DE) |
+| Größter Schmerz | Telefon, Terminchaos, Abende im Büro | WhatsApp-Anfragen um 22 Uhr, No-Shows | Angebote am Wochenende, Regieberichte | Handy während der Behandlung, Abrechnung am Wochenende, keine Vertretung | Mieteranfragen, unvollständige Schadensmeldungen, Belege suchen |
+| Überzeugt durch | Zahl in Euro/Stunden, live sehen | echte Beispiele, Vorher-Nachher | Rechnung, Branchen-Referenz, Förderung | Monatskosten vorab, an einem Abend eingerichtet | Ablauf aus der Branche, DSGVO/AV-Vertrag, fester Ansprechpartner |
+| Kanal | Facebook, WhatsApp, WKO | Instagram | Facebook, WKO, Messen | Instagram, Facebook-Gruppen | LinkedIn, Verband, Messen |
+
+Solo-Andrea prüft, ob ein Text auch Ein-Personen-Betriebe anspricht („deine Leute“ passt bei ihr nicht).
+Verwaltungs-Katrin prüft, ob ein Text in Deutschland funktioniert (keine Austriazismen, keine rein österreichischen Förderungen).
 
 Details, Einwände und Sprache: `flowkraft_personas.json`.
 
 ## Ablauf in der Sonntags-Produktion (WOCHE.md, Schritt 3b)
 
-1. **Bewerten:** drei Agenten `persona-check` laufen parallel, je einer pro Persona (`wolfgang`, `sabine`, `harald`).
+1. **Bewerten:** fünf Agenten `persona-check` laufen parallel, je einer pro Persona (`wolfgang`, `sabine`, `harald`, `andrea`, `katrin`).
    Jeder liest `texte.md` und schreibt `content/KWnn/persona/<id>.json`. Pro Persona gibt es fünf Werte von 1 bis 10
    (Aufmerksamkeit, Verständnis, Relevanz, Vertrauen, Handlung), dazu erste Reaktion, Ausstiegspunkt, Bedenken, was fehlt und einen Verbesserungsvorschlag.
 2. **Hooks:** Jede Persona wählt aus den drei Hook-Varianten. Der Sieger wird übernommen, außer er verstößt gegen die Voice (dann entscheidet der Manager und schreibt warum).
@@ -42,5 +45,6 @@ Echte Kundendaten kommen nie ins Repository.
 
 ## Bekannte Schwäche
 
-Alle drei Personas sitzen in Kärnten. Die Zielgruppe ist aber der ganze DACH-Raum mit 1 bis 50 Mitarbeitern.
-Ein Ein-Personen-Betrieb und ein Betrieb aus Deutschland oder der Schweiz fehlen noch.
+Drei der fünf Personas sitzen in Kärnten, die Schweiz fehlt noch. Alle fünf sind erfundene Typen, keine echten Personen:
+Bis echte ROI-Check-Antworten da sind, sind ihre Urteile begründete Vermutungen.
+Mit fünf Personas ist „keine Persona unter 5“ strenger als mit drei. Posts, die nur Betriebe mit Team ansprechen, landen deshalb öfter auf „überarbeiten“. Das ist so gewollt.

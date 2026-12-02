@@ -205,7 +205,7 @@ PERSONA_ART = {"instagram_post": "Caption", "linkedin": "LinkedIn", "story": "St
 
 
 def persona_html(w):
-    """„Was die Kunden sagen“: Urteil der drei Personas pro Post (content/KWnn/persona-check.json), letzte Runde."""
+    """„Was die Kunden sagen“: Urteil der Personas pro Post (content/KWnn/persona-check.json), letzte Runde."""
     import html as H
     f = w / "persona-check.json"
     if not f.exists(): return '<p class="sub">Diese Woche ohne Persona-Check.</p>'

@@ -1,6 +1,6 @@
 {
   "version": "2026-11",
-  "hinweis": "Erste Fassung aus der Zielgruppe von flowkraft.at. Quartalsweise mit echten (anonymisierten) ROI-Check-Antworten aktualisieren, siehe prompts.persona_update. In diesem Repository nur für Social Media (Wochenposts). Ablauf: docs/personas/README.md.",
+  "hinweis": "Erste Fassung aus der Zielgruppe von flowkraft.at. Solo-Andrea (Ein-Personen-Betrieb) und Verwaltungs-Katrin (Deutschland) ergänzt am 02.12.2026; alle fünf sind erfundene Typen, keine echten Personen. Quartalsweise mit echten (anonymisierten) ROI-Check-Antworten aktualisieren, siehe prompts.persona_update. In diesem Repository nur für Social Media (Wochenposts). Ablauf: docs/personas/README.md.",
   "personas": [
     {
       "id": "wolfgang",
@@ -91,6 +91,66 @@
       ],
       "kaufentscheidung": "Analytisch, holt sich ein zweites Angebot, bespricht es mit Frau und Steuerberater. Überzeugt durch Rechnung, Referenz aus dem Handwerk und Förderhinweis.",
       "sprache": "Sachlich, will Fakten und Beispiele aus seiner Branche. Liest längere Texte, wenn der Nutzen im ersten Satz steht. Misstraut Versprechen ohne Zahlen."
+    },
+    {
+      "id": "andrea",
+      "name": "Andrea Mayr",
+      "spitzname": "Solo-Andrea",
+      "steckbrief": {
+        "alter": 41,
+        "rolle": "Physiotherapeutin, Einzelunternehmerin ohne Angestellte",
+        "betrieb": "Einzelpraxis für Physiotherapie, Linz (Oberösterreich)",
+        "buero": "Macht alles selbst: Termine, Abrechnung, Dokumentation, Social Media, meist abends",
+        "tools": "Online-Terminkalender, Handy, WhatsApp, Excel, Abrechnung über eine einfache Praxissoftware",
+        "kanaele": "Instagram, Facebook-Gruppen von Selbstständigen, kaum LinkedIn"
+      },
+      "alltag_und_schmerz": [
+        "Das Handy läutet während der Behandlung, sie ruft abends zurück",
+        "Kurzfristige Absagen reißen Lücken in den Kalender",
+        "Dokumentation und Abrechnung schiebt sie aufs Wochenende",
+        "Niemand vertritt sie, wenn sie krank oder auf Urlaub ist"
+      ],
+      "ziele": "Abende ohne Büro, ein voller Kalender ohne ständiges Telefonieren, nicht alles im Kopf haben müssen",
+      "werte": "Unabhängigkeit, persönliche Betreuung, Sparsamkeit",
+      "einwaende": [
+        "Ich bin allein, das ist was für Firmen mit Büro",
+        "Ich zahle nicht noch ein Abo im Monat",
+        "Meine Patienten sollen mit mir reden, nicht mit einem Bot",
+        "Gesundheitsdaten, darf ich das überhaupt?",
+        "Wann soll ich das einrichten, ich habe ja keine Zeit"
+      ],
+      "kaufentscheidung": "Entscheidet allein und preisbewusst. Will die Monatskosten vorher wissen und sehen, dass es an einem Abend eingerichtet ist. Vertraut Empfehlungen anderer Selbstständiger.",
+      "sprache": "Österreichisch, freundlich, direkt. Liest abends am Sofa am Handy. Fühlt sich bei ‚deine Leute‘, ‚Team‘ und ‚Mitarbeiter‘ nicht angesprochen und scrollt dann weiter."
+    },
+    {
+      "id": "katrin",
+      "name": "Katrin Schulte",
+      "spitzname": "Verwaltungs-Katrin",
+      "steckbrief": {
+        "alter": 49,
+        "rolle": "Geschäftsführerin und Inhaberin",
+        "betrieb": "Hausverwaltung mit 9 Mitarbeitern, Augsburg (Bayern, Deutschland)",
+        "buero": "Drei Sachbearbeiterinnen, eine Buchhalterin, Technik-Hausmeister im Außendienst",
+        "tools": "Branchensoftware für Hausverwaltung, Outlook, DATEV beim Steuerberater, Excel, viel PDF und Papier",
+        "kanaele": "LinkedIn (liest morgens), Newsletter des Verbands, Fachmessen, Facebook kaum"
+      },
+      "alltag_und_schmerz": [
+        "Mieter und Eigentümer schreiben und rufen ständig an, oft mit derselben Frage",
+        "Schadensmeldungen kommen unvollständig, ohne Foto und ohne Adresse",
+        "Für die Nebenkostenabrechnung werden Belege wochenlang zusammengesucht",
+        "Fachkräfte sind kaum zu finden, das Wissen steckt in wenigen Köpfen"
+      ],
+      "ziele": "Weniger Rückfragen, schnellere Abrechnungen, Wachstum ohne zusätzliche Sachbearbeiterin",
+      "werte": "Ordnung, Rechtssicherheit, Verlässlichkeit, sachlicher Umgang",
+      "einwaende": [
+        "Ein Anbieter aus Österreich: kennt der DATEV und den deutschen Markt?",
+        "DSGVO: Wo liegen die Daten, gibt es einen Auftragsverarbeitungsvertrag?",
+        "Wir haben schon zu viele Tools, die nicht miteinander reden",
+        "Wer haftet, wenn die KI einem Mieter etwas Falsches schreibt?",
+        "Gibt es dafür in Deutschland eine Förderung?"
+      ],
+      "kaufentscheidung": "Strukturiert. Vergleicht zwei bis drei Anbieter, will einen konkreten Ablauf aus ihrer Branche sehen und einen festen Ansprechpartner. Entscheidet mit Steuerberater und Datenschutzbeauftragtem.",
+      "sprache": "Hochdeutsch, sachlich, knapp. Österreichische Wörter (‚Jänner‘, ‚Schmäh‘, ‚Bürokraft‘ in Mundart) wirken auf sie fremd. Förderhinweise nur für Österreich (z. B. KMU.DIGITAL) betreffen sie nicht und kosten Vertrauen."
     }
   ],
   "prompts": {
