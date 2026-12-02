@@ -16,12 +16,13 @@ Arbeite im Repository-Wurzelordner. KW = die kommende Woche (Mo–Sa).
 1. **Plan:** `social-media-manager` schreibt `content/KWnn/gegenposition.md` und `content/KWnn/plan.json` (Schema: `tools/woche/PLAN.md`). Grundlage: Analyse, Vorwoche, `docs/`.
 2. **Recherche:** `recherche` → `content/KWnn/recherche.md`.
 3. **Texte:** `copywriter` → `content/KWnn/texte.md`.
+3b. **Persona-Check** (`docs/personas/README.md`): fünf `persona-check`-Agenten parallel, je einer für `wolfgang`, `sabine`, `harald`, `andrea` und `katrin`, Runde 1 → `content/KWnn/persona/<id>.json`. Dann `python3 tools/woche/persona.py auswerten content/KWnn`. Hook-Sieger übernehmen. Bei „überarbeiten“ überarbeitet der `copywriter` einmal, dann Runde 2 nur für diese Posts und neu auswerten. Bei „verwerfen“ ersetzt der Manager den Post oder lässt ihn rot. Einwände als Ideen in `content/ideen.md` anhängen.
 4. **Design:** `designer` → `content/KWnn/posts/*.js`, Kontrollbilder prüfen.
-5. **Prüfung:** `pruefer` → `content/KWnn/pruefbericht.md` und `content/KWnn/ampel.json` (Ampel pro Post für Mail und Freigabeseite). Rote Posts vor dem Rendern korrigieren. Höchstens zwei Korrekturrunden, dann entscheidet der Manager.
+5. **Prüfung:** `pruefer` → `content/KWnn/pruefbericht.md` und `content/KWnn/ampel.json` (Ampel pro Post für Mail und Freigabeseite, inklusive Persona-Urteil aus `persona-check.json`). Rote Posts vor dem Rendern korrigieren. Höchstens zwei Korrekturrunden, dann entscheidet der Manager.
 6. **Rendern:** `python3 tools/woche/build.py content/KWnn` (dauert in der Cloud 1,5–2 h). Ergebnis in `out/KWnn/` plus `out/KWnn/manifest.json`.
 7. **Entwürfe:** `python3 tools/woche/drafts.py content/KWnn` lädt alles zu Zernio hoch und legt jeden Post als **Entwurf** an (nicht eingeplant).
 8. **Freigabeseite:** `python3 tools/woche/freigabe.py content/KWnn` baut die Seite und lädt sie hoch, Link in `out/KWnn/freigabe-link.txt`.
-9. **Sichern:** Texte, Plan, Post-Dateien, Berichte, `drafts.json` und `freigabe-link.txt` in `content/KWnn/` committen (keine Videos) und auf den Branch `claude/woche-KWnn` pushen. Die Montagsroutine liest den Link von dort. Kurz zusammenfassen.
+9. **Sichern:** Texte, Plan, Post-Dateien, Berichte, `persona/` und `persona-check.json`, `drafts.json` und `freigabe-link.txt` in `content/KWnn/` committen (keine Videos) und auf den Branch `claude/woche-KWnn` pushen. Die Montagsroutine liest den Link von dort. Kurz zusammenfassen.
 
 ## Benachrichtigung (Montag 08:00)
 
