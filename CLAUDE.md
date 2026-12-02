@@ -38,6 +38,7 @@ Dieses Repository ist das ganze Social-Media-System von flowkraft. Jede Claude-S
 - Praxisbeispiele (Säule 5) sind Use Cases und Musterprojekte aus Daniels Weiterbildung, keine Kundenprojekte.
 - **Nächster Schritt = KI-ROI-Check** (28.11.2026): Homepage ist online, das Formular https://www.flowkraft.at/ki-check/ funktioniert. **Jeder Post** endet damit: Instagram „Kommentiere ROI und du bekommst den Link zum kostenlosen KI-ROI-Check.“ (Link per DM), Facebook Link direkt, LinkedIn „Link in meinem Profil“ (kein Link im Post), Story „Schreib mir ROI“. Letzte Slide/Station: Instagram-Fassung zeigt „Kommentiere ROI“ (`cta_instagram`, `--kanal instagram`), Facebook-Galerie und LinkedIn „KI-ROI-Check auf flowkraft.at“ (`cta`); das Reel ist die Instagram-Fassung und läuft auch auf Facebook. Details: `docs/lead-magnete.md`. Die Serie „Unser Selbstversuch“ läuft vorerst nicht.
 - **Social-Post-Prompt** (19.11.2026): `docs/prompt-social-post.md` gilt zusätzlich für alle Agenten, übernommen in `docs/flowkraft-voice.md` (Abschnitt 13). Bei Widerspruch bleibt: überall Du (auch LinkedIn), Karussell 6–8 Slides, DACH-Raum, kein Voiceover/Musik/Textpost. Der KI-Check aus dem Prompt ist der KI-ROI-Check, seit 28.11.2026 in jedem Post.
+- **Persona-Check** (02.12.2026): Drei simulierte Zielkunden (Werkstatt-Wolfgang, Salon-Sabine, Handwerks-Harald) prüfen jede Woche Hooks und Texte, bevor gerendert wird. Nur Social Media. Urteil nach festen Regeln (`tools/woche/persona.py`), sichtbar auf der Freigabeseite unter „Was die Kunden sagen“. Ablauf: `docs/personas/README.md`. Filter, keine Entscheidung: Voice und Daniels Regeln gehen vor.
 - Stil der Motion-Posts: `skill/flowkraft-motion-skill/SKILL.md` (kein Loop, F-Ball, Abwechslung pro Slide, Homepage-Look).
 
 ## Nie ohne klares Ja
@@ -60,7 +61,7 @@ Ablauf im Detail: `WOCHE.md`. Kurz:
 - Die Routinen laufen in der Cloud-Umgebung „Default“, verwaltet auf claude.ai/code/routines. Die Cron-Zeiten stehen in UTC, deshalb ab Ende März um eine Stunde anpassen.
 - **Zernio** plant und postet. **Netlify** hostet die Freigabeseite (`tools/woche/freigabe.py`). **Make** hat zwei Szenarien: „flowkraft Freigabe“ setzt Entwürfe auf eingeplant oder löscht sie, „flowkraft Woche bereit“ schickt die Mail per Gmail. Einrichtung: `docs/make-einrichtung.md`, Vorlagen in `docs/make/`.
 - Umgebungsvariablen (Cloud-Umgebung, lokal in `~/.flowkraft-motion/*.env`): `ZERNIO_API_KEY`, `MAKE_NOTIFY_URL`, `MAKE_APPROVE_URL`, `NETLIFY_TOKEN`, `NETLIFY_SITE_ID`.
-- Agenten: `.claude/agents/` (social-media-manager, recherche, copywriter, designer, pruefer, analyst, community).
+- Agenten: `.claude/agents/` (social-media-manager, recherche, copywriter, persona-check, designer, pruefer, analyst, community).
 - Rendern geht auf dem Mac und in der Cloud (`docs/cloud-render-test.md`). Einrichten mit `bash skill/flowkraft-motion-skill/scripts/setup.sh`.
 
 ## Stand (bei Änderungen hier nachtragen)

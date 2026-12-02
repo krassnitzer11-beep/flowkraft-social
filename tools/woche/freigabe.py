@@ -10,7 +10,7 @@ Make setzt bei ok den Zernio-Entwurf auf eingeplant (PUT /v1/posts/{id} mit isDr
 import html, json, os, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
-from common import CTX, ampel, ampel_html, letzte_zahlen, md_html, probleme_html, week, zahlen_html
+from common import CTX, ampel, ampel_html, letzte_zahlen, md_html, persona_html, probleme_html, week, zahlen_html
 import io, secrets, urllib.request, zipfile
 
 w, plan, out = week(sys.argv[1]); lokal = "--lokal" in sys.argv
@@ -81,6 +81,7 @@ details.rep{{margin:24px 0}} details.rep pre{{color:var(--ink)}}
 <div class="all"><button class="ok" id="allok">Alle freigeben</button><span class="st" id="allst"></span></div>
 <div class="grid">{"".join(cards)}</div>
 <section class="uebersicht"><h2>Was nicht passt</h2>{probleme_html(w, plan)}</section>
+<section class="uebersicht"><h2>Was die Kunden sagen (Persona-Check)</h2>{persona_html(w)}</section>
 <details class="rep"><summary>Ausführlicher Prüfbericht</summary><div class="md">{md_html(bericht)}</div></details>
 </div><script>
 const HOOK = {json.dumps(hook)};

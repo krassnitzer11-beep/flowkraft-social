@@ -198,3 +198,29 @@ def zahlen_html(z, voll=False):
     if voll and z.get("ohne_zahlen"):
         out.append(f'<p style="color:#6b7c8c;font-size:14px">{len(z["ohne_zahlen"])} Posts ohne Zahlen (z. B. Kanal nicht verbunden oder noch nicht synchronisiert).</p>')
     return "".join(out)
+
+
+PERSONA_FARBE = {"freigeben": ("#2e9e6a", "freigeben"), "überarbeiten": ("#d9a21b", "überarbeiten"), "verwerfen": ("#d0453a", "verwerfen")}
+PERSONA_ART = {"instagram_post": "Caption", "linkedin": "LinkedIn", "story": "Story"}
+
+
+def persona_html(w):
+    """„Was die Kunden sagen“: Urteil der drei Personas pro Post (content/KWnn/persona-check.json), letzte Runde."""
+    import html as H
+    f = w / "persona-check.json"
+    if not f.exists(): return '<p class="sub">Diese Woche ohne Persona-Check.</p>'
+    d = json.loads(f.read_text(encoding="utf-8")); items = []
+    for x in d["posts"]:
+        c, lab = PERSONA_FARBE.get(x["urteil"], ("#9aa7b4", x["urteil"]))
+        r = x["runden"][-1]
+        zeilen = "".join(
+            f'<li><b>{H.escape(p["persona"])}</b> <span class="sub">(Handlung {p.get("handlung")}/10)</span>: „{H.escape(p.get("erste_reaktion") or "")}“'
+            + (f'<br><span class="sub">Bedenken: {H.escape(p["hauptbedenken"])}</span>' if x["urteil"] != "freigeben" and p.get("hauptbedenken") else "")
+            + "</li>" for p in r["reaktionen"])
+        info = f'Ø Handlung {str(x["schnitt_handlung"]).replace(".", ",")}' + (f' · nach Runde {r["runde"]}' if r["runde"] > 1 else "") \
+            + (" · trotz Überarbeitung nicht frei, bitte selbst entscheiden" if x.get("an_daniel") else "")
+        items.append(f'<div class="prob" style="border-left:4px solid {c}"><b>{x["tag"]} · {PERSONA_ART.get(x["art"], x["art"])}</b> '
+                     f'<span style="color:{c};font-weight:700">{lab}</span> <span class="sub">{info}</span><ul>{zeilen}</ul></div>')
+    ideen = "".join(f"<li>{H.escape(i)}</li>" for i in d.get("content_ideen", []))
+    return "".join(items) + (f'<p style="margin:12px 0 4px"><b>Einwände als Post-Ideen</b></p><ul>{ideen}</ul>' if ideen else "") + \
+        '<p class="sub" style="font-size:13px">Simulierte Zielkunden, kein Ersatz für echte Zahlen.</p>'

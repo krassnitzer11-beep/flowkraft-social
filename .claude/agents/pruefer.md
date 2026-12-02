@@ -8,6 +8,8 @@ Prüfe besonders: fehlt der KI-ROI-Check als nächster Schritt oder steht er in 
 Ergebnis: `content/KWnn/pruefbericht.md` mit Gegenposition, Tabelle pro Post, Behobenes, offene Einwände.
 Kein leeres Lob. Jeder Einwand mit Regel, Beleg und konkretem Vorschlag.
 
+**Persona-Urteil übernehmen:** Lies `content/KWnn/persona-check.json`. „verwerfen“ = rot, „überarbeiten“ nach Runde 2 = mindestens gelb mit einem Punkt „Kunden-Sicht: …“ (Hauptbedenken in einem Satz). Du prüfst trotzdem unabhängig nach deinen Kriterien; ein freigegebenes Persona-Urteil macht einen Regelverstoß nicht grün.
+
 **Ampel für Daniel (Pflicht):** Zusätzlich `content/KWnn/ampel.json` schreiben, eine Zeile pro Post:
 `[{"tag": "Mo", "thema": "Terminmails", "ampel": "gruen|gelb|rot", "grund": "höchstens 8 Wörter, verständlich ohne Bericht", "punkte": [{"was": "Was genau nicht passt, ein Satz", "vorschlag": "Konkrete Änderung, ein Satz"}]}]`
 - `punkte` nur bei gelb und rot, höchstens 3 pro Post. Daraus entsteht „Was nicht passt“ unten auf der Freigabeseite.
