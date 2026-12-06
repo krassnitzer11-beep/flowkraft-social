@@ -8,14 +8,6 @@
    {
     "was": "Kunden-Sicht: Bei vielen kommt der Haufen nach dem Urlaub über Telefon und WhatsApp, und genau die bleiben laut Post liegen.",
     "vorschlag": "In der Caption einen ehrlichen Satz ergänzen, etwa „Kommt bei dir fast alles per Telefon, bringt das Vorsortieren wenig. Dann lass es.“"
-   },
-   {
-    "was": "Slide 2 hat 21 Wörter und Slide 6 hat 22 Wörter, erlaubt sind höchstens 20.",
-    "vorschlag": "Slide 2 Fließtext „Krank oder im Urlaub: Danach liegt alles auf einem Haufen.“, Slide 6 Fließtext „Sortiert wird, was per Mail oder Formular kommt. Anrufe und WhatsApp nicht.“"
-   },
-   {
-    "was": "Slide 7 zeigt einen Taschenrechner mit Haken und die Schritte stehen von unten nach oben (3 oben), das passt nicht zu „Womit anfangen?“.",
-    "vorschlag": "Haken im Display weglassen und die Schritte umdrehen, „1 Eingang“ oben."
    }
   ]
  },
@@ -23,15 +15,11 @@
   "tag": "Di",
   "thema": "Prüffristen im Betrieb",
   "ampel": "rot",
-  "grund": "Kunden-Urteil verwerfen, nur für Betriebe mit Geräten",
+  "grund": "Nur Kunden-Urteil verwerfen, sonst regelkonform",
   "punkte": [
    {
     "was": "Kunden-Sicht: Salon und Ein-Personen-Betrieb fühlen sich nicht gemeint, und Werkstatt wie Verwaltung fragen, wozu sie für eine Liste mit Erinnerung Hilfe brauchen.",
     "vorschlag": "Daniel entscheidet, ob der Post so läuft; sonst gegen ein Thema tauschen, das mehr Branchen trifft."
-   },
-   {
-    "was": "Der LinkedIn-Text hat 157 Wörter, erlaubt sind höchstens 150.",
-    "vorschlag": "Den Satz „Die Meldung ersetzt keine Prüfung.“ streichen und den Absatz zu Feuerlöscher und Toren auf „Feuerlöscher, Hebebühne, Tore: Die Fristen sind je nach Land und Gerät verschieden.“ kürzen."
    },
    {
     "was": "Im Reel ist am Ende „flowkraft.at“ rechts abgeschnitten, und im letzten Bild ist der Knopf „Kommentiere ROI“ schon weg.",
@@ -43,7 +31,7 @@
   "tag": "Mi",
   "thema": "Die schwierige Mail",
   "ampel": "gelb",
-  "grund": "Kunden-Sicht: Beispiel passt fast nur zum Salon",
+  "grund": "Beispiel passt fast nur zum Salon",
   "punkte": [
    {
     "was": "Kunden-Sicht: „Januar ausgebucht“ trifft den Salon, Werkstatt, Handwerk und Verwaltung schieben andere Mails vor sich her, etwa den Kostenvoranschlag, der nicht hält.",
@@ -59,19 +47,15 @@
   "tag": "Do",
   "thema": "Extrafahrt zum Großhandel",
   "ampel": "rot",
-  "grund": "Kunden-Urteil verwerfen, zwei Slides zu lang",
+  "grund": "Nur Kunden-Urteil verwerfen, sonst regelkonform",
   "punkte": [
    {
     "was": "Kunden-Sicht: Werkstatt und Handwerk fehlt, wie der Monteur meldet, ohne am Handy zu tippen; Salon und Ein-Personen-Betrieb fahren kaum, die Rechnung pro Wagen passt für sie nicht.",
-    "vorschlag": "Daniel entscheidet; wenn der Post läuft, auf Slide 5 einen Satz ergänzen, wer meldet und wie, nur so weit es belegt ist."
+    "vorschlag": "Daniel entscheidet, ob der Post so läuft; wenn ja, in der Caption einen Satz ergänzen, wer meldet und wie, nur so weit es belegt ist."
    },
    {
-    "was": "Slide 4 hat 22 Wörter und Slide 5 hat 21 Wörter, erlaubt sind höchstens 20.",
-    "vorschlag": "Slide 4 Fließtext „Beispielrechnung: 3 Fahrten × 55 Minuten im Monat, 11 Monate.“, Slide 5 Fließtext „Daraus wird einmal pro Woche ein Bestellentwurf. Du prüfst ihn.“"
-   },
-   {
-    "was": "Im letzten Kontrollbild liegt auf Slide 7 „Wegen?“ über der Überschrift des Formulars, und auf Slide 4 stößt die Tafel an „Rechnet sich das?“.",
-    "vorschlag": "Im neuen Render prüfen; wenn es noch überlappt, das Formular auf Slide 7 und die Tafel auf Slide 4 tiefer setzen."
+    "was": "Auf Slide 4 steht das Wort „Monate.“ allein in der zweiten Zeile des Fließtexts.",
+    "vorschlag": "Kann so bleiben; schöner wäre „Beispiel: 3 Fahrten × 55 Minuten im Monat, 11 Monate.“ in einer Zeile."
    }
   ]
  },
@@ -79,7 +63,7 @@
   "tag": "Fr",
   "thema": "Regel statt KI",
   "ampel": "rot",
-  "grund": "Kunden-Urteil verwerfen, Beispiele nur Bau und Verwaltung",
+  "grund": "Nur Kunden-Urteil verwerfen, sonst regelkonform",
   "punkte": [
    {
     "was": "Kunden-Sicht: Regiebericht und Schadensmeldung kennen Salon, Werkstatt und Ein-Personen-Betrieb nicht, sie finden keine eigene Regel im Post.",
@@ -95,19 +79,15 @@
   "tag": "Sa",
   "thema": "Musterprojekt Faktenprüfung",
   "ampel": "rot",
-  "grund": "Reel verspricht Vertrauen, Bild zeigt falschen Ablauf",
+  "grund": "Nur Kunden-Urteil verwerfen, sonst regelkonform",
   "punkte": [
    {
-    "was": "Station 2 antwortet auf „Kannst du der KI-Antwort trauen?“ mit „Erst, wenn sie die Prüffragen besteht.“ und zeigt eine Mail mit „Bestanden“; das klingt nach geprüfter Antwort, im Musterprojekt wird aber nur der Assistent vor dem Start getestet, und Fehler bleiben möglich.",
-    "vorschlag": "Station 2 auf „Vor dem Start muss sie Prüffragen bestehen.“ ändern und statt der Mail wieder die Liste „Vor dem Livegang, Prüffrage 1 bis 3“ zeigen; Caption-Anfang gleich anpassen."
-   },
-   {
     "was": "Kunden-Sicht: Werkstatt, Salon und Ein-Personen-Betrieb haben keine Handbücher und Richtlinien, für sie wirkt das wie ein Projekt für größere Firmen.",
-    "vorschlag": "Daniel entscheidet und bestätigt, dass „gebaut für einen Betrieb mit vielen Unterlagen“ zum Musterprojekt passt."
+    "vorschlag": "Daniel entscheidet, ob der Post so läuft, und bestätigt, dass „gebaut für einen Betrieb mit vielen Unterlagen“ zum Musterprojekt passt."
    },
    {
-    "was": "An der letzten Station ist der Knopf „Kommentiere ROI“ unten abgeschnitten und „flowkraft.at“ rechts angeschnitten.",
-    "vorschlag": "Letzte Station im Flug höher und etwas weiter links setzen, sodass Knopf und Adresse ganz im Bild sind."
+    "was": "Station 2 sagt „Vor dem Start muss sie Prüffragen bestehen“, und „sie“ bezieht sich auf die KI-Antwort aus der ersten Station statt auf den Assistenten.",
+    "vorschlag": "Nur falls ohnehin neu gerendert wird: „Vor dem Start muss die KI Prüffragen bestehen.“"
    }
   ]
  }

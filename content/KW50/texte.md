@@ -37,7 +37,7 @@ Krank, im Urlaub, zwischen den Feiertagen geschlossen: Die große Firma hat ein 
 
 Vorsortieren heißt konkret: Mails und Nachrichten aus dem Kontaktformular landen in drei Fächern. Heute, diese Woche, kann warten. Zum Beispiel die Schadensmeldung und die Terminabsage für morgen bei heute, die Angebotsanfrage bei diese Woche.
 
-Ehrlich: Vorsortiert ist noch nicht erledigt. Entscheiden und zurückrufen tust weiter du oder deine Leute, niemand wird ersetzt. Anrufe und WhatsApp bleiben bei dir. Aber du siehst zuerst, was brennt.
+Ehrlich: Vorsortiert ist noch nicht erledigt. Entscheiden und zurückrufen tust weiter du oder deine Leute, niemand wird ersetzt. Anrufe und WhatsApp bleiben bei dir. Kommt bei dir fast alles per Telefon, bringt dir das allein wenig. Aber du siehst zuerst, was brennt.
 
 Womit du anfangen solltest, wenn alles an dir hängt: Einen klaren Vorschlag dafür bekommst du im Report des KI-ROI-Checks.
 Kommentiere ROI und du bekommst den Link zum kostenlosen KI-ROI-Check.
@@ -52,7 +52,7 @@ Krank, im Urlaub, zwischen den Feiertagen geschlossen: Die große Firma hat ein 
 
 Vorsortieren heißt konkret: Mails und Nachrichten aus dem Kontaktformular landen in drei Fächern. Heute, diese Woche, kann warten. Zum Beispiel die Schadensmeldung und die Terminabsage für morgen bei heute, die Angebotsanfrage bei diese Woche.
 
-Ehrlich: Vorsortiert ist noch nicht erledigt. Entscheiden und zurückrufen tust weiter du oder deine Leute, niemand wird ersetzt. Anrufe und WhatsApp bleiben bei dir. Aber du siehst zuerst, was brennt.
+Ehrlich: Vorsortiert ist noch nicht erledigt. Entscheiden und zurückrufen tust weiter du oder deine Leute, niemand wird ersetzt. Anrufe und WhatsApp bleiben bei dir. Kommt bei dir fast alles per Telefon, bringt dir das allein wenig. Aber du siehst zuerst, was brennt.
 
 Womit du anfangen solltest, wenn alles an dir hängt: Einen klaren Vorschlag dafür bekommst du im Report des KI-ROI-Checks.
 Mach den kostenlosen KI-ROI-Check: https://www.flowkraft.at/ki-check/

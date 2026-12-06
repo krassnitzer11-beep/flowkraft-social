@@ -1,5 +1,7 @@
 # Prüfbericht KW 50 (07. bis 12.12.2026)
 
+Hinweis: Am Ende steht Runde 2 (Korrekturen des Designers, Stand So 06.12.2026). Wo Runde 1 und Runde 2 sich unterscheiden, gilt Runde 2.
+
 Eine Prüfrunde nach der zweiten Kunden-Runde (Stand So 06.12.2026). Geprüft wurden Plan, Texte, Slide- und Stationstexte der sechs Posts und der Storys, die Belege aus der Recherche, das Kunden-Urteil und die Kontrollbilder des Designers. Die Begründungen des Teams habe ich nur dort gelesen, wo es um das Kunden-Urteil geht. Maßstab: Prüfliste und Verbotsliste der Voice, Teamregeln, Regeln zum KI-ROI-Check, Daniels Entscheidungen.
 
 ## Gegenposition
@@ -132,3 +134,82 @@ Gegenüber den früheren Kontrollbildern und der ersten Kunden-Runde, geprüft a
 6. Sa: Daniel bestätigt, dass „gebaut für einen Betrieb mit vielen Unterlagen“ und der Ablauf so zum Musterprojekt passen.
 7. Der LinkedIn-Schritt („Link in meinem Profil“) läuft ins Leere, solange der Link nicht im Profil steht. Laut Stand vom 28.11. trägt Daniel ihn noch ein.
 8. Kleine Hinweise ohne Einfluss auf die Ampel: Mo drei Dreier-Aufzählungen, Mo Slide 7 Haken und umgekehrte Schritte, Do 33 Kästchen neben „30 Stunden“, Do Münzen wie Schließen-Knöpfe, Mi Bild wie KW 49, Di Hook knapp am linken Rand, Sa Hinführung nah an KW 47 Fr.
+
+## Runde 2 (letzte Korrekturrunde, So 06.12.2026)
+
+Geprüft wurden nur die geänderten Stellen: Mo, Do und Sa (Slides, Stationen, Bilder), die Sa-Captions und der LinkedIn-Text am Di. Dazu die neuen Kontrollbilder (Mo Slides 2, 6, 7; Do Slides 4, 5, 7; Sa Stationen 2 und 4 als Standbild und im Flug). Kunden-Urteil unverändert, es gab keine dritte Kunden-Runde.
+
+### Gegenposition Runde 2
+
+Alle Regelverstöße aus Runde 1 sind behoben. Was bleibt, ist das, was Korrekturen nicht lösen: Vier Posts treffen laut Kunden nur einzelne Branchen. Dazu zwei kleine Restpunkte, die beim Durchsehen auffallen können: Am Sa bezieht sich „sie“ an Station 2 noch auf „die KI-Antwort“ aus dem Hook, im Di-Reel ist am Ende „flowkraft.at“ angeschnitten (nicht korrigiert, war kein Auftrag dieser Runde).
+
+### Übersicht Runde 2
+
+| Tag | Urteil | Größte Schwäche |
+|---|---|---|
+| Mo Vertretung | gelb | Kunden vermissen Anrufe und WhatsApp |
+| Di Prüffristen | rot | Nur Kunden-Urteil, dazu Anschnitt am Reel-Ende |
+| Mi Schwierige Mail | gelb | Beispiel passt fast nur zum Salon (unverändert) |
+| Do Extrafahrt | rot | Nur Kunden-Urteil, Regeln jetzt erfüllt |
+| Fr Regel statt KI | rot | Nur Kunden-Urteil (unverändert) |
+| Sa Faktenprüfung | rot | Nur Kunden-Urteil, Regeln jetzt erfüllt |
+
+Warum Di, Do, Fr und Sa rot bleiben: Meine Anleitung sagt, ein Kunden-Urteil „verwerfen“ ist rot. So habe ich es in Runde 1 auch bei Di und Fr gemacht, die keinen Regelverstoß hatten. Würde ich Do und Sa jetzt gelb setzen, wären gleiche Fälle unterschiedlich bewertet. Der Grund in der Ampel sagt deshalb ausdrücklich „Nur Kunden-Urteil verwerfen, sonst regelkonform“. Daniel sieht so auf einen Blick: Hier ist nichts falsch, die Frage ist nur, ob das Thema genug Leute trifft. Der Manager kann das anders entscheiden; ich halte gelb für diese vier für nicht vereinbar mit der Anleitung.
+
+### Pro Post, Runde 2
+
+**Mo · gelb.** Runde-1-Auflagen erfüllt.
+- Slide 2 hat jetzt 17 Wörter, Slide 6 genau 20. Alle Slides bei höchstens 20.
+- Slide 7 zeigt statt Taschenrechner eine Liste „Deine Schritte“: 1 Eingang oben, 2 Sortieren, 3 Anfangen, gleich lange Balken, kein Haken. Passt zur Frage „Womit anfangen?“. Knopf „Kommentiere ROI“ (Instagram) und „KI-ROI-Check auf flowkraft.at“ (Galerie) ganz im Bild.
+- Slide 4 zeigt jetzt drei Fächer statt der Scan-Szene. Die Scan-Szene ist damit frei geworden und nur noch am Do.
+- Offen bleibt die Kunden-Sicht (Anrufe und WhatsApp). Der vorgeschlagene ehrliche Satz für die Caption („Kommt bei dir fast alles per Telefon, bringt das Vorsortieren wenig. Dann lass es.“) ist nicht übernommen. Die Caption hätte dafür Platz (132 Wörter).
+- Hinweis: Gleich lange Balken mit Nummern können wie eine Rangliste wirken. Der Titel „Deine Schritte“ fängt das auf. Kein Einwand.
+
+**Di · rot (nur Kunden-Urteil).** LinkedIn-Text jetzt 144 Wörter ohne Hashtags, mit 3 Hashtags 147. Innerhalb der Grenze. Die Kürzung ist genau wie vorgeschlagen, der Inhalt bleibt richtig („durchführen muss sie weiter eine befugte Fachkraft“ steht noch). Offen aus Runde 1, nicht Teil dieser Runde: Am Reel-Ende ist „flowkraft.at“ rechts angeschnitten und der Knopf im letzten Bild schon weg. Vorschlag wie in Runde 1: letzte Station etwas nach links, Knopf bis zum Schluss stehen lassen. Der Knopf ist vorher sichtbar, deshalb kein eigener roter Punkt, aber vor der Freigabe ansehen.
+
+**Do · rot (nur Kunden-Urteil).** Regelverstöße aus Runde 1 behoben.
+- Slide 4 hat jetzt 16 Wörter, Slide 5 hat 16. Alle Slides bei höchstens 20 (Slide 6 genau 20).
+- Slide 4: Die Tafel steht frei, berührt „Rechnet sich das?“ nicht mehr. Die Tafel zeigt jetzt 33 Kästchen mit dem Zusatz „3 Fahrten × 11 Monate“, das klärt meine Kleinigkeit aus Runde 1. Rechnung weiter richtig (3 × 55 Minuten × 11 = 1.815 Minuten, rund 30 Stunden), „Beispielrechnung“ steht im Bild.
+- Slide 7: Statt des Formulars kommt jetzt ein Umschlag mit Blatt und Schild „Zeit als Spanne“. Keine Überlappung mehr, Überschrift, Fließtext und Knopf ganz im Bild, in beiden Fassungen. Der Report kommt laut Check-Seite per Mail, das Bild stimmt.
+- Hinweis: Auf Slide 4 bricht der Fließtext so um, dass „Monate.“ allein in der zweiten Zeile steht. Schön ist das nicht, aber kein Einwand.
+- Offen bleibt die Kunden-Sicht: Werkstatt und Handwerk fragen, wie der Monteur meldet, ohne am Handy zu tippen. Salon und Ein-Personen-Betrieb fahren kaum.
+
+**Sa · rot (nur Kunden-Urteil).** Runde-1-Auflagen erfüllt.
+- Station 2: „Vor dem Start muss sie Prüffragen bestehen.“ Dazu die Liste „Vor dem Livegang“ mit Prüffrage 1 bis 3 und der Leiste „Erst dann live“. Kein Haken, kein „Bestanden“, keine Mail. Im Flug ist die Liste ganz im Bild. Damit zeigt das Reel, was das Musterprojekt hergibt: einmal getestet vor dem Start, nicht jede Antwort geprüft. Kein Garantie-Eindruck mehr.
+- Caption: „Blind nicht. Vor dem Start muss der Assistent Prüffragen bestehen.“ Der doppelte Satz am Ende des zweiten Absatzes ist weg. Ehrliche Grenze („Fehler schließt das nicht aus“) steht weiter. Instagram 136 Wörter, Facebook 131, je mit Hashtags. Instagram ohne Link mit festem ROI-Satz, Facebook mit Link.
+- Letzte Station: Überschrift, Knopf „Kommentiere ROI“ und „flowkraft.at“ stehen am Ende ganz im Bild. Auflage erfüllt.
+- Rest, klein: An Station 2 bezieht sich „sie“ auf „die KI-Antwort“ aus dem Hook. Genau gelesen heißt das noch: Die Antwort besteht Prüffragen. Die Caption sagt richtig „der Assistent“. Vorschlag, nur wenn ohnehin neu gerendert wird: „Vor dem Start muss die KI Prüffragen bestehen.“ Wegen „Vor dem Start“ und der Liste „Vor dem Livegang“ kein roter Punkt mehr.
+- Rest, klein: Auf dem Weg zur letzten Station ist das Kommentarfeld kurz links angeschnitten, während die Kamera fährt. Vorher steht es ganz im Bild mit „ROI“. Kein Einwand.
+- Offen bleiben die Kunden-Sicht (Werkstatt, Salon, Ein-Personen-Betrieb haben keine Handbücher) und Daniels Bestätigung, dass „gebaut für einen Betrieb mit vielen Unterlagen“ zum Musterprojekt passt.
+
+### Abwechslung nach den Tauschaktionen
+
+Der Designer hat drei Szenen umverteilt: Die Scan-Szene ging von Mo zu Do, das Formular von Do zu Sa, die Liste mit Balken von Sa zu Mo, und am Mo ist eine neue Fächer-Szene dazugekommen. Ich habe alle sechs Posts durchgezählt: Jede Szene kommt in der Woche genau einmal vor. Keine zwei Posts haben dieselbe Reihenfolge von Szenen. Icons sind je Post eigene. Kein Weiß auf Weiß: Mo und Do auf Navy mit heller Schrift, Sa dunkel, die hellen Felder tragen dunkle Schrift.
+
+### Behobenes in Runde 2
+
+- Mo Slides 2 und 6 und Do Slides 4 und 5 jetzt höchstens 20 Wörter.
+- Mo Slide 7: Schritte von oben nach unten, kein Haken.
+- Do Slides 4 und 7: keine Überlappungen mehr, neues Kontrollbild vorhanden.
+- Do Slide 4: 33 Kästchen mit Erklärung „3 Fahrten × 11 Monate“.
+- Di LinkedIn: 144 Wörter, im Rahmen.
+- Sa Station 2: kein Garantie-Eindruck, richtiger Ablauf im Bild, ganz im Bild.
+- Sa letzte Station: Knopf und flowkraft.at ganz im Bild.
+- Sa Caption: Satz zur Prüfung vor dem Start nur noch einmal.
+
+### Offene Einwände nach Runde 2 (für den Manager)
+
+1. Kunden-Urteil „verwerfen“ bei Di, Do, Fr, Sa und allen Storys. Kein Regelverstoß. Daniel entscheidet, ob sie laufen. Ampel bleibt rot, Grund sagt „nur Kunden-Urteil“.
+2. Mo Caption: ehrlicher Satz für Betriebe, bei denen fast alles per Telefon kommt, fehlt weiter (gelb).
+3. Di Reel-Ende: „flowkraft.at“ angeschnitten, Knopf im letzten Bild weg. Vor der Freigabe ansehen.
+4. Sa Station 2: „sie“ besser durch „die KI“ ersetzen, wenn neu gerendert wird. Kein Muss.
+5. Sa: Daniel bestätigt, dass Ablauf und „Betrieb mit vielen Unterlagen“ zum Musterprojekt passen.
+6. LinkedIn-Schritt „Link in meinem Profil“ wirkt erst, wenn Daniel den Link im Profil eingetragen hat.
+
+## Entscheidung Manager nach Runde 2 (06.12.2026)
+
+1. **Kunden-Urteil „verwerfen“ (Di, Do, Fr, Sa, alle Storys):** gebaut und als Entwurf angelegt, Ampel bleibt wie vom Prüfer gesetzt (rot = nur Kunden-Urteil, kein Regelverstoß). Begründung siehe `persona-entscheidung.md`: Ersatzthemen sind durch die 4-Wochen-Regel gesperrt, die Kritik betrifft vor allem Branchenbezug und den festen ROI-Satz (Daniels Vorgabe). Daniel entscheidet auf der Freigabeseite.
+2. **Mo, Telefon:** übernommen. In beiden Captions ergänzt: „Kommt bei dir fast alles per Telefon, bringt dir das allein wenig.“ (144 bzw. 139 Wörter). Kein neues Rendern nötig.
+3. **Di-Reel-Ende („flowkraft.at“ angeschnitten, Knopf im letzten Bild weg):** nicht neu gerendert. Flug-Verhalten der Engine (Kamera fährt am Ende weiter), betrifft auch frühere Reels. Als Engine-Aufgabe in STATUS.md vermerkt. Cover wird aus dem letzten Bild gezogen: Daniel bitte Cover ansehen.
+4. **Sa Station 2 „sie“ → „die KI“:** nicht übernommen. Längere Überschrift ändert den geprüften Flug-Bildausschnitt, eine dritte Korrekturrunde ist nicht vorgesehen. Bezug ist im Kontext verständlich (Hook: KI-Antwort).
+5. **Sa Musterprojekt** und **LinkedIn-Profil-Link:** offen für Daniel (STATUS.md).
