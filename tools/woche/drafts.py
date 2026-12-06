@@ -36,7 +36,8 @@ def draft(tag, kanal, when, content, media, extra=None, typ=''):
 
 
 for p in plan["posts"]:
-    m = man[p["tag"]]; when = f"{p['datum']}T{p['zeit']}:00"; cap = text(w, p["texte"], "Caption Instagram und Facebook")
+    m = man[p["tag"]]; when = f"{p['datum']}T{p['zeit']}:00"; cap = text(w, p["texte"], "Caption Instagram")  # passt auch auf den alten Block „Caption Instagram und Facebook“
+    cap_fb = text(w, p["texte"], "Caption Facebook") or cap  # eigene Facebook-Caption (Link zum KI-ROI-Check), sonst dieselbe
     ig = [{"type": TYPE(x), "url": up(x)} for x in m["instagram"]]
     fb = [{"type": TYPE(x), "url": up(x)} for x in m["facebook"]]
     ig_extra = {}
@@ -45,7 +46,7 @@ for p in plan["posts"]:
     T_IG = {"reel": "Reel", "karussell": "Karussell", "post": "Standbild-Post"}[p["format"]]
     T_FB = {"reel": "Reel", "karussell": "Bildergalerie", "post": "Standbild-Post"}[p["format"]]
     draft(p["tag"], "instagram", when, cap, ig, ig_extra, T_IG)
-    draft(p["tag"], "facebook", when, cap, fb, None, T_FB)
+    draft(p["tag"], "facebook", when, cap_fb, fb, None, T_FB)
     li = p.get("linkedin")
     if li:
         q = man[li["quelle"]]; src = q["linkedin_video"] if li["typ"] == "video" else q["linkedin_bild"]
