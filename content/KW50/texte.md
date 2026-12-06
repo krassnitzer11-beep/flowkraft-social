@@ -22,12 +22,12 @@ B gewinnt bei den Personas 3 von 5 (Harald, Katrin, Wolfgang): Die Frage trifft 
 **Slides (7)**
 
 1. Hook. outline „Wer macht dein Büro,“, title „wenn du“, script „fehlst?“ Szene `zuerst` mit a „Du“, b „Vertretung“ (durchgestrichen). Animation: Zwei Plätze erscheinen nebeneinander, der zweite wird durchgestrichen und blendet aus, „Du“ bleibt allein stehen.
-2. Problem. title „Du bist weg. Der Eingang läuft“, script „weiter.“, p „Krank, im Urlaub oder zwischen den Feiertagen geschlossen: Danach liegt alles auf einem Haufen.“ Szene `pile` mit Folder „Nach dem Urlaub“. Animation: Blätter fallen nacheinander auf den Stapel, der Folder wird immer dicker.
+2. Problem. title „Du bist weg. Der Eingang läuft“, script „weiter.“, p „Krank oder im Urlaub: Danach liegt alles auf einem Haufen.“ Szene `pile` mit Folder „Nach dem Urlaub“. Animation: Blätter fallen nacheinander auf den Stapel, der Folder wird immer dicker.
 3. num „01“, title „Die große Firma hat jemanden, der“, script „einspringt.“, p „Bei dir hängt das Büro an dir oder an einer Bürokraft.“ Szene `none`. Animation: Die Schrift baut sich Zeile für Zeile auf, der F-Ball rollt unter „einspringt.“
-4. num „02“, title „Mails und Formulare landen in drei“, script „Fächern.“, p „Heute, diese Woche, kann warten. Zum Beispiel Schadensmeldung, Angebotsanfrage, Terminabsage.“ Szene `mailscan` mit Tag „Heute“. Animation: Die Scanlinie läuft über den Eingang, eine Zeile bekommt das Tag „Heute“ und rutscht nach oben, zwei andere gleiten in die Fächer darunter.
+4. num „02“, title „Mails und Formulare landen in drei“, script „Fächern.“, p „Heute, diese Woche, kann warten. Zum Beispiel Schadensmeldung, Angebotsanfrage, Terminabsage.“ Szene `faecher` (neu, KW 50) mit „Heute“, „Diese Woche“, „Kann warten“. Animation: Drei Briefe fliegen aus dem Eingang in die drei Fächer, das Fach „Heute“ hebt sich und leuchtet.
 5. num „03“, title „Vorsortiert ist noch nicht“, script „erledigt.“, p „Entscheiden und zurückrufen tust du oder deine Leute. Niemand wird ersetzt.“ Szene `hourglass` mit `text` „Bei dir“. Animation: Der Sand rinnt ruhig, die drei Fächer bleiben stehen, bis eine Hand-Markierung „Bei dir“ darunter erscheint.
-6. Ergebnis. title „Du kommst zurück und siehst zuerst, was“, script „brennt.“, p „Sortiert wird, was per Mail oder Formular kommt. Anrufe und WhatsApp bleiben bei dir.“ Szene `beforeafter` mit zwei Punkten: Vorher „ein Haufen“, Nachher „drei Fächer, du entscheidest“. Animation: Der Haufen links teilt sich in drei Fächer rechts, der Haken setzt sich erst beim „du entscheidest“.
-7. Nächster Schritt. title „Womit anfangen, wenn alles an dir“, script „hängt?“, p „Einen klaren Vorschlag dafür bekommst du im Report des KI-ROI-Checks.“ cta_instagram „Kommentiere ROI“, cta „KI-ROI-Check auf flowkraft.at“. Szene `calculator` mit `blank`, ohne Euro und ohne Ergebnis. Animation: Die Tasten leuchten nacheinander auf, das Display bleibt leer, dann kommt der Button.
+6. Ergebnis. title „Du kommst zurück und siehst zuerst, was“, script „brennt.“, p „Sortiert wird, was per Mail oder Formular kommt. Anrufe und WhatsApp nicht.“ Szene `beforeafter` mit zwei Punkten: Vorher „ein Haufen“, Nachher „drei Fächer, du entscheidest“. Animation: Der Haufen links teilt sich in drei Fächer rechts, der Haken setzt sich erst beim „du entscheidest“.
+7. Nächster Schritt. title „Womit anfangen, wenn alles an dir“, script „hängt?“, p „Einen klaren Vorschlag dafür bekommst du im Report des KI-ROI-Checks.“ cta_instagram „Kommentiere ROI“, cta „KI-ROI-Check auf flowkraft.at“. Szene `ranking` mit Titel „Deine Schritte“, gleich langen Balken und `labels` „Eingang“, „Sortieren“, „Anfangen“ (1 oben), ohne Haken, ohne Wertung. Animation: Die drei Schritte wachsen von oben nach unten, dann kommt der Button.
 
 **Caption Instagram**
 
@@ -114,9 +114,9 @@ Mach den kostenlosen KI-ROI-Check: https://www.flowkraft.at/ki-check/
 Wenn nur eine Person weiß, wann die nächste Prüfung ansteht, hängt die Frist an ihrem Gedächtnis.
 Das gilt im kleinen Betrieb genauso, mit Team oder allein.
 
-Feuerlöscher, Hebebühnen, Tore, Wartungen in den Objekten: Die Fristen unterscheiden sich je nach Land und Gerät, deshalb steht hier keine.
+Feuerlöscher, Hebebühne, Tore: Die Fristen sind je nach Land und Gerät verschieden.
 
-Der Ablauf im Video: Alle Fristen kommen auf eine Liste, mit Gerät, letzter und nächster Prüfung. Die Liste kann in Excel oder im Kalender stehen, den du schon nutzt. Rechtzeitig vorher kommt eine Meldung an dich. Die Prüfung vereinbarst du, durchführen muss sie weiter eine befugte Fachkraft. Die Meldung ersetzt keine Prüfung.
+Der Ablauf im Video: Alle Fristen kommen auf eine Liste, mit Gerät, letzter und nächster Prüfung. Die Liste kann in Excel oder im Kalender stehen, den du schon nutzt. Rechtzeitig vorher kommt eine Meldung an dich. Die Prüfung vereinbarst du, durchführen muss sie weiter eine befugte Fachkraft.
 
 Was du dafür brauchst: eine Liste deiner Geräte und das Datum der letzten Prüfung. Für ein paar Geräte reicht der Kalender. Eine gemeinsame Liste lohnt sich, wenn es viele Fristen sind oder mehrere Leute sie kennen müssen.
 
@@ -189,10 +189,10 @@ A ist der Persona-Sieger: eine Szene, die Werkstatt und Handwerk sofort kennen, 
 1. Hook. outline „Ein Teil fehlt.“, title „Also ab zum“, script „Großhandel.“ Szene `pin` mit Tag „Großhandel“, Icon neu gestaltet (Regal mit Lücke). Animation: Der Pin fällt auf die Karte, eine Wegelinie zeichnet sich vom Kunden zum Pin.
 2. Problem. title „Und der Kunde“, script „wartet.“, p „Im Salon fehlt die Farbe, beim Hausmeister das Teil im Objekt. Also nochmal los.“ Szene `chaos` mit `badge: false`, Etikett „Fehlt“. Animation: Teile wirbeln durcheinander, an einer Stelle bleibt eine leere Lücke.
 3. num „01“, title „Eine Extrafahrt:“, script „55 Minuten.“, p „Beispielrechnung: 45 Minuten hin und zurück, 10 Minuten an der Theke.“ Szene `clock`, `coin` neu gestaltet (Schraube). Animation: Der Zeiger läuft 45 Minuten, stockt kurz, läuft 10 Minuten weiter.
-4. num „02“, title „Pro Wagen im Jahr rund“, script „30 Stunden.“, p „Beispielrechnung: 3 Extrafahrten × 55 Minuten im Monat, mal 11 Monate. Mehr Wagen, mehr Stunden.“ Szene `yeargrid` mit 30 Kästchen und sichtbarem Etikett „Beispielrechnung“. Animation: Die Kästchen füllen sich Reihe für Reihe, das Etikett bleibt die ganze Zeit stehen.
-5. num „03“, title „Was aufgebraucht ist, wird kurz“, script „gemeldet.“, p „Es kommt auf eine Liste. Einmal pro Woche wird daraus ein Bestellentwurf, du prüfst ihn.“ Szene `dochub` mit `sources`: drei Zettel laufen auf einen Bestellentwurf zu. Animation: Die Zettel gleiten einzeln heran und werden zu einem Blatt, der Haken kommt erst nach deinem Blick.
+4. num „02“, title „Pro Wagen im Jahr rund“, script „30 Stunden.“, p „Beispielrechnung: 3 Fahrten × 55 Minuten im Monat, 11 Monate.“ Szene `yeargrid` mit 33 Kästchen (3 Fahrten × 11 Monate) und sichtbarem Etikett „Beispielrechnung“. Animation: Die Kästchen füllen sich Reihe für Reihe, das Etikett bleibt die ganze Zeit stehen.
+5. num „03“, title „Was aufgebraucht ist, wird kurz“, script „gemeldet.“, p „Daraus wird einmal pro Woche ein Bestellentwurf. Du prüfst ihn.“ Szene `dochub` mit `sources`: drei Zettel laufen auf einen Bestellentwurf zu. Animation: Die Zettel gleiten einzeln heran und werden zu einem Blatt, der Haken kommt erst nach deinem Blick.
 6. Ergebnis. title „Weniger Extrafahrten, mehr Zeit beim“, script „Kunden.“, p „Wirkt nur, wenn jemand meldet. Kleines Lager und alles im Kopf? Dann lass es.“ Szene `none`. Animation: Die Schrift baut sich Zeile für Zeile auf, der F-Ball legt sich unter „Kunden.“
-7. Nächster Schritt. title „Wie viel Zeit steckt in deinen“, script „Wegen?“, p „Eine ehrliche Spanne schätzt der KI-ROI-Check. Fahrtkosten rechnet er nicht.“ cta_instagram „Kommentiere ROI“, cta „KI-ROI-Check auf flowkraft.at“. Szene `roiform` ohne Euro, Titel „KI-ROI-Check“, Felder „Branche“, „Größe“, „Wo geht etwas verloren?“, Ergebnis „Zeit als Spanne“ mit ✓. Animation: Die drei Felder füllen sich nacheinander, das Ergebnis bekommt einen Haken, dann kommt der Button.
+7. Nächster Schritt. title „Wie viel Zeit steckt in deinen“, script „Wegen?“, p „Eine ehrliche Spanne schätzt der KI-ROI-Check. Fahrtkosten rechnet er nicht.“ cta_instagram „Kommentiere ROI“, cta „KI-ROI-Check auf flowkraft.at“. Szene `mailscan` mit Schild „Zeit als Spanne“ (der Report kommt per Mail). Animation: Der Umschlag kommt, das Blatt steigt heraus, das Schild „Zeit als Spanne“ erscheint, dann kommt der Button. (`roiform` geht an das Sa-Reel.)
 
 **Caption Instagram**
 
@@ -297,12 +297,12 @@ Mach den kostenlosen KI-ROI-Check: https://www.flowkraft.at/ki-check/
 - B (besser, Persona-Sieger): Kannst du der KI-Antwort trauen?
 - C: Erst geprüft, dann darf sie antworten.
 
-B ist der Persona-Sieger. Der Einwand, B verspreche ein Ja oder Nein, ist gelöst: Station 2 gibt die belegte Antwort „Erst, wenn sie die Prüffragen besteht.“ A steckt als BSI-Gedanke in der Caption. C könnte als Garantie gelesen werden.
+B ist der Persona-Sieger. Der Einwand, B verspreche ein Ja oder Nein, ist gelöst: Station 2 sagt nur, was belegt ist: „Vor dem Start muss sie Prüffragen bestehen.“ (einmal vor dem Livegang, nicht jede Antwort). A steckt als BSI-Gedanke in der Caption. C könnte als Garantie gelesen werden.
 
 **Stationen (Drohnenflug, 4 Stationen, je ein Satz, Beispielablauf aus dem Musterprojekt, kein Kundenprojekt)**
 
 1. Hook. outline „Kannst du der“, title „KI-Antwort“, script „trauen?“ Szene `datenweg`: Eine Frage wandert zu den Unterlagen, die letzte Station zeigt „?“. Animation: Die Frage läuft von Station zu Station, an der letzten bleibt ein Fragezeichen stehen und pulsiert ruhig.
-2. title „Erst, wenn sie die Prüffragen“, script „besteht.“ Szene `ranking` mit `labels` „Prüffrage 1“, „Prüffrage 2“, „Prüffrage 3“, ohne Punktzahl und ohne Quote. Animation: Die Prüffragen laufen nacheinander durch, jede bekommt einen Haken, erst danach schaltet ein Punkt auf „live“.
+2. title „Vor dem Start muss sie Prüffragen“, script „bestehen.“ Szene `roiform` als Liste: Titel „Vor dem Livegang“, Felder „Prüffrage 1“, „Prüffrage 2“, „Prüffrage 3“, Leiste „Erst dann live“, ohne Haken, ohne Punktzahl, ohne Quote. Animation: Die drei Prüffragen füllen sich nacheinander, erst danach erscheint „Erst dann live“. (`ranking` wird im Flug links angeschnitten.)
 3. title „Vorher werden die Unterlagen auf Widersprüche“, script „geprüft.“ Szene `folders` mit `out` „Geprüft“, Fächer „Anleitungen“, „Richtlinien“, „Häufige Fragen“. Animation: Zwei Zeilen aus verschiedenen Fächern leuchten rot auf, eine wird korrigiert, erst dann geht das Blatt nach „Geprüft“.
 4. title „Heikle Fragen gehen an einen“, script „Menschen.“ cta_instagram „Kommentiere ROI“, cta „KI-ROI-Check auf flowkraft.at“. Szene `comment` mit `word: 'ROI'`, `title`/`sub` neu (nicht KMU.DIGITAL). Animation: Eine Frage wird an eine Person weitergereicht, dann tippt sich ein Kommentar mit „ROI“ ein und der Button kommt.
 
@@ -310,9 +310,9 @@ B ist der Persona-Sieger. Der Einwand, B verspreche ein Ja oder Nein, ist gelös
 
 Kannst du der KI-Antwort trauen?
 
-Erst, wenn sie die Prüffragen besteht. Denn KI kann Antworten erfinden, die glaubhaft klingen. Das schreibt auch das deutsche Bundesamt für Sicherheit in der Informationstechnik.
+Blind nicht. Vor dem Start muss der Assistent Prüffragen bestehen. Denn KI kann Antworten erfinden, die glaubhaft klingen. Das schreibt auch das deutsche Bundesamt für Sicherheit in der Informationstechnik.
 
-Beispielablauf aus einem Musterprojekt meiner Weiterbildung, kein Kundenprojekt. Gebaut ist es für einen Betrieb mit vielen Unterlagen: Handbücher, Richtlinien und häufige Fragen werden gesammelt und zuerst auf Widersprüche geprüft. Deine Mitarbeiterin fragt, die Antwort kommt aus diesen Unterlagen. Heikle Fragen gehen an einen Menschen. Live geht der Assistent erst, wenn er vorher Prüffragen bestanden hat.
+Beispielablauf aus einem Musterprojekt meiner Weiterbildung, kein Kundenprojekt. Gebaut ist es für einen Betrieb mit vielen Unterlagen: Handbücher, Richtlinien und häufige Fragen werden gesammelt und zuerst auf Widersprüche geprüft. Deine Mitarbeiterin fragt, die Antwort kommt aus diesen Unterlagen. Heikle Fragen gehen an einen Menschen.
 
 Für kleine Betriebe ist der Gedanke übertragbar: Montageanleitungen, Datenblätter, Preislisten oder Notizen zu Stammkunden gibt es auch bei dir. Ehrliche Grenze: Fehler schließt das nicht aus, und alte Unterlagen geben alte Antworten.
 
@@ -325,9 +325,9 @@ Kommentiere ROI und du bekommst den Link zum kostenlosen KI-ROI-Check.
 
 Kannst du der KI-Antwort trauen?
 
-Erst, wenn sie die Prüffragen besteht. Denn KI kann Antworten erfinden, die glaubhaft klingen. Das schreibt auch das deutsche Bundesamt für Sicherheit in der Informationstechnik.
+Blind nicht. Vor dem Start muss der Assistent Prüffragen bestehen. Denn KI kann Antworten erfinden, die glaubhaft klingen. Das schreibt auch das deutsche Bundesamt für Sicherheit in der Informationstechnik.
 
-Beispielablauf aus einem Musterprojekt meiner Weiterbildung, kein Kundenprojekt. Gebaut ist es für einen Betrieb mit vielen Unterlagen: Handbücher, Richtlinien und häufige Fragen werden gesammelt und zuerst auf Widersprüche geprüft. Deine Mitarbeiterin fragt, die Antwort kommt aus diesen Unterlagen. Heikle Fragen gehen an einen Menschen. Live geht der Assistent erst, wenn er vorher Prüffragen bestanden hat.
+Beispielablauf aus einem Musterprojekt meiner Weiterbildung, kein Kundenprojekt. Gebaut ist es für einen Betrieb mit vielen Unterlagen: Handbücher, Richtlinien und häufige Fragen werden gesammelt und zuerst auf Widersprüche geprüft. Deine Mitarbeiterin fragt, die Antwort kommt aus diesen Unterlagen. Heikle Fragen gehen an einen Menschen.
 
 Für kleine Betriebe ist der Gedanke übertragbar: Montageanleitungen, Datenblätter, Preislisten oder Notizen zu Stammkunden gibt es auch bei dir. Ehrliche Grenze: Fehler schließt das nicht aus, und alte Unterlagen geben alte Antworten.
 

@@ -1,5 +1,6 @@
 // Do 10.12. · Karussell · Säule 4 Rechnet sich das? · Navy · 7 Slides · einzige Beispielrechnung der Woche (Annahmen 45 + 10 Minuten, 3 Fahrten, 11 Monate)
 // yeargrid mit eigener Kästchenzahl (Erweiterung KW 50): 33 Kästchen = 3 Fahrten × 11 Monate, Titel „Beispielrechnung“ steht die ganze Zeit.
+// Slide 7 (Korrektur 1): mailscan statt roiform (roiform braucht jetzt das Sa-Reel für „Vor dem Livegang“). Der Report kommt per Mail, das Schild zeigt „Zeit als Spanne“. Layout bottom.
 // Eigene Icons: Regal mit Lücke (pin), Mutter/Teil und Person mit Sanduhr (chaos), Schraube (clock-Münzen)
 window.POST = {
   name: 'kw50-do-material', theme: 'navy', label: 'RECHNET SICH DAS?',
@@ -14,13 +15,13 @@ window.POST = {
         count: false, badge: false }, dy: 20 },
     { layout: 'side', num: '01', title: 'Eine Extrafahrt:', script: '55 Minuten.', p: 'Beispielrechnung: 45 Minuten hin und zurück, 10 Minuten an der Theke.',
       scene: 'clock', props: { coin: '<svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="#17324d" stroke-width="2.2" stroke-linecap="round" style="display:block"><circle cx="12" cy="12" r="8.5"/><path d="M8.6 8.6l6.8 6.8M15.4 8.6l-6.8 6.8"/></svg>' }, sceneScale: .85, dy: -40 },
-    { layout: 'bottom', num: '02', size: 112, title: 'Pro Wagen im Jahr rund', script: '30 Stunden.', p: 'Beispielrechnung: 3 Extrafahrten × 55 Minuten im Monat, mal 11 Monate. Mehr Wagen, mehr Stunden.',
-      scene: 'yeargrid', props: { title: 'Beispielrechnung', cells: 33, cols: 11, value: 30, unit: 'Stunden', note: '3 Fahrten × 11 Monate' }, sceneScale: .88, dy: 20 },
-    { layout: 'center', num: '03', size: 112, title: 'Was aufgebraucht ist, wird kurz', script: 'gemeldet.', p: 'Es kommt auf eine Liste. Einmal pro Woche wird daraus ein Bestellentwurf, du prüfst ihn.',
+    { layout: 'bottom', num: '02', size: 112, title: 'Pro Wagen im Jahr rund', script: '30 Stunden.', p: 'Beispielrechnung: 3 Fahrten × 55 Minuten im Monat, 11 Monate.',
+      scene: 'yeargrid', props: { title: 'Beispielrechnung', cells: 33, cols: 11, value: 30, unit: 'Stunden', note: '3 Fahrten × 11 Monate' }, sceneScale: .8, dy: 0 },
+    { layout: 'center', num: '03', size: 112, title: 'Was aufgebraucht ist, wird kurz', script: 'gemeldet.', p: 'Daraus wird einmal pro Woche ein Bestellentwurf. Du prüfst ihn.',
       scene: 'dochub', props: { sources: ['Wagen', 'Lager', 'Baustelle'] }, sceneScale: .85, dy: 60 },
     { layout: 'top', title: 'Weniger Extrafahrten, mehr Zeit beim', script: 'Kunden.', p: 'Wirkt nur, wenn jemand meldet. Kleines Lager und alles im Kopf? Dann lass es.', scene: 'none' },
-    { layout: 'stack', size: 110, title: 'Wie viel Zeit steckt in deinen', script: 'Wegen?', p: 'Eine ehrliche Spanne schätzt der KI-ROI-Check. Fahrtkosten rechnet er nicht.',
+    { layout: 'bottom', size: 110, title: 'Wie viel Zeit steckt in deinen', script: 'Wegen?', p: 'Eine ehrliche Spanne schätzt der KI-ROI-Check. Fahrtkosten rechnet er nicht.',
       cta_instagram: 'Kommentiere ROI', cta: 'KI-ROI-Check auf flowkraft.at',
-      scene: 'roiform', props: { title: 'KI-ROI-Check', fields: ['Branche', 'Größe', 'Wo geht etwas verloren?'], result: 'Zeit als Spanne', value: '✓' }, sceneScale: .9, dy: 40 },
+      scene: 'mailscan', props: { tag: 'Zeit als Spanne', scans: 1 }, sceneScale: .85, dy: -10 },
   ],
 };
