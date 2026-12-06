@@ -11,9 +11,9 @@
   {
    "tag": "Mo",
    "art": "instagram_post",
-   "urteil": "verwerfen",
-   "schnitt_handlung": 3.8,
-   "an_daniel": false,
+   "urteil": "überarbeiten",
+   "schnitt_handlung": 4.6,
+   "an_daniel": true,
    "hook": {
     "sieger": "B",
     "stimmen": [
@@ -127,6 +127,84 @@
        "verbesserung": "Statt 'ein Stück Büro im Hintergrund' sag konkret: Mails und WhatsApp-Anfragen landen sortiert in drei Fächern, du sortierst nach dem Urlaub nicht zwei Tage lang. Das Wort 'Stück Büro' versteh ich nicht."
       }
      ]
+    },
+    {
+     "runde": 2,
+     "schnitt_handlung": 4.6,
+     "minimum_handlung": 4,
+     "urteil": "überarbeiten",
+     "reaktionen": [
+      {
+       "persona": "Solo-Andrea",
+       "id": "andrea",
+       "erste_reaktion": "Die Frage sitzt, und dass ihr ehrlich sagt, Anrufe und WhatsApp bleiben bei mir, rechne ich euch an.",
+       "aufmerksamkeit": 8,
+       "verstaendnis": 7,
+       "relevanz": 6,
+       "vertrauen": 7,
+       "handlung": 5,
+       "ausstiegspunkt": "Anrufe und WhatsApp bleiben bei dir.",
+       "hauptbedenken": "Genau über Anrufe und WhatsApp kommt bei mir fast alles, also bleibt mein Haufen nach dem Urlaub zum Großteil liegen.",
+       "was_fehlt": "Ein Satz für Leute wie mich, bei denen wenig per Mail kommt: was dann überhaupt sortiert wird.",
+       "verbesserung": "„Entscheiden und zurückrufen tust du oder deine Leute“ – „deine Leute“ hab ich nicht, lass es bei „tust du“. Und sag offen: Kommt bei dir fast alles per Telefon, bringt dir das wenig."
+      },
+      {
+       "persona": "Handwerks-Harald",
+       "id": "harald",
+       "erste_reaktion": "Die Frage trifft, wenn meine Frau im Urlaub ist, steht bei uns das Büro, und jetzt versteh ich wenigstens, was mit Vorsortieren gemeint ist.",
+       "aufmerksamkeit": 8,
+       "verstaendnis": 8,
+       "relevanz": 8,
+       "vertrauen": 7,
+       "handlung": 5,
+       "ausstiegspunkt": "Womit du anfangen solltest, wenn alles an dir hängt: Einen klaren Vorschlag dafür bekommst du im Report des KI-ROI-Checks.",
+       "hauptbedenken": "Drei Fächer sind nett, aber das Wissen, was bei einem Auftrag zu tun ist, hat trotzdem nur meine Frau im Kopf.",
+       "was_fehlt": "Ein Beispiel aus dem Elektrobetrieb, etwa Störungsmeldung gegen Angebotsanfrage, und wie lang das Einrichten dauert.",
+       "verbesserung": "Nimm statt Schadensmeldung eine Störung beim Kunden als Heute-Beispiel. Und sag einen Satz dazu, wer festlegt, was in welches Fach gehört."
+      },
+      {
+       "persona": "Verwaltungs-Katrin",
+       "id": "katrin",
+       "erste_reaktion": "Schadensmeldung bei heute, das ist endlich ein Beispiel aus meinem Alltag, und ehrlich, dass niemand ersetzt wird.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 8,
+       "relevanz": 8,
+       "vertrauen": 6,
+       "handlung": 5,
+       "ausstiegspunkt": "Einen klaren Vorschlag dafür bekommst du im Report des KI-ROI-Checks.",
+       "hauptbedenken": "Wenn eine KI meine Mieter-Mails sortiert, liest sie personenbezogene Daten mit, und dazu steht kein Wort.",
+       "was_fehlt": "Ein Halbsatz, wo die Mails verarbeitet werden und dass es dafür einen Auftragsverarbeitungsvertrag gibt.",
+       "verbesserung": "Nach dem Satz mit den drei Fächern ergänzen: Die Mails bleiben in deinem Postfach, sortiert wird nach Regeln, die du festlegst. Der Hashtag #einzelunternehmer passt nicht zu einem Büro mit Team."
+      },
+      {
+       "persona": "Salon-Sabine",
+       "id": "sabine",
+       "erste_reaktion": "Die Frage trifft, wenn ich krank bin, macht wirklich keiner meine Nachrichten, aber dann steht da, WhatsApp bleibt eh bei mir.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 7,
+       "relevanz": 5,
+       "vertrauen": 6,
+       "handlung": 4,
+       "ausstiegspunkt": "Anrufe und WhatsApp bleiben bei dir.",
+       "hauptbedenken": "Genau WhatsApp und Instagram sind bei mir der Haufen nach dem Urlaub, und gerade die bleiben laut Text bei mir.",
+       "was_fehlt": "Ein Satz, was mit Terminanfragen auf WhatsApp passiert, wenn ich eine Woche krank bin, oder ehrlich: dafür ist das nicht gedacht.",
+       "verbesserung": "Die Terminabsage ist ein gutes Beispiel, das kenn ich. Sag dazu, ob das auch für Nachrichten übers Buchungstool oder Instagram geht, sonst fühl ich mich mit meinem Salon nicht gemeint."
+      },
+      {
+       "persona": "Werkstatt-Wolfgang",
+       "id": "wolfgang",
+       "erste_reaktion": "Jetzt versteh ich, was gemeint ist: Mails in drei Fächer, und ehrlich gesagt, dass Telefon und WhatsApp bei mir bleiben.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 7,
+       "relevanz": 6,
+       "vertrauen": 7,
+       "handlung": 4,
+       "ausstiegspunkt": "Anrufe und WhatsApp bleiben bei dir.",
+       "hauptbedenken": "Ehrlich ist es, aber genau Telefon und WhatsApp sind mein Haufen nach dem Urlaub, die Mails sind das Kleinere.",
+       "was_fehlt": "Wie lang ich nach einer Woche Urlaub mit dem Sortieren sitz, vorher und nachher, als Beispielrechnung.",
+       "verbesserung": "Sag gleich vorne, für wen das passt: für den, bei dem viel per Mail und Formular kommt. Dann fühl ich mich nicht angelockt und dann abgehängt."
+      }
+     ]
     }
    ]
   },
@@ -134,8 +212,8 @@
    "tag": "Mo",
    "art": "story",
    "urteil": "verwerfen",
-   "schnitt_handlung": 2.4,
-   "an_daniel": false,
+   "schnitt_handlung": 3.2,
+   "an_daniel": true,
    "hook": null,
    "runden": [
     {
@@ -215,6 +293,84 @@
        "verbesserung": "Wer schaut in dein Büro, wenn du krank bist? Schreib ROI, du kriegst einen Vorschlag, womit du anfangen kannst."
       }
      ]
+    },
+    {
+     "runde": 2,
+     "schnitt_handlung": 3.2,
+     "minimum_handlung": 3,
+     "urteil": "verwerfen",
+     "reaktionen": [
+      {
+       "persona": "Solo-Andrea",
+       "id": "andrea",
+       "erste_reaktion": "Jetzt weiß ich wenigstens, was ich krieg, wenn ich ROI schreib.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 7,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 4,
+       "ausstiegspunkt": "Schreib mir ROI, dann schick ich dir den Link zum KI-ROI-Check.",
+       "hauptbedenken": "Einem Fremden „ROI“ schreiben bleibt für mich eine Hürde, auch wenn es kostenlos ist.",
+       "was_fehlt": "Dass ich danach nicht angerufen oder zugeschüttet werde.",
+       "verbesserung": "Hänge an: „Kein Anruf, kein Verkaufsgespräch.“ Das würde mich eher zum Schreiben bringen."
+      },
+      {
+       "persona": "Handwerks-Harald",
+       "id": "harald",
+       "erste_reaktion": "Wer schaut ins Büro, wenn ich krank bin? Meine Frau, und wenn die krank ist, keiner, aber ROI schreib ich deswegen niemandem.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 8,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 3,
+       "ausstiegspunkt": "Schreib mir ROI, dann schick ich dir den Link zum KI-ROI-Check.",
+       "hauptbedenken": "Ein klarer Vorschlag ist mir zu vage, ich will wissen, worum es geht.",
+       "was_fehlt": "Ein Beispiel aus dem Handwerk direkt in der Story.",
+       "verbesserung": "Frag konkreter: Wer schreibt bei dir die Rechnungen, wenn die Bürokraft krank ist?"
+      },
+      {
+       "persona": "Verwaltungs-Katrin",
+       "id": "katrin",
+       "erste_reaktion": "Die Frage stimmt, wenn eine Sachbearbeiterin krank ist, wird es eng.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 7,
+       "relevanz": 7,
+       "vertrauen": 5,
+       "handlung": 3,
+       "ausstiegspunkt": "Schreib mir ROI",
+       "hauptbedenken": "Eine DM mit 'ROI' an einen fremden Account schreibe ich nicht.",
+       "was_fehlt": "Ein Satz, was konkret passiert, bevor ich mich melde.",
+       "verbesserung": "Die Frage passt. Den Gegenwert sachlicher: 'Du bekommst einen Report mit einem Vorschlag, womit du anfängst.'"
+      },
+      {
+       "persona": "Salon-Sabine",
+       "id": "sabine",
+       "erste_reaktion": "Krank sein und keiner schaut drauf, ja, das kenn ich, kostenlos klingt gut.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 7,
+       "relevanz": 6,
+       "vertrauen": 5,
+       "handlung": 3,
+       "ausstiegspunkt": "Schreib mir ROI",
+       "hauptbedenken": "Was ROI heißt, weiß ich immer noch nicht, aber jetzt steht wenigstens da, dass es kostenlos ist und ich einen Vorschlag krieg.",
+       "was_fehlt": "Ein Wort, wie lang der Check dauert, damit ich weiß, ob ich das in der Mittagspause schaff.",
+       "verbesserung": "\"Wer schaut auf deine Nachrichten, wenn du krank bist?\" passt für mich besser als \"in dein Büro\", ich hab ja kein Büro."
+      },
+      {
+       "persona": "Werkstatt-Wolfgang",
+       "id": "wolfgang",
+       "erste_reaktion": "Keiner schaut, ja eh, und dass ich einen Vorschlag krieg, womit ich anfang, versteh ich jetzt.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 7,
+       "relevanz": 7,
+       "vertrauen": 5,
+       "handlung": 3,
+       "ausstiegspunkt": "Schreib mir ROI",
+       "hauptbedenken": "Einem Fremden 'ROI' schreiben ist für mich immer noch ein komisches Gefühl.",
+       "was_fehlt": "Wer hinter dem Account steht, ein Gesicht oder ein Name aus der Gegend.",
+       "verbesserung": "Passt so, mehr geht in zwei Sekunden nicht."
+      }
+     ]
     }
    ]
   },
@@ -223,7 +379,7 @@
    "art": "instagram_post",
    "urteil": "verwerfen",
    "schnitt_handlung": 3.4,
-   "an_daniel": false,
+   "an_daniel": true,
    "hook": {
     "sieger": "A",
     "stimmen": [
@@ -337,6 +493,84 @@
        "verbesserung": "Sag ehrlich, dass für ein paar Geräte ein Kalender reicht und erst bei vielen Geräten oder mehreren Leuten eine gemeinsame Liste mehr bringt. Der Schluss mit 'Dokumentation und Protokolle' passt nicht zum Thema Fristen."
       }
      ]
+    },
+    {
+     "runde": 2,
+     "schnitt_handlung": 3.4,
+     "minimum_handlung": 1,
+     "urteil": "verwerfen",
+     "reaktionen": [
+      {
+       "persona": "Solo-Andrea",
+       "id": "andrea",
+       "erste_reaktion": "Der Hook gefällt mir, aber dann Hebebühne und Objekte, das ist wieder nicht meins.",
+       "aufmerksamkeit": 5,
+       "verstaendnis": 7,
+       "relevanz": 3,
+       "vertrauen": 7,
+       "handlung": 2,
+       "ausstiegspunkt": "Feuerlöscher, Hebebühne, Tore, Wartungen in den Objekten",
+       "hauptbedenken": "Für meine zwei Geräte reicht der Kalender, das sagt ihr ja selbst, also bin ich hier raus.",
+       "was_fehlt": "Nichts mehr für mich, der ehrliche Kalender-Satz ist gut und genau richtig.",
+       "verbesserung": "Lass es so, es ist halt kein Post für Ein-Personen-Praxen. Ein Gerät aus einer Praxis oder einem Salon in der Aufzählung würde mich kurz länger halten."
+      },
+      {
+       "persona": "Handwerks-Harald",
+       "id": "harald",
+       "erste_reaktion": "Fällig im Frühling, gemerkt im Herbst, genau so läuft das bei uns mit den Messgeräten, und gut, dass gleich steht, dass für ein paar Geräte der Kalender reicht.",
+       "aufmerksamkeit": 8,
+       "verstaendnis": 8,
+       "relevanz": 8,
+       "vertrauen": 8,
+       "handlung": 5,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Eine Liste mit Erinnerung bau ich mir auch selbst im Excel, wo ist da die KI?",
+       "was_fehlt": "Elektro-Beispiele wie Messgeräte, Leitern, Firmenautos, und ob das mit meiner Branchensoftware geht, wo die Geräte schon drinstehen.",
+       "verbesserung": "Statt Hebebühne und Tore nimm Messgeräte und Leitern dazu, dann fühlt sich auch der Elektriker gemeint. Und sag ehrlich, dass das eher eine Regel als KI ist."
+      },
+      {
+       "persona": "Verwaltungs-Katrin",
+       "id": "katrin",
+       "erste_reaktion": "Wartungen in den Objekten, Tore, Feuerlöscher: genau das hängt bei uns an einer Kollegin, das kenne ich.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 8,
+       "relevanz": 8,
+       "vertrauen": 7,
+       "handlung": 5,
+       "ausstiegspunkt": "Ob bei dir Wissen an einzelnen Köpfen hängt, ist eine der Fragen im KI-ROI-Check.",
+       "hauptbedenken": "Eine Liste mit Erinnerung kann meine Branchensoftware teilweise schon, wo ist da die KI und warum brauche ich dafür jemanden?",
+       "was_fehlt": "Wie die Liste mit dem zusammenspielt, was ich schon habe, ohne dass ich ein weiteres Tool pflege.",
+       "verbesserung": "Ehrlich dazuschreiben, dass das oft ohne KI geht und wann sich Hilfe von außen lohnt. Den Satz mit dem Kalender finde ich gut, der bleibt."
+      },
+      {
+       "persona": "Salon-Sabine",
+       "id": "sabine",
+       "erste_reaktion": "Frühling, Herbst, klingt kurz nach mir, und dann kommt die Hebebühne.",
+       "aufmerksamkeit": 4,
+       "verstaendnis": 7,
+       "relevanz": 2,
+       "vertrauen": 6,
+       "handlung": 1,
+       "ausstiegspunkt": "Feuerlöscher, Hebebühne, Tore, Wartungen in den Objekten",
+       "hauptbedenken": "Außer dem Feuerlöscher hab ich nichts mit Prüffristen, also geht mich das nicht an.",
+       "was_fehlt": "Irgendwas aus einem Dienstleistungsbetrieb, zum Beispiel wer bei uns weiß, wann der Steri oder die Föhns gewartet werden.",
+       "verbesserung": "Der ehrliche Satz mit dem Kalender gefällt mir. Für mich reicht aber wirklich der Kalender, also scroll ich weiter."
+      },
+      {
+       "persona": "Werkstatt-Wolfgang",
+       "id": "wolfgang",
+       "erste_reaktion": "Gut, dass endlich einer sagt, dass für ein paar Geräte der Kalender reicht, das glaub ich.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 8,
+       "relevanz": 6,
+       "vertrauen": 8,
+       "handlung": 4,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Bei mir sind es Hebebühnen, Kompressor, Feuerlöscher, da reicht mein Outlook eigentlich, also brauch ich es nicht wirklich.",
+       "was_fehlt": "Ab wie vielen Geräten oder Leuten sich die gemeinsame Liste rechnet, grob gesagt.",
+       "verbesserung": "Ein Satz wie 'Ab dem Moment, wo nicht nur du die Fristen kennen musst' macht die Grenze greifbarer. Sonst passt es."
+      }
+     ]
     }
    ]
   },
@@ -345,7 +579,7 @@
    "art": "linkedin",
    "urteil": "verwerfen",
    "schnitt_handlung": 2.4,
-   "an_daniel": false,
+   "an_daniel": true,
    "hook": null,
    "runden": [
     {
@@ -425,6 +659,84 @@
        "verbesserung": "Den Absatz über Länder und Prüfstellen auf einen Satz kürzen. Dafür vorne rein: 'Abgelaufene Prüfung, und dann passiert was an der Bühne.'"
       }
      ]
+    },
+    {
+     "runde": 2,
+     "schnitt_handlung": 2.4,
+     "minimum_handlung": 1,
+     "urteil": "verwerfen",
+     "reaktionen": [
+      {
+       "persona": "Solo-Andrea",
+       "id": "andrea",
+       "erste_reaktion": "Der Satz „mit Team oder allein“ steht jetzt oben, das merk ich, trotzdem ist es Arbeitssicherheit.",
+       "aufmerksamkeit": 4,
+       "verstaendnis": 8,
+       "relevanz": 3,
+       "vertrauen": 8,
+       "handlung": 1,
+       "ausstiegspunkt": "Feuerlöscher, Hebebühnen, Tore, Wartungen in den Objekten",
+       "hauptbedenken": "Sauber geschrieben, aber ein Thema für Betriebe mit Gerätepark.",
+       "was_fehlt": "Für mich nichts, ich bin auf LinkedIn eh kaum.",
+       "verbesserung": "Passt so für die Zielgruppe dort, für mich nicht."
+      },
+      {
+       "persona": "Handwerks-Harald",
+       "id": "harald",
+       "erste_reaktion": "Sachlich und ehrlich, dass keine Frist drinsteht und die Meldung keine Prüfung ersetzt, aber auf LinkedIn bin ich kaum.",
+       "aufmerksamkeit": 5,
+       "verstaendnis": 8,
+       "relevanz": 7,
+       "vertrauen": 8,
+       "handlung": 3,
+       "ausstiegspunkt": "Das gilt im kleinen Betrieb genauso, mit Team oder allein.",
+       "hauptbedenken": "Wer pflegt die Liste, wenn neue Geräte dazukommen oder eins ausgeschieden wird?",
+       "was_fehlt": "Wie lange das Einrichten dauert und wo die Liste liegt.",
+       "verbesserung": "Den Satz mit Team oder allein streichen, der sagt nichts. Lieber: Einrichten dauert so lang wie das Abtippen deiner Geräteliste."
+      },
+      {
+       "persona": "Verwaltungs-Katrin",
+       "id": "katrin",
+       "erste_reaktion": "Sachlich, ohne erfundene Frist, und der Satz mit den unterschiedlichen Ländern zeigt mir, dass jemand an Deutschland gedacht hat.",
+       "aufmerksamkeit": 8,
+       "verstaendnis": 8,
+       "relevanz": 8,
+       "vertrauen": 8,
+       "handlung": 5,
+       "ausstiegspunkt": "Den KI-ROI-Check findest du über den Link in meinem Profil.",
+       "hauptbedenken": "Ich sehe den Nutzen, aber nicht, was flowkraft hier konkret beiträgt, wenn Excel und Kalender reichen.",
+       "was_fehlt": "Ein Satz, wie aus den Unterlagen der letzten Prüfungen die Liste entsteht, ohne dass jemand alles abtippt.",
+       "verbesserung": "Nach 'Was du dafür brauchst' einen Satz ergänzen, wer die Liste anlegt und pflegt. Sonst bleibt es bei der Kollegin, die schon jetzt alles weiß."
+      },
+      {
+       "persona": "Salon-Sabine",
+       "id": "sabine",
+       "erste_reaktion": "Seriös, aber das ist für Leute mit Maschinen, nicht für mich.",
+       "aufmerksamkeit": 2,
+       "verstaendnis": 7,
+       "relevanz": 2,
+       "vertrauen": 7,
+       "handlung": 1,
+       "ausstiegspunkt": "Feuerlöscher, Hebebühnen, Tore, Wartungen in den Objekten",
+       "hauptbedenken": "LinkedIn schau ich mir abends nicht an, und Prüffristen für Geräte sind kein Thema für einen Salon.",
+       "was_fehlt": "Nichts, das ist einfach nicht für mich, und das ist auch okay so.",
+       "verbesserung": "Für Werkstätten passt das, für mich ist es egal, wie es formuliert ist."
+      },
+      {
+       "persona": "Werkstatt-Wolfgang",
+       "id": "wolfgang",
+       "erste_reaktion": "Sauber und ehrlich, aber am Abend auf LinkedIn ist mir das immer noch ein bisserl lang.",
+       "aufmerksamkeit": 5,
+       "verstaendnis": 8,
+       "relevanz": 6,
+       "vertrauen": 8,
+       "handlung": 2,
+       "ausstiegspunkt": "deshalb steht hier keine.",
+       "hauptbedenken": "Es steht nirgends, was passiert, wenn die Frist doch verpasst wird, also warum ich mich drum kümmern soll.",
+       "was_fehlt": "Ein Satz zum Risiko, etwa dass dann die Bühne stillstehen muss, ohne Paragraf.",
+       "verbesserung": "Den Satz über Länder und Geräte streichen, dafür: 'Verpasst merkst du es erst, wenn der Prüfer kommt oder die Versicherung fragt.'"
+      }
+     ]
     }
    ]
   },
@@ -432,8 +744,8 @@
    "tag": "Di",
    "art": "story",
    "urteil": "verwerfen",
-   "schnitt_handlung": 1.8,
-   "an_daniel": false,
+   "schnitt_handlung": 2.4,
+   "an_daniel": true,
    "hook": null,
    "runden": [
     {
@@ -513,6 +825,84 @@
        "verbesserung": "Hebebühne, Feuerlöscher, Tor: Wer weiß bei dir, wann die nächste Prüfung ist? Schreib ROI, ich schick dir den Check."
       }
      ]
+    },
+    {
+     "runde": 2,
+     "schnitt_handlung": 2.4,
+     "minimum_handlung": 1,
+     "urteil": "verwerfen",
+     "reaktionen": [
+      {
+       "persona": "Solo-Andrea",
+       "id": "andrea",
+       "erste_reaktion": "Hebebühne, Tor, nein, weiter.",
+       "aufmerksamkeit": 3,
+       "verstaendnis": 6,
+       "relevanz": 2,
+       "vertrauen": 5,
+       "handlung": 1,
+       "ausstiegspunkt": "Hebebühne, Feuerlöscher, Tor",
+       "hauptbedenken": "Die Aufzählung sagt mir in einer Sekunde: nicht für dich.",
+       "was_fehlt": "Eine Frage, die auch eine Praxis betrifft.",
+       "verbesserung": "„Was merkst du erst, wenn es zu spät ist?“ als Frage vorne, die Geräte weg."
+      },
+      {
+       "persona": "Handwerks-Harald",
+       "id": "harald",
+       "erste_reaktion": "Die Frage stellt sich bei uns tatsächlich, drei Ideen mit Aufwand klingt brauchbar.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 8,
+       "relevanz": 8,
+       "vertrauen": 7,
+       "handlung": 4,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Ob die drei Ideen für einen Elektriker passen oder Standardtext sind.",
+       "was_fehlt": "Messgeräte statt Hebebühne.",
+       "verbesserung": "Nimm Messgerät, Leiter, Firmenauto, dann ist der Elektriker auch gemeint."
+      },
+      {
+       "persona": "Verwaltungs-Katrin",
+       "id": "katrin",
+       "erste_reaktion": "Hebebühne zuerst, da denke ich an eine Werkstatt, bei mir wären es Aufzug und Rauchmelder.",
+       "aufmerksamkeit": 5,
+       "verstaendnis": 7,
+       "relevanz": 6,
+       "vertrauen": 6,
+       "handlung": 3,
+       "ausstiegspunkt": "Hebebühne, Feuerlöscher, Tor:",
+       "hauptbedenken": "Die Beispiele sind auf Werkstatt zugeschnitten, in zwei Sekunden bin ich weiter.",
+       "was_fehlt": "Ein Gerät, das jede Branche hat, an erster Stelle.",
+       "verbesserung": "Mit 'Feuerlöscher, Tor, Wartung' beginnen statt mit der Hebebühne."
+      },
+      {
+       "persona": "Salon-Sabine",
+       "id": "sabine",
+       "erste_reaktion": "Hebebühne, weitertippen.",
+       "aufmerksamkeit": 3,
+       "verstaendnis": 7,
+       "relevanz": 2,
+       "vertrauen": 5,
+       "handlung": 1,
+       "ausstiegspunkt": "Hebebühne, Feuerlöscher, Tor",
+       "hauptbedenken": "Schon das erste Wort zeigt mir, dass ich nicht gemeint bin.",
+       "was_fehlt": "Eine Frage, die mich auch betrifft, etwa wer bei uns weiß, wann was erledigt werden muss.",
+       "verbesserung": "Mit \"Wer weiß bei dir, was wann fällig ist?\" anfangen und die Geräte weglassen, dann wär ich wenigstens zwei Sekunden länger dran."
+      },
+      {
+       "persona": "Werkstatt-Wolfgang",
+       "id": "wolfgang",
+       "erste_reaktion": "Hebebühne vorn, das seh ich sofort, und drei Ideen mit Aufwand klingt nach was Brauchbarem.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 7,
+       "relevanz": 6,
+       "vertrauen": 6,
+       "handlung": 3,
+       "ausstiegspunkt": "Schreib mir ROI",
+       "hauptbedenken": "Drei Ideen für meinen Betrieb, ohne dass wer meinen Betrieb kennt, glaub ich nur halb.",
+       "was_fehlt": "Ein Hinweis, dass die Ideen aus meinen eigenen Antworten kommen.",
+       "verbesserung": "'Drei Ideen aus deinen Antworten, jeweils mit Aufwand' macht es glaubwürdiger."
+      }
+     ]
     }
    ]
   },
@@ -520,8 +910,8 @@
    "tag": "Mi",
    "art": "instagram_post",
    "urteil": "überarbeiten",
-   "schnitt_handlung": 4.4,
-   "an_daniel": false,
+   "schnitt_handlung": 4.6,
+   "an_daniel": true,
    "hook": {
     "sieger": "A",
     "stimmen": [
@@ -635,6 +1025,84 @@
        "verbesserung": "Zeig die Stichworte und den fertigen Entwurf nebeneinander. Und sag beim Datenschutz einfach: Namen weglassen, 'Herr X' schreiben, dann ist es kein Thema."
       }
      ]
+    },
+    {
+     "runde": 2,
+     "schnitt_handlung": 4.6,
+     "minimum_handlung": 4,
+     "urteil": "überarbeiten",
+     "reaktionen": [
+      {
+       "persona": "Solo-Andrea",
+       "id": "andrea",
+       "erste_reaktion": "Das bin ich, und jetzt steht drin, wie ich es ohne Namen mach, das kann ich mir merken.",
+       "aufmerksamkeit": 8,
+       "verstaendnis": 8,
+       "relevanz": 7,
+       "vertrauen": 8,
+       "handlung": 6,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Bei Patientinnen geht's nicht nur um den Namen, sondern auch um Diagnosen und Termine, das steckt in „alles Persönliche“ nur versteckt drin.",
+       "was_fehlt": "Ein Beispiel aus einer Praxis statt „Januar ausgebucht“ hätte mich noch mehr erwischt.",
+       "verbesserung": "Schreib „Namen, Diagnosen und alles Persönliche lässt du weg“. Dann weiß ich als Physio sofort, dass ich mitgemeint bin."
+      },
+      {
+       "persona": "Handwerks-Harald",
+       "id": "harald",
+       "erste_reaktion": "Die Absage-Mail kenn ich, die bleibt bei mir auch liegen, das Beispiel ist brauchbar und ehrlich mit dem Abschicken tust du selbst.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 8,
+       "relevanz": 6,
+       "vertrauen": 7,
+       "handlung": 4,
+       "ausstiegspunkt": "Namen und alles Persönliche lässt du weg, „Herr X“ reicht.",
+       "hauptbedenken": "Für fünf Zeilen brauch ich keine KI, mein Problem sind die Angebote am Abend, nicht die Absagen.",
+       "was_fehlt": "Ein Beispiel, das mir wirklich Zeit frisst, etwa ein Begleittext zum Angebot oder eine Nachtragsmeldung an den Bauherrn.",
+       "verbesserung": "Nimm als zweites Beispiel einen Nachtrag an den Bauherrn, das schiebt jeder Handwerker vor sich her."
+      },
+      {
+       "persona": "Verwaltungs-Katrin",
+       "id": "katrin",
+       "erste_reaktion": "Kenne ich, die Antwort an den schwierigen Eigentümer liegt bei mir auch gern drei Tage im Entwurf.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 8,
+       "relevanz": 6,
+       "vertrauen": 7,
+       "handlung": 4,
+       "ausstiegspunkt": "Ein Beispiel, kein echter Fall: Aus „Herr X, Januar ausgebucht, ab März gern“",
+       "hauptbedenken": "Das Beispiel mit 'ausgebucht' passt zu einem Salon, nicht zu einer Hausverwaltung, und Stichworte in ChatGPT tippen kann ich auch ohne Berater.",
+       "was_fehlt": "Ein Beispiel aus der Verwaltung, etwa die Absage einer Mietminderung, und was flowkraft über ein Chatfenster hinaus macht.",
+       "verbesserung": "Ein zweites, sachliches Beispiel ergänzen, etwa: 'Eigentümer X, Sanierung verschoben, Grund Handwerker'. Die Regel mit den Namen weglassen ist gut und sollte bleiben."
+      },
+      {
+       "persona": "Salon-Sabine",
+       "id": "sabine",
+       "erste_reaktion": "Oh ja, die Nachricht an eine Kundin, der ich absagen muss, schieb ich auch drei Tage vor mir her.",
+       "aufmerksamkeit": 8,
+       "verstaendnis": 8,
+       "relevanz": 7,
+       "vertrauen": 7,
+       "handlung": 5,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Was, wenn die KI bei einer Stammkundin einen Ton erwischt, der gar nicht nach mir klingt, und ich das im Stress übersehe?",
+       "was_fehlt": "Ein Beispiel mit einer Kundin aus dem Salon, etwa eine Absage, weil eine Mitarbeiterin krank ist, und wie die fertige Nachricht auf WhatsApp aussieht.",
+       "verbesserung": "\"Herr X, Januar ausgebucht\" passt, aber bei mir wär es eher \"Liebe Frau X, Ihre Stylistin ist krank, darf ich Sie auf Donnerstag verschieben?\". So ein Beispiel würd ich sofort speichern."
+      },
+      {
+       "persona": "Werkstatt-Wolfgang",
+       "id": "wolfgang",
+       "erste_reaktion": "Das Beispiel mit Herr X und Januar ausgebucht, das versteh ich, und dass ich selber abschick, beruhigt mich.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 8,
+       "relevanz": 6,
+       "vertrauen": 7,
+       "handlung": 4,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Ob der Entwurf nach mir klingt oder nach Beamtendeutsch, seh ich erst, wenn ich es probier.",
+       "was_fehlt": "Ein Beispiel aus der Werkstatt, etwa der Kostenvoranschlag, der nicht hält, das wär meine Mail.",
+       "verbesserung": "Nimm als Beispiel den Kunden, dem du sagen musst, dass die Reparatur teurer wird. Das ist die Mail, die bei Handwerkern wirklich liegen bleibt."
+      }
+     ]
     }
    ]
   },
@@ -643,7 +1111,7 @@
    "art": "story",
    "urteil": "verwerfen",
    "schnitt_handlung": 2.6,
-   "an_daniel": false,
+   "an_daniel": true,
    "hook": null,
    "runden": [
     {
@@ -723,6 +1191,84 @@
        "verbesserung": "Mail liegt seit Tagen im Entwurf? Schreib ROI, ich zeig dir, wie es schneller geht."
       }
      ]
+    },
+    {
+     "runde": 2,
+     "schnitt_handlung": 2.6,
+     "minimum_handlung": 2,
+     "urteil": "verwerfen",
+     "reaktionen": [
+      {
+       "persona": "Solo-Andrea",
+       "id": "andrea",
+       "erste_reaktion": "Die Frage trifft, aber den Halbsatz danach versteh ich nicht ganz.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 6,
+       "relevanz": 6,
+       "vertrauen": 6,
+       "handlung": 3,
+       "ausstiegspunkt": "Wo dich so etwas Zeit kostet, zeigt der kostenlose Check.",
+       "hauptbedenken": "Eine Mail kostet mich Nerven, nicht Zeit, da passt der Check nicht recht dazu.",
+       "was_fehlt": "Ein Bezug, dass ich genau diese Aufgabe im Check eintragen kann.",
+       "verbesserung": "„Welche Nachricht schiebst du vor dir her? Trag sie im kostenlosen Check ein.“ Dann Schreib mir ROI."
+      },
+      {
+       "persona": "Handwerks-Harald",
+       "id": "harald",
+       "erste_reaktion": "Kurz und klar, aber eine liegen gebliebene Nachricht ist nicht mein großes Problem.",
+       "aufmerksamkeit": 5,
+       "verstaendnis": 7,
+       "relevanz": 5,
+       "vertrauen": 6,
+       "handlung": 2,
+       "ausstiegspunkt": "Wo dich so etwas Zeit kostet, zeigt der kostenlose Check.",
+       "hauptbedenken": "Klingt nach Kleinkram.",
+       "was_fehlt": "Ein Bezug zu Angeboten am Abend.",
+       "verbesserung": "Frag: Welches Angebot schreibst du heute Abend noch?"
+      },
+      {
+       "persona": "Verwaltungs-Katrin",
+       "id": "katrin",
+       "erste_reaktion": "Welche Nachricht ich vor mir herschiebe, ja, aber was hat das mit einem Check zu tun?",
+       "aufmerksamkeit": 5,
+       "verstaendnis": 6,
+       "relevanz": 5,
+       "vertrauen": 5,
+       "handlung": 3,
+       "ausstiegspunkt": "Wo dich so etwas Zeit kostet, zeigt der kostenlose Check.",
+       "hauptbedenken": "Der Sprung von der aufgeschobenen Mail zum Check ist mir zu groß.",
+       "was_fehlt": "Was ich bei so einer Mail konkret bekomme.",
+       "verbesserung": "Kürzer: 'Welche Mail schiebst du vor dir her? Schreib mir ROI, dann zeig ich dir, wo dir das Zeit kostet.'"
+      },
+      {
+       "persona": "Salon-Sabine",
+       "id": "sabine",
+       "erste_reaktion": "Welche Nachricht? Gleich mehrere, ehrlich gesagt.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 7,
+       "relevanz": 7,
+       "vertrauen": 5,
+       "handlung": 3,
+       "ausstiegspunkt": "Schreib mir ROI",
+       "hauptbedenken": "Ich weiß nicht, was ich in dem Check eintrage, und ob das lang dauert.",
+       "was_fehlt": "Ein Satz, dass es um genau so Nachrichten geht und nicht um ein großes Projekt.",
+       "verbesserung": "\"Welche Nachricht an eine Kundin schiebst du vor dir her?\" würd mich direkter treffen."
+      },
+      {
+       "persona": "Werkstatt-Wolfgang",
+       "id": "wolfgang",
+       "erste_reaktion": "Die Frage ist immer noch privat, aber jetzt muss ich sie wenigstens nicht beantworten, nur ROI schreiben.",
+       "aufmerksamkeit": 5,
+       "verstaendnis": 6,
+       "relevanz": 5,
+       "vertrauen": 5,
+       "handlung": 2,
+       "ausstiegspunkt": "Welche Nachricht schiebst du vor dir her?",
+       "hauptbedenken": "Was der Check mit meiner liegengebliebenen Mail zu tun hat, ist in zwei Sekunden nicht klar.",
+       "was_fehlt": "Ein direkter Bezug: der Check zeigt dir, wo dich solche Sachen Zeit kosten.",
+       "verbesserung": "Mach eine Aussage statt Frage: 'Die Mail, die seit Tagen liegt, kennst du.' Dann der Check."
+      }
+     ]
     }
    ]
   },
@@ -730,8 +1276,8 @@
    "tag": "Do",
    "art": "instagram_post",
    "urteil": "verwerfen",
-   "schnitt_handlung": 3.2,
-   "an_daniel": false,
+   "schnitt_handlung": 3.4,
+   "an_daniel": true,
    "hook": {
     "sieger": "A",
     "stimmen": [
@@ -845,6 +1391,84 @@
        "verbesserung": "Sag, wie das Teil auf die Liste kommt: ein Foto per WhatsApp reicht, der Rest geht von selber. Bei uns fehlt meist das Teil für den Kunden, nicht das Lagerteil, das solltest du trennen."
       }
      ]
+    },
+    {
+     "runde": 2,
+     "schnitt_handlung": 3.4,
+     "minimum_handlung": 1,
+     "urteil": "verwerfen",
+     "reaktionen": [
+      {
+       "persona": "Solo-Andrea",
+       "id": "andrea",
+       "erste_reaktion": "Die Farbe im Salon ist dazugekommen, aber Wagen, Großhandel und Theke bleiben Werkstatt.",
+       "aufmerksamkeit": 4,
+       "verstaendnis": 7,
+       "relevanz": 2,
+       "vertrauen": 7,
+       "handlung": 1,
+       "ausstiegspunkt": "Ein Teil fehlt. Also ab zum Großhandel.",
+       "hauptbedenken": "Ich fahr einmal im Monat Tapes holen, das ist kein Zeitfresser, und eine Melde-Liste für mich allein ist Unsinn.",
+       "was_fehlt": "Für mich nichts, „Kleines Lager, alles im Kopf? Lass es.“ ist ehrlich und betrifft genau mich.",
+       "verbesserung": "Passt für Handwerker, lass es so. Ich würd nur „pro Wagen“ vorne in der Rechnung lassen, dann weiß jeder sofort, dass es um Fahrzeuge geht."
+      },
+      {
+       "persona": "Handwerks-Harald",
+       "id": "harald",
+       "erste_reaktion": "Das ist mein Alltag, Partie steht beim Kunden, Teil fehlt, ab zum Großhandel, und endlich eine Rechnung, die als Beispiel gekennzeichnet ist.",
+       "aufmerksamkeit": 9,
+       "verstaendnis": 9,
+       "relevanz": 9,
+       "vertrauen": 8,
+       "handlung": 6,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Das Melden muss ein Monteur auch machen, und genau da scheitert es bei uns meistens.",
+       "was_fehlt": "Wie das Melden für den Monteur geht, ohne dass er am Handy herumtippen muss, und ob der Bestellentwurf zum Großhandel passt.",
+       "verbesserung": "Sag einen Satz, wie der Monteur meldet, in zehn Sekunden auf der Baustelle. Und rechne die Stunden einmal mit fünf Wagen hoch, dann weiß ich, was es für mich heißt."
+      },
+      {
+       "persona": "Verwaltungs-Katrin",
+       "id": "katrin",
+       "erste_reaktion": "Großhandel und Wagen, das ist Werkstatt, nicht mein Büro, auch wenn der Hausmeister kurz vorkommt.",
+       "aufmerksamkeit": 5,
+       "verstaendnis": 8,
+       "relevanz": 4,
+       "vertrauen": 7,
+       "handlung": 3,
+       "ausstiegspunkt": "Beispielrechnung pro Wagen, mit Annahmen:",
+       "hauptbedenken": "Die Rechnung ist sauber gekennzeichnet, aber für eine Hausverwaltung mit einem Hausmeister bleibt das ein Randthema.",
+       "was_fehlt": "Wie der Hausmeister das Fehlende meldet, ohne dass bei uns im Büro wieder angerufen wird.",
+       "verbesserung": "Den Hausmeister-Satz ausbauen: Er meldet vom Objekt aus, was fehlt, und das Büro sieht es auf einer Liste. Dann wäre ich als Verwaltung auch gemeint."
+      },
+      {
+       "persona": "Salon-Sabine",
+       "id": "sabine",
+       "erste_reaktion": "Farbe fehlt, das kenn ich, aber Wagen und Großhandel ist wieder Handwerk.",
+       "aufmerksamkeit": 5,
+       "verstaendnis": 7,
+       "relevanz": 4,
+       "vertrauen": 6,
+       "handlung": 2,
+       "ausstiegspunkt": "Beispielrechnung pro Wagen",
+       "hauptbedenken": "Ich hab keinen Wagen, und 30 Stunden pro Wagen kann ich auf meinen Salon nicht umrechnen.",
+       "was_fehlt": "Das Salon-Beispiel mit der Farbe weiter ausgeführt: wie oft ich zum Großhändler fahr oder bei der Kollegin Farbe borg.",
+       "verbesserung": "Dass die Farbe im Salon erwähnt wird, freut mich, aber dann ist es gleich wieder weg. Eine Rechnung pro Fahrt statt pro Wagen würd mich auch mitnehmen."
+      },
+      {
+       "persona": "Werkstatt-Wolfgang",
+       "id": "wolfgang",
+       "erste_reaktion": "Meine Werkstatt, mein Großhändler, und jetzt steht pro Wagen dabei, das passt.",
+       "aufmerksamkeit": 8,
+       "verstaendnis": 8,
+       "relevanz": 8,
+       "vertrauen": 7,
+       "handlung": 5,
+       "ausstiegspunkt": "Was aufgebraucht ist, wird kurz gemeldet",
+       "hauptbedenken": "Wie gemeldet wird, steht nicht da, und genau da scheitert es bei uns, weil keiner am Auto was tippt.",
+       "was_fehlt": "Wer meldet und wie, in einem Satz, und ob das mit meiner Werkstattsoftware geht.",
+       "verbesserung": "Sag, wie die Meldung ausschaut, auch wenn es nur heißt 'ein Zuruf an die Bürokraft genügt'. 'Kurz gemeldet' ist mir zu schwammig."
+      }
+     ]
     }
    ]
   },
@@ -852,8 +1476,8 @@
    "tag": "Do",
    "art": "linkedin",
    "urteil": "verwerfen",
-   "schnitt_handlung": 2.8,
-   "an_daniel": false,
+   "schnitt_handlung": 2.6,
+   "an_daniel": true,
    "hook": null,
    "runden": [
     {
@@ -933,6 +1557,84 @@
        "verbesserung": "Fang mit einem Beispiel an: 'Herr Huber, der Kostenvoranschlag hält leider nicht.' Den Satz mit der 'klaren, begrenzten Rolle' kannst streichen."
       }
      ]
+    },
+    {
+     "runde": 2,
+     "schnitt_handlung": 2.6,
+     "minimum_handlung": 2,
+     "urteil": "verwerfen",
+     "reaktionen": [
+      {
+       "persona": "Solo-Andrea",
+       "id": "andrea",
+       "erste_reaktion": "Der Einstieg mit dem fertigen Satz ist gut, und die Regel mit „Herr X“ ist jetzt klar.",
+       "aufmerksamkeit": 5,
+       "verstaendnis": 8,
+       "relevanz": 7,
+       "vertrauen": 8,
+       "handlung": 3,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Auf LinkedIn bin ich selten, sonst würd ich das sogar speichern.",
+       "was_fehlt": "Dasselbe wie auf Instagram: dass auch Diagnosen und Gesundheitsdaten zu „Persönliches“ gehören.",
+       "verbesserung": "Ergänze im Regel-Absatz „auch Gesundheitsdaten“. Sonst passt es."
+      },
+      {
+       "persona": "Handwerks-Harald",
+       "id": "harald",
+       "erste_reaktion": "Gleicher Text wie Mittwoch in lang, sauber geschrieben, aber am Donnerstag hätte ich lieber die Großhandel-Rechnung auf LinkedIn gesehen.",
+       "aufmerksamkeit": 4,
+       "verstaendnis": 8,
+       "relevanz": 5,
+       "vertrauen": 7,
+       "handlung": 2,
+       "ausstiegspunkt": "Eine Regel gehört dazu: Namen und alles Persönliche lässt du weg und schreibst „Herr X“.",
+       "hauptbedenken": "Für mich ist eine Absage-Mail kein Thema, für das ich mir einen Check anschau.",
+       "was_fehlt": "Ein Bezug zu Angeboten oder Nachträgen, wo der Ton wirklich Geld kostet.",
+       "verbesserung": "Mach aus dem Beispiel eine Nachtragsmeldung an den Kunden. Das ist der Brief, den Handwerker wirklich nicht schreiben wollen."
+      },
+      {
+       "persona": "Verwaltungs-Katrin",
+       "id": "katrin",
+       "erste_reaktion": "Der erste Satz holt mich ab, so eine Mail habe ich gerade auch offen.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 8,
+       "relevanz": 6,
+       "vertrauen": 7,
+       "handlung": 4,
+       "ausstiegspunkt": "Daraus entsteht ein erster Entwurf.",
+       "hauptbedenken": "Mit welchem Werkzeug, wo landen meine Stichworte, und welchen Mehrwert habe ich gegenüber dem, was meine Leute schon selbst in ChatGPT tun?",
+       "was_fehlt": "Ein Satz, ob das ein freies Tool ist oder etwas, das in Outlook eingebunden ist und wo die Daten liegen.",
+       "verbesserung": "'Daraus entsteht ein erster Entwurf' konkreter: 'Eine KI, etwa in Outlook, macht daraus einen Entwurf.' Wer entsteht hier, das Passiv versteckt das Werkzeug."
+      },
+      {
+       "persona": "Salon-Sabine",
+       "id": "sabine",
+       "erste_reaktion": "Der Satz \"Lieber Herr X, der Januar ist leider ausgebucht\" könnt von mir sein, nur seh ich das auf LinkedIn nie.",
+       "aufmerksamkeit": 4,
+       "verstaendnis": 8,
+       "relevanz": 6,
+       "vertrauen": 7,
+       "handlung": 2,
+       "ausstiegspunkt": "Den KI-ROI-Check findest du über den Link in meinem Profil.",
+       "hauptbedenken": "Auf LinkedIn bin ich abends nicht, und ins Profil klick ich mich sicher nicht.",
+       "was_fehlt": "Nichts am Text, eher der Ort, das gleiche auf Instagram reicht mir.",
+       "verbesserung": "Der Einstieg mit dem Satz aus der Mail ist gut, das les ich gern. Für mich ändert sich nur nichts, weil ich da nicht bin."
+      },
+      {
+       "persona": "Werkstatt-Wolfgang",
+       "id": "wolfgang",
+       "erste_reaktion": "Der Satz vorn mit Herr X holt mich ab, das ist besser als letztes Mal.",
+       "aufmerksamkeit": 5,
+       "verstaendnis": 8,
+       "relevanz": 5,
+       "vertrauen": 7,
+       "handlung": 2,
+       "ausstiegspunkt": "Eine Regel gehört dazu:",
+       "hauptbedenken": "Am Abend auf LinkedIn les ich das nicht bis zum Ende, und für mich ist es dieselbe Geschichte wie am Mittwoch.",
+       "was_fehlt": "Etwas, das am Mittwoch nicht stand, sonst kenn ich es schon.",
+       "verbesserung": "Den Absatz mit der Regel auf einen Satz kürzen. Vorne bleibt gut."
+      }
+     ]
     }
    ]
   },
@@ -940,8 +1642,8 @@
    "tag": "Do",
    "art": "story",
    "urteil": "verwerfen",
-   "schnitt_handlung": 2.2,
-   "an_daniel": false,
+   "schnitt_handlung": 2.6,
+   "an_daniel": true,
    "hook": null,
    "runden": [
     {
@@ -1021,6 +1723,84 @@
        "verbesserung": "3 Extrafahrten im Monat sind rund 30 Stunden im Jahr (Beispielrechnung). Wie viele sind es bei dir? Schreib ROI."
       }
      ]
+    },
+    {
+     "runde": 2,
+     "schnitt_handlung": 2.6,
+     "minimum_handlung": 1,
+     "urteil": "verwerfen",
+     "reaktionen": [
+      {
+       "persona": "Solo-Andrea",
+       "id": "andrea",
+       "erste_reaktion": "„Weil Material fehlt“ ist besser, trotzdem fahr ich kaum wo hin.",
+       "aufmerksamkeit": 3,
+       "verstaendnis": 6,
+       "relevanz": 2,
+       "vertrauen": 5,
+       "handlung": 1,
+       "ausstiegspunkt": "Wie oft musst du los, weil Material fehlt?",
+       "hauptbedenken": "Die Frage ist für Leute mit Lager, bei mir ist die Antwort fast nie.",
+       "was_fehlt": "Nichts für mich.",
+       "verbesserung": "Für die anderen passt es, ich tipp weiter."
+      },
+      {
+       "persona": "Handwerks-Harald",
+       "id": "harald",
+       "erste_reaktion": "Wie oft muss ich los? Jede Woche, das passt, und Zeit als Spanne ist ehrlich.",
+       "aufmerksamkeit": 8,
+       "verstaendnis": 8,
+       "relevanz": 9,
+       "vertrauen": 7,
+       "handlung": 5,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Ohne Zahl in der Story bleibt es bei einer Frage.",
+       "was_fehlt": "Ein Halbsatz, dass es im Beitrag eine Beispielrechnung gibt.",
+       "verbesserung": "Hänge an: Die Beispielrechnung steht im Beitrag von heute."
+      },
+      {
+       "persona": "Verwaltungs-Katrin",
+       "id": "katrin",
+       "erste_reaktion": "Material fehlt bei mir im Büro nie, das betrifft mich nicht.",
+       "aufmerksamkeit": 3,
+       "verstaendnis": 7,
+       "relevanz": 3,
+       "vertrauen": 5,
+       "handlung": 2,
+       "ausstiegspunkt": "Wie oft musst du los, weil Material fehlt?",
+       "hauptbedenken": "Passt nicht zu einer Verwaltung.",
+       "was_fehlt": "Ein Bezug für Betriebe ohne eigenes Lager.",
+       "verbesserung": "Für mich bleibt das eine Handwerker-Story, das ist in Ordnung, wenn die anderen Tage passen."
+      },
+      {
+       "persona": "Salon-Sabine",
+       "id": "sabine",
+       "erste_reaktion": "Los muss ich selten, eher fehlt die Farbe mitten im Termin.",
+       "aufmerksamkeit": 4,
+       "verstaendnis": 7,
+       "relevanz": 4,
+       "vertrauen": 5,
+       "handlung": 2,
+       "ausstiegspunkt": "weil Material fehlt",
+       "hauptbedenken": "Ich muss nicht \"los\", wenn Farbe fehlt, ich bestell halt hektisch nach.",
+       "was_fehlt": "Eine Frage, die auch beim Bestellen im Salon passt.",
+       "verbesserung": "\"Wie oft fehlt bei dir genau das, was du gerade brauchst?\" wär für mich offener."
+      },
+      {
+       "persona": "Werkstatt-Wolfgang",
+       "id": "wolfgang",
+       "erste_reaktion": "Zu oft muss ich los, die Frage trifft, aber ohne die 30 Stunden fehlt mir der Stich.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 7,
+       "relevanz": 8,
+       "vertrauen": 6,
+       "handlung": 3,
+       "ausstiegspunkt": "Schreib mir ROI",
+       "hauptbedenken": "Eine 'ehrliche Spanne' sagt mir nichts, ich will eine Zahl sehen.",
+       "was_fehlt": "Die Zahl aus dem Post, gekennzeichnet als Beispielrechnung.",
+       "verbesserung": "'Pro Wagen bis zu 30 Stunden im Jahr, Beispielrechnung. Und bei dir?' wär mein Stopper."
+      }
+     ]
     }
    ]
   },
@@ -1028,8 +1808,8 @@
    "tag": "Fr",
    "art": "instagram_post",
    "urteil": "verwerfen",
-   "schnitt_handlung": 3.6,
-   "an_daniel": false,
+   "schnitt_handlung": 3.8,
+   "an_daniel": true,
    "hook": {
     "sieger": "A",
     "stimmen": [
@@ -1143,6 +1923,84 @@
        "verbesserung": "Statt Mail-Ordner: 'Termin eingetragen, Kunde kriegt automatisch eine SMS mit Bestätigung, ganz ohne KI.' So ein Beispiel versteh ich in drei Sekunden."
       }
      ]
+    },
+    {
+     "runde": 2,
+     "schnitt_handlung": 3.8,
+     "minimum_handlung": 2,
+     "urteil": "verwerfen",
+     "reaktionen": [
+      {
+       "persona": "Solo-Andrea",
+       "id": "andrea",
+       "erste_reaktion": "Die Frage im Bild ist gut, aber Regiebericht und Sachbearbeiterin, das ist noch weiter weg von mir als vorher.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 6,
+       "relevanz": 4,
+       "vertrauen": 8,
+       "handlung": 4,
+       "ausstiegspunkt": "Beispiel Regiebericht",
+       "hauptbedenken": "Ich weiß wieder nicht, wo ich bei mir so eine Regel hätte, die Beispiele sind alle Baustelle und Verwaltung.",
+       "was_fehlt": "Ein Beispiel, das jeder Selbstständige hat, etwa: Termin online gebucht, Bestätigung geht von selbst raus.",
+       "verbesserung": "Nimm ein drittes, kleines Beispiel für Selbstständige dazu, ohne dass es ein Terminpost wird, etwa „Formular ausgefüllt, landet automatisch in der richtigen Excel-Zeile“. Der Quick-Win-Satz „ganz ohne mich“ bleibt gut."
+      },
+      {
+       "persona": "Handwerks-Harald",
+       "id": "harald",
+       "erste_reaktion": "Regiebericht als Beispiel, da fühl ich mich angesprochen, und dass einer zugibt, dass oft eine Regel reicht, macht ihn mir glaubwürdiger.",
+       "aufmerksamkeit": 8,
+       "verstaendnis": 8,
+       "relevanz": 9,
+       "vertrauen": 8,
+       "handlung": 5,
+       "ausstiegspunkt": "Oder in der Verwaltung: Kommt eine Schadensmeldung über das Formular, landet sie mit dem Objekt bei der zuständigen Sachbearbeiterin.",
+       "hauptbedenken": "Meine Monteure füllen kein Formular am Handy aus, die bringen den Zettel am Freitag.",
+       "was_fehlt": "Wie ich vom Zettel zum Formular komme, ohne dass die Partie streikt, und ob das in meine Branchensoftware geht.",
+       "verbesserung": "Den Verwaltungsabsatz kürzen und lieber einen Satz zum Weg vom Zettel zum Handyformular schreiben. Das ist mein eigentliches Problem."
+      },
+      {
+       "persona": "Verwaltungs-Katrin",
+       "id": "katrin",
+       "erste_reaktion": "Endlich jemand, der sagt, dass nicht alles KI braucht, und die Schadensmeldung zur zuständigen Sachbearbeiterin ist genau mein Thema.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 8,
+       "relevanz": 8,
+       "vertrauen": 8,
+       "handlung": 6,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Bei uns kommt die Schadensmeldung eben nicht sauber über ein Formular, sondern unvollständig per Mail oder Telefon, und genau da hilft eine Regel nicht.",
+       "was_fehlt": "Was passiert, wenn im Formular Adresse oder Foto fehlen, also Pflichtfelder oder eine Rückfrage an den Mieter.",
+       "verbesserung": "Nach dem Verwaltungs-Beispiel einen Satz: 'Und fehlt das Foto, fragt das Formular nach, bevor es abgeschickt wird.' Das wäre für mich der eigentliche Gewinn."
+      },
+      {
+       "persona": "Salon-Sabine",
+       "id": "sabine",
+       "erste_reaktion": "\"Braucht das KI?\" finde ich ehrlich und sympathisch, aber dann kommt der Regiebericht.",
+       "aufmerksamkeit": 5,
+       "verstaendnis": 6,
+       "relevanz": 3,
+       "vertrauen": 7,
+       "handlung": 2,
+       "ausstiegspunkt": "Beispiel Regiebericht",
+       "hauptbedenken": "Regiebericht und Schadensmeldung haben mit meinem Salon nichts zu tun, also weiß ich nicht, wo bei mir eine Regel reichen würde.",
+       "was_fehlt": "Ein Beispiel aus meinem Alltag, etwa die Terminbestätigung, die immer gleich ausschaut und dafür keine KI braucht.",
+       "verbesserung": "Die Frage oben ist gut und nimmt mir die Angst, dass ich gleich KI brauch. Ein Salon-Beispiel in einem Satz würd reichen, damit ich mich gemeint fühl."
+      },
+      {
+       "persona": "Werkstatt-Wolfgang",
+       "id": "wolfgang",
+       "erste_reaktion": "Regiebericht ist eher Baustelle als Werkstatt, aber jetzt versteh ich wenigstens, was mit Regel gemeint ist.",
+       "aufmerksamkeit": 4,
+       "verstaendnis": 6,
+       "relevanz": 4,
+       "vertrauen": 7,
+       "handlung": 2,
+       "ausstiegspunkt": "Beispiel Regiebericht:",
+       "hauptbedenken": "Ob Regel oder KI ist mir als Werkstättler wurscht, mich interessiert nur, ob es mir Zeit spart.",
+       "was_fehlt": "Ein Beispiel aus der Werkstatt, das ohne KI geht und mir Arbeit abnimmt.",
+       "verbesserung": "Nimm statt Regiebericht etwas, das in jedem Betrieb vorkommt, etwa den Auftrag, der ausgefüllt reinkommt und gleich am richtigen Platz landet. Und sag am Anfang, was ich davon hab: einfacher und billiger."
+      }
+     ]
     }
    ]
   },
@@ -1150,8 +2008,8 @@
    "tag": "Fr",
    "art": "story",
    "urteil": "verwerfen",
-   "schnitt_handlung": 1.6,
-   "an_daniel": false,
+   "schnitt_handlung": 2.0,
+   "an_daniel": true,
    "hook": null,
    "runden": [
     {
@@ -1231,6 +2089,84 @@
        "verbesserung": "Termin ausgemacht, Kunde kriegt von selbst eine Bestätigung: Was soll bei dir von selbst passieren? Schreib ROI."
       }
      ]
+    },
+    {
+     "runde": 2,
+     "schnitt_handlung": 2.0,
+     "minimum_handlung": 1,
+     "urteil": "verwerfen",
+     "reaktionen": [
+      {
+       "persona": "Solo-Andrea",
+       "id": "andrea",
+       "erste_reaktion": "Schadensmeldung krieg ich keine.",
+       "aufmerksamkeit": 4,
+       "verstaendnis": 6,
+       "relevanz": 2,
+       "vertrauen": 6,
+       "handlung": 2,
+       "ausstiegspunkt": "Die Schadensmeldung ist da",
+       "hauptbedenken": "Die Frage passt nur für Verwaltungen, ich fühl mich in zwei Sekunden ausgeschlossen.",
+       "was_fehlt": "Eine Frage, die jeder Betrieb hat.",
+       "verbesserung": "„Eine Nachricht kommt rein: Was soll danach von selbst passieren?“ Der Quick-Win-Halbsatz ist gut, der bleibt."
+      },
+      {
+       "persona": "Handwerks-Harald",
+       "id": "harald",
+       "erste_reaktion": "Die Schadensmeldung ist nicht meine Welt, bei uns heißt das Störung beim Kunden.",
+       "aufmerksamkeit": 5,
+       "verstaendnis": 7,
+       "relevanz": 5,
+       "vertrauen": 7,
+       "handlung": 2,
+       "ausstiegspunkt": "Die Schadensmeldung ist da: Was soll bei dir danach von selbst passieren?",
+       "hauptbedenken": "Passt eher zur Hausverwaltung als zu mir.",
+       "was_fehlt": "Ein Beispiel aus dem Handwerk wie der Regiebericht vom Post.",
+       "verbesserung": "Nimm den Regiebericht: Der Regiebericht ist da, was soll danach von selbst passieren?"
+      },
+      {
+       "persona": "Verwaltungs-Katrin",
+       "id": "katrin",
+       "erste_reaktion": "Schadensmeldung, da bleibe ich kurz stehen.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 6,
+       "relevanz": 8,
+       "vertrauen": 6,
+       "handlung": 4,
+       "ausstiegspunkt": "Was soll bei dir danach von selbst passieren?",
+       "hauptbedenken": "Die Frage ist in zwei Sekunden zu offen, ich weiß nicht, was ich antworten soll.",
+       "was_fehlt": "Ein konkretes Beispiel, was von selbst passieren kann.",
+       "verbesserung": "'Die Schadensmeldung ist da. Landet sie bei dir sofort bei der richtigen Sachbearbeiterin?' Das kann ich mit Ja oder Nein beantworten."
+      },
+      {
+       "persona": "Salon-Sabine",
+       "id": "sabine",
+       "erste_reaktion": "Schadensmeldung? Weitertippen.",
+       "aufmerksamkeit": 3,
+       "verstaendnis": 6,
+       "relevanz": 2,
+       "vertrauen": 5,
+       "handlung": 1,
+       "ausstiegspunkt": "Die Schadensmeldung ist da",
+       "hauptbedenken": "Schadensmeldung hab ich im Salon nie, also bin ich draußen.",
+       "was_fehlt": "Eine Frage, die bei einer Terminbuchung oder Kundinnen-Nachricht ansetzt.",
+       "verbesserung": "\"Eine Kundin bucht online: Was soll danach von selbst passieren?\" würd mich ansprechen."
+      },
+      {
+       "persona": "Werkstatt-Wolfgang",
+       "id": "wolfgang",
+       "erste_reaktion": "Schadensmeldung ist nicht mein Wort, das ist Hausverwaltung oder Versicherung, da tipp ich weiter.",
+       "aufmerksamkeit": 3,
+       "verstaendnis": 5,
+       "relevanz": 3,
+       "vertrauen": 5,
+       "handlung": 1,
+       "ausstiegspunkt": "Die Schadensmeldung ist da:",
+       "hauptbedenken": "Das Beispiel passt nicht zu meinem Betrieb.",
+       "was_fehlt": "Ein Beispiel, das jeder Betrieb kennt, etwa der Auftrag, der reinkommt.",
+       "verbesserung": "'Ein Auftrag kommt rein: Was soll danach von selber passieren?' versteht jeder."
+      }
+     ]
     }
    ]
   },
@@ -1238,8 +2174,8 @@
    "tag": "Sa",
    "art": "instagram_post",
    "urteil": "verwerfen",
-   "schnitt_handlung": 2.6,
-   "an_daniel": false,
+   "schnitt_handlung": 2.8,
+   "an_daniel": true,
    "hook": {
     "sieger": "B",
     "stimmen": [
@@ -1353,6 +2289,84 @@
        "verbesserung": "Fang beim Kopf vom Altgesellen an, nicht beim Bundesamt. 'Wissensbasis', 'Helpdesk' und 'zweites KI-System' raus, das klingt nach großer Firma."
       }
      ]
+    },
+    {
+     "runde": 2,
+     "schnitt_handlung": 2.8,
+     "minimum_handlung": 1,
+     "urteil": "verwerfen",
+     "reaktionen": [
+      {
+       "persona": "Solo-Andrea",
+       "id": "andrea",
+       "erste_reaktion": "Ehrlich gemacht, aber „Deine Mitarbeiterin fragt“, da bin ich wieder raus.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 6,
+       "relevanz": 3,
+       "vertrauen": 8,
+       "handlung": 2,
+       "ausstiegspunkt": "Deine Mitarbeiterin fragt, die Antwort kommt aus diesen Unterlagen.",
+       "hauptbedenken": "Ein Assistent für Betriebe mit vielen Unterlagen ist nichts für eine Einzelpraxis, und das steht jetzt immerhin ehrlich da.",
+       "was_fehlt": "Ein Satz, was jemand allein davon hat, etwa für eine Vertretung im Urlaub.",
+       "verbesserung": "Beim Übertragen-Absatz „Notizen zu Stammkunden“ ist der richtige Gedanke, mach daraus „deine Notizen, damit nicht alles in deinem Kopf ist“. Dann fühl ich mich kurz gemeint."
+      },
+      {
+       "persona": "Handwerks-Harald",
+       "id": "harald",
+       "erste_reaktion": "Die Frage ist berechtigt, und dass da eine Behörde zitiert wird und Fehler nicht ausgeschlossen sind, gefällt mir, aber das ist für einen Betrieb mit vielen Unterlagen, nicht für mich.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 7,
+       "relevanz": 5,
+       "vertrauen": 7,
+       "handlung": 3,
+       "ausstiegspunkt": "Gebaut ist es für einen Betrieb mit vielen Unterlagen: Handbücher, Richtlinien und häufige Fragen werden gesammelt und zuerst auf Widersprüche geprüft.",
+       "hauptbedenken": "Wer schreibt die Prüffragen und wer hält die Unterlagen aktuell, das macht bei mir sonst keiner.",
+       "was_fehlt": "Ein Elektro-Beispiel, etwa Datenblätter und Montageanleitungen, die ein junger Monteur auf der Baustelle abfragt.",
+       "verbesserung": "Fang den Übertrag mit dem Lehrling an, der auf der Baustelle im Datenblatt sucht. Dann wär das Thema auch für mich."
+      },
+      {
+       "persona": "Verwaltungs-Katrin",
+       "id": "katrin",
+       "erste_reaktion": "Mit dem BSI als Quelle und der ehrlichen Grenze glaube ich das eher, auch wenn es nur ein Musterprojekt ist.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 7,
+       "relevanz": 7,
+       "vertrauen": 7,
+       "handlung": 5,
+       "ausstiegspunkt": "Für kleine Betriebe ist der Gedanke übertragbar: Montageanleitungen, Datenblätter, Preislisten",
+       "hauptbedenken": "Wer haftet, wenn die Antwort trotz bestandener Prüffragen falsch ist, und wer legt die Prüffragen fest?",
+       "was_fehlt": "Ein Beispiel aus der Verwaltung, etwa Hausordnung, Teilungserklärung oder Wartungsverträge, und dass die Antworten intern bleiben.",
+       "verbesserung": "Die Aufzählung um 'Hausordnung, Verträge zu den Objekten' ergänzen. Und klar sagen, dass der Assistent intern antwortet, nicht direkt an Mieter."
+      },
+      {
+       "persona": "Salon-Sabine",
+       "id": "sabine",
+       "erste_reaktion": "Die Frage stell ich mir auch, ich trau dem Zeug nicht ganz.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 6,
+       "relevanz": 4,
+       "vertrauen": 7,
+       "handlung": 3,
+       "ausstiegspunkt": "Gebaut ist es für einen Betrieb mit vielen Unterlagen",
+       "hauptbedenken": "Ich hab kaum Unterlagen, bei mir stecken die Farbrezepte im Kopf oder auf der Karteikarte.",
+       "was_fehlt": "Ein Beispiel wie \"Welche Farbe hatte Frau Huber zuletzt?\", das wär für mich die Frage, die eine Mitarbeiterin stellt.",
+       "verbesserung": "Gut, dass ehrlich steht, dass Fehler nicht ausgeschlossen sind, das glaub ich eher. \"Notizen zu Stammkunden\" ganz nach vorne, das ist das Einzige, wo ich mich wiederfind."
+      },
+      {
+       "persona": "Werkstatt-Wolfgang",
+       "id": "wolfgang",
+       "erste_reaktion": "Die Frage stell ich mir eh, aber dann kommt gleich das Bundesamt, und ich bin wieder weg.",
+       "aufmerksamkeit": 4,
+       "verstaendnis": 5,
+       "relevanz": 4,
+       "vertrauen": 7,
+       "handlung": 1,
+       "ausstiegspunkt": "Das schreibt auch das deutsche Bundesamt für Sicherheit in der Informationstechnik.",
+       "hauptbedenken": "Wir haben keine Handbücher und Richtlinien, das Musterprojekt ist für eine größere Firma gebaut.",
+       "was_fehlt": "Dass Datenblätter und Montageanleitungen bei mir vorkommen, steht erst ganz unten, das gehört nach oben.",
+       "verbesserung": "Zieh den Satz mit Datenblättern und Montageanleitungen nach vorne, das Bundesamt kann ans Ende. Dann merk ich gleich, dass es mich auch betrifft."
+      }
+     ]
     }
    ]
   },
@@ -1361,7 +2375,7 @@
    "art": "story",
    "urteil": "verwerfen",
    "schnitt_handlung": 2.0,
-   "an_daniel": false,
+   "an_daniel": true,
    "hook": null,
    "runden": [
     {
@@ -1441,6 +2455,84 @@
        "verbesserung": "Was weiß bei dir nur einer im Betrieb? Schreib ROI."
       }
      ]
+    },
+    {
+     "runde": 2,
+     "schnitt_handlung": 2.0,
+     "minimum_handlung": 1,
+     "urteil": "verwerfen",
+     "reaktionen": [
+      {
+       "persona": "Solo-Andrea",
+       "id": "andrea",
+       "erste_reaktion": "Kürzer als letztes Mal, die Frage les ich in zwei Sekunden.",
+       "aufmerksamkeit": 5,
+       "verstaendnis": 7,
+       "relevanz": 4,
+       "vertrauen": 6,
+       "handlung": 2,
+       "ausstiegspunkt": "Schreib mir ROI, dann schick ich dir den Link zum KI-ROI-Check.",
+       "hauptbedenken": "Unterlagen hab ich kaum, also stellt sich die Frage für mich nicht.",
+       "was_fehlt": "Ein Bezug zu dem, was ich wirklich im Kopf hab statt in Unterlagen.",
+       "verbesserung": "Passt so, „dein Report kommt per Mail“ ist gut, weil ich dann nicht reden muss."
+      },
+      {
+       "persona": "Handwerks-Harald",
+       "id": "harald",
+       "erste_reaktion": "Würde ich der KI trauen? Nein, nicht ohne dass ich es selbst geprüft hab, und ROI schreib ich dafür nicht.",
+       "aufmerksamkeit": 5,
+       "verstaendnis": 7,
+       "relevanz": 4,
+       "vertrauen": 6,
+       "handlung": 2,
+       "ausstiegspunkt": "KI-Antwort aus deinen Unterlagen: würdest du ihr trauen?",
+       "hauptbedenken": "Unterlagen-KI ist für meinen Betrieb weit weg.",
+       "was_fehlt": "Ein Bezug zu Datenblättern oder Montageanleitungen.",
+       "verbesserung": "Frag: Wo sucht dein Lehrling, wenn er die Montageanleitung braucht?"
+      },
+      {
+       "persona": "Verwaltungs-Katrin",
+       "id": "katrin",
+       "erste_reaktion": "Die Frage ist gut, ehrlich gesagt: erst, wenn ich die Stelle nachlesen kann.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 7,
+       "relevanz": 6,
+       "vertrauen": 6,
+       "handlung": 3,
+       "ausstiegspunkt": "Schreib mir ROI",
+       "hauptbedenken": "Auf eine Vertrauensfrage antworte ich nicht mit 'ROI'.",
+       "was_fehlt": "Warum mir der Check bei der Vertrauensfrage hilft.",
+       "verbesserung": "Den Report per Mail finde ich gut, das wirkt seriöser als eine DM. Die Brücke zum Check könnte lauten: 'Ob bei dir Unterlagen schwer zu finden sind, zeigt der Check.'"
+      },
+      {
+       "persona": "Salon-Sabine",
+       "id": "sabine",
+       "erste_reaktion": "Trauen? Eher nicht, aber dass der Report per Mail kommt, ist angenehm.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 6,
+       "relevanz": 4,
+       "vertrauen": 6,
+       "handlung": 2,
+       "ausstiegspunkt": "Schreib mir ROI",
+       "hauptbedenken": "Aus meinen Unterlagen gibt es nicht viel zu antworten, also weiß ich nicht, was mir der Check da bringt.",
+       "was_fehlt": "Ein Beispiel, welche Frage so eine KI im Salon beantworten könnte.",
+       "verbesserung": "\"Würdest du einer KI-Antwort zu einer Kundin trauen?\" wär näher an mir."
+      },
+      {
+       "persona": "Werkstatt-Wolfgang",
+       "id": "wolfgang",
+       "erste_reaktion": "KI-Antwort aus meinen Unterlagen, ich hab keine Unterlagen, also weiter.",
+       "aufmerksamkeit": 3,
+       "verstaendnis": 5,
+       "relevanz": 3,
+       "vertrauen": 5,
+       "handlung": 1,
+       "ausstiegspunkt": "KI-Antwort aus deinen Unterlagen",
+       "hauptbedenken": "Ich frag keine KI, die Frage stellt sich mir nicht.",
+       "was_fehlt": "Bezug zu dem, was bei mir nur einer im Kopf hat.",
+       "verbesserung": "'Datenblatt gesucht und nicht gefunden? Schreib mir ROI.' wär näher an mir."
+      }
+     ]
     }
    ]
   }
@@ -1451,28 +2543,42 @@
   "Gesundheitsdaten und KI: Was darf ich als Praxis überhaupt eintippen und was nicht?",
   "Welche Wenn-dann-Regel kostet mich gar nichts extra, weil mein Terminkalender sie schon kann?",
   "Wenn ich ausfalle, steckt alles in meinem Kopf: Wie schreib ich das auf, ohne dass es ein Projekt wird?",
+  "Bei mir kommt alles übers Handy: Gibt es überhaupt was Sinnvolles, wenn ich keine Mails krieg?",
+  "Ich will einer Patientin absagen, die ich nicht mehr unterbringe: Wie klingt das freundlich, ohne dass ich mich rechtfertige?",
+  "Welche Regel kann mein Online-Kalender schon, die ich nur nie eingeschaltet hab?",
   "Wissen in zwei Köpfen: Was passiert im Büro, wenn die einzige Bürokraft in Pension geht?",
   "Excel-Fristenliste gegen automatische Meldung: Wann reicht die Tabelle, die man schon hat?",
   "Welchen KI-Dienst darf ich mit Kundendaten füttern? Drei Punkte zum Nachprüfen.",
   "Mein Monteur schreibt nichts auf: Wie kommt der Wagenbestand trotzdem auf die Liste?",
   "Bei uns ist jeder Auftrag anders: Welche Teile davon sind trotzdem immer gleich?",
   "Unser Wissen steht nirgends: Wie bekommt man es aus den Köpfen, bevor einer in Pension geht?",
+  "Vertretung im Büro: Was muss aufgeschrieben sein, damit es ohne die Chefin eine Woche läuft?",
+  "Nachtrag an den Bauherrn: Wie sagst du, dass es teurer wird, ohne den Kunden zu verlieren?",
+  "Wie bringst du Monteure dazu, Verbrauch wirklich zu melden?",
+  "Regiebericht am Handy: Was tun, wenn die Monteure nicht mitmachen?",
   "Wenn die Sachbearbeiterin krank ist: Wer beantwortet die Schadensmeldung, und wer haftet, wenn eine dringende Meldung im Fach 'kann warten' landet?",
   "Fristen in der Hausverwaltung: Aufzug, Rauchwarnmelder, Trinkwasser, alles bei unterschiedlichen Dienstleistern, wie bringt man das an einen Ort ohne neues Tool?",
   "Wer haftet, wenn die KI dem Mieter im Entwurf etwas Falsches zusagt und ich es übersehe?",
   "Der Hausmeister fährt zweimal ins Objekt, weil die Schadensmeldung ohne Foto kam: Was kostet eine unvollständige Meldung?",
   "Wir haben schon zu viele Tools, die nicht miteinander reden: Wann ist eine Regel im vorhandenen System besser als ein neues KI-Werkzeug?",
   "Wer haftet, wenn die KI einem Mieter etwas Falsches schreibt? Ein ehrlicher Post zu Verantwortung, Freigabe und Grenzen.",
+  "Wer liest mit, wenn die KI deine Mails sortiert? Datenweg und AV-Vertrag in drei Sätzen erklärt.",
+  "Unvollständige Schadensmeldungen: Was ein Formular mit Pflichtfeldern schon löst, bevor man über KI nachdenkt.",
   "Was passiert mit den Terminanfragen, wenn die Chefin eine Woche krank ist?",
   "Die vergessene Termin-Erinnerung: Warum No-Shows oft am eigenen Vergessen liegen",
   "Klingt das dann noch nach mir? Wie KI-Entwürfe persönlich bleiben",
   "Die Farbe ist aus und die Kundin sitzt schon im Stuhl",
   "No-Show-Erinnerung: eine einfache Regel statt KI",
   "Was, wenn die KI meiner Kundin was Falsches sagt?",
+  "Ich hab keine Mails, nur WhatsApp: Geht Vorsortieren dann überhaupt?",
+  "Die Absage an die Stammkundin: Wie klingt eine KI-Nachricht trotzdem nach dir?",
+  "Fehlende Farbe am Samstagvormittag: Was der Salon aus einer Nachbestellliste lernen kann",
+  "Die Karteikarte mit den Farbrezepten: Was passiert, wenn die Chefin nicht da ist?",
   "Was passiert mit den Anrufen, wenn die Bürokraft krank ist und ich unterm Auto lieg?",
   "Reicht dafür nicht der Outlook-Kalender? Wann ja, wann nein.",
   "Datenschutz: Was darf ich in so eine KI eintippen und was nicht, ganz praktisch?",
   "Die Liste schreibt eh keiner, wie kommt das Teil drauf, ohne dass die Burschen was tippen müssen?",
-  "Bei uns steht nix in Handbüchern, das weiß der Franz. Wie kommt das aus seinem Kopf raus, bevor er in Pension geht?"
+  "Bei uns steht nix in Handbüchern, das weiß der Franz. Wie kommt das aus seinem Kopf raus, bevor er in Pension geht?",
+  "Die Reparatur wird teurer: Wie sag ich das dem Kunden, ohne dass er grantig wird?"
  ]
 }
