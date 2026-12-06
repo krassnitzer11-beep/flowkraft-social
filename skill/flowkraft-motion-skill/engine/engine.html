@@ -442,15 +442,16 @@ Object.assign(HEROES, {
     const g = stageG('540px 370px');
     const p = pn(g, 88, 178, 904, 372, '30px', 18);
     abs(p.face, 'left:34px;top:24px;font-size:30px;letter-spacing:.08em;color:var(--hsub);text-transform:uppercase;font-weight:700', P.title ?? '240 Arbeitstage');
-    const cells = []; const gr = abs(p.face, 'left:34px;top:76px;display:grid;grid-template-columns:repeat(30,23px);gap:5px');
-    for (let i = 0; i < 240; i++) cells.push(el('i', 'display:block;height:18px;border-radius:4px;background:rgba(var(--hrgb),.1)', '', gr));
+    const NC = P.cells ?? 240, COLS = P.cols ?? 30, GP = NC === 240 ? 5 : 10, CW = NC === 240 ? 23 : Math.floor((836 - (COLS - 1)*GP) / COLS), CH = NC === 240 ? 18 : Math.min(48, Math.round(CW*.62));   // KW 50: eigene Kästchenzahl (z. B. 33 Fahrten)
+    const cells = []; const gr = abs(p.face, `left:34px;top:76px;display:grid;grid-template-columns:repeat(${COLS},${CW}px);gap:${GP}px`);
+    for (let i = 0; i < NC; i++) cells.push(el('i', `display:block;height:${CH}px;border-radius:${NC === 240 ? 4 : 8}px;background:rgba(var(--hrgb),.1)`, '', gr));
     const res = abs(p.face, 'left:34px;bottom:22px;font-size:82px;font-weight:700;color:var(--hink)', '0');
     const C2 = '#9CCBF0', SPLIT = P.split ?? 1;   // split: Anteil in der ersten Farbe, Rest in der zweiten
     abs(p.face, 'right:34px;bottom:40px;font-size:32px;color:var(--hsub);display:flex;align-items:center;gap:14px', P.legend ? P.legend.map((l, i) => `<i style="display:block;width:22px;height:22px;border-radius:5px;background:${i ? C2 : '#2878B5'}"></i>${l}`).join('<span style="width:14px"></span>') : (P.note ?? '10 Minuten pro Tag'));
     return { anchors: {grid: gr, res},
-      seek(t, TM, H0, L) { g.style.transform = tilt(TAU*L); const s = TM['h:grid'], x = prog(t, s + .1, 2.1), n = Math.floor(240*inOut(x));
-        popIn(t, [[p.root, s, 1.4, .55]]); cells.forEach((c, i) => c.style.background = i < n ? (i === n-1 && SPLIT === 1 ? '#eaf0f5' : i < 240*SPLIT ? '#2878B5' : C2) : 'rgba(var(--hrgb),.1)');
-        res.textContent = Math.round((P.value ?? 40) * n/240) + ' ' + (P.unit ?? 'Stunden'); },
+      seek(t, TM, H0, L) { g.style.transform = tilt(TAU*L); const s = TM['h:grid'], x = prog(t, s + .1, 2.1), n = Math.floor(NC*inOut(x));
+        popIn(t, [[p.root, s, 1.4, .55]]); cells.forEach((c, i) => c.style.background = i < n ? (i === n-1 && SPLIT === 1 && (NC === 240 || n < NC) ? '#eaf0f5' : i < NC*SPLIT ? '#2878B5' : C2) : 'rgba(var(--hrgb),.1)');
+        res.textContent = Math.round((P.value ?? 40) * n/NC) + ' ' + (P.unit ?? 'Stunden'); },
       events(TM) { const s = TM['h:grid'], e = [{k:'pop', t: s, x: 540, f: 500}]; for (let i = 0; i < 26; i++) e.push({k:'tick', t: s + .15 + i*.08, x: 200 + i*26, f: 1500 + i*40, v: .05}); return e; } };
   },
   // ---- Dunkel 3: dieselben Daten werden noch einmal getippt ----
@@ -465,10 +466,16 @@ Object.assign(HEROES, {
       e.style.filter = i === 1 ? 'blur(3px)' : 'blur(1px)'; e.style.width = ['46%', '64%', '38%'][i]; if (i === 2) abs(r, 'left:58%;top:13px;width:22%;height:22px;border-radius:11px;background:#9CCBF0;opacity:.5;filter:blur(4px)'); });
     const ok = P.checks ? b.map(e => abs(e.parentNode, `right:12px;top:7px;width:38px;height:38px;border-radius:50%;background:${GRAD};display:flex;align-items:center;justify-content:center`, icon('check', 26, '#fff', 3.2))) : [];
     const arrow = abs(g, 'left:490px;top:825px;width:100px;text-align:center;font-size:64px;color:#4A9BD8;font-weight:700', '→');
+    const cur = P.erase ? abs(b[0], 'right:-14px;top:-9px;width:5px;height:34px;border-radius:2px;background:#4A9BD8;opacity:0') : null;
     return { anchors: {l: A.face, r: B.face},
       seek(t, TM, H0, L) { g.style.transform = tilt(TAU*L); const l = TM['h:l'], r = TM['h:r'];
         popIn(t, [[A.root, l, 1.6], [B.root, r, 1.6]]); arrow.style.opacity = prog(t, l + .1, .3);
-        b.forEach((e, i) => { const x = prog(t, r + .15 + i*.45, .45); e.style.transformOrigin = 'left'; e.style.transform = `scaleX(${(Math.floor(x*9)/9).toFixed(3)})`; });
+        const ER = P.erase ? prog(t, r + 1.9, .9) : 0;   // KW 50: getippt und wieder gelöscht, Cursor bleibt in der ersten Zeile
+        b.forEach((e, i) => { const x = prog(t, r + .15 + i*.45, .45); e.style.transformOrigin = 'left';
+          if (!P.erase) { e.style.transform = `scaleX(${(Math.floor(x*9)/9).toFixed(3)})`; return; }
+          const ei = clamp(ER*3 - (2 - i)), keep = i === 0 ? .32 : 0, w = Math.floor(x*9)/9, wv = w - (w - keep)*Math.floor(ei*9)/9;
+          e.style.width = ([70,52,80][i] * wv).toFixed(2) + '%'; vis(e, wv > .01); });
+        if (cur) { const on = ER >= 1 && (CLEAN || Math.floor(t*2.2) % 2 === 0); cur.style.opacity = on ? 1 : 0; }
         ok.forEach((o, i) => { const k = r + .15 + i*.45 + .5; vis(o, t >= k); o.style.transform = `scale(${lift(t, k, .4, 2.4).toFixed(4)})`; }); },
       events(TM) { const r = TM['h:r'], e = hitEvents(TM, ['l','r']); for (let i = 0; i < 27; i++) e.push({k:'tick', t: r + .15 + (i/9|0)*.45 + (i%9)*.05, x: 780, f: 1500 + (i%3)*170, v: .08}); return e; } };
   },
@@ -614,6 +621,7 @@ Object.assign(HEROES, {
     const mk = (x, on) => { const s = slab(g, {x, y: 300, w: 230, h: 180, r: '24px', depth: 30, face: on ? GRAD : FACE, side: on ? '#123a5c' : SIDE}); if (!on) hubStyle(s.face);
       abs(s.root, `left:0;top:-30px;width:100px;height:50px;border-radius:16px 16px 0 0;background:${on ? '#2878B5' : '#d1e0ec'}`); return s; };
     const F = [mk(90, false), mk(345, true), mk(600, false)];
+    if (P.labels) F.forEach((f, i) => abs(f.face, `left:0;right:0;top:50%;transform:translateY(-50%);text-align:center;font-size:${P.labels[i].length > 11 ? 30 : 34}px;font-weight:700;line-height:1.05;color:${i === 1 ? '#fff' : 'var(--hink)'}`, P.labels[i]));   // KW 50: Beschriftung der Ordner
     const d = paper(g, 400, 150, 120, 158, 4, 3);
     const out = pill(g, 690, 190, 300, 84, P.out ?? 'Buchhaltung', true);
     const wire = abs(g, `left:530px;top:228px;width:160px;height:6px;border-radius:3px;background:${GRAD};transform-origin:left`);
@@ -832,8 +840,10 @@ Object.assign(HEROES, {
       <g id="beam"><rect x="${PX - HL}" y="${PY - 9}" width="${2*HL}" height="18" rx="9" fill="var(--hink)"/></g>
       <g id="panL"></g><g id="panR"></g><circle cx="${PX}" cy="${PY}" r="24" fill="url(#fk)" stroke="var(--hink)" stroke-width="6"/>`;
     const beam = svg.querySelector('#beam');
+    const IC = {l: P.leftIcon, r: P.rightIcon};   // KW 50: eigenes Icon pro Schale (24er-Raster) statt Münzen/Uhren
     const pan = (id, kind) => { const e = svg.querySelector('#' + id);
-      const items = kind === 'l'
+      const items = IC[kind] ? `<circle cx="0" cy="-60" r="54" fill="${V === 'mist' ? '#ffffff' : '#0e2236'}" stroke="var(--hink)" stroke-width="5"/><g transform="translate(-39 -99) scale(3.25)" fill="none" stroke="${V === 'mist' ? '#2878B5' : '#9CCBF0'}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${IC[kind]}</g>`
+        : kind === 'l'
         ? [0, 1, 2].map(i => `<ellipse cx="${-40 + i*40}" cy="${-14 - (i === 1 ? 26 : 0)}" rx="40" ry="14" fill="#9CCBF0" stroke="var(--hink)" stroke-width="4"/>`).join('') + `<ellipse cx="0" cy="-58" rx="40" ry="14" fill="#9CCBF0" stroke="var(--hink)" stroke-width="4"/>`
         : [-48, 48].map(x => `<g transform="translate(${x} -48)"><circle r="40" fill="${V === 'mist' ? '#ffffff' : '#0e2236'}" stroke="var(--hink)" stroke-width="6"/><path d="M0 -24V0l16 10" fill="none" stroke="#4A9BD8" stroke-width="7" stroke-linecap="round"/></g>`).join('');
       e.innerHTML = `<path d="M-120 0 L0 ${-DROP} L120 0" fill="none" stroke="var(--hink)" stroke-width="4" opacity=".7"/><g class="it">${items}</g><path d="M-130 0 Q0 70 130 0 Z" fill="url(#fk)" stroke="var(--hink)" stroke-width="5" stroke-linejoin="round"/>`;
@@ -843,7 +853,7 @@ Object.assign(HEROES, {
     const LL = lab(P.left ?? 'Kosten'), LR = lab(P.right ?? 'Zeit');
     const pv = abs(g, `left:${PX - 20}px;top:${PY - 20}px;width:40px;height:40px`);
     const ang = (t, TM) => { const l = TM['h:l'], r = TM['h:r'];
-      return -5.5*bump(t, l, .7) + 5.5*bump(t, r, .7) + 7*prog(t, r + .35, 1)*Math.sin(TAU*(t - r - .35)/2.6); };
+      return -5.5*bump(t, l, .7) + 5.5*bump(t, r, .7) + (P.still ? 0 : 7*prog(t, r + .35, 1)*Math.sin(TAU*(t - r - .35)/2.6)); };   // still (KW 50): steht nach den Stößen ruhig, keine Seite gewinnt
     const place = (t, TM) => { const a = ang(t, TM) * Math.PI/180, c = Math.cos(a), s_ = Math.sin(a);
       beam.setAttribute('transform', `rotate(${(a*180/Math.PI).toFixed(3)} ${PX} ${PY})`);
       [[pL, LL, -1], [pR, LR, 1]].forEach(([pn_, lb, d]) => { const ex = PX + d*HL*c, ey = PY + d*HL*s_;
@@ -851,7 +861,7 @@ Object.assign(HEROES, {
         lb.root.style.left = (ex - 110).toFixed(1) + 'px'; lb.root.style.top = (ey + DROP + 66).toFixed(1) + 'px'; }); };
     place(0, {'h:l': 99, 'h:r': 99});
     return { anchors: {pv, l: LL.face, r: LR.face},
-      seek(t, TM, H0, L) { g.style.transform = tilt(TAU*L * .6);
+      seek(t, TM, H0, L) { g.style.transform = P.still ? `rotateX(${(4 + .8*Math.sin(TAU*L*.6)).toFixed(3)}deg)` : tilt(TAU*L * .6);   // still: ohne Drehung um die Hochachse, sonst wirkt der Balken durch die Perspektive schief
         const v = TM['h:pv'], l = TM['h:l'], r = TM['h:r'];
         place(t, TM);
         popIn(t, [[foot.root, Math.max(.3, v - .3), 1.6, .5]]);
@@ -859,7 +869,39 @@ Object.assign(HEROES, {
         [[pL, LL, l], [pR, LR, r]].forEach(([pn_, lb, k]) => { const x = lift(t, k - .05, .5, 2);
           pn_.it.style.opacity = prog(t, k, .25).toFixed(3); pn_.it.setAttribute('transform', `translate(0 ${(-60*(1 - x)).toFixed(1)})`);
           vis(lb.root, t >= k - .1); lb.root.style.transform = `scale(${lift(t, k - .1, .5, 2.2).toFixed(4)})`; }); },
-      events(TM) { return [{k:'thud', t: TM['h:pv'], x: 540}, {k:'coin', t: TM['h:l'], x: 220}, {k:'tick', t: TM['h:r'], x: 860, f: 1600, v: .12}, {k:'whoosh', t: TM['h:r'] + .35, d: 1.2, x: 540}]; } };
+      events(TM) { return [{k:'thud', t: TM['h:pv'], x: 540}, {k:'coin', t: TM['h:l'], x: 220}, {k:'tick', t: TM['h:r'], x: 860, f: 1600, v: .12}, ...(P.still ? [] : [{k:'whoosh', t: TM['h:r'] + .35, d: 1.2, x: 540}])]; } };
+  },
+  // ---- Neu KW 50: Fächer. Eingang oben rechts, drei Briefe fliegen in drei Fächer, das erste Fach (heute) hebt sich und leuchtet ----
+  faecher(P) {
+    const g = stageG('540px 400px');
+    const LAB = (P.trays ?? ['Heute', 'Diese Woche', 'Kann warten']).slice(0, 3), HOT = P.hot ?? 0;
+    const inbox = pn(g, 600, 170, 390, 190, '30px', 22);
+    abs(inbox.face, 'left:30px;top:20px;font-size:28px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:var(--hsub)', P.inbox ?? 'Eingang');
+    const ENV = `<svg viewBox="0 0 130 86" width="130" height="86" style="display:block;overflow:visible"><rect x="2" y="2" width="126" height="82" rx="10" fill="#ffffff" stroke="rgba(23,50,77,.3)" stroke-width="3"/><path d="M12 14 65 50 118 14" fill="none" stroke="#2878B5" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+    const TX = i => 88 + i*317, TY = 430, TW = 270, TH_ = 200;
+    const trays = LAB.map((l, i) => { const hot = i === HOT;
+      const s = slab(g, {x: TX(i), y: TY, w: TW, h: TH_, r: '26px', depth: 30, face: hot ? GRAD : FACE, side: hot ? '#123a5c' : SIDE}); if (!hot) hubStyle(s.face);
+      s.face.style.alignItems = 'flex-start';
+      abs(s.face, `left:0;right:0;top:18px;text-align:center;font-size:34px;font-weight:700;letter-spacing:.02em;color:${hot ? '#fff' : 'var(--hink)'};white-space:nowrap`, l);
+      const lip = abs(g, `left:${TX(i)}px;top:${TY + 128}px;width:${TW}px;height:72px;border-radius:0 0 26px 26px;background:${hot ? '#2878B5' : V === 'mist' ? (CONTRAST ? '#c9d9e8' : '#e4edf5') : '#0d2134'};border-top:3px solid ${hot ? 'rgba(255,255,255,.55)' : 'rgba(var(--hrgb),.25)'};box-sizing:border-box`);
+      return {...s, lip, hot}; });
+    const START = [[640, 240], [750, 226], [850, 246]];
+    const letters = LAB.map((_, i) => ({e: abs(g, 'left:0;top:0;width:130px;height:86px', ENV), sx: START[i][0], sy: START[i][1], tx: TX(i) + TW/2 - 65, ty: TY + 70, r: [-8, 5, -3][i]}));
+    return { anchors: {in: inbox.face, t0: trays[0].face, t1: trays[1].face, t2: trays[2].face},
+      seek(t, TM, H0, L) { g.style.transform = tilt(TAU*L);
+        const a = TM['h:in'], last = TM['h:t' + (LAB.length - 1)], up = 18*inOut(prog(t, last + .35, .5)), glow = prog(t, last + .35, .5);
+        popIn(t, [[inbox.root, a, 1.7, .55]]);
+        trays.forEach((o, i) => { const s = Math.min(a + .3 + i*.12, TM['h:t' + i] - .5), k = lift(t, s, .5, 1.8), dy = o.hot ? -up : 0;
+          vis(o.root, t >= s); vis(o.lip, t >= s);
+          o.root.style.transform = `translateY(${dy.toFixed(1)}px) scale(${k.toFixed(4)})`; o.lip.style.transform = `translateY(${dy.toFixed(1)}px) translateZ(44px) scale(${k.toFixed(4)})`;
+          if (o.hot) o.face.style.boxShadow = glow > .01 ? `0 0 ${70*glow}px ${10*glow}px rgba(74,155,216,${(.7*glow).toFixed(3)})` : 'none'; });
+        letters.forEach((o, i) => { const h = TM['h:t' + i], x = inOut(prog(t, h - .5, .5)), dy = i === HOT ? -up : 0;
+          vis(o.e, t >= a + .15);
+          const px = lerp(o.sx, o.tx, x), py = lerp(o.sy, o.ty, x) - 150*Math.sin(Math.PI*x) + (x >= 1 ? dy : 0);
+          o.e.style.transform = `translate3d(${px.toFixed(1)}px, ${py.toFixed(1)}px, ${(x > 0 && x < 1 ? 80 : 20)}px) rotate(${(o.r*(1 - x)).toFixed(1)}deg) scale(${(lift(t, a + .15, .4, 2) * (1 + .08*bump(t, h, .22))).toFixed(4)})`; }); },
+      events(TM) { const e = [{k:'thud', t: TM['h:in'], x: 760}];
+        LAB.forEach((_, i) => { const h = TM['h:t' + i]; e.push({k:'whoosh', t: h - .5, d: .5, x: 300 + i*240}, {k:'pop', t: h, x: 220 + i*317, f: 520 + i*70}); });
+        e.push({k:'ding', t: TM['h:t' + (LAB.length - 1)] + .4, x: 220 + HOT*317}); return e; } };
   },
 });
 
@@ -878,7 +920,7 @@ const ORDERS = {
   feierabend: ['h:clock','h:switch','num','g0','g1','script','p','arrow','cta'], team: ['h:s0','h:note','h:ok','num','g0','g1','script','p','arrow','cta'],
   waechter: ['h:n0','h:eye','h:gap','num','g0','g1','script','p','arrow','cta'], zuerst: ['num','g0','g1','script','h:trk','h:a','h:b','p','arrow','cta'],
   datenweg: ['h:s0','h:s1','h:q','num','g0','g1','script','p','arrow','cta'], sterne: ['h:say','h:st0','h:st4','num','g0','g1','script','p','arrow','cta'],
-  waage: ['h:pv','h:l','h:r','num','g0','g1','script','p','arrow','cta'],
+  waage: ['h:pv','h:l','h:r','num','g0','g1','script','p','arrow','cta'], faecher: ['h:in','h:t0','h:t1','h:t2','num','g0','g1','script','p','arrow','cta'],
 };
 const WAITS = {comment: {'h:send': .95}, retype: {'p': 1.1}};
 function buildSlide(sl, n) {
