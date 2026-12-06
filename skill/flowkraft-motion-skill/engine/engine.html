@@ -408,6 +408,8 @@ const pn = (g, x, y, w, h, r='30px', depth=18, html='') => { const s = slab(g, {
 const abs = (p, css, html='') => el('div', 'position:absolute;' + css, html, p);
 const pill = (g, x, y, w, h, txt, solid) => { const s = slab(g, {x, y, w, h, r: h/2 + 'px', depth: 14, face: solid ? GRAD : FACE, side: SIDE,
   html: `<span style="font-size:${Math.round(h*.46)}px;font-weight:700;color:${solid ? '#fff' : HINK}">${txt}</span>`}); if (!solid) hubStyle(s.face); return s; };
+// KW 50: Kommt die Szene vor der Schrift (Drohnenflug, Ebene „hero“), erscheint das Panel vor dem ersten Ball-Stopp statt nach dem Schmuckwort; sonst bleibt es unsichtbar. Karussell-Reihenfolge unverändert.
+const panelAt = (TM, k, d=.2) => TM['h:' + k] < TM.script ? TM['h:' + k] - .35 : TM.script + d;
 const popIn = (t, list) => list.forEach(([e, s, k=2, d=.5]) => { vis(e, t >= s); e.style.transform = `scale(${lift(t, s, d, k).toFixed(4)})`; });
 const hitEvents = (TM, keys, f=540) => keys.map((k, i) => ({k:'pop', t: TM['h:' + k], x: 540, f: f + i*70}));
 const bars = (p, css, n, widths) => { const b = []; for (let i = 0; i < n; i++) b.push(abs(p, `${css};top:${i*30}px;width:${widths[i]}%;height:14px;border-radius:7px;background:${i ? HSUB : HINK};opacity:.7`)); return b; };
@@ -531,7 +533,7 @@ Object.assign(HEROES, {
       if (P.labels) abs(b, 'left:22px;top:0;bottom:0;display:flex;align-items:center;font-size:27px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#fff;white-space:nowrap', P.labels[i]);   // KW 49: Beschriftung im Balken
       return {tr, b}; });
     return { anchors: {r0: rows[0].tr, r1: rows[1].tr, r2: rows[2].tr},
-      seek(t, TM, H0, L) { g.style.transform = tilt(TAU*L); popIn(t, [[p.root, TM.script + .2, 1.4, .55]]);
+      seek(t, TM, H0, L) { g.style.transform = tilt(TAU*L); popIn(t, [[p.root, panelAt(TM, 'r0'), 1.4, .55]]);
         rows.forEach((r, i) => r.b.style.transform = `scaleX(${backOut(prog(t, TM['h:r' + i], .7), 1.2).toFixed(4)})`); },
       events(TM) { return hitEvents(TM, ['r0','r1','r2'], 480); } };
   },
@@ -578,7 +580,7 @@ Object.assign(HEROES, {
     const ok = abs(N.face, `left:50%;top:58%;width:150px;height:150px;margin:-75px 0 0 -75px;border-radius:50%;background:${GRAD};display:flex;align-items:center;justify-content:center`, icon('check', 92, '#fff', 3));
     const RK = ['a','b','c'].slice(0, rows.length);
     return { anchors: {...Object.fromEntries(RK.map((k, i) => [k, rows[i].r])), n: ok},
-      seek(t, TM, H0, L) { g.style.transform = tilt(TAU*L); popIn(t, [[A.root, TM.script + .15, 1.4, .5], [N.root, TM.script + .3, 1.4, .5]]);
+      seek(t, TM, H0, L) { g.style.transform = tilt(TAU*L); popIn(t, [[A.root, panelAt(TM, 'a', .15), 1.4, .5], [N.root, panelAt(TM, 'a', .3) + (TM['h:a'] < TM.script ? .15 : 0), 1.4, .5]]);
         RK.forEach((k, i) => { const s = TM['h:' + k], x = prog(t, s, .3), o = prog(t, s + .35, .4); rows[i].x.style.transform = `scaleX(${inOut(x).toFixed(3)})`; rows[i].r.style.opacity = (1 - FADE*o).toFixed(3); });
         popIn(t, [[ok, TM['h:n'], 2.4, .5]]); },
       events(TM) { return [...hitEvents(TM, RK, 520), {k:'ding', t: TM['h:n'], x: 800}]; } };
@@ -609,7 +611,7 @@ Object.assign(HEROES, {
     const file = abs(p.face, `left:276px;top:232px;width:596px;height:68px;border-radius:14px;background:${GRAD};display:flex;align-items:center;padding:0 22px;box-sizing:border-box;font-size:32px;font-weight:700;color:#fff;white-space:pre`, '');
     const NAME = P.file ?? 'Lieferant_Datum_Betrag.pdf';
     return { anchors: {doc: d, k0: ks[0], k1: ks[1], k2: ks[2], file},
-      seek(t, TM, H0, L) { g.style.transform = tilt(TAU*L); popIn(t, [[p.root, TM.script + .2, 1.4, .55]]);
+      seek(t, TM, H0, L) { g.style.transform = tilt(TAU*L); popIn(t, [[p.root, panelAt(TM, 'doc'), 1.4, .55]]);
         const sc = prog(t, TM['h:doc'], 1.5); scan.style.top = (sc*100) + '%'; scan.style.opacity = sc > 0 && sc < 1 ? 1 : 0;
         popIn(t, [[d, TM['h:doc'], 1.8], [ks[0], TM['h:k0'], 1.8], [ks[1], TM['h:k1'], 1.8], [ks[2], TM['h:k2'], 1.8], [file, TM['h:file'], 1.6]]);
         file.textContent = NAME.slice(0, Math.floor(NAME.length * prog(t, TM['h:file'] + .1, .9))); },
@@ -643,7 +645,7 @@ Object.assign(HEROES, {
     const res = abs(p.face, `left:32px;right:32px;top:230px;height:118px;border-radius:18px;background:${GRAD};display:flex;align-items:center;justify-content:space-between;padding:0 32px;box-sizing:border-box;color:#fff;font-size:42px;font-weight:700`, `<span>${P.result ?? 'Kosten pro Jahr'}</span><span id="rv" style="font-size:64px">€</span>`);
     const rv = res.querySelector('#rv');
     return { anchors: {f0: fs[0].f, f1: fs[1].f, f2: fs[2].f, res},
-      seek(t, TM, H0, L) { g.style.transform = tilt(TAU*L); popIn(t, [[p.root, TM.script + .2, 1.4, .55], [res, TM['h:res'], 1.8]]);
+      seek(t, TM, H0, L) { g.style.transform = tilt(TAU*L); popIn(t, [[p.root, panelAt(TM, 'f0'), 1.4, .55], [res, TM['h:res'], 1.8]]);
         fs.forEach((o, i) => o.b.style.transform = `scaleX(${inOut(prog(t, TM['h:f' + i], .4)).toFixed(4)})`);
         const s = TM['h:res']; rv.textContent = P.value != null ? (t >= s + .15 ? P.value : '') : t < s + 1 ? String(Math.floor(t*14)*7919 % 10000).padStart(4, '0') + ' €' : '€ ✓'; },
       events(TM) { const s = TM['h:res'], e = hitEvents(TM, ['f0','f1','f2'], 500); if (P.value != null) return [...e, {k:'ding', t: s + .15, x: 800}]; for (let t = s + .05; t < s + 1; t += .071) e.push({k:'tick', t, x: 800, f: 2100, v: .05}); e.push({k:'ding', t: s + 1, x: 800}); return e; } };
@@ -763,7 +765,7 @@ Object.assign(HEROES, {
     return { anchors: {trk, a: A.tile, b: B.tile},
       seek(t, TM, H0, L) { g.style.transform = tilt(TAU*L);
         const s = TM['h:trk'], a = TM['h:a'], b = TM['h:b'];
-        popIn(t, [[p.root, TM.script + .2, 1.4, .55]]);
+        popIn(t, [[p.root, panelAt(TM, 'trk'), 1.4, .55]]);
         fill.style.transform = `scaleX(${(.3*inOut(prog(t, s, a - s)) + .7*inOut(prog(t, b + .3, 1.2))).toFixed(4)})`;
         const sh = 8*Math.sin(t*40)*bump(t, a + .1, .5);
         [[A, a], [B, b]].forEach(([o, k]) => { vis(o.tile, t >= k); vis(o.pin, t >= k - .1); o.l.style.opacity = prog(t, k + .1, .3).toFixed(3); });
