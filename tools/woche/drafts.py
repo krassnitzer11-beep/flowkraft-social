@@ -36,7 +36,11 @@ def draft(tag, kanal, when, content, media, extra=None, typ=''):
 
 
 for p in plan["posts"]:
-    m = man[p["tag"]]; when = f"{p['datum']}T{p['zeit']}:00"; cap = text(w, p["texte"], "Caption Instagram und Facebook")
+    m = man.get(p["tag"])
+    if not m or m.get("nicht_produziert"):
+        print(f"{p['tag']}: nicht produziert ({(m or {}).get('nicht_produziert', 'fehlt im Manifest')}), kein Entwurf"); continue
+    m = man[p["tag"]]; when = f"{p['datum']}T{p['zeit']}:00"; cap = text(w, p["texte"], "Caption Instagram")  # passt auch auf den alten Block „Caption Instagram und Facebook“
+    cap_fb = text(w, p["texte"], "Caption Facebook") or cap  # eigene Facebook-Caption (Link zum KI-ROI-Check), sonst dieselbe
     ig = [{"type": TYPE(x), "url": up(x)} for x in m["instagram"]]
     fb = [{"type": TYPE(x), "url": up(x)} for x in m["facebook"]]
     ig_extra = {}
@@ -45,8 +49,12 @@ for p in plan["posts"]:
     T_IG = {"reel": "Reel", "karussell": "Karussell", "post": "Standbild-Post"}[p["format"]]
     T_FB = {"reel": "Reel", "karussell": "Bildergalerie", "post": "Standbild-Post"}[p["format"]]
     draft(p["tag"], "instagram", when, cap, ig, ig_extra, T_IG)
-    draft(p["tag"], "facebook", when, cap, fb, None, T_FB)
+    draft(p["tag"], "facebook", when, cap_fb, fb, None, T_FB)
     li = p.get("linkedin")
+    if li and m.get("linkedin_text_ok") is False:
+        print(f"{p['tag']} linkedin: Text nicht freigegeben ({m.get('linkedin_grund')}), kein Entwurf"); li = None
+    if li and (man.get(li["quelle"]) or {}).get("nicht_produziert"):
+        print(f"{p['tag']} linkedin: Quelle {li['quelle']} nicht produziert, kein Entwurf"); li = None
     if li:
         q = man[li["quelle"]]; src = q["linkedin_video"] if li["typ"] == "video" else q["linkedin_bild"]
         item = {"type": TYPE(src), "url": up(src)}
@@ -55,9 +63,10 @@ for p in plan["posts"]:
 
 # Storys: werden automatisch gepostet, ohne Sticker (Instagram und Facebook), gleiche Freigabe wie die Posts
 for p in plan["posts"]:
-    k = p.get("story")
-    if k and man.get("storys") and k <= len(man["storys"]):
-        sv = {"type": "video", "url": up(man["storys"][k - 1])}; when = f"{p['datum']}T{p['zeit']}:00"
+    k = p.get("story"); st = man.get("storys") or {}
+    pfad = st.get(str(k)) if isinstance(st, dict) else (st[k - 1] if k and k <= len(st) else None)   # alt: Liste
+    if k and pfad:
+        sv = {"type": "video", "url": up(pfad)}; when = f"{p['datum']}T{p['zeit']}:00"
         draft(p["tag"], "instagram", when, "", [sv], {"platformSpecificData": {"contentType": "story"}}, "Story")
         draft(p["tag"], "facebook", when, "", [sv], {"platformSpecificData": {"contentType": "story"}}, "Story")
 (out / "drafts.json").write_text(json.dumps(res, indent=1, ensure_ascii=False))

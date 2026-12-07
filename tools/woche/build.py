@@ -8,6 +8,9 @@ Karussell -> Video-Slides (Instagram) + Endbilder als Galerie (Facebook)
 Post      -> Standbild (Instagram, Facebook 1080) + HD-Standbild 2160 (LinkedIn)
 Storys    -> je ein Video pro Slide
 
+Gerendert wird nur, was tools/woche/gate.py freigibt (Textfreigabe durch Prüfer und Personas, Bildschirmtext
+wörtlich wie in texte.md). Gesperrtes steht im Manifest als "nicht_produziert" mit Grund.
+
 Instagram-Fassungen (Reel, Karussell-Videos) rendern mit --kanal instagram: letzte Slide zeigt cta_instagram
 („Kommentiere ROI“). Facebook-Galerie und LinkedIn bleiben kanalneutral (cta). Das Reel teilen sich Instagram und Facebook.
 """
@@ -15,11 +18,13 @@ import argparse, json, subprocess, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 from common import PY, SKILL, week
+from gate import pruefen
 
 ap = argparse.ArgumentParser(); ap.add_argument("woche"); ap.add_argument("--nur", nargs="*")
 a = ap.parse_args()
 w, plan, out = week(a.woche)
 man = json.loads((out / "manifest.json").read_text()) if (out / "manifest.json").exists() else {}
+GATE = pruefen(w, plan)
 
 
 def run(*args):
@@ -32,7 +37,13 @@ def last(folder, prefix):
 
 for p in plan["posts"]:
     if a.nur and p["tag"] not in a.nur: continue
+    ok, grund = GATE["posts"][p["tag"]]
+    if not ok:
+        print(f"» {p['tag']} NICHT gerendert: {grund}", flush=True)
+        man[p["tag"]] = {"format": p["format"], "nicht_produziert": grund}
+        (out / "manifest.json").write_text(json.dumps(man, indent=1, ensure_ascii=False)); continue
     src = w / p["post"]; d = out / p["tag"]; d.mkdir(exist_ok=True); m = {"format": p["format"]}
+    if p.get("linkedin"): m["linkedin_text_ok"], m["linkedin_grund"] = GATE["linkedin"][p["tag"]]
     if p["format"] == "reel":
         run(SKILL / "flight.py", src, "--out", d, "--keep", d / "_ebenen", "--kanal", "instagram")
         v = next(d.glob("*-flug.mp4")); cover = d / "cover.jpg"
@@ -60,7 +71,11 @@ for p in plan["posts"]:
     (out / "manifest.json").write_text(json.dumps(man, indent=1, ensure_ascii=False))
 
 if plan.get("storys") and not a.nur:
-    sd = out / "storys"; run(SKILL / "render.py", w / plan["storys"], "--out", sd, "--format", "story")
-    man["storys"] = [str(x) for x in sorted(sd.glob("*.mp4"))]
+    sd = out / "storys"; frei = [k for k, (ok, g) in GATE["storys"].items() if ok]
+    for k, (ok, g) in GATE["storys"].items():
+        if not ok: print(f"» Story {k} NICHT gerendert: {g}", flush=True)
+    if frei: run(SKILL / "render.py", w / plan["storys"], "--out", sd, "--format", "story", "--slides", *frei)
+    # Story-Nummer -> Datei (Dateiname enthält „-<Nummer>-“)
+    man["storys"] = {str(k): str(next(sd.glob(f"*-{k}-*.mp4"))) for k in frei}
     (out / "manifest.json").write_text(json.dumps(man, indent=1, ensure_ascii=False))
 print("fertig:", out / "manifest.json")

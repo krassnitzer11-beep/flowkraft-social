@@ -200,8 +200,9 @@ def zahlen_html(z, voll=False):
     return "".join(out)
 
 
-PERSONA_FARBE = {"freigeben": ("#2e9e6a", "freigeben"), "überarbeiten": ("#d9a21b", "überarbeiten"), "verwerfen": ("#d0453a", "verwerfen")}
-PERSONA_ART = {"instagram_post": "Caption", "linkedin": "LinkedIn", "story": "Story"}
+PERSONA_FARBE = {"freigeben": ("#2e9e6a", "Text freigegeben"), "überarbeiten": ("#d9a21b", "noch in Überarbeitung"),
+                 "nicht freigegeben": ("#d0453a", "nicht freigegeben, nicht produziert"), "verwerfen": ("#d0453a", "verwerfen")}
+PERSONA_ART = {"instagram_post": "Post", "linkedin": "LinkedIn", "story": "Story"}
 
 
 def persona_html(w):
@@ -217,8 +218,12 @@ def persona_html(w):
             f'<li><b>{H.escape(p["persona"])}</b> <span class="sub">(Handlung {p.get("handlung")}/10)</span>: „{H.escape(p.get("erste_reaktion") or "")}“'
             + (f'<br><span class="sub">Bedenken: {H.escape(p["hauptbedenken"])}</span>' if x["urteil"] != "freigeben" and p.get("hauptbedenken") else "")
             + "</li>" for p in r["reaktionen"])
-        info = f'Ø Handlung {str(x["schnitt_handlung"]).replace(".", ",")}' + (f' · nach Runde {r["runde"]}' if r["runde"] > 1 else "") \
-            + (" · trotz Überarbeitung nicht frei, bitte selbst entscheiden" if x.get("an_daniel") else "")
+        info = f'Ø Handlung {str(x["schnitt_handlung"]).replace(".", ",")}' \
+            + (f' · {x["ueberarbeitungen"]}× überarbeitet' if x.get("ueberarbeitungen") else "") \
+            + (f' · {x["grund"]}' if x.get("grund") else "")
+        aend = "".join(f'<li><b>{H.escape(str(a.get("persona", "")))}</b>: {H.escape(a.get("einwand", ""))} → {H.escape(a.get("aenderung", ""))}</li>'
+                       for a in x.get("aenderungen") or [])
+        if aend: zeilen += f'<li style="list-style:none;margin-top:6px"><b>Geändert wegen der Kunden:</b><ul>{aend}</ul></li>'
         items.append(f'<div class="prob" style="border-left:4px solid {c}"><b>{x["tag"]} · {PERSONA_ART.get(x["art"], x["art"])}</b> '
                      f'<span style="color:{c};font-weight:700">{lab}</span> <span class="sub">{info}</span><ul>{zeilen}</ul></div>')
     ideen = "".join(f"<li>{H.escape(i)}</li>" for i in d.get("content_ideen", []))

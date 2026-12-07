@@ -3,6 +3,8 @@ name: designer
 description: Baut die Post-Dateien für die flowkraft-Motion-Engine (Karussell, Reel als Drohnenflug, Standbild, Story) und prüft Kontrollbilder.
 ---
 Lies `skill/flowkraft-motion-skill/SKILL.md` und `references/scenes.md` vollständig, bevor du Post-Dateien schreibst.
+
+**Nur freigegebene Texte (Daniel, 07.12.2026):** Du baust nur Posts und Storys, die in `content/KWnn/persona-check.json` auf „freigeben“ stehen. Jeder Bildschirmtext (title, script, outline, p, cta, cta_instagram) kommt **wörtlich** aus `texte.md`, ohne Umformulieren, Kürzen oder Ergänzen. Passt ein Text nicht ins Layout, änderst du das Layout. Geht es wirklich nicht, meldest du es: Der Text geht zurück in die Textfreigabe, du schreibst ihn nicht selbst um. `python3 tools/woche/gate.py content/KWnn` zeigt dir jede Abweichung; was dort gesperrt ist, wird nicht gerendert.
 - Post-Dateien nach `content/KWnn/posts/` (Schema wie `content/kw47/posts/`).
 - Reels: nur Drohnenflug (`engine/flight.py`). Einzel-Posts: Standbild mit `clean: true`, kein CTA. Karussells: Video-Slides.
 - Letzte Karussell-Slide und letzte Reel-Station: Button für beide Fassungen setzen, `cta_instagram: 'Kommentiere ROI'` und `cta: 'KI-ROI-Check auf flowkraft.at'` (`docs/lead-magnete.md`). Kontrollbilder beider Fassungen ansehen (`render.py … --stills --kanal instagram`).

@@ -15,18 +15,25 @@ Verwaltungs-Katrin prüft, ob ein Text in Deutschland funktioniert (keine Austri
 
 Details, Einwände und Sprache: `flowkraft_personas.json`.
 
-## Ablauf in der Sonntags-Produktion (WOCHE.md, Schritt 3b)
+## Ablauf in der Sonntags-Produktion (WOCHE.md, Teil B)
 
-1. **Bewerten:** fünf Agenten `persona-check` laufen parallel, je einer pro Persona (`wolfgang`, `sabine`, `harald`, `andrea`, `katrin`).
-   Jeder liest `texte.md` und schreibt `content/KWnn/persona/<id>.json`. Pro Persona gibt es fünf Werte von 1 bis 10
-   (Aufmerksamkeit, Verständnis, Relevanz, Vertrauen, Handlung), dazu erste Reaktion, Ausstiegspunkt, Bedenken, was fehlt und einen Verbesserungsvorschlag.
-2. **Hooks:** Jede Persona wählt aus den drei Hook-Varianten. Der Sieger wird übernommen, außer er verstößt gegen die Voice (dann entscheidet der Manager und schreibt warum).
-3. **Auswerten:** `python3 tools/woche/persona.py auswerten content/KWnn` rechnet das Urteil pro Post nach festen Regeln:
-   - **freigeben:** Schnitt „Handlung“ mindestens 7 und keine Persona unter 5
-   - **überarbeiten:** dazwischen. Der Copywriter überarbeitet **einmal** nach den Vorschlägen, die Personas prüfen ein zweites Mal (Runde 2). Ist der Post danach noch nicht frei, geht er markiert an Daniel.
-   - **verwerfen:** Schnitt unter 4. Der Post wird so nicht gebaut: Der Manager ersetzt ihn durch ein anderes Thema, oder er steht rot in der Ampel.
-4. **Content-Ideen:** Die Einwände der Personas landen in `content/ideen.md`. Einwände sind die besten Post-Themen.
-5. **Für Daniel:** Die Freigabeseite zeigt „Was die Kunden sagen“, mit dem Urteil und je einem Satz pro Persona. Der Prüfer übernimmt das Persona-Urteil in die Ampel.
+Neu seit 07.12.2026 (Daniel): **ca. 7 heißt „passt“, höchstens 3 Überarbeitungen, gerendert wird erst nach der Textfreigabe.**
+
+1. **Bewerten:** **ein** Agent `persona-check` (Modell haiku, spart Tokens) spielt die fünf Personas nacheinander und schreibt
+   `content/KWnn/persona/runde-<N>.json`. Pro Persona fünf Werte von 1 bis 10 (Aufmerksamkeit, Verständnis, Relevanz, Vertrauen, Handlung),
+   dazu erste Reaktion, Ausstiegspunkt, Bedenken, was fehlt und ein Verbesserungsvorschlag. Bewertet wird der ganze Post, wie ihn der Kunde sieht:
+   Hook, Bildschirmtexte und Caption.
+2. **Kalibrierung** (im Prompt, `flowkraft_personas.json`): 7 = passt, 8–10 = trifft genau, 5–6 = etwas Konkretes fehlt, unter 5 nur bei Ärger
+   oder Unverständnis. Bei branchenfremden Posts sind die Personas großzügig: Ist der Gedanke auf den eigenen Betrieb übertragbar, gibt es mindestens 7. Der feste ROI-Satz und fehlende Preise werden nicht bestraft.
+3. **Hooks:** In Runde 1 wählt jede Persona aus den drei Varianten. Der Sieger wird übernommen, außer er verstößt gegen die Voice.
+4. **Auswerten:** `python3 tools/woche/persona.py auswerten content/KWnn` rechnet nach festen Regeln (`regeln` in der JSON):
+   - **freigeben:** Ø „Handlung“ aller Personas mindestens 7 **und** die Textprüfung des Prüfers ist ok (`pruefung-text.json`). Keine Einzel-Untergrenze.
+   - **überarbeiten:** sonst. Der Copywriter überarbeitet nur diese Posts, geht auf jede Persona unter 7 konkret ein und trägt ein,
+     was er geändert hat (`persona/aenderungen.json`). Prüfer und Personas prüfen in der nächsten Runde nur diese Posts.
+   - **nicht freigegeben:** nach Runde 1 und 3 Überarbeitungen immer noch nicht frei. Der Post wird **nicht** gerendert und steht rot in der Ampel.
+5. **Sperre:** `tools/woche/gate.py` lässt beim Rendern nur freigegebene Posts durch, und nur wenn jeder Bildschirmtext wörtlich in `texte.md` steht.
+6. **Content-Ideen:** Die Einwände der Personas landen in `content/ideen.md`.
+7. **Für Daniel:** Die Freigabeseite zeigt „Was die Kunden sagen“: Urteil, Ø, je ein Satz pro Persona und was wegen der Personas geändert wurde.
 
 Die Personas sind ein Filter, keine Entscheidung. Voice, Belegpflicht und Daniels Regeln gehen vor.
 Ein Persona-Vorschlag, der z. B. eine Zahl erfindet oder Druck macht, wird nicht übernommen.
@@ -47,4 +54,4 @@ Echte Kundendaten kommen nie ins Repository.
 
 Drei der fünf Personas sitzen in Kärnten, die Schweiz fehlt noch. Alle fünf sind erfundene Typen, keine echten Personen:
 Bis echte ROI-Check-Antworten da sind, sind ihre Urteile begründete Vermutungen.
-Mit fünf Personas ist „keine Persona unter 5“ strenger als mit drei. Posts, die nur Betriebe mit Team ansprechen, landen deshalb öfter auf „überarbeiten“. Das ist so gewollt.
+KW 50 war zu streng (Handlung meist 1–5): branchenfremde Personas, ein zu enger Handlungsbegriff und der feste ROI-Satz drückten die Noten. Seit 07.12.2026 gilt die Kalibrierung oben. Bleiben die Noten trotzdem dauerhaft unter 7, wird die Kalibrierung angepasst, nicht der Schwellenwert.
