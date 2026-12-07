@@ -10,7 +10,7 @@ Make setzt bei ok den Zernio-Entwurf auf eingeplant (PUT /v1/posts/{id} mit isDr
 import html, json, os, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
-from common import CTX, ampel, ampel_html, letzte_zahlen, md_html, persona_html, probleme_html, week, zahlen_html
+from common import CTX, FARBE, ampel, letzte_zahlen, md_html, persona_ideen_html, tag_feedback_html, week, zahlen_html
 import io, secrets, urllib.request, zipfile
 
 w, plan, out = week(sys.argv[1]); lokal = "--lokal" in sys.argv
@@ -43,18 +43,26 @@ def media(urls):
     return "".join(h)
 
 
-cards = []
+cards = {}
 for d in drafts:
     z = d["zeit"].replace("T", " ")[:16]
-    cards.append(f'''<article class="card{' vorschau' if d.get('vorschau') else ''}" data-id="{d['id']}" data-zeit="{d['zeit']}">
+    cards.setdefault(d['tag'], []).append(f'''<article class="card{' vorschau' if d.get('vorschau') else ''}" data-id="{d['id']}" data-zeit="{d['zeit']}">
 <header><b>{d['tag']} · {KAN.get(d['kanal'], d['kanal'])}</b><span>{z}</span></header>
 <p class="typ">{html.escape(d.get('typ', ''))}</p>
 <div class="media">{media(d['medien'])}</div>
 <details><summary>Text</summary><pre>{html.escape(d['text'])}</pre></details>
 {'<p class="st vorschau">Nur Vorschau: Instagram ist in Zernio noch nicht verbunden, dieser Post wird nicht gepostet.</p>' if d.get('vorschau') else '<p class="st">Kein Knopf: Story mit Sticker postest du selbst in der App.</p>' if d.get('manuell') else '<div class="btns"><button class="ok">Freigeben</button><button class="stop">Nicht posten</button><span class="st"></span></div>'}</article>''')
 
+tabs, tage = [], []
+for r, p in zip(ampel(w, plan), plan["posts"]):
+    t = r["tag"]; c, lab = FARBE.get(r["ampel"], ("#9aa7b4", ""))
+    tabs.append(f'<button class="tab" data-t="{t}"><span class="dot" style="background:{c}"></span>{t}<small>{r["format"]}</small></button>')
+    k = cards.get(t) or ['<p class="sub">Für diesen Tag wurde nichts produziert (Text nicht freigegeben).</p>']
+    tage.append(f'''<section class="tagsec" id="t-{t}"><h2 class="tagh">{t} · {r["format"]}{" + LinkedIn" if r["linkedin"] else ""}: {html.escape(r["hook"] or r["thema"])}</h2>
+<div class="tagbox"><aside class="fb">{tag_feedback_html(w, plan, t)}</aside><div class="row">{"".join(k)}</div></div></section>''')
+
 page = f'''<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Freigabe KW {plan['kw']}</title><style>
+<title>Freigabe KW {plan['kw']}</title><script>document.documentElement.classList.add('js')</script><style>
 :root{{--bg:#f4f7fa;--card:#fff;--ink:#14324f;--sub:#4f6478;--acc:#2878b5;--line:#dce4ec}}
 @media (prefers-color-scheme:dark){{:root{{--bg:#0b1622;--card:#122334;--ink:#e7eef5;--sub:#9db0c2;--acc:#4a9bd8;--line:#21374c}}}}
 body{{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 -apple-system,system-ui,sans-serif}}
@@ -72,18 +80,34 @@ details.rep{{margin:24px 0}} details.rep pre{{color:var(--ink)}}
 .prob{{padding:8px 12px;margin:0 0 10px;background:var(--bg);border-radius:8px}} .prob p{{margin:4px 0}} .prob ul{{margin:4px 0 0;padding-left:18px}} .sub{{color:var(--sub)}}
 .md{{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:6px 18px 14px}} .md h3,.md h4{{margin:18px 0 6px}} .md p,.md li{{color:var(--ink)}}
 .tw{{overflow-x:auto}} .zt{{border-collapse:collapse;font-size:14px;margin:10px 0 4px}} .zt th,.zt td{{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}} .zt th{{color:var(--sub);font-weight:600}} .md table{{border-collapse:collapse;font-size:14px;margin:8px 0}} .md th,.md td{{border:1px solid var(--line);padding:6px 8px;vertical-align:top;text-align:left}} .md th{{background:var(--bg)}}
+.tabs{{position:sticky;top:0;z-index:3;background:var(--bg);display:flex;gap:6px;overflow-x:auto;padding:8px 0}}
+.tab{{display:flex;flex-direction:column;align-items:center;min-width:64px;padding:6px 10px;font-weight:700}} .tab small{{font-weight:400;color:var(--sub);font-size:12px}}
+.tab.on{{border-color:var(--acc);box-shadow:inset 0 -3px 0 var(--acc)}} .dot{{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:middle}}
+.tab .dot{{margin:0 0 3px}} .all{{position:static;padding:4px 0 10px}}
+.tagh{{font-size:18px;margin:6px 0 10px}} .tagbox{{display:grid;grid-template-columns:330px 1fr;gap:14px;align-items:start}}
+@media (max-width:860px){{.tagbox{{grid-template-columns:1fr}}}}
+.fb{{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;font-size:14px}} .fb p{{margin:0 0 6px}}
+.fb-h{{font-weight:700;margin:10px 0 4px!important}} .fb-h2{{font-weight:600;margin:6px 0 2px!important}} .fb-l{{margin:2px 0 6px;padding-left:18px}} .fb-l li{{margin:2px 0}}
+.fb-p{{padding:6px 10px;margin:0 0 8px;background:var(--bg);border-radius:8px}} .fb details{{margin-top:4px}} .fb summary{{cursor:pointer;color:var(--acc)}}
+.row{{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}} .row .media video,.row .media img{{height:220px}}
+.js .tagsec{{display:none}} .js .tagsec.on{{display:block}}
 .uebersicht{{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:0 0 18px}} .uebersicht h2{{margin:0 0 8px;font-size:18px}} .uebersicht td{{color:var(--ink)}}
 </style></head><body><div class="wrap">
 <h1>Freigabe KW {plan['kw']}</h1>
-<p class="lead">Nur was du freigibst, wird eingeplant. Ohne Klick geht nichts raus. Instagram-Karten sind nur Vorschau, solange Instagram in Zernio nicht verbunden ist.</p>
-<section class="uebersicht"><h2>Die Woche auf einen Blick</h2>{ampel_html(ampel(w, plan))}</section>
-<section class="uebersicht"><h2>Letzte Woche in Zahlen</h2>{zahlen_html(letzte_zahlen(w), voll=True)}</section>
-<div class="all"><button class="ok" id="allok">Alle freigeben</button><span class="st" id="allst"></span></div>
-<div class="grid">{"".join(cards)}</div>
-<section class="uebersicht"><h2>Was nicht passt</h2>{probleme_html(w, plan)}</section>
-<section class="uebersicht"><h2>Was die Kunden sagen (Persona-Check)</h2>{persona_html(w)}</section>
-<details class="rep"><summary>Ausführlicher Prüfbericht</summary><div class="md">{md_html(bericht)}</div></details>
+<p class="lead">Tag antippen: links die Bewertung, rechts die Posts. Nur was du freigibst, wird eingeplant. Instagram-Karten sind nur Vorschau, solange Instagram in Zernio nicht verbunden ist.</p>
+<nav class="tabs">{"".join(tabs)}<button class="tab" data-t="mehr">Mehr</button></nav>
+<div class="all"><button class="ok" id="allok">Ganze Woche freigeben</button><span class="st" id="allst"></span></div>
+{"".join(tage)}
+<section class="tagsec" id="t-mehr"><div class="uebersicht"><h2>Letzte Woche in Zahlen</h2>{zahlen_html(letzte_zahlen(w), voll=True)}</div>
+<div class="uebersicht"><h2>Einwände der Kunden als Post-Ideen</h2>{persona_ideen_html(w)}</div>
+<details class="rep"><summary>Ausführlicher Prüfbericht</summary><div class="md">{md_html(bericht)}</div></details></section>
 </div><script>
+function zeige(t) {{ document.querySelectorAll('.tab').forEach(b => b.classList.toggle('on', b.dataset.t === t));
+  document.querySelectorAll('.tagsec').forEach(s => s.classList.toggle('on', s.id === 't-' + t));
+  document.querySelector('.all').style.display = t === 'mehr' ? 'none' : ''; try {{ localStorage.setItem('fk-tab', t); }} catch (e) {{}} }}
+document.querySelectorAll('.tab').forEach(b => b.onclick = () => zeige(b.dataset.t));
+let start = document.querySelector('.tab').dataset.t; try {{ const s = localStorage.getItem('fk-tab'); if (s && document.getElementById('t-' + s)) start = s; }} catch (e) {{}}
+zeige(start);
 const HOOK = {json.dumps(hook)};
 function send(card, aktion) {{
   const st = card.querySelector('.st'); st.textContent = 'sendet …';
