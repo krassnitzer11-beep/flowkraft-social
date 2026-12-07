@@ -229,3 +229,44 @@ def persona_html(w):
     ideen = "".join(f"<li>{H.escape(i)}</li>" for i in d.get("content_ideen", []))
     return "".join(items) + (f'<p style="margin:12px 0 4px"><b>Einwände als Post-Ideen</b></p><ul>{ideen}</ul>' if ideen else "") + \
         '<p class="sub" style="font-size:13px">Simulierte Zielkunden, kein Ersatz für echte Zahlen.</p>'
+
+
+def tag_feedback_html(w, plan, tag):
+    """Feedback eines Tages direkt beim Post: Ampel mit Grund, Punkte des Prüfers, Kunden-Urteil pro Art
+    (Post, Story, LinkedIn) mit Noten je Persona, Änderungen wegen der Kunden; Zitate aufklappbar."""
+    import html as H
+    e = lambda s: H.escape(str(s or "").replace("`", ""))
+    f = w / "ampel.json"; a = {x["tag"]: x for x in json.loads(f.read_text())} if f.exists() else {}
+    x = a.get(tag, {}); out = []
+    if x:
+        c, lab = FARBE.get(x.get("ampel"), ("#9aa7b4", "–"))
+        out.append(f'<p class="fb-amp"><span class="dot" style="background:{c}"></span><b style="color:{c}">{lab}</b>'
+                   f'{" · " + e(x.get("grund")) if x.get("grund") else ""}</p>')
+        pk = "".join(f'<li>{e(q.get("was", "") if isinstance(q, dict) else q)}'
+                     f'{"<br><span class=sub>Vorschlag: " + e(q["vorschlag"]) + "</span>" if isinstance(q, dict) and q.get("vorschlag") else ""}</li>'
+                     for q in x.get("punkte", []))
+        if pk: out.append(f'<p class="fb-h">Was nicht passt</p><ul class="fb-l">{pk}</ul>')
+    f = w / "persona-check.json"
+    posts = [p for p in json.loads(f.read_text(encoding="utf-8"))["posts"] if p["tag"] == tag] if f.exists() else []
+    if posts: out.append('<p class="fb-h">Was die Kunden sagen</p>')
+    for p in posts:
+        c, lab = PERSONA_FARBE.get(p["urteil"], ("#9aa7b4", p["urteil"]))
+        r = p["runden"][-1]["reaktionen"]
+        noten = " · ".join(f'{e(q["persona"].split("-")[-1])} <b>{q.get("handlung")}</b>' for q in r)
+        info = (f' · {p["ueberarbeitungen"]}× überarbeitet' if p.get("ueberarbeitungen") else "") + (f' · {e(p["grund"])}' if p.get("grund") and not p["grund"].startswith("Kunden Ø") else "")
+        zit = "".join(f'<li><b>{e(q["persona"])}</b> ({q.get("handlung")}/10): „{e(q.get("erste_reaktion"))}“'
+                      f'{"<br><span class=sub>Bedenken: " + e(q["hauptbedenken"]) + "</span>" if q.get("hauptbedenken") else ""}</li>' for q in r)
+        aend = "".join(f'<li><b>{e(q.get("persona"))}</b>: {e(q.get("einwand"))} → {e(q.get("aenderung"))}</li>' for q in p.get("aenderungen") or [])
+        out.append(f'<div class="fb-p" style="border-left:4px solid {c}"><b>{PERSONA_ART.get(p["art"], p["art"])}</b> '
+                   f'Ø {str(p["schnitt_handlung"]).replace(".", ",")} <span style="color:{c};font-weight:700">{lab}</span>'
+                   f'<span class="sub">{info}</span><br><span class="sub">{noten}</span>'
+                   + (f'<p class="fb-h2">Geändert wegen der Kunden</p><ul class="fb-l">{aend}</ul>' if aend else "")
+                   + f'<details><summary>Was jede Person sagt</summary><ul class="fb-l">{zit}</ul></details></div>')
+    return "".join(out) or '<p class="sub">Keine Prüfung für diesen Tag.</p>'
+
+
+def persona_ideen_html(w):
+    import html as H
+    f = w / "persona-check.json"
+    ideen = json.loads(f.read_text(encoding="utf-8")).get("content_ideen", []) if f.exists() else []
+    return "<ul>" + "".join(f"<li>{H.escape(i)}</li>" for i in ideen) + "</ul>" if ideen else '<p class="sub">Keine.</p>'
