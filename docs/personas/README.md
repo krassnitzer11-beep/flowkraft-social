@@ -24,7 +24,7 @@ Neu seit 07.12.2026 (Daniel): **ca. 7 heißt „passt“, höchstens 3 Überarbe
    dazu erste Reaktion, Ausstiegspunkt, Bedenken, was fehlt und ein Verbesserungsvorschlag. Bewertet wird der ganze Post, wie ihn der Kunde sieht:
    Hook, Bildschirmtexte und Caption.
 2. **Kalibrierung** (im Prompt, `flowkraft_personas.json`): 7 = passt, 8–10 = trifft genau, 5–6 = etwas Konkretes fehlt, unter 5 nur bei Ärger
-   oder Unverständnis. Branchenfremd allein ist kein Grund für eine schlechte Note. Der feste ROI-Satz und fehlende Preise werden nicht bestraft.
+   oder Unverständnis. Bei branchenfremden Posts sind die Personas großzügig: Ist der Gedanke auf den eigenen Betrieb übertragbar, gibt es mindestens 7. Der feste ROI-Satz und fehlende Preise werden nicht bestraft.
 3. **Hooks:** In Runde 1 wählt jede Persona aus den drei Varianten. Der Sieger wird übernommen, außer er verstößt gegen die Voice.
 4. **Auswerten:** `python3 tools/woche/persona.py auswerten content/KWnn` rechnet nach festen Regeln (`regeln` in der JSON):
    - **freigeben:** Ø „Handlung“ aller Personas mindestens 7 **und** die Textprüfung des Prüfers ist ok (`pruefung-text.json`). Keine Einzel-Untergrenze.
