@@ -125,5 +125,5 @@ document.getElementById('allok').onclick = async () => {{ for (const c of [...do
 
 f = out / "freigabe.html"; f.write_text(page)
 if lokal: print("lokal:", f); sys.exit()
-# andere Seiten (Kommentare, Vorwochen) bleiben erhalten
-link = netlify_seite(f"kw{plan['kw']}", f.read_text(), behalten_von_prefix=4); (out / "freigabe-link.txt").write_text(link + "\n"); (w / "freigabe-link.txt").write_text(link + "\n"); print("Freigabeseite:", link)
+# Kommentar-Seite bleibt erhalten; alte Freigabeseiten (kw…) werden entfernt, damit ihre Knöpfe nichts mehr einplanen
+link = netlify_seite(f"kw{plan['kw']}", f.read_text(), behalten_von_prefix=0, auch_entfernen=("kw",)); (out / "freigabe-link.txt").write_text(link + "\n"); (w / "freigabe-link.txt").write_text(link + "\n"); print("Freigabeseite:", link)

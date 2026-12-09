@@ -32,7 +32,7 @@ Arbeite im Repository-Wurzelordner. KW = die kommende Woche (Mo–Sa).
    b. `pruefer` prüft nur diese Texte neu.
    c. `persona-check` bewertet nur diese neu (`runde-N.json`), dann wieder `brandvoice.py pruefen` und auswerten.
    Schluss für einen Post auch, wenn Kunden Ø unter 4 liegt („verworfen“) oder zwischen zwei Runden um weniger als 0,5 steigt („manuell prüfen“). Beides wird nicht gerendert, der Verlauf steht in `content/KWnn/persona/verlauf/`.
-   Meldet das Brand-Voice-Gate nach der letzten Runde „korrigieren“, ändert der Copywriter **nur die markierten Stellen**, dann `brandvoice.py pruefen` noch einmal. Bleibt ein harter Fehler, ist der Post blockiert.
+   Meldet das Brand-Voice-Gate „korrigieren“, ändert der Copywriter **nur die markierten Stellen**: zusammen mit der nächsten Persona-Überarbeitung, oder sofort, wenn der Post sonst schon frei ist. Dann `brandvoice.py pruefen` noch einmal. Mehrfaches Prüfen ohne Textänderung schadet nicht; bleibt nach einer echten Änderung ein harter Fehler, ist der Post blockiert.
    Nach Runde 4 (= 3 Überarbeitungen) ist Schluss: Was dann unter 7 liegt, heißt „nicht freigegeben“ und wird **nicht** produziert.
 6. Einwände der Personas als Ideen in `content/ideen.md` anhängen.
 

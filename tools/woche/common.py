@@ -272,7 +272,7 @@ def persona_ideen_html(w):
     return "<ul>" + "".join(f"<li>{H.escape(i)}</li>" for i in ideen) + "</ul>" if ideen else '<p class="sub">Keine.</p>'
 
 
-def netlify_seite(prefix, html, behalten_von_prefix=1, ext_files=None):
+def netlify_seite(prefix, html, behalten_von_prefix=1, ext_files=None, auch_entfernen=()):
     """Lädt eine Seite nach /<prefix>-<zufall>/ zu Netlify und BEHÄLT die anderen Seiten der Site (Digest-Deploy).
     Von älteren Seiten mit demselben Prefix bleiben nur die letzten `behalten_von_prefix` (Kommentare: 0 = nur die neue).
     Gibt die volle Adresse zurück. Braucht NETLIFY_TOKEN, NETLIFY_SITE_ID."""
@@ -289,6 +289,8 @@ def netlify_seite(prefix, html, behalten_von_prefix=1, ext_files=None):
     # ältere Seiten mit demselben Prefix ausdünnen (neueste zuerst nach Pfadname nicht bestimmbar → Reihenfolge der API)
     gleiche = [p for p in vorhanden if p.startswith(f"/{prefix}-") and p.endswith("/index.html")]
     for p in gleiche[:max(0, len(gleiche) - behalten_von_prefix)]: vorhanden.pop(p)
+    # weitere Seiten entfernen, z. B. alle alten Freigabeseiten (kw…), damit dort keine Knöpfe mehr funktionieren
+    for p in [p for p in vorhanden if any(p.startswith(f"/{x}") for x in auch_entfernen)]: vorhanden.pop(p)
     slug = f"{prefix}-{secrets.token_urlsafe(9)}"
     neu = ({f"/{slug}/index.html": html.encode()} if html is not None else {}) | {
            "/robots.txt": b"User-agent: *\nDisallow: /\n",
@@ -301,6 +303,16 @@ def netlify_seite(prefix, html, behalten_von_prefix=1, ext_files=None):
     for p, b in neu.items():
         if hashlib.sha1(b).hexdigest() in noetig:
             api("PUT", f"/deploys/{d['id']}/files{urllib.parse.quote(p)}", b, "application/octet-stream")
+    # alte Deploys (älter als 90 Tage) löschen: Netlify hebt sonst jede frühere Fassung auf, auch Kommentar-Seiten mit Namen
+    import datetime as _dt
+    grenze = (_dt.datetime.now(_dt.timezone.utc) - _dt.timedelta(days=90)).isoformat()
+    try:
+        for dep in api("GET", f"/sites/{site}/deploys?per_page=100"):
+            if dep.get("id") != d.get("id") and (dep.get("created_at") or "9") < grenze and dep.get("state") != "processing":
+                try: api("DELETE", f"/deploys/{dep['id']}")
+                except Exception: pass
+    except Exception as e:
+        print("Hinweis: alte Netlify-Deploys nicht aufgeräumt:", type(e).__name__)
     base = d.get("ssl_url") or d.get("url") or ""
     return f"{base.rstrip('/')}/{slug}/" if html is not None else ""
 

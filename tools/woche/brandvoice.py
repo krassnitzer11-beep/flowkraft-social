@@ -11,9 +11,10 @@
 Regeln: docs/brandvoice/flowkraft_brandvoice.json. Gerechnet wird im Code, nicht vom Modell:
   ok           keine harten Fehler und Ton >= 7 (fehlt der Ton-Wert, zählen nur die harten Fehler)
   korrigieren  harte Fehler oder Ton 5–6: der Copywriter ändert NUR die Fundstellen, dann neu prüfen
-  blockiert    Ton < 5, oder nach einer Korrektur (Runde >= 2) immer noch harte Fehler
+  blockiert    Ton < 5, oder nach einer echten Korrektur (Text geändert) immer noch harte Fehler.
+               Mehrfaches Aufrufen ohne Textänderung ändert nichts am Urteil.
 """
-import json, re, sys
+import hashlib, json, re, sys
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[2]
@@ -101,18 +102,22 @@ def pruefen(woche):
            (json.loads((w / "brandvoice.json").read_text(encoding="utf-8"))["posts"] if (w / "brandvoice.json").exists() else [])}
     res = []
     for tag, sec in abschnitte(w).items():
-        arten = {}
+        arten = {}; texte_je_art = {}
         for art, kanal, text in kundentexte(sec):
+            texte_je_art[art] = texte_je_art.get(art, "") + "\n" + text
             harte, warn = pruefe_text(text, kanal)
             e = arten.setdefault(art, {"harte": [], "warnungen": []})
             e["harte"] += [{**h, "kanal": kanal} for h in harte]; e["warnungen"] += [{**x, "kanal": kanal} for x in warn]
         for art, e in arten.items():
-            ton = (pr.get((tag, art)) or {}).get("ton")
-            runde = (alt.get((tag, art)) or {}).get("runde", 0) + 1 if (alt.get((tag, art)) or {}).get("urteil") == "korrigieren" else 1
+            ton = (pr.get((tag, art)) or {}).get("ton"); a = alt.get((tag, art)) or {}
+            h = hashlib.sha1(texte_je_art.get(art, "").encode()).hexdigest()[:12]
+            # Korrektur zählt nur, wenn der Text seit der letzten Meldung „korrigieren“ wirklich geändert wurde
+            korrigiert = a.get("urteil") == "korrigieren" and a.get("hash") != h
+            runde = a.get("runde", 1) + 1 if korrigiert else a.get("runde", 1) if a.get("hash") == h else 1
             if (ton is not None and ton < U["ton_korrigieren_ab"]) or (e["harte"] and runde >= 2): u = "blockiert"
             elif e["harte"] or (ton is not None and ton < U["ton_ok_ab"]): u = "korrigieren"
             else: u = "ok"
-            res.append({"tag": tag, "art": art, "urteil": u, "ok": u == "ok", "ton": ton, "runde": runde, **e})
+            res.append({"tag": tag, "art": art, "urteil": u, "ok": u == "ok", "ton": ton, "runde": runde, "hash": h, **e})
     res.sort(key=lambda x: (TAGE.index(x["tag"]), x["art"]))
     (w / "brandvoice.json").write_text(json.dumps({"version": R["version"], "posts": res}, ensure_ascii=False, indent=1), encoding="utf-8")
     offen = 0

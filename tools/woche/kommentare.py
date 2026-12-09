@@ -12,7 +12,8 @@
       und Texte: content/kommentare/JJJJ-MM-TT.json
 
 Datenschutz: gespeichert werden nur Kommentar-Text, Kommentar-ID, Post-ID und Benutzername, und nur in out/ (flüchtig) und
-auf der geschützten Netlify-Seite (immer nur die neueste). Im Repository stehen keine Namen und keine Kommentartexte.
+auf der geschützten Netlify-Seite (online immer nur die neueste; frühere Fassungen hebt Netlify als Deploys auf, die nach
+90 Tagen automatisch gelöscht werden, siehe common.netlify_seite). Im Repository stehen keine Namen und keine Kommentartexte.
 """
 import datetime as dt, html as H, json, os, sys, urllib.request
 from pathlib import Path
@@ -119,7 +120,9 @@ function lead(b){{navigator.clipboard.writeText(b.dataset.lead).then(()=>b.textC
     if dringend and hook:
         body = {"betreff": f"flowkraft: {len(dringend)} Kommentar{'e' if len(dringend) != 1 else ''} warten auf dich" + (f" ({n_kauf} Kaufsignal)" if n_kauf else ""),
                 "link": link, "hooks": "<br>".join(f"{KAN[x['kanal']]} · {H.escape(x['absicht'])}: {H.escape(x['text'][:90])}" for x in dringend[:8]),
-                "offene_einwaende": "Vorschläge stehen auf der Seite. Geantwortet wird nur von dir.", "kw": ""}
+                "offene_einwaende": "Antwortvorschläge stehen auf der Seite.", "kw": 0,
+                "einleitung": "Neue Kommentare warten auf dich:", "zwischentitel": "Diese brauchen eine Antwort:",
+                "schluss": "Nichts wird automatisch beantwortet. Antworten schickst nur du ab."}
         req = urllib.request.Request(hook, data=json.dumps(body).encode(), headers={"Content-Type": "application/json"}, method="POST")
         with urllib.request.urlopen(req, timeout=60, context=CTX) as r: print("Mail:", r.status)
     return 0
