@@ -1,5 +1,5 @@
 """Gemeinsame Helfer für den Wochenablauf: Pfade, Zernio-API, Texte aus texte.md."""
-import json, mimetypes, os, re, ssl, sys, urllib.error, urllib.request
+import json, mimetypes, os, re, ssl, sys, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[2]
@@ -270,3 +270,59 @@ def persona_ideen_html(w):
     f = w / "persona-check.json"
     ideen = json.loads(f.read_text(encoding="utf-8")).get("content_ideen", []) if f.exists() else []
     return "<ul>" + "".join(f"<li>{H.escape(i)}</li>" for i in ideen) + "</ul>" if ideen else '<p class="sub">Keine.</p>'
+
+
+def netlify_seite(prefix, html, behalten_von_prefix=1, ext_files=None):
+    """Lädt eine Seite nach /<prefix>-<zufall>/ zu Netlify und BEHÄLT die anderen Seiten der Site (Digest-Deploy).
+    Von älteren Seiten mit demselben Prefix bleiben nur die letzten `behalten_von_prefix` (Kommentare: 0 = nur die neue).
+    Gibt die volle Adresse zurück. Braucht NETLIFY_TOKEN, NETLIFY_SITE_ID."""
+    import hashlib, secrets
+    tok, site = os.environ.get("NETLIFY_TOKEN"), os.environ.get("NETLIFY_SITE_ID")
+    if not (tok and site): sys.exit("NETLIFY_TOKEN oder NETLIFY_SITE_ID fehlt.")
+    def api(method, path, body=None, ctype="application/json"):
+        data = json.dumps(body).encode() if ctype == "application/json" and body is not None else body
+        req = urllib.request.Request("https://api.netlify.com/api/v1" + path, data=data, method=method,
+                                     headers={"Authorization": f"Bearer {tok}", "Content-Type": ctype})
+        with urllib.request.urlopen(req, timeout=120, context=CTX) as r: t = r.read()
+        return json.loads(t) if t else {}
+    vorhanden = {f["path"]: f["sha"] for f in api("GET", f"/sites/{site}/files")}
+    # ältere Seiten mit demselben Prefix ausdünnen (neueste zuerst nach Pfadname nicht bestimmbar → Reihenfolge der API)
+    gleiche = [p for p in vorhanden if p.startswith(f"/{prefix}-") and p.endswith("/index.html")]
+    for p in gleiche[:max(0, len(gleiche) - behalten_von_prefix)]: vorhanden.pop(p)
+    slug = f"{prefix}-{secrets.token_urlsafe(9)}"
+    neu = ({f"/{slug}/index.html": html.encode()} if html is not None else {}) | {
+           "/robots.txt": b"User-agent: *\nDisallow: /\n",
+           "/index.html": b"<!doctype html><meta name=robots content=noindex><title>flowkraft</title>",
+           "/_headers": b"/*\n  X-Robots-Tag: noindex\n  Referrer-Policy: no-referrer\n"}
+    neu.update(ext_files or {})
+    dateien = dict(vorhanden); dateien.update({p: hashlib.sha1(b).hexdigest() for p, b in neu.items()})
+    d = api("POST", f"/sites/{site}/deploys", {"files": dateien})
+    noetig = set(d.get("required", []))
+    for p, b in neu.items():
+        if hashlib.sha1(b).hexdigest() in noetig:
+            api("PUT", f"/deploys/{d['id']}/files{urllib.parse.quote(p)}", b, "application/octet-stream")
+    base = d.get("ssl_url") or d.get("url") or ""
+    return f"{base.rstrip('/')}/{slug}/" if html is not None else ""
+
+
+def lernschleife_html():
+    """Kachel „Persona-Trefferquote“ (Agenten-Ausbau Punkt 2): neueste content/analysen/lernschleife-JJJJ-MM.json
+    plus Änderungsvorschläge (persona-vorschlaege-JJJJ-MM.json). Übernommen wird nur auf Daniels Ja."""
+    import html as H
+    d = REPO / "content" / "analysen"
+    fs = sorted(d.glob("lernschleife-*.json")) if d.exists() else []
+    if not fs: return '<p style="color:#6b7c8c">Die erste Auswertung kommt am ersten Samstag im Monat.</p>'
+    z = json.loads(fs[-1].read_text(encoding="utf-8")); rho = z.get("spearman")
+    farbe = {"gruen": "#2e9e6a", "gelb": "#d9a21b", "rot": "#d0453a"}.get(z.get("ampel"), "#9aa7b4")
+    out = [f'<p><span style="font-size:22px;font-weight:700;color:{farbe}">{"–" if rho is None else str(rho).replace(".", ",")}</span> '
+           f'<span style="color:#6b7c8c">Treffer der Personas im {z["monat"]} ({z["posts_ausgewertet"]} Posts). Ab 0,5 grün, 0,2–0,5 gelb, darunter rot.</span></p>']
+    if z.get("hinweis"): out.append(f'<p style="color:#6b7c8c">{H.escape(z["hinweis"])}</p>')
+    vl = [f"{m}: {'–' if v is None else str(v).replace('.', ',')}" for m, v in (z.get("verlauf") or {}).items()]
+    if len(vl) > 1: out.append(f'<p style="color:#6b7c8c">Verlauf: {" · ".join(vl)}</p>')
+    vf = d / f'persona-vorschlaege-{z["monat"]}.json'
+    if vf.exists():
+        vs = json.loads(vf.read_text(encoding="utf-8"))
+        out.append("<p><b>Vorschläge, die Personas anzupassen</b> (übernommen wird nichts ohne dein Ja, sag in einer Sitzung z. B. „Vorschlag 1 und 3 übernehmen“):</p><ol>" +
+                   "".join(f'<li value="{v["nr"]}"><b>{H.escape(v["persona"])}</b>, {H.escape(v["feld"])}: {H.escape(str(v.get("neu", "")))}'
+                           f'<br><span style="color:#6b7c8c">{H.escape(v.get("begruendung", ""))}</span></li>' for v in vs) + "</ol>")
+    return "".join(out)

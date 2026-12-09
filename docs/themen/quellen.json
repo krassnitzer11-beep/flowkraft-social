@@ -1,0 +1,7 @@
+{
+  "hinweis": "RSS-Quellen für den Trend-Teil der Recherche. Daniel trägt sie ein. Es werden nur Titel, Datum und Link gelesen, nie Artikeltext übernommen.",
+  "quellen": [
+    {"name": "heise online (BEISPIEL, ersetzen oder behalten)", "rss": "https://www.heise.de/rss/heise-atom.xml", "thema": "KI und Technik allgemein", "beispiel": true},
+    {"name": "BEISPIEL: Förder-News Österreich", "rss": "", "thema": "Förderungen für KMU (Adresse eintragen)", "beispiel": true}
+  ]
+}

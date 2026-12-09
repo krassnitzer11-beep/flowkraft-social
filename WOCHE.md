@@ -7,6 +7,7 @@ Läuft automatisch in der Cloud. Daniel gibt nur frei. **Nichts geht live ohne s
 | Sa 06:00 | Analyse | `analyse.py` holt Kennzahlen und Follower → `content/analysen/KWnn-zahlen.json`; `analyst` wertet aus → `content/analysen/KWnn.md` und ergänzt den Lernpunkt |
 | So 05:00 | Produktion | Plan, Texte, Post-Dateien, Prüfung, Rendern, Zernio-Entwürfe, Freigabeseite |
 | Mo 08:00 | Benachrichtigung | E-Mail an Daniel mit Link zur Freigabeseite |
+| täglich 12:00 und 20:00 | Kommentare | offene Kommentare holen, einordnen, Antwortvorschläge auf eine Seite, Mail bei Fragen, Kritik, Kaufsignalen. Antwortet nie selbst. |
 | Mo–Sa | Posten | Zernio postet nur, was freigegeben ist |
 
 ## Produktion (Sonntag), Schritt für Schritt
@@ -16,7 +17,8 @@ Arbeite im Repository-Wurzelordner. KW = die kommende Woche (Mo–Sa).
 **Reihenfolge (Daniel, 07.12.2026): erst Planung, dann Texte, dann die Freigabe der Texte durch Prüfer und Personas, und erst wenn ein Post Ø 7 erreicht hat, wird er gestaltet und gerendert.** Was nicht freigegeben ist, wird nicht gerendert. Das prüft `tools/woche/gate.py` im Code.
 
 **Teil A: Planung und Texte**
-1. **Plan:** `social-media-manager` schreibt `content/KWnn/gegenposition.md` und `content/KWnn/plan.json` (Schema: `tools/woche/PLAN.md`). Grundlage: Analyse, Vorwoche, `content/ideen.md`, `docs/`.
+0. **Themen (Agenten-Ausbau 09.12.2026):** `python3 tools/woche/themen.py sammeln content/KWnn` (RSS, Mitbewerber, Eventkalender, Persona-Einwände der letzten 4 Wochen, alles im Code), dann `recherche` als Trend-, Mitbewerber- und Saison-Agent → `content/KWnn/themen.json`.
+1. **Plan:** `social-media-manager` schreibt `content/KWnn/gegenposition.md` und `content/KWnn/plan.json` (Schema: `tools/woche/PLAN.md`). Grundlage: `themen.json` (Head of Content), Analyse und Lernschleife, Vorwoche, `content/ideen.md`, `docs/`. Danach `python3 tools/woche/themen.py pruefen content/KWnn` (höchstens 1 News-Post, mindestens 1 Einwand-Post, Pflichtfelder, kein Thema doppelt); bei Fehlern Plan korrigieren.
 2. **Recherche:** `recherche` → `content/KWnn/recherche.md`.
 3. **Texte:** `copywriter` → `content/KWnn/texte.md`, und zwar **alles, was der Kunde sieht**: Hook-Varianten, jeder Bildschirmtext jeder Slide bzw. Reel-Station wörtlich (title, script, outline, p, Button-Texte), Caption Instagram, Caption Facebook, LinkedIn-Text, Story-Text.
 
@@ -24,11 +26,13 @@ Arbeite im Repository-Wurzelordner. KW = die kommende Woche (Mo–Sa).
 4. **Runde 1:**
    a. `pruefer` prüft die Texte nach Voice und Regeln → `content/KWnn/pruefung-text.json`.
    b. **Ein** `persona-check`-Agent spielt alle fünf Personas → `content/KWnn/persona/runde-1.json`.
-   c. `python3 tools/woche/persona.py auswerten content/KWnn` rechnet aus, was freigegeben ist (Kunden Ø Handlung ≥ 7 **und** Prüfer ok), und listet, was in die nächste Runde muss. Hook-Sieger übernehmen.
+   c. `python3 tools/woche/brandvoice.py pruefen content/KWnn` (Brand-Voice-Gate im Code: verbotene Wörter, Gedankenstriche, Hashtags, Emojis, Sie-Ansprache; Ton-Wert vom Prüfer), dann `python3 tools/woche/persona.py auswerten content/KWnn` rechnet aus, was freigegeben ist (Kunden Ø Handlung ≥ 7 **und** Prüfer ok), und listet, was in die nächste Runde muss. Hook-Sieger übernehmen.
 5. **Überarbeiten, Runde 2 bis 4:** Nur die offenen Posts.
    a. Der `copywriter` geht dabei konkret auf die Personas ein und trägt in `content/KWnn/persona/aenderungen.json` ein, welcher Einwand mit welcher Änderung beantwortet ist.
    b. `pruefer` prüft nur diese Texte neu.
-   c. `persona-check` bewertet nur diese neu (`runde-N.json`), dann wieder auswerten.
+   c. `persona-check` bewertet nur diese neu (`runde-N.json`), dann wieder `brandvoice.py pruefen` und auswerten.
+   Schluss für einen Post auch, wenn Kunden Ø unter 4 liegt („verworfen“) oder zwischen zwei Runden um weniger als 0,5 steigt („manuell prüfen“). Beides wird nicht gerendert, der Verlauf steht in `content/KWnn/persona/verlauf/`.
+   Meldet das Brand-Voice-Gate nach der letzten Runde „korrigieren“, ändert der Copywriter **nur die markierten Stellen**, dann `brandvoice.py pruefen` noch einmal. Bleibt ein harter Fehler, ist der Post blockiert.
    Nach Runde 4 (= 3 Überarbeitungen) ist Schluss: Was dann unter 7 liegt, heißt „nicht freigegeben“ und wird **nicht** produziert.
 6. Einwände der Personas als Ideen in `content/ideen.md` anhängen.
 
@@ -39,9 +43,17 @@ Arbeite im Repository-Wurzelordner. KW = die kommende Woche (Mo–Sa).
 10. **Rendern:** `python3 tools/woche/build.py content/KWnn` rendert nur, was die Sperre freigibt. Ergebnis in `out/KWnn/` plus `out/KWnn/manifest.json`.
 11. **Entwürfe:** `python3 tools/woche/drafts.py content/KWnn` legt für jeden produzierten Post einen **Entwurf** an (nicht eingeplant).
 12. **Freigabeseite:** `python3 tools/woche/freigabe.py content/KWnn` baut die Seite und lädt sie hoch, Link in `out/KWnn/freigabe-link.txt`.
-13. **Sichern:** Texte, Plan, Post-Dateien, Berichte, `pruefung-text.json`, `persona/` und `persona-check.json`, `drafts.json` und `freigabe-link.txt` in `content/KWnn/` committen (keine Videos) und auf den Branch `claude/woche-KWnn` pushen. Die Montagsroutine liest den Link von dort. Kurz zusammenfassen.
+13. **Sichern:** Texte, Plan, Post-Dateien, Berichte, `themen-input.json`, `themen.json`, `brandvoice.json`, `pruefung-text.json`, `persona/` und `persona-check.json`, `drafts.json` und `freigabe-link.txt` in `content/KWnn/` committen (keine Videos) und auf den Branch `claude/woche-KWnn` pushen. Die Montagsroutine liest den Link von dort. Kurz zusammenfassen.
 
 **Sparsam mit Tokens:** keine langen Entscheidungs- oder Statusberichte. Spätere Runden nur für offene Posts. Keine zusätzlichen Agenten-Aufrufe, die dieser Ablauf nicht nennt.
+
+## Analyse (Samstag 06:00), zusätzlich am ersten Samstag im Monat
+
+`python3 tools/woche/lernschleife.py auswerten --nur-monatsanfang`: Persona-Wert gegen echten Erfolgswert (Spearman), Ausreißer; der `analyst` schreibt daraus höchstens 5 belegte Änderungsvorschläge für die Personas. Übernommen wird nur auf Daniels Ja (`lernschleife.py uebernehmen`). Die Freigabeseite zeigt die Trefferquote.
+
+## Kommentare (täglich 12:00 und 20:00)
+
+`python3 tools/woche/kommentare.py abrufen` (Exit 2 = nichts offen, fertig), `community` ordnet ein und schlägt Antworten vor (`out/kommentare-auswertung.json`), dann `python3 tools/woche/kommentare.py seite`. Nur `content/kommentare/` (Zählung ohne Namen) committen, Branch `claude/kommentare-JJJJ-MM-TT`. Nie selbst antworten.
 
 ## Benachrichtigung (Montag 08:00)
 

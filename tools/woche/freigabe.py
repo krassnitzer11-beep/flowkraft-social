@@ -10,7 +10,7 @@ Make setzt bei ok den Zernio-Entwurf auf eingeplant (PUT /v1/posts/{id} mit isDr
 import html, json, os, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
-from common import CTX, FARBE, ampel, letzte_zahlen, md_html, persona_ideen_html, tag_feedback_html, week, zahlen_html
+from common import CTX, lernschleife_html, netlify_seite, FARBE, ampel, letzte_zahlen, md_html, persona_ideen_html, tag_feedback_html, week, zahlen_html
 import io, secrets, urllib.request, zipfile
 
 w, plan, out = week(sys.argv[1]); lokal = "--lokal" in sys.argv
@@ -99,6 +99,7 @@ details.rep{{margin:24px 0}} details.rep pre{{color:var(--ink)}}
 <div class="all"><button class="ok" id="allok">Ganze Woche freigeben</button><span class="st" id="allst"></span></div>
 {"".join(tage)}
 <section class="tagsec" id="t-mehr"><div class="uebersicht"><h2>Letzte Woche in Zahlen</h2>{zahlen_html(letzte_zahlen(w), voll=True)}</div>
+<div class="uebersicht"><h2>Persona-Trefferquote</h2>{lernschleife_html()}</div>
 <div class="uebersicht"><h2>Einwände der Kunden als Post-Ideen</h2>{persona_ideen_html(w)}</div>
 <details class="rep"><summary>Ausführlicher Prüfbericht</summary><div class="md">{md_html(bericht)}</div></details></section>
 </div><script>
@@ -124,4 +125,5 @@ document.getElementById('allok').onclick = async () => {{ for (const c of [...do
 
 f = out / "freigabe.html"; f.write_text(page)
 if lokal: print("lokal:", f); sys.exit()
-link = netlify_deploy(f, plan["kw"]); (out / "freigabe-link.txt").write_text(link + "\n"); (w / "freigabe-link.txt").write_text(link + "\n"); print("Freigabeseite:", link)
+# andere Seiten (Kommentare, Vorwochen) bleiben erhalten
+link = netlify_seite(f"kw{plan['kw']}", f.read_text(), behalten_von_prefix=4); (out / "freigabe-link.txt").write_text(link + "\n"); (w / "freigabe-link.txt").write_text(link + "\n"); print("Freigabeseite:", link)

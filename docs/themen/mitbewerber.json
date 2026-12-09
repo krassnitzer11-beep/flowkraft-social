@@ -1,0 +1,7 @@
+{
+  "hinweis": "Öffentliche Seiten von Mitbewerbern (Website, Blog, Newsletter-Archiv, RSS). Social-Media-Posts von Mitbewerbern werden NICHT abgerufen (Nutzungsbedingungen von Meta und LinkedIn). Auffällige Posts legt Daniel selbst als Notiz in content/mitbewerber-notizen/ ab.",
+  "mitbewerber": [
+    {"name": "BEISPIEL: Mitbewerber A", "url": "", "rss": "", "notiz": "Name und Adresse eintragen", "beispiel": true},
+    {"name": "BEISPIEL: Mitbewerber B", "url": "", "rss": "", "notiz": "Name und Adresse eintragen", "beispiel": true}
+  ]
+}

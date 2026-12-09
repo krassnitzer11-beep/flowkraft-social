@@ -1,0 +1,49 @@
+{
+  "version": "2026-12-09",
+  "quelle": "docs/flowkraft-voice.md (Abschnitte 8, 10, 11) und Skill flowkraft-brand-voice. Bei Widerspruch gilt voice.md: Du auf allen Social-Kanälen, auch LinkedIn (Daniel, voice.md Abschnitt 13).",
+  "hinweis": "Harte Fehler sperren den Post (Code-Prüfung, kein Modell). Warnungen gehen an den Prüfer, der den Ton bewertet. Neue Wörter einfach in die Listen schreiben.",
+  "verbotene_woerter": [
+    "revolutionieren", "revolutionär", "revolutionäre", "revolutionären", "bahnbrechend", "bahnbrechende", "disruptiv", "disruptive",
+    "game-changer", "game changer", "gamechanger", "next level", "nächstes level", "nächste level", "auf das nächste level", "aufs nächste level",
+    "innovativ", "innovative", "innovativen", "ganzheitlich", "ganzheitliche", "ganzheitlichen",
+    "maßgeschneidert", "maßgeschneiderte", "maßgeschneiderten", "nahtlos", "nahtlose", "nahtlosen",
+    "synergie", "synergien", "effizienz steigern", "effizienzsteigerung", "prozesse optimieren", "ki-power",
+    "zukunft gestalten", "mehrwert", "mehrwert schaffen", "potenziale heben", "potenzial heben",
+    "lass uns eintauchen", "in der heutigen schnelllebigen welt", "zeit ist geld",
+    "darüber hinaus", "des weiteren", "letzte chance", "nur heute", "verpassen sie nicht", "verpass nicht",
+    "spannend", "spannende", "spannenden", "unglaublich", "unglaubliche", "mega",
+    "garantiert", "100 %", "100%", "keine fehler", "unsere kunden sparen", "leverage",
+    "ich hoffe, diese mail erreicht sie gut"
+  ],
+  "verbotene_muster": [
+    {"name": "Gedankenstrich als Stilmittel", "regex": "\\s[–—]\\s|\\s--\\s", "hinweis": "Satz teilen oder Doppelpunkt/Komma nehmen. Bereiche wie 5–50 sind erlaubt."},
+    {"name": "Ausrufezeichen-Kette", "regex": "!{2,}"},
+    {"name": "Platzhalter im Text", "regex": "\\[ZAHL\\]|\\[[A-ZÄÖÜ ]{3,}\\]"},
+    {"name": "Emoji als Aufzählungszeichen", "regex": "(?m)^\\s*[\\u2600-\\u27BF\\U0001F300-\\U0001FAFF]"},
+    {"name": "Sie-Ansprache", "regex": "\\b(Ihnen|Ihrem|Ihren|Ihrer|Ihres)\\b"}
+  ],
+  "warn_muster": [
+    {"name": "„nicht X, sondern Y“", "regex": "\\bnicht\\b[^.!?]{0,60},?\\s+sondern\\b"},
+    {"name": "„Es ist nicht X, es ist Y“", "regex": "\\b(ist|sind) nicht\\b[^.!?]{0,40}[.,]\\s+(es|das) (ist|sind)\\b"},
+    {"name": "Fachbegriff ohne Erklärung prüfen", "regex": "\\b(RAG|LLM|Prompt|API|n8n|Make|Vektordatenbank)\\b"},
+    {"name": "Anglizismus", "regex": "\\b(Use Case|Use-Case|Workflow-Automation|Leads generieren|Insights|Mindset|Benefit)\\b"}
+  ],
+  "pflicht": {
+    "ansprache": "du",
+    "naechster_schritt": "Jeder Feed-Post endet mit dem KI-ROI-Check in der Form pro Kanal aus docs/lead-magnete.md (prüft der Prüfer)."
+  },
+  "ton_regeln": "Ruhig, konkret, wie Daniel es einem Unternehmer am Tresen sagen würde. Kurze Sätze (Schnitt unter 15 Wörtern), Nutzen in Stunden, Euro oder Feierabend, ehrlich über Grenzen, keine Übertreibung, kein Druck, Menschen im Betrieb bleiben vorne, Du-Ansprache, österreichisch-neutrales Deutsch ohne bundesdeutsche Floskeln.",
+  "kanal_regeln": {
+    "bildschirm": {"emojis_max": 0, "hashtags_max": 0},
+    "caption_instagram": {"emojis_max": 1, "hashtags_max": 5, "woerter_min": 50, "woerter_max": 170},
+    "caption_facebook": {"emojis_max": 1, "hashtags_max": 5, "woerter_min": 50, "woerter_max": 180},
+    "linkedin": {"emojis_max": 1, "hashtags_max": 3, "woerter_max": 260},
+    "story": {"emojis_max": 1, "hashtags_max": 0, "woerter_max": 60}
+  },
+  "satzlaenge_warnung_ab": 15,
+  "urteil": {
+    "ton_ok_ab": 7,
+    "ton_korrigieren_ab": 5,
+    "hinweis": "ok = keine harten Fehler und Ton >= 7. korrigieren = harte Fehler oder Ton 5–6: nur die beanstandeten Stellen ändern, dann Code-Prüfung neu. blockiert = Ton < 5 oder nach der Korrektur noch harte Fehler."
+  }
+}

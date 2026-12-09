@@ -1,0 +1,7 @@
+{
+  "hinweis": "Gewichte für den Erfolgswert (Agenten-Ausbau Punkt 2). Erfolg = (Speichern×3 + Teilen×3 + Kommentare×2 + Profilaufrufe×1 + Link-Klicks×5) / Reichweite × 1000. Link-Klicks stehen für ROI-Check-Klicks, solange es keine eigene Messung gibt.",
+  "gewichte": {"saves": 3, "shares": 3, "comments": 2, "profileViews": 1, "clicks": 5},
+  "mindestalter_tage": 7,
+  "mindestanzahl_posts": 6,
+  "ampel": {"gruen_ab": 0.5, "gelb_ab": 0.2}
+}

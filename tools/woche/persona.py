@@ -10,6 +10,9 @@
 
 Regeln (Daniel, 07.12.2026, Werte in "regeln" der JSON), vom Code gerechnet, nicht vom Modell:
   freigeben          Ø "handlung" aller Personas >= freigabe_schwelle (7) UND Prüfer-Textprüfung ok
+                     UND Brand-Voice-Gate ok (brandvoice.json, falls vorhanden)
+  verworfen          Ø unter verwerfen_unter (4): sofort Schluss, wird nicht gerendert
+  manuell prüfen     Ø steigt zwischen zwei Runden um weniger als min_verbesserung (0,5): Schluss, Daniel schaut selbst
   überarbeiten       sonst, solange noch Überarbeitungen übrig sind (höchstens max_ueberarbeitungen = 3)
   nicht freigegeben  nach Runde 1 + 3 Überarbeitungen immer noch nicht frei: wird nicht gerendert
 
@@ -52,6 +55,7 @@ def auswerten(woche):
     namen = {p["id"]: p["spitzname"] for p in CONFIG["personas"]}
     pruef = {(x["tag"], x.get("art", "instagram_post")): x for x in lesen(w / "pruefung-text.json", [])}
     aend = lesen(d / "aenderungen.json", [])
+    bv = {(x["tag"], x["art"]): x for x in lesen(w / "brandvoice.json", {"posts": []})["posts"]}
     posts, ideen = {}, []
     for f in files:
         data = json.loads(f.read_text(encoding="utf-8"))
@@ -76,12 +80,23 @@ def auswerten(woche):
         letzte = runden[-1]; pr = pruef.get((tag, art))
         pr_ok = bool(pr and pr.get("ok"))
         ueberarbeitungen = letzte["runde"] - 1
-        if letzte["schnitt_handlung"] >= R["freigabe_schwelle"] and pr_ok: u = "freigeben"
-        elif ueberarbeitungen < R["max_ueberarbeitungen"]: u = "überarbeiten"; naechste.append((tag, art))
+        bvx = bv.get((tag, art)); bv_ok = bvx is None or bvx.get("ok")   # Brand-Voice-Gate (brandvoice.py), fehlt es, zählt es nicht
+        sch = letzte["schnitt_handlung"]; vor = runden[-2]["schnitt_handlung"] if len(runden) > 1 else None
+        stillstand = vor is not None and sch < R["freigabe_schwelle"] and sch - vor < R.get("min_verbesserung", 0)
+        if sch >= R["freigabe_schwelle"] and pr_ok and bv_ok: u = "freigeben"
+        elif sch < R.get("verwerfen_unter", 0): u = "verworfen"
+        elif bvx and bvx.get("urteil") == "blockiert": u = "nicht freigegeben"
+        elif stillstand: u = "manuell prüfen"
+        elif ueberarbeitungen < R["max_ueberarbeitungen"] or (sch >= R["freigabe_schwelle"] and pr_ok and not bv_ok and bvx.get("urteil") == "korrigieren"):
+            u = "überarbeiten"; naechste.append((tag, art))
         else: u = "nicht freigegeben"
+        k = lambda v: str(v).replace(".", ",")
         grund = "" if u == "freigeben" else (
-            f"Kunden Ø {str(letzte['schnitt_handlung']).replace('.', ',')} (Ziel {R['freigabe_schwelle']})" if letzte["schnitt_handlung"] < R["freigabe_schwelle"]
-            else f"Prüfer: {pr.get('grund', 'Textprüfung fehlt') if pr else 'Textprüfung fehlt'}")
+            f"Kunden Ø {k(sch)}, unter {R['verwerfen_unter']}: verworfen" if u == "verworfen"
+            else f"Kunden Ø {k(vor)} → {k(sch)}, keine Verbesserung um {k(R['min_verbesserung'])}: bitte selbst ansehen" if u == "manuell prüfen"
+            else f"Kunden Ø {k(sch)} (Ziel {R['freigabe_schwelle']})" if sch < R["freigabe_schwelle"]
+            else f"Prüfer: {pr.get('grund', 'Textprüfung fehlt') if pr else 'Textprüfung fehlt'}" if not pr_ok
+            else ("Ton: " + "; ".join(f"{h['regel']} „{h['fund']}“" for h in bvx["harte"][:3])) if bvx.get("harte") else f"Ton {bvx.get('ton')} (Ziel 7)")
         zaehl = {}
         for s in e["hook_stimmen"]:
             g = s.get("gewaehlt")
@@ -92,6 +107,16 @@ def auswerten(woche):
                     "aenderungen": [a for a in aend if a.get("tag") == tag and a.get("art", "instagram_post") == art],
                     "runden": runden})
     out.sort(key=lambda x: (TAGE.get(x["tag"], 9), x["art"]))
+    # Verlauf pro Post: jede Runde mit Text-Änderungen und Scores (Punkt 1 Agenten-Ausbau)
+    vd = w / "persona" / "verlauf"; vd.mkdir(parents=True, exist_ok=True)
+    for x in out:
+        (vd / f'{x["tag"]}-{x["art"]}.json').write_text(json.dumps({
+            "tag": x["tag"], "art": x["art"], "status": x["urteil"], "grund": x["grund"],
+            "score_verlauf": [r["schnitt_handlung"] for r in x["runden"]],
+            "runden": [{"runde": r["runde"], "schnitt_handlung": r["schnitt_handlung"],
+                        "scores": {q["id"]: {kk: q.get(kk) for kk in WERTE} for q in r["reaktionen"]},
+                        "aenderungsgrund": [a for a in x["aenderungen"] if int(a.get("runde", 0) or 0) == r["runde"]]} for r in x["runden"]]},
+            ensure_ascii=False, indent=1), encoding="utf-8")
     res = {"version": CONFIG["version"], "regeln": R, "posts": out, "content_ideen": ideen}
     (w / "persona-check.json").write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding="utf-8")
     for x in out:
