@@ -33,7 +33,7 @@ def netlify_deploy(f, kw):
     base = d.get("ssl_url") or d.get("url"); return f"{base.rstrip('/')}/{slug}/"
 
 
-KAN = {"instagram": "Instagram", "facebook": "Facebook", "linkedin": "LinkedIn"}
+KAN = {"instagram": "Instagram", "facebook": "Facebook", "linkedin": "LinkedIn privat", "linkedin_firma": "LinkedIn Firma (flowkraft)"}
 
 
 def media(urls):
@@ -58,7 +58,7 @@ for r, p in zip(ampel(w, plan), plan["posts"]):
     t = r["tag"]; c, lab = FARBE.get(r["ampel"], ("#9aa7b4", ""))
     tabs.append(f'<button class="tab" data-t="{t}"><span class="dot" style="background:{c}"></span>{t}<small>{r["format"]}</small></button>')
     k = cards.get(t) or ['<p class="sub">Für diesen Tag wurde nichts produziert (Text nicht freigegeben).</p>']
-    tage.append(f'''<section class="tagsec" id="t-{t}"><h2 class="tagh">{t} · {r["format"]}{" + LinkedIn" if r["linkedin"] else ""}: {html.escape(r["hook"] or r["thema"])}</h2>
+    tage.append(f'''<section class="tagsec" id="t-{t}"><h2 class="tagh">{t} · {r["format"]}{" + LinkedIn privat" if r["linkedin"] else ""}{" + LinkedIn Firma" if r.get("linkedin_firma") else ""}: {html.escape(r["hook"] or r["thema"])}</h2>
 <div class="tagbox"><aside class="fb">{tag_feedback_html(w, plan, t)}</aside><div class="row">{"".join(k)}</div></div></section>''')
 
 page = f'''<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">

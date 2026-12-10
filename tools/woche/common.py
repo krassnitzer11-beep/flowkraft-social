@@ -5,6 +5,9 @@ from pathlib import Path
 REPO = Path(__file__).resolve().parents[2]
 SKILL = REPO / "skill" / "flowkraft-motion-skill" / "engine"
 PY = os.environ.get("FK_PY") or str(Path.home() / ".flowkraft-motion" / "venv" / "bin" / "python")
+# LinkedIn-Firmenseite „flowkraft“ (Daniel, 10.12.2026). Nur Posts mit art „linkedin_firma“ gehen dorthin;
+# alle anderen LinkedIn-Posts bleiben auf dem privaten Profil (ohne organizationUrn).
+LINKEDIN_FIRMA = "urn:li:organization:145478221"
 API = "https://api.zernio.com/v2"   # Zernio API v2 (seit 10.12.2026; v1 lief unter zernio.com/api/v1)
 CTX = ssl.create_default_context(cafile="/etc/ssl/cert.pem" if Path("/etc/ssl/cert.pem").exists() else None)
 
@@ -115,7 +118,7 @@ def ampel(w, plan):
         x = a.get(p["tag"], {})
         rows.append({"tag": p["tag"], "format": FORMAT.get(p["format"], p["format"]), "thema": x.get("thema", ""),
                      "hook": x.get("hook") or hook(w, p["texte"]), "ampel": x.get("ampel", ""), "grund": x.get("grund", ""),
-                     "linkedin": bool(p.get("linkedin"))})
+                     "linkedin": bool(p.get("linkedin")), "linkedin_firma": bool(p.get("linkedin_firma"))})
     return rows
 
 
@@ -182,14 +185,14 @@ def ampel_html(rows):
         dot = f'<span style="display:inline-block;width:12px;height:12px;border-radius:50%;background:{c}"></span>'
         sub = H.escape(r["grund"]) if r["grund"] else ""
         tr.append(f'<tr><td style="padding:8px 10px;vertical-align:top">{dot}</td>'
-                  f'<td style="padding:8px 10px;vertical-align:top;white-space:nowrap"><b>{r["tag"]}</b><br><span style="color:#6b7c8c">{r["format"]}{" + LinkedIn" if r["linkedin"] else ""}</span></td>'
+                  f'<td style="padding:8px 10px;vertical-align:top;white-space:nowrap"><b>{r["tag"]}</b><br><span style="color:#6b7c8c">{r["format"]}{" + LinkedIn privat" if r["linkedin"] else ""}{" + LinkedIn Firma" if r.get("linkedin_firma") else ""}</span></td>'
                   f'<td style="padding:8px 10px;vertical-align:top"><b>{H.escape(r["hook"] or r["thema"])}</b>'
                   f'{"<br><span style=color:#6b7c8c>" + sub + "</span>" if sub else ""}</td></tr>')
     return (f'<p style="margin:0 0 8px">{kopf}</p>' if kopf else "") + \
         '<table style="border-collapse:collapse;font:15px/1.4 -apple-system,Segoe UI,sans-serif">' + "".join(tr) + "</table>"
 
 
-KANAL = {"instagram": "Instagram", "facebook": "Facebook", "linkedin": "LinkedIn"}
+KANAL = {"instagram": "Instagram", "facebook": "Facebook", "linkedin": "LinkedIn privat", "linkedin_firma": "LinkedIn Firma"}
 
 
 def letzte_zahlen(w):
@@ -235,7 +238,7 @@ def zahlen_html(z, voll=False):
 
 PERSONA_FARBE = {"freigeben": ("#2e9e6a", "Text freigegeben"), "überarbeiten": ("#d9a21b", "noch in Überarbeitung"),
                  "nicht freigegeben": ("#d0453a", "nicht freigegeben, nicht produziert"), "verwerfen": ("#d0453a", "verwerfen")}
-PERSONA_ART = {"instagram_post": "Post", "linkedin": "LinkedIn", "story": "Story"}
+PERSONA_ART = {"instagram_post": "Post", "linkedin": "LinkedIn privat", "linkedin_firma": "LinkedIn Firma", "story": "Story"}
 
 
 def persona_html(w):

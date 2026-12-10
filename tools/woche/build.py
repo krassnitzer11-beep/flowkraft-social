@@ -44,6 +44,7 @@ for p in plan["posts"]:
         (out / "manifest.json").write_text(json.dumps(man, indent=1, ensure_ascii=False)); continue
     src = w / p["post"]; d = out / p["tag"]; d.mkdir(exist_ok=True); m = {"format": p["format"]}
     if p.get("linkedin"): m["linkedin_text_ok"], m["linkedin_grund"] = GATE["linkedin"][p["tag"]]
+    if p.get("linkedin_firma"): m["linkedin_firma_text_ok"], m["linkedin_firma_grund"] = GATE["linkedin_firma"][p["tag"]]
     if p["format"] == "reel":
         run(SKILL / "flight.py", src, "--out", d, "--keep", d / "_ebenen", "--kanal", "instagram")
         v = next(d.glob("*-flug.mp4")); cover = d / "cover.jpg"

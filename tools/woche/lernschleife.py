@@ -60,7 +60,7 @@ def auswerten():
         score = {(p["tag"], p["art"]): p["schnitt_handlung"] for p in pc.get("posts", [])}
         for d in dr:
             if not d.get("id") or d.get("vorschau"): continue
-            art = ART.get(d.get("typ"), "instagram_post") if d.get("kanal") == "linkedin" or d.get("typ") == "Story" else "instagram_post"
+            art = "linkedin_firma" if d.get("kanal") == "linkedin_firma" else ART.get(d.get("typ"), "instagram_post") if d.get("kanal") == "linkedin" or d.get("typ") == "Story" else "instagram_post"
             if (d["tag"], art) not in score: continue
             st, a = call("GET", f"/metrics/posts?postId={d['id']}")   # API v2: eine Zeile pro Publikation
             zs = [z for z in a.get("data", []) if z.get("syncStatus") not in ("pending", "unavailable")] if st == 200 else []

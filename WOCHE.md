@@ -20,7 +20,7 @@ Arbeite im Repository-Wurzelordner. KW = die kommende Woche (Mo–Sa).
 0. **Themen (Agenten-Ausbau 09.12.2026):** `python3 tools/woche/themen.py sammeln content/KWnn` (RSS, Mitbewerber, Eventkalender, Persona-Einwände der letzten 4 Wochen, alles im Code), dann `recherche` als Trend-, Mitbewerber- und Saison-Agent → `content/KWnn/themen.json`.
 1. **Plan:** `social-media-manager` schreibt `content/KWnn/gegenposition.md` und `content/KWnn/plan.json` (Schema: `tools/woche/PLAN.md`). Grundlage: `themen.json` (Head of Content), Analyse und Lernschleife, Vorwoche, `content/ideen.md`, `docs/`. Danach `python3 tools/woche/themen.py pruefen content/KWnn` (höchstens 1 News-Post, mindestens 1 Einwand-Post, Pflichtfelder, kein Thema doppelt); bei Fehlern Plan korrigieren.
 2. **Recherche:** `recherche` → `content/KWnn/recherche.md`.
-3. **Texte:** `copywriter` → `content/KWnn/texte.md`, und zwar **alles, was der Kunde sieht**: Hook-Varianten, jeder Bildschirmtext jeder Slide bzw. Reel-Station wörtlich (title, script, outline, p, Button-Texte), Caption Instagram, Caption Facebook, LinkedIn-Text, Story-Text.
+3. **Texte:** `copywriter` → `content/KWnn/texte.md`, und zwar **alles, was der Kunde sieht**: Hook-Varianten, jeder Bildschirmtext jeder Slide bzw. Reel-Station wörtlich (title, script, outline, p, Button-Texte), Caption Instagram, Caption Facebook, LinkedIn-Text (privat), am Mittwoch der Text der LinkedIn-Firmenseite, Story-Text.
 
 **Teil B: Textfreigabe (höchstens 3 Überarbeitungen)**
 4. **Runde 1:**
@@ -82,5 +82,5 @@ Daniel führt die Branches bei Gelegenheit in `main` zusammen.
 - Jeder Post endet mit dem KI-ROI-Check, in der Form pro Kanal aus `docs/lead-magnete.md`.
 - Alle Posts um 18:00 Uhr (Wien), Mo–Sa, auf allen Kanälen.
 - Storys automatisch, ohne Sticker (keine Umfrage, keine Frage-Box): die Frage steht als Text in der Story.
-- Reels nur als Drohnenflug. Einzel-Posts als Standbild. LinkedIn: Di Video 4:5, Do Standbild, kein PDF.
+- Reels nur als Drohnenflug. Einzel-Posts als Standbild. LinkedIn privat: Di Video 4:5, Do Standbild, kein PDF. LinkedIn-Firmenseite: Mi, Karussell der Woche als Bilder, eigener Text mit Link. Privat und Firma nie vermischen.
 - Nie selbst veröffentlichen: nur Entwürfe (`isDraft: true`).

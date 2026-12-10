@@ -17,7 +17,7 @@ Regeln (Daniel, 07.12.2026, Werte in "regeln" der JSON), vom Code gerechnet, nic
   nicht freigegeben  nach Runde 1 + 3 Überarbeitungen immer noch nicht frei: wird nicht gerendert
 
 art: instagram_post = ganzer Feed-Post (Hook, Bildschirmtexte aller Slides/Stationen, Captions),
-     story = Story-Text, linkedin = LinkedIn-Text.
+     story = Story-Text, linkedin = LinkedIn-Text privates Profil, linkedin_firma = LinkedIn-Text Firmenseite.
 """
 import json, sys
 from pathlib import Path
@@ -135,7 +135,8 @@ if __name__ == "__main__":
     if len(sys.argv) >= 3 and sys.argv[1] == "prompt":
         p = persona(sys.argv[2]); art = sys.argv[3] if len(sys.argv) > 3 else "instagram_post"
         kv = CONFIG["prompts"]["kontext_vorlagen"]
-        print(fuellen(p, CONFIG["prompts"]["persona_system"], kv.get(art, art)))
+        kontext = kv.get(art) or (kv["linkedin"] + " (Beitrag der Firmenseite flowkraft, nicht von Daniel privat)" if art == "linkedin_firma" else art)
+        print(fuellen(p, CONFIG["prompts"]["persona_system"], kontext))
         print("\n----- Hook-Auswahl -----\n")
         print(fuellen(p, CONFIG["prompts"]["hook_auswahl_system"], kv["hook_auswahl"]))
     elif len(sys.argv) == 3 and sys.argv[1] == "auswerten":
