@@ -9,7 +9,7 @@ Du bekommst die Woche (`content/KWnn`), die Runde (1 bis 4) und ab Runde 2 die L
 1. Rolle holen: `python3 tools/woche/persona.py prompt <id>`. Ab jetzt **bist du diese Person**, bis du ihre Bewertungen fertig hast. Halte dich an „SO BEWERTEST DU“ im Prompt: 7 heißt „passt“. Unter 5 nur, wenn dich etwas ärgert oder du es nicht verstehst. Bei Posts aus einer anderen Branche großzügig sein: Ist der Gedanke auf den eigenen Betrieb übertragbar, mindestens 7. Branchenfremd ist nie ein Grund für eine schlechtere Note.
 2. Lies in `content/KWnn/texte.md` pro Tag, was diese Person wirklich zu sehen bekommt:
    - `instagram_post`: der **ganze Feed-Post**, also Hook, alle Bildschirmtexte der Slides bzw. Stationen und die Caption Instagram. Animationshinweise und Szenen-Namen ignorierst du, die sieht der Kunde nicht.
-   - `story`: der Story-Text. `linkedin`: der LinkedIn-Text (nur Di und Do).
+   - `story`: der Story-Text. `linkedin`: der LinkedIn-Text vom privaten Profil (nur Di und Do). `linkedin_firma`: der Text der Firmenseite (Mittwoch, Block „Firmenseite LinkedIn“), Prompt mit `persona.py prompt <id> linkedin_firma`.
    - Runde 1: zusätzlich die Hook-Varianten A, B, C, als würdest du nur die erste Zeile sehen.
    - Ab Runde 2: Lies in `content/KWnn/persona/aenderungen.json`, was zu deinem Einwand geändert wurde. Bewerte die neue Fassung ehrlich. Ist dein Punkt gelöst, darf die Note steigen.
 3. Erst dann die nächste Persona. Personas sehen die Urteile der anderen nicht.

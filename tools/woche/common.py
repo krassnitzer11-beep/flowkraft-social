@@ -1,11 +1,14 @@
 """Gemeinsame Helfer für den Wochenablauf: Pfade, Zernio-API, Texte aus texte.md."""
-import json, mimetypes, os, re, ssl, sys, urllib.error, urllib.parse, urllib.request
+import json, mimetypes, os, re, ssl, sys, time, urllib.error, urllib.parse, urllib.request, uuid
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[2]
 SKILL = REPO / "skill" / "flowkraft-motion-skill" / "engine"
 PY = os.environ.get("FK_PY") or str(Path.home() / ".flowkraft-motion" / "venv" / "bin" / "python")
-API = "https://zernio.com/api/v1"
+# LinkedIn-Firmenseite „flowkraft“ (Daniel, 10.12.2026). Nur Posts mit art „linkedin_firma“ gehen dorthin;
+# alle anderen LinkedIn-Posts bleiben auf dem privaten Profil (ohne organizationUrn).
+LINKEDIN_FIRMA = "urn:li:organization:145478221"
+API = "https://api.zernio.com/v2"   # Zernio API v2 (seit 10.12.2026; v1 lief unter zernio.com/api/v1)
 CTX = ssl.create_default_context(cafile="/etc/ssl/cert.pem" if Path("/etc/ssl/cert.pem").exists() else None)
 
 
@@ -26,22 +29,55 @@ def key():
     return k
 
 
-def call(method, path, body=None):
-    req = urllib.request.Request(API + path, method=method, data=json.dumps(body).encode() if body is not None else None,
-                                 headers={"Authorization": f"Bearer {key()}", "Content-Type": "application/json"})
-    try:
-        with urllib.request.urlopen(req, timeout=120, context=CTX) as r: return r.status, json.loads(r.read() or b"{}")
-    except urllib.error.HTTPError as e: return e.code, json.loads(e.read() or b"{}")
+def call(method, path, body=None, idem=False):
+    """Ein Zernio-v2-Aufruf. Antwort: (HTTP-Status, JSON). idem=True schickt einen Idempotency-Key
+    (Pflicht beim Anlegen von Posts und Uploads; dieselbe Taste bei Wiederholungen verhindert Doppelte).
+    Wiederholt bis zu 3-mal, wenn Zernio „retryable“ meldet oder 429 schickt (wartet Retry-After)."""
+    h = {"Authorization": f"Bearer {key()}"}
+    if body is not None: h["Content-Type"] = "application/json"
+    if idem: h["Idempotency-Key"] = str(uuid.uuid4())
+    for versuch in range(4):
+        req = urllib.request.Request(API + path, method=method, data=json.dumps(body).encode() if body is not None else None, headers=h)
+        try:
+            with urllib.request.urlopen(req, timeout=120, context=CTX) as r: return r.status, json.loads(r.read() or b"{}")
+        except urllib.error.HTTPError as e:
+            try: d = json.loads(e.read() or b"{}")
+            except ValueError: d = {}
+            err = d.get("error") or {}
+            if versuch < 3 and (e.code == 429 or err.get("retryable") or (e.code == 409 and err.get("code") == "idempotency_conflict")):
+                time.sleep(min(int(e.headers.get("Retry-After") or 2 ** (versuch + 1)), 60)); continue
+            return e.code, d
+
+
+def fehler(r):
+    """Kurztext eines v2-Fehlers für die Ausgabe."""
+    e = (r or {}).get("error") or {}
+    return f"{e.get('code', '')}: {e.get('message', '')}".strip(": ") or str(r)[:200]
+
+
+def alle(path):
+    """Alle Seiten einer v2-Liste (cursor/limit) als eine Liste von data-Einträgen."""
+    out, cursor = [], None
+    while True:
+        sep = "&" if "?" in path else "?"
+        st, r = call("GET", path + (f"{sep}cursor={urllib.parse.quote(cursor)}" if cursor else ""))
+        if st != 200: sys.exit(f"Zernio {path}: HTTP {st} {fehler(r)}")
+        out += r.get("data", []); pg = r.get("pagination") or {}
+        cursor = pg.get("nextCursor")
+        if not pg.get("hasMore") or not cursor: return out
 
 
 def upload(path, ctype=None):
+    """Lädt eine Datei zu Zernio (v2: Upload anlegen, Datei hochladen, bestätigen) und gibt die öffentliche URL zurück."""
     path = Path(path); ctype = ctype or mimetypes.guess_type(path.name)[0] or "application/octet-stream"
-    st, pre = call("POST", "/media/presign", {"filename": path.name, "contentType": ctype, "size": path.stat().st_size})
-    if st != 200: sys.exit(f"Upload-Anfrage fehlgeschlagen ({st}): {pre}")
-    put = urllib.request.Request(pre["uploadUrl"], method="PUT", data=path.read_bytes(), headers={"Content-Type": ctype})
+    st, up = call("POST", "/media/uploads", {"filename": path.name, "contentType": ctype, "size": path.stat().st_size}, idem=True)
+    if st != 201: sys.exit(f"Upload-Anfrage fehlgeschlagen ({st}): {fehler(up)}")
+    put = urllib.request.Request(up["uploadUrl"], method="PUT", data=path.read_bytes(), headers={"Content-Type": ctype})
     with urllib.request.urlopen(put, timeout=600, context=CTX) as r:
-        if r.status != 200: sys.exit(f"Upload fehlgeschlagen: {path.name}")
-    return pre["publicUrl"]
+        if r.status not in (200, 201): sys.exit(f"Upload fehlgeschlagen: {path.name}")
+    st, ok = call("POST", f"/media/uploads/{up['id']}/complete")
+    if st != 200: sys.exit(f"Upload nicht bestätigt ({st}): {fehler(ok)}")
+    return ok.get("url") or up["url"]
 
 
 def text(w, day, block):
@@ -53,8 +89,8 @@ def text(w, day, block):
 
 
 def accounts():
-    accs = call("GET", "/accounts")[1].get("accounts", [])
-    return {a.get("platform"): a["_id"] for a in accs}
+    """Verbundene Konten: {plattform: konto-id}. Getrennte Konten zählen nicht (dort entsteht kein Entwurf)."""
+    return {a["platform"]: a["id"] for a in alle("/accounts?limit=100") if a.get("status") == "connected"}
 
 
 def hook(w, day):
@@ -82,7 +118,7 @@ def ampel(w, plan):
         x = a.get(p["tag"], {})
         rows.append({"tag": p["tag"], "format": FORMAT.get(p["format"], p["format"]), "thema": x.get("thema", ""),
                      "hook": x.get("hook") or hook(w, p["texte"]), "ampel": x.get("ampel", ""), "grund": x.get("grund", ""),
-                     "linkedin": bool(p.get("linkedin"))})
+                     "linkedin": bool(p.get("linkedin")), "linkedin_firma": bool(p.get("linkedin_firma"))})
     return rows
 
 
@@ -149,14 +185,14 @@ def ampel_html(rows):
         dot = f'<span style="display:inline-block;width:12px;height:12px;border-radius:50%;background:{c}"></span>'
         sub = H.escape(r["grund"]) if r["grund"] else ""
         tr.append(f'<tr><td style="padding:8px 10px;vertical-align:top">{dot}</td>'
-                  f'<td style="padding:8px 10px;vertical-align:top;white-space:nowrap"><b>{r["tag"]}</b><br><span style="color:#6b7c8c">{r["format"]}{" + LinkedIn" if r["linkedin"] else ""}</span></td>'
+                  f'<td style="padding:8px 10px;vertical-align:top;white-space:nowrap"><b>{r["tag"]}</b><br><span style="color:#6b7c8c">{r["format"]}{" + LinkedIn privat" if r["linkedin"] else ""}{" + LinkedIn Firma" if r.get("linkedin_firma") else ""}</span></td>'
                   f'<td style="padding:8px 10px;vertical-align:top"><b>{H.escape(r["hook"] or r["thema"])}</b>'
                   f'{"<br><span style=color:#6b7c8c>" + sub + "</span>" if sub else ""}</td></tr>')
     return (f'<p style="margin:0 0 8px">{kopf}</p>' if kopf else "") + \
         '<table style="border-collapse:collapse;font:15px/1.4 -apple-system,Segoe UI,sans-serif">' + "".join(tr) + "</table>"
 
 
-KANAL = {"instagram": "Instagram", "facebook": "Facebook", "linkedin": "LinkedIn"}
+KANAL = {"instagram": "Instagram", "facebook": "Facebook", "linkedin": "LinkedIn privat", "linkedin_firma": "LinkedIn Firma"}
 
 
 def letzte_zahlen(w):
@@ -202,7 +238,7 @@ def zahlen_html(z, voll=False):
 
 PERSONA_FARBE = {"freigeben": ("#2e9e6a", "Text freigegeben"), "überarbeiten": ("#d9a21b", "noch in Überarbeitung"),
                  "nicht freigegeben": ("#d0453a", "nicht freigegeben, nicht produziert"), "verwerfen": ("#d0453a", "verwerfen")}
-PERSONA_ART = {"instagram_post": "Post", "linkedin": "LinkedIn", "story": "Story"}
+PERSONA_ART = {"instagram_post": "Post", "linkedin": "LinkedIn privat", "linkedin_firma": "LinkedIn Firma", "story": "Story"}
 
 
 def persona_html(w):

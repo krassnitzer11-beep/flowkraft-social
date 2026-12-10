@@ -89,6 +89,8 @@ def kundentexte(sec):
         if b: teile.append(("instagram_post", kanal, b))
     li = block(sec, "LinkedIn")
     if li: teile.append(("linkedin", "linkedin", li))
+    lf = block(sec, "Firmenseite LinkedIn")   # Firmenseite „flowkraft“, eigener Text, Link zum KI-ROI-Check erlaubt
+    if lf: teile.append(("linkedin_firma", "linkedin", lf))
     st = re.search(r"(?m)^\*\*Story:?\*\*:?\s*(.+)$", sec)
     if st: teile.append(("story", "story", st.group(1).strip()))
     return teile

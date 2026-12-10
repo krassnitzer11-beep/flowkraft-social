@@ -1,3 +1,5 @@
+> Hinweis 10.12.2026: Diese Testskripte nutzen noch Zernio API v1 (läuft weiter, Support bis 07.03.2027). Der Wochenbetrieb (`tools/woche/`) ist auf v2 umgestellt.
+
 # Zernio-Test · Anleitung
 
 ## Was du machst (etwa 10 Minuten)

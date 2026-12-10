@@ -3,47 +3,64 @@
 
   python3 tools/woche/analyse.py [tage=7]  -> out/analyse-roh.json
 
-Zernio holt die Kennzahlen erst beim ersten Abruf von der Plattform und antwortet so lange mit
-HTTP 202 („syncStatus: pending“). Deshalb: erst alle Posts anstoßen, dann bis zu RUNDEN-mal mit
-Pause nachfragen. Posts auf Kanälen, die in Zernio nicht (mehr) verbunden sind, liefern nie Zahlen
-und werden als solche markiert statt als „keine Daten“.
+Zernio holt die Kennzahlen erst beim ersten Abruf von der Plattform. Bis dahin steht bei der
+Publikation „syncStatus: pending“ (API v2; v1 antwortete mit HTTP 202). Deshalb: erst alle Posts anstoßen,
+dann bis zu RUNDEN-mal mit Pause nachfragen. Posts auf Kanälen, die in Zernio nicht (mehr) verbunden sind,
+liefern nie Zahlen und werden als solche markiert statt als „keine Daten“.
 """
 import json, sys, time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
-from common import REPO, accounts, call
+from common import REPO, accounts, alle, call, fehler
 
 RUNDEN, PAUSE = 6, 60
 tage = int(sys.argv[1]) if len(sys.argv) > 1 else 7
 seit = datetime.now(timezone.utc) - timedelta(days=tage)
-verbunden = set(accounts())
-st, r = call("GET", "/posts?status=published&limit=100")
-posts = [p for p in r.get("posts", []) if (p.get("publishedAt") or p.get("scheduledFor") or "") >= seit.isoformat()[:19]]
+acc = accounts(); verbunden = set(acc)
+heute = datetime.now(timezone.utc)
+Z = lambda d: d.strftime("%Y-%m-%dT%H:%M:%SZ")
+pub = lambda p: max((q.get("publishedAt") or "" for q in p.get("platforms", [])), default="") or p.get("scheduledFor") or ""
+posts = [p for p in alle(f"/posts?status=published&fromDate={Z(seit)}&toDate={Z(heute)}&limit=100") if pub(p) >= seit.isoformat()[:19]]
 
 roh = {}
 for p in posts:
     kan = [q.get("platform") for q in p.get("platforms", [])]
-    roh[p["_id"]] = {"id": p["_id"], "text": (p.get("content") or "")[:120], "kanaele": kan,
-                     "veroeffentlicht": p.get("publishedAt"), "analytics": None, "status": "offen"}
+    roh[p["id"]] = {"id": p["id"], "text": (p.get("content") or "")[:120], "kanaele": kan,
+                    "veroeffentlicht": pub(p), "analytics": None, "status": "offen"}
     if not any(k in verbunden for k in kan):
-        roh[p["_id"]]["status"] = "Kanal in Zernio nicht verbunden, keine Zahlen möglich"
+        roh[p["id"]]["status"] = "Kanal in Zernio nicht verbunden, keine Zahlen möglich"
 
 
-def abrufen(pid):
-    a_st, a = call("GET", f"/analytics?postId={pid}")
-    e = roh[pid]
-    if a_st == 200:
-        e["analytics"] = a.get("analytics"); e["plattformen"] = a.get("platformAnalytics"); e["status"] = "ok"
-    elif a_st == 202:
-        e["status"] = "wird noch synchronisiert"
-    else:
-        e["status"] = f"Fehler HTTP {a_st}: {a.get('error') or a.get('message') or ''}"[:160]
+def abrufen(ids):
+    """Kennzahlen für bis zu 100 Posts auf einmal (v2: GET /metrics/posts, eine Zeile pro Publikation)."""
+    for i in range(0, len(ids), 100):
+        teil = ids[i:i + 100]
+        st, r = call("GET", "/metrics/posts?postId=" + ",".join(teil) + "&limit=100")
+        if st != 200:
+            for pid in teil: roh[pid]["status"] = f"Fehler HTTP {st}: {fehler(r)}"[:160]
+            continue
+        zeilen = {}
+        for z in r.get("data", []): zeilen.setdefault(z["postId"], []).append(z)
+        for pid in teil:
+            e, zs = roh[pid], zeilen.get(pid, [])
+            if not zs: e["status"] = "keine Zahlen (Post bei Zernio nicht gefunden)"; continue
+            if any(z.get("syncStatus") == "pending" for z in zs): e["status"] = "wird noch synchronisiert"; continue
+            zs = [z for z in zs if z.get("syncStatus") != "unavailable"]   # Plattform liefert für diesen Post keine Zahlen
+            if not zs: e["status"] = "Plattform liefert für diesen Post keine Zahlen"; continue
+            fehl = [z.get("syncError") for z in zs if z.get("syncError")]
+            if fehl and len(fehl) == len(zs): e["status"] = f"Fehler: {fehl[0]}"[:160]; continue
+            summe = {}
+            for z in zs:
+                for k, v in (z.get("metrics") or {}).items():
+                    if isinstance(v, (int, float)): summe[k] = summe.get(k, 0) + v
+            e["analytics"] = summe; e["plattformen"] = zs; e["status"] = "ok"
+            e["veroeffentlicht"] = e["veroeffentlicht"] or zs[0].get("publishedAt")
 
 
 offen = [pid for pid, e in roh.items() if e["status"] == "offen"]
 for runde in range(RUNDEN):
-    for pid in offen: abrufen(pid)
+    abrufen(offen)
     offen = [pid for pid in offen if roh[pid]["status"] == "wird noch synchronisiert"]
     print(f"Runde {runde + 1}: {len(roh) - len(offen)} fertig, {len(offen)} warten noch")
     if not offen: break
@@ -59,10 +76,9 @@ print(len(roh), "Posts ->", f); [print(" ", n, "×", s) for s, n in zaehl.items(
 
 # Wochen-Kennzahlen für Daniel (Mail und Freigabeseite): content/analysen/KWnn-zahlen.json
 # Der Analyst ergänzt danach nur das Feld "lernpunkt" (ein Satz, was das Team daraus ändert).
-heute = datetime.now(timezone.utc)
 kw = heute.astimezone().isocalendar()[1]
-_, fs = call("GET", f"/accounts/follower-stats?fromDate={seit.date()}&toDate={heute.date()}")
-follower = [{"kanal": a["platform"], "aktuell": a.get("currentFollowers"), "zuwachs": a.get("growth")} for a in fs.get("accounts", []) if a.get("isActive")]
+fs = alle(f"/metrics/accounts?accountId={','.join(acc.values())}&metrics=followers,followersGrowth&fromDate={seit.date()}&toDate={heute.date()}") if acc else []
+follower = [{"kanal": a["platform"], "aktuell": (a.get("metrics") or {}).get("followers"), "zuwachs": (a.get("metrics") or {}).get("followersGrowth")} for a in fs]
 zeilen = []
 for e in roh.values():
     a = e.get("analytics") or {}
