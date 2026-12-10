@@ -62,11 +62,16 @@ def auswerten():
             if not d.get("id") or d.get("vorschau"): continue
             art = ART.get(d.get("typ"), "instagram_post") if d.get("kanal") == "linkedin" or d.get("typ") == "Story" else "instagram_post"
             if (d["tag"], art) not in score: continue
-            st, a = call("GET", f"/analytics?postId={d['id']}")
-            if st != 200: continue
-            pub = a.get("publishedAt")
+            st, a = call("GET", f"/metrics/posts?postId={d['id']}")   # API v2: eine Zeile pro Publikation
+            zs = [z for z in a.get("data", []) if z.get("syncStatus") not in ("pending", "unavailable")] if st == 200 else []
+            if not zs: continue
+            pub = zs[0].get("publishedAt")
             if not pub or (jetzt - dt.datetime.fromisoformat(pub.replace("Z", "+00:00"))).days < CFG["mindestalter_tage"]: continue
-            an = a.get("analytics") or {}; reich = an.get("reach") or an.get("impressions") or 0
+            an = {}
+            for z in zs:
+                for k, v in (z.get("metrics") or {}).items():
+                    if isinstance(v, (int, float)): an[k] = an.get(k, 0) + v
+            reich = an.get("reach") or an.get("impressions") or 0
             if not reich: continue
             wert = sum(G[k] * (an.get(k) or 0) for k in G) / reich * 1000
             posts.append({"woche": kw, "tag": d["tag"], "kanal": d["kanal"], "art": art, "id": d["id"], "persona_score": score[(d["tag"], art)],

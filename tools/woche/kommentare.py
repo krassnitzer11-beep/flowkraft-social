@@ -15,10 +15,10 @@ Datenschutz: gespeichert werden nur Kommentar-Text, Kommentar-ID, Post-ID und Be
 auf der geschützten Netlify-Seite (online immer nur die neueste; frühere Fassungen hebt Netlify als Deploys auf, die nach
 90 Tagen automatisch gelöscht werden, siehe common.netlify_seite). Im Repository stehen keine Namen und keine Kommentartexte.
 """
-import datetime as dt, html as H, json, os, sys, urllib.request
+import datetime as dt, html as H, json, os, sys, urllib.parse, urllib.request
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
-from common import CTX, REPO, call, netlify_seite
+from common import CTX, REPO, alle, call, fehler, netlify_seite
 import brandvoice
 
 OUT = REPO / "out"; ROH = OUT / "kommentare-roh.json"; AUS = OUT / "kommentare-auswertung.json"
@@ -28,18 +28,13 @@ FARBE = {"positiv": "#2e9e6a", "neutral": "#9aa7b4", "negativ": "#d9a21b", "krit
 
 def abrufen(tage):
     seit = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=tage)).isoformat()[:19] + "Z"
-    posts, cursor = [], None
-    while True:
-        st, r = call("GET", f"/inbox/comments?since={seit}&minComments=1&limit=50" + (f"&cursor={cursor}" if cursor else ""))
-        if st != 200: sys.exit(f"Zernio Inbox HTTP {st}: {r}")
-        posts += r.get("data", []); cursor = (r.get("pagination") or {}).get("nextCursor")
-        if not cursor: break
+    posts = alle(f"/comments/posts?since={seit}&minComments=1&limit=50")   # API v2
     roh = []
     for p in posts:
         if p.get("platform") not in KAN: continue
-        st, r = call("GET", f"/inbox/comments/{p['id']}?accountId={p['accountId']}&limit=100")
-        if st != 200: print(f"  Post {p['id']}: HTTP {st}"); continue
-        for c in r.get("comments", []):
+        st, r = call("GET", f"/comments?accountId={p['accountId']}&postId={urllib.parse.quote(p['id'])}&limit=100")
+        if st != 200: print(f"  Post {p['id']}: HTTP {st} {fehler(r)}"); continue
+        for c in r.get("data", []):
             von = c.get("from") or {}
             if von.get("isOwner"): continue
             beantwortet = any((x.get("from") or {}).get("isOwner") for x in c.get("replies") or [])

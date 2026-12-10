@@ -5,7 +5,7 @@
 
 Jeder Post hat „Freigeben“ / „Nicht posten“. Ein Klick ruft den Make-Webhook MAKE_APPROVE_URL auf:
   ?id=<Zernio-ID>&zeit=<YYYY-MM-DDTHH:MM:SS>&aktion=ok|stop
-Make setzt bei ok den Zernio-Entwurf auf eingeplant (PUT /v1/posts/{id} mit isDraft=false, scheduledFor, timezone).
+Make setzt bei ok den Zernio-Entwurf auf eingeplant (Zernio API v2: PATCH /v2/posts/{id} mit isDraft=false, scheduledFor, timezone).
 """
 import html, json, os, sys
 from pathlib import Path

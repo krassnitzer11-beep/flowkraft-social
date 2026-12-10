@@ -9,7 +9,7 @@ Eingeplant wird erst über die Freigabeseite (Make-Webhook setzt isDraft=false +
 import json, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
-from common import accounts, call, text, upload, week
+from common import accounts, call, fehler, text, upload, week
 
 w, plan, out = week(sys.argv[1])
 man = json.loads((out / "manifest.json").read_text()); acc = accounts(); res = []
@@ -29,9 +29,10 @@ def draft(tag, kanal, when, content, media, extra=None, typ=''):
         else: print(f"  {kanal} nicht verbunden, übersprungen")
         return
     plat = {"platform": kanal, "accountId": acc[kanal], **(extra or {})}
-    body = {"isDraft": True, "content": content, "mediaItems": media, "platforms": [plat]}
-    st, r = call("POST", "/posts", body); pid = r.get("post", {}).get("_id")
-    print(f"{tag} {kanal}: HTTP {st} {'Entwurf' if pid else r}")
+    body = {"isDraft": True, "mediaItems": media, "platforms": [plat]}
+    if content: body["content"] = content   # Storys ohne Text: v2 will das Feld dann gar nicht
+    st, r = call("POST", "/posts", body, idem=True); pid = r.get("id") if st in (200, 201) else None
+    print(f"{tag} {kanal}: HTTP {st} {'Entwurf' if pid else fehler(r)}")
     if pid: res.append({"tag": tag, "kanal": kanal, "typ": typ, "zeit": when, "id": pid, "text": content, "medien": [x["url"] for x in media]})
 
 
@@ -45,7 +46,7 @@ for p in plan["posts"]:
     fb = [{"type": TYPE(x), "url": up(x)} for x in m["facebook"]]
     ig_extra = {}
     if m.get("cover"):
-        cu = up(m["cover"]); ig_extra = {"platformSpecificData": {"instagramThumbnail": cu}}; fb[0]["thumbnail"] = cu
+        cu = up(m["cover"]); ig_extra = {"platformOptions": {"thumbnailUrl": cu}}; fb[0]["thumbnail"] = cu
     T_IG = {"reel": "Reel", "karussell": "Karussell", "post": "Standbild-Post"}[p["format"]]
     T_FB = {"reel": "Reel", "karussell": "Bildergalerie", "post": "Standbild-Post"}[p["format"]]
     draft(p["tag"], "instagram", when, cap, ig, ig_extra, T_IG)
@@ -67,8 +68,8 @@ for p in plan["posts"]:
     pfad = st.get(str(k)) if isinstance(st, dict) else (st[k - 1] if k and k <= len(st) else None)   # alt: Liste
     if k and pfad:
         sv = {"type": "video", "url": up(pfad)}; when = f"{p['datum']}T{p['zeit']}:00"
-        draft(p["tag"], "instagram", when, "", [sv], {"platformSpecificData": {"contentType": "story"}}, "Story")
-        draft(p["tag"], "facebook", when, "", [sv], {"platformSpecificData": {"contentType": "story"}}, "Story")
+        draft(p["tag"], "instagram", when, "", [sv], {"platformOptions": {"contentType": "story"}}, "Story")
+        draft(p["tag"], "facebook", when, "", [sv], {"platformOptions": {"contentType": "story"}}, "Story")
 (out / "drafts.json").write_text(json.dumps(res, indent=1, ensure_ascii=False))
 (w / "drafts.json").write_text(json.dumps(res, indent=1, ensure_ascii=False))
 print(len(res), "Entwürfe angelegt ->", out / "drafts.json")

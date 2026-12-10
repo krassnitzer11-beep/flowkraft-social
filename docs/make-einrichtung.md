@@ -15,8 +15,8 @@ Wird von den Knöpfen der Freigabeseite aufgerufen und plant den Post in Zernio 
 3. Zweites Modul: **Router**.
 4. **Weg 1 „Freigeben“**: Filter (Schraubenschlüssel auf der Linie): Bedingung `aktion` *Equal to* `ok`, zweite Bedingung `id` *Matches pattern* `^[0-9a-f]{24}$`.
    Modul **HTTP → Make a request**:
-   - URL: `https://zernio.com/api/v1/posts/{{1.id}}`
-   - Method: `PUT`
+   - URL: `https://api.zernio.com/v2/posts/{{1.id}}`
+   - Method: `PATCH` (Zernio API v2; bis 10.12.2026 stand hier v1 mit `PUT`)
    - Headers: `Authorization` = `Bearer ` + dein Zernio-Schlüssel (aus `~/.flowkraft-motion/zernio.env`), `Content-Type` = `application/json`
    - Body type: `Raw`, Content type `JSON (application/json)`
    - Request content:
