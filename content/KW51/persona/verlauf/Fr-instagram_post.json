@@ -1,0 +1,145 @@
+{
+ "tag": "Fr",
+ "art": "instagram_post",
+ "status": "manuell prüfen",
+ "grund": "Kunden Ø 5,6 → 5,4, keine Verbesserung um 0,5: bitte selbst ansehen",
+ "score_verlauf": [
+  5.6,
+  5.4
+ ],
+ "runden": [
+  {
+   "runde": 1,
+   "schnitt_handlung": 5.6,
+   "scores": {
+    "wolfgang": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 7,
+     "relevanz": 7,
+     "vertrauen": 5,
+     "handlung": 5
+    },
+    "sabine": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 6,
+     "relevanz": 7,
+     "vertrauen": 5,
+     "handlung": 6
+    },
+    "harald": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 7,
+     "relevanz": 7,
+     "vertrauen": 5,
+     "handlung": 5
+    },
+    "andrea": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 6,
+     "relevanz": 7,
+     "vertrauen": 5,
+     "handlung": 6
+    },
+    "katrin": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 7,
+     "relevanz": 8,
+     "vertrauen": 6,
+     "handlung": 6
+    }
+   },
+   "aenderungsgrund": []
+  },
+  {
+   "runde": 2,
+   "schnitt_handlung": 5.4,
+   "scores": {
+    "wolfgang": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 6,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 5
+    },
+    "sabine": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 7,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 6
+    },
+    "harald": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 6,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 5
+    },
+    "andrea": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 6,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 5
+    },
+    "katrin": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 6,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 6
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Fr",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "wolfgang",
+     "einwand": "Der Fall ist in Deutschland, ein Werkstatt-Beispiel fehlt.",
+     "aenderung": "Der Fall ist auf einen Satz gekürzt, die Caption nennt jetzt die Abholung in der Werkstatt als Beispiel für Erinnerungen."
+    },
+    {
+     "tag": "Fr",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "sabine",
+     "einwand": "Für ältere Kundinnen zu technisch, ein Satz zum Weitersagen fehlt.",
+     "aenderung": "Caption gibt jetzt den Satz vor: „Von mir kommt nie ein Zahlungslink. Im Zweifel ruf an.“"
+    },
+    {
+     "tag": "Fr",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "harald",
+     "einwand": "Bezug zu Rechnungen und Zahlungsdaten fehlt.",
+     "aenderung": "Caption sagt jetzt „neue Kontodaten nie per Nachricht“."
+    },
+    {
+     "tag": "Fr",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "andrea",
+     "einwand": "Darf sie Gesundheitsdaten per WhatsApp schicken.",
+     "aenderung": "Caption ergänzt „Keine Befunde oder Mieterdaten im Text.“ und dass vorab beim Datenschutz geklärt wird, was in Erinnerungen stehen darf."
+    },
+    {
+     "tag": "Fr",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "katrin",
+     "einwand": "Wo bleiben Mieterdaten, Datenschutz-Check fehlt.",
+     "aenderung": "Caption sagt jetzt: keine Mieterdaten im Text, und was in Erinnerungen stehen darf, klärst du vorab beim Datenschutz."
+    },
+    {
+     "tag": "Fr",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "pruefer",
+     "einwand": "„Ob deine Erinnerungen schon so laufen, kannst du im KI-ROI-Check durchgehen“ verspricht eine Prüfung, die der Check nicht liefert; „eine Regel“ mit vier Punkten wirkt holprig.",
+     "aenderung": "In beiden Captions ersetzt durch „Wo dir im Büro sonst Zeit hängen bleibt, zeigt der KI-ROI-Check.“, die Aufzählung beginnt mit „Vier Dinge helfen beim Erkennen.“"
+    }
+   ]
+  }
+ ]
+}

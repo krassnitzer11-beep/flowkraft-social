@@ -1,0 +1,221 @@
+{
+ "tag": "Di",
+ "art": "story",
+ "status": "freigeben",
+ "grund": "",
+ "score_verlauf": [
+  4.4,
+  5.6,
+  7.4
+ ],
+ "runden": [
+  {
+   "runde": 1,
+   "schnitt_handlung": 4.4,
+   "scores": {
+    "wolfgang": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 7,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 5
+    },
+    "sabine": {
+     "aufmerksamkeit": 4,
+     "verstaendnis": 6,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 3
+    },
+    "harald": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 7,
+     "relevanz": 8,
+     "vertrauen": 6,
+     "handlung": 5
+    },
+    "andrea": {
+     "aufmerksamkeit": 5,
+     "verstaendnis": 6,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 4
+    },
+    "katrin": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 6,
+     "relevanz": 8,
+     "vertrauen": 6,
+     "handlung": 5
+    }
+   },
+   "aenderungsgrund": []
+  },
+  {
+   "runde": 2,
+   "schnitt_handlung": 5.6,
+   "scores": {
+    "wolfgang": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 7,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 6
+    },
+    "sabine": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 7,
+     "relevanz": 6,
+     "vertrauen": 6,
+     "handlung": 5
+    },
+    "harald": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 7,
+     "relevanz": 6,
+     "vertrauen": 6,
+     "handlung": 5
+    },
+    "andrea": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 7,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 6
+    },
+    "katrin": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 7,
+     "relevanz": 8,
+     "vertrauen": 6,
+     "handlung": 6
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Di",
+     "art": "story",
+     "runde": 2,
+     "persona": "wolfgang",
+     "einwand": "Keine Zeit zum Schreiben, eine Zeitersparnis-Zahl fehlt.",
+     "aenderung": "Nutzen steht jetzt im ersten Satz (einmal abgelegt, nie am Wochenende gesucht); Stundenzahl nicht umgesetzt: unbelegt."
+    },
+    {
+     "tag": "Di",
+     "art": "story",
+     "runde": 2,
+     "persona": "sabine",
+     "einwand": "Kaum Bezug zum Salon.",
+     "aenderung": "Story nennt jetzt „Farbe für den Salon“ als Beleg; Terminanfrage nicht umgesetzt, weil das Thema am Donnerstag läuft."
+    },
+    {
+     "tag": "Di",
+     "art": "story",
+     "runde": 2,
+     "persona": "harald",
+     "einwand": "Nutzen fehlt in der Story selbst.",
+     "aenderung": "Story beginnt jetzt mit dem Nutzen: jeder Beleg beim Eingang in einen fixen Ordner, einmal abgelegt."
+    },
+    {
+     "tag": "Di",
+     "art": "story",
+     "runde": 2,
+     "persona": "andrea",
+     "einwand": "Kein konkreter Nutzen für Einzelpersonen.",
+     "aenderung": "Story sagt jetzt „nie am Wochenende gesucht“, das trifft gerade den Ein-Personen-Betrieb."
+    },
+    {
+     "tag": "Di",
+     "art": "story",
+     "runde": 2,
+     "persona": "katrin",
+     "einwand": "Nutzen für die Nebenkostenabrechnung fehlt.",
+     "aenderung": "Story nennt jetzt „Rechnungen fürs Abrechnungsjahr“ als Beispiel."
+    }
+   ]
+  },
+  {
+   "runde": 3,
+   "schnitt_handlung": 7.4,
+   "scores": {
+    "wolfgang": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 7,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 7
+    },
+    "sabine": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 6,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 7
+    },
+    "harald": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 7,
+     "relevanz": 8,
+     "vertrauen": 6,
+     "handlung": 8
+    },
+    "andrea": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 7,
+     "relevanz": 8,
+     "vertrauen": 7,
+     "handlung": 8
+    },
+    "katrin": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 7,
+     "relevanz": 8,
+     "vertrauen": 6,
+     "handlung": 7
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Di",
+     "art": "story",
+     "runde": 3,
+     "persona": "wolfgang",
+     "einwand": "Zeitersparnis fehlt, Handgriff soll in einem Satz stehen.",
+     "aenderung": "Story beginnt mit dem Handgriff: „Eine Eingangsrechnung kommt per Mail, du speicherst sie gleich in einen fixen Ordner.“; Zeitangabe nicht umgesetzt: unbelegt."
+    },
+    {
+     "tag": "Di",
+     "art": "story",
+     "runde": 3,
+     "persona": "sabine",
+     "einwand": "Frage nur nach Belegen, nicht nach dem Papierkram im Salon.",
+     "aenderung": "Frage lautet jetzt „Welcher Papierkram nervt dich am meisten?“, Salon-Beispiel bleibt."
+    },
+    {
+     "tag": "Di",
+     "art": "story",
+     "runde": 3,
+     "persona": "harald",
+     "einwand": "Eingangsrechnungen als Beispiel fehlen.",
+     "aenderung": "Eingangsrechnung ist jetzt das Beispiel im ersten Satz, Ersatzteile sind gestrichen."
+    },
+    {
+     "tag": "Di",
+     "art": "story",
+     "runde": 3,
+     "persona": "andrea",
+     "einwand": "Honorarnoten statt Ersatzteile.",
+     "aenderung": "Story nennt jetzt „Honorarnote“ statt Ersatzteile."
+    },
+    {
+     "tag": "Di",
+     "art": "story",
+     "runde": 3,
+     "persona": "katrin",
+     "einwand": "Wo die Belege liegen und wer Zugriff hat.",
+     "aenderung": "Story sagt jetzt „Vorher festlegen: wo der Ordner liegt und wer Zugriff hat.“, ohne eigene Datenschutz-Zusage."
+    }
+   ]
+  }
+ ]
+}

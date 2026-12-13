@@ -1,0 +1,674 @@
+[
+  {
+    "tag": "Mo",
+    "art": "instagram_post",
+    "runde": 2,
+    "persona": "wolfgang",
+    "einwand": "Was hat KI mit dem Zettel zu tun, und eine Zahl zur Zeitersparnis fehlt.",
+    "aenderung": "Caption sagt jetzt „KI klingt groß. Der KI-ROI-Check fragt einfach, wo dir im Büro sonst etwas durchrutscht.“; Umbenennen des Checks und Beispielzahl nicht umgesetzt: Name ist fest, und es gibt keine belegte Zahl, die einzige Beispielrechnung der Woche steht am Samstag."
+  },
+  {
+    "tag": "Mo",
+    "art": "instagram_post",
+    "runde": 2,
+    "persona": "sabine",
+    "einwand": "Bei ihr ist es das Terminbuch, und Kundinnen wollen eine Stimme statt eines Ablaufs.",
+    "aenderung": "Terminbuch steht jetzt auf Slide 2 und in der Caption, Slide 6 und Caption sagen klar: Den Anruf machst weiter du, persönlich."
+  },
+  {
+    "tag": "Mo",
+    "art": "instagram_post",
+    "runde": 2,
+    "persona": "harald",
+    "einwand": "Unklar, wo die Liste im Angebotsprozess sitzt, und keine Zahl verlorener Angebote.",
+    "aenderung": "Caption nennt jetzt konkret „das Angebot nach der Besichtigung schicken“; Zahl verlorener Angebote nicht umgesetzt: unbelegt laut recherche.md."
+  },
+  {
+    "tag": "Mo",
+    "art": "instagram_post",
+    "runde": 2,
+    "persona": "andrea",
+    "einwand": "Kostet das ein Abo, und wann soll sie das einrichten.",
+    "aenderung": "Slide 3 sagt jetzt „Papier reicht, kein Programm, kein Abo.“, die Caption „kostet nichts und braucht kein Programm“; „der Check nennt die Monatskosten“ nicht umgesetzt: steht so nicht auf der Check-Seite."
+  },
+  {
+    "tag": "Mo",
+    "art": "instagram_post",
+    "runde": 2,
+    "persona": "katrin",
+    "einwand": "Wo liegt die Liste, und was ist mit Mieter- und Eigentümerdaten.",
+    "aenderung": "Slide 6 und Caption sagen jetzt: Die Liste bleibt bei dir im Betrieb, auf Papier oder am eigenen Handy."
+  },
+  {
+    "tag": "Mo",
+    "art": "story",
+    "runde": 2,
+    "persona": "wolfgang",
+    "einwand": "Er schreibt keinem Fremden, Name und Telefonnummer fehlen.",
+    "aenderung": "Story nennt jetzt „Daniel von flowkraft aus Kärnten“, der selbst antwortet; Telefonnummer nicht umgesetzt: keine freigegebene Nummer vorhanden."
+  },
+  {
+    "tag": "Mo",
+    "art": "story",
+    "runde": 2,
+    "persona": "sabine",
+    "einwand": "Zettel passt nicht, sie hat ein Terminbuch.",
+    "aenderung": "Die Frage nennt jetzt Terminbuch, WhatsApp und Zettel."
+  },
+  {
+    "tag": "Mo",
+    "art": "story",
+    "runde": 2,
+    "persona": "harald",
+    "einwand": "Nur eine Frage ohne Nutzen im ersten Satz.",
+    "aenderung": "Erster Satz ist jetzt der Nutzen: Eine Liste mit wer, was, bis wann fängt jeden offenen Rückruf auf."
+  },
+  {
+    "tag": "Mo",
+    "art": "story",
+    "runde": 2,
+    "persona": "andrea",
+    "einwand": "„Schreib mir ROI“ klingt nach Bot.",
+    "aenderung": "Story sagt jetzt „Hier antwortet Daniel von flowkraft aus Kärnten selbst, kein Bot.“; Anrufen nicht umgesetzt: keine freigegebene Nummer."
+  },
+  {
+    "tag": "Mo",
+    "art": "story",
+    "runde": 2,
+    "persona": "katrin",
+    "einwand": "Ansprechpartner, Sitz und Datenschutz fehlen.",
+    "aenderung": "Ansprechpartner und Sitz (Daniel, flowkraft, Kärnten) stehen jetzt da; eine Datenschutz-Zusage nicht umgesetzt, weil sie in die Story nicht belegt passt, die Liste aus dem Post bleibt ohnehin im Betrieb."
+  },
+  {
+    "tag": "Di",
+    "art": "instagram_post",
+    "runde": 2,
+    "persona": "wolfgang",
+    "einwand": "Was kostet das, wer macht es, wenn die Teilzeitkraft krank ist, und wie viele Stunden gehen drauf.",
+    "aenderung": "Caption sagt jetzt „Der erste Schritt kostet nichts: ein fixer Ordner im Postfach, nur für Belege.“ und „auch wenn einmal wer anderer ablegt“; Stundenzahl nicht umgesetzt: keine belegte Zahl, Beispielrechnung der Woche ist am Samstag."
+  },
+  {
+    "tag": "Di",
+    "art": "instagram_post",
+    "runde": 2,
+    "persona": "sabine",
+    "einwand": "Für sie zählen Terminanfragen, nicht Belege.",
+    "aenderung": "Thema Terminanfrage nicht umgesetzt: Dienstag bleibt bei Belegen, Terminanfragen kommen am Donnerstag; dafür steht jetzt „Farbe für den Salon“ als Salon-Beleg in der Caption."
+  },
+  {
+    "tag": "Di",
+    "art": "instagram_post",
+    "runde": 2,
+    "persona": "andrea",
+    "einwand": "Unklar, ob bei den Belegen Patientendaten dabei sind.",
+    "aenderung": "Caption sagt jetzt: Gemeint sind Rechnungen und Quittungen, keine Patienten- oder Kundenakten."
+  },
+  {
+    "tag": "Di",
+    "art": "instagram_post",
+    "runde": 2,
+    "persona": "katrin",
+    "einwand": "Welches Format, passt es zu DATEV und zum deutschen Markt.",
+    "aenderung": "Caption nennt jetzt DATEV und BMD und sagt, dass das Format vorab mit dem Steuerbüro geklärt wird."
+  },
+  {
+    "tag": "Di",
+    "art": "story",
+    "runde": 2,
+    "persona": "wolfgang",
+    "einwand": "Keine Zeit zum Schreiben, eine Zeitersparnis-Zahl fehlt.",
+    "aenderung": "Nutzen steht jetzt im ersten Satz (einmal abgelegt, nie am Wochenende gesucht); Stundenzahl nicht umgesetzt: unbelegt."
+  },
+  {
+    "tag": "Di",
+    "art": "story",
+    "runde": 2,
+    "persona": "sabine",
+    "einwand": "Kaum Bezug zum Salon.",
+    "aenderung": "Story nennt jetzt „Farbe für den Salon“ als Beleg; Terminanfrage nicht umgesetzt, weil das Thema am Donnerstag läuft."
+  },
+  {
+    "tag": "Di",
+    "art": "story",
+    "runde": 2,
+    "persona": "harald",
+    "einwand": "Nutzen fehlt in der Story selbst.",
+    "aenderung": "Story beginnt jetzt mit dem Nutzen: jeder Beleg beim Eingang in einen fixen Ordner, einmal abgelegt."
+  },
+  {
+    "tag": "Di",
+    "art": "story",
+    "runde": 2,
+    "persona": "andrea",
+    "einwand": "Kein konkreter Nutzen für Einzelpersonen.",
+    "aenderung": "Story sagt jetzt „nie am Wochenende gesucht“, das trifft gerade den Ein-Personen-Betrieb."
+  },
+  {
+    "tag": "Di",
+    "art": "story",
+    "runde": 2,
+    "persona": "katrin",
+    "einwand": "Nutzen für die Nebenkostenabrechnung fehlt.",
+    "aenderung": "Story nennt jetzt „Rechnungen fürs Abrechnungsjahr“ als Beispiel."
+  },
+  {
+    "tag": "Mi",
+    "art": "instagram_post",
+    "runde": 2,
+    "persona": "wolfgang",
+    "einwand": "Die Teilzeitkraft ist voll, Kosten und erster Schritt fehlen.",
+    "aenderung": "Caption sagt jetzt „Anfangen geht ohne Programm: eine Vorlage für den Schritt, der am öftesten kommt“ und dass das der Bürokraft Tipparbeit abnimmt; „der Check klärt die Kosten“ nicht umgesetzt: steht so nicht auf der Check-Seite."
+  },
+  {
+    "tag": "Mi",
+    "art": "instagram_post",
+    "runde": 2,
+    "persona": "sabine",
+    "einwand": "Kaum Angebote und Rechnungen, bei ihr geht es um No-Shows.",
+    "aenderung": "Caption nennt jetzt den Salon-Ablauf „Termin, Erinnerung, Absage“."
+  },
+  {
+    "tag": "Mi",
+    "art": "instagram_post",
+    "runde": 2,
+    "persona": "harald",
+    "einwand": "Welche Schritte genau, und passt es zu BMD.",
+    "aenderung": "Caption nennt jetzt Angebot schicken und Rechnung schreiben und sagt, dass das Andocken an Branchensoftware wie BMD oder DATEV vorher geprüft gehört."
+  },
+  {
+    "tag": "Mi",
+    "art": "instagram_post",
+    "runde": 2,
+    "persona": "andrea",
+    "einwand": "Was bringt das, wenn sie ohnehin alles selbst macht.",
+    "aenderung": "Caption sagt jetzt „Wer allein arbeitet, tippt das alles selbst.“, die Vorlage als erster Schritt ohne Programm gilt genau dafür."
+  },
+  {
+    "tag": "Mi",
+    "art": "instagram_post",
+    "runde": 2,
+    "persona": "katrin",
+    "einwand": "Das ist Handwerk, nicht Hausverwaltung.",
+    "aenderung": "Caption zeigt jetzt den Verwaltungs-Ablauf „Mieteranfrage, Auftrag an den Handwerker, Abrechnung“."
+  },
+  {
+    "tag": "Mi",
+    "art": "story",
+    "runde": 2,
+    "persona": "wolfgang",
+    "einwand": "Keine Lust auf eine Befragung am Handy ohne Grund.",
+    "aenderung": "Erster Satz nennt jetzt den Nutzen (eine Vorlage übernimmt, was du nach jedem Auftrag gleich tippst), und ein Wort als Antwort reicht."
+  },
+  {
+    "tag": "Mi",
+    "art": "story",
+    "runde": 2,
+    "persona": "sabine",
+    "einwand": "Nutzen für Salons fehlt.",
+    "aenderung": "Story nennt jetzt die Erinnerung vor dem Salontermin als Beispiel."
+  },
+  {
+    "tag": "Mi",
+    "art": "story",
+    "runde": 2,
+    "persona": "harald",
+    "einwand": "Wofür die Antwort gebraucht wird, ist unklar.",
+    "aenderung": "Story nennt jetzt Terminbestätigung und Rechnung als Schritte, die eine Vorlage übernehmen kann; „der Check rechnet Angebot und Rechnung durch“ nicht umgesetzt: verspricht mehr, als der Check belegt liefert."
+  },
+  {
+    "tag": "Mi",
+    "art": "story",
+    "runde": 2,
+    "persona": "andrea",
+    "einwand": "Antworten kostet Zeit, der Grund fehlt.",
+    "aenderung": "Story sagt jetzt „Ein Wort als Antwort reicht“, der Nutzen steht im ersten Satz."
+  },
+  {
+    "tag": "Mi",
+    "art": "story",
+    "runde": 2,
+    "persona": "katrin",
+    "einwand": "Wer liest die Antworten und was passiert damit.",
+    "aenderung": "Story sagt jetzt „lesen tu ich sie selbst“."
+  },
+  {
+    "tag": "Do",
+    "art": "instagram_post",
+    "runde": 2,
+    "persona": "wolfgang",
+    "einwand": "Der Kunde ruft lieber an, und wer pflegt die Liste.",
+    "aenderung": "Caption sagt jetzt „Wer lieber anruft, ruft weiter an. Die Liste hilft dann deinen Leuten.“"
+  },
+  {
+    "tag": "Do",
+    "art": "instagram_post",
+    "runde": 2,
+    "persona": "sabine",
+    "einwand": "Schadensmeldung ist nicht ihr Alltag, ihr fehlt die Terminanfrage.",
+    "aenderung": "Station 3 zeigt jetzt „Bei Terminen: Name, Behandlung, Wunschtermin.“, die Caption beginnt mit Schaden und Terminanfrage."
+  },
+  {
+    "tag": "Do",
+    "art": "instagram_post",
+    "runde": 2,
+    "persona": "harald",
+    "einwand": "Ihm fehlt eine Stundenzahl als Beispiel.",
+    "aenderung": "nicht umgesetzt: keine belegte Zahl zu Rückfragen, und die einzige Beispielrechnung der Woche steht am Samstag; „zwei, drei Nachrichten“ bleibt als Bild."
+  },
+  {
+    "tag": "Do",
+    "art": "instagram_post",
+    "runde": 2,
+    "persona": "andrea",
+    "einwand": "Termine statt Schäden, ein Praxis-Beispiel fehlt.",
+    "aenderung": "Station 3 und Caption nennen jetzt Salon und Praxis mit Name, Behandlung und Wunschtermin."
+  },
+  {
+    "tag": "Do",
+    "art": "instagram_post",
+    "runde": 2,
+    "persona": "katrin",
+    "einwand": "Spielt das mit der Hausverwaltungssoftware zusammen.",
+    "aenderung": "Caption sagt jetzt: Ob ein Formular mit deiner Software zusammenspielt, klärst du vorher; die Liste selbst braucht keine Software."
+  },
+  {
+    "tag": "Do",
+    "art": "story",
+    "runde": 2,
+    "persona": "wolfgang",
+    "einwand": "Was er davon hat, fehlt in einem Satz.",
+    "aenderung": "Erster Satz ist jetzt „Weniger Rückfragen, weniger Anrufe zwischendurch“."
+  },
+  {
+    "tag": "Do",
+    "art": "story",
+    "runde": 2,
+    "persona": "sabine",
+    "einwand": "Schadensmeldung ist nicht ihr Thema.",
+    "aenderung": "Story nennt jetzt Terminanfragen mit Name, Behandlung, Wunschtermin und fragt nach Anfragen allgemein."
+  },
+  {
+    "tag": "Do",
+    "art": "story",
+    "runde": 2,
+    "persona": "harald",
+    "einwand": "Er will eine Zahl, wie oft das passiert.",
+    "aenderung": "nicht umgesetzt: eine Beispielzahl ohne Beleg wäre erfunden; der Nutzen steht dafür jetzt im ersten Satz."
+  },
+  {
+    "tag": "Do",
+    "art": "story",
+    "runde": 2,
+    "persona": "andrea",
+    "einwand": "Sie hat keine Meldungen, sondern Termine.",
+    "aenderung": "Story fragt jetzt nach Anfragen und nennt Termine als Beispiel."
+  },
+  {
+    "tag": "Do",
+    "art": "story",
+    "runde": 2,
+    "persona": "katrin",
+    "einwand": "Wer nutzt die Antwort, und ist das DSGVO-konform.",
+    "aenderung": "Story sagt jetzt „Deine Antwort bleibt im Chat.“; „DSGVO-konform“ nicht umgesetzt: wäre eine ungeprüfte Zusicherung."
+  },
+  {
+    "tag": "Fr",
+    "art": "instagram_post",
+    "runde": 2,
+    "persona": "wolfgang",
+    "einwand": "Der Fall ist in Deutschland, ein Werkstatt-Beispiel fehlt.",
+    "aenderung": "Der Fall ist auf einen Satz gekürzt, die Caption nennt jetzt die Abholung in der Werkstatt als Beispiel für Erinnerungen."
+  },
+  {
+    "tag": "Fr",
+    "art": "instagram_post",
+    "runde": 2,
+    "persona": "sabine",
+    "einwand": "Für ältere Kundinnen zu technisch, ein Satz zum Weitersagen fehlt.",
+    "aenderung": "Caption gibt jetzt den Satz vor: „Von mir kommt nie ein Zahlungslink. Im Zweifel ruf an.“"
+  },
+  {
+    "tag": "Fr",
+    "art": "instagram_post",
+    "runde": 2,
+    "persona": "harald",
+    "einwand": "Bezug zu Rechnungen und Zahlungsdaten fehlt.",
+    "aenderung": "Caption sagt jetzt „neue Kontodaten nie per Nachricht“."
+  },
+  {
+    "tag": "Fr",
+    "art": "instagram_post",
+    "runde": 2,
+    "persona": "andrea",
+    "einwand": "Darf sie Gesundheitsdaten per WhatsApp schicken.",
+    "aenderung": "Caption ergänzt „Keine Befunde oder Mieterdaten im Text.“ und dass vorab beim Datenschutz geklärt wird, was in Erinnerungen stehen darf."
+  },
+  {
+    "tag": "Fr",
+    "art": "instagram_post",
+    "runde": 2,
+    "persona": "katrin",
+    "einwand": "Wo bleiben Mieterdaten, Datenschutz-Check fehlt.",
+    "aenderung": "Caption sagt jetzt: keine Mieterdaten im Text, und was in Erinnerungen stehen darf, klärst du vorab beim Datenschutz."
+  },
+  {
+    "tag": "Fr",
+    "art": "instagram_post",
+    "runde": 2,
+    "persona": "pruefer",
+    "einwand": "„Ob deine Erinnerungen schon so laufen, kannst du im KI-ROI-Check durchgehen“ verspricht eine Prüfung, die der Check nicht liefert; „eine Regel“ mit vier Punkten wirkt holprig.",
+    "aenderung": "In beiden Captions ersetzt durch „Wo dir im Büro sonst Zeit hängen bleibt, zeigt der KI-ROI-Check.“, die Aufzählung beginnt mit „Vier Dinge helfen beim Erkennen.“"
+  },
+  {
+    "tag": "Fr",
+    "art": "story",
+    "runde": 2,
+    "persona": "wolfgang",
+    "einwand": "Frage ohne Lösung.",
+    "aenderung": "Story nennt jetzt die Regel: immer dieselbe Nummer, nie ein Zahlungslink, im Zweifel anrufen."
+  },
+  {
+    "tag": "Fr",
+    "art": "story",
+    "runde": 2,
+    "persona": "sabine",
+    "einwand": "Eine einfache Antwort für Kundinnen fehlt.",
+    "aenderung": "Story sagt jetzt in einem Satz, was Kunden tun: im Zweifel anrufen."
+  },
+  {
+    "tag": "Fr",
+    "art": "story",
+    "runde": 2,
+    "persona": "harald",
+    "einwand": "Keine Regel für Rechnungen und Zahlungsdaten.",
+    "aenderung": "Story nennt jetzt „nie ein Zahlungslink“ als feste Regel; Kontodaten stehen in der Caption, für die Story sind es 60 Wörter."
+  },
+  {
+    "tag": "Fr",
+    "art": "story",
+    "runde": 2,
+    "persona": "andrea",
+    "einwand": "Gesundheitsdaten im Chat sind ihre eigentliche Frage.",
+    "aenderung": "Story sagt jetzt „keine Befunde oder Mieterdaten im Text“."
+  },
+  {
+    "tag": "Fr",
+    "art": "story",
+    "runde": 2,
+    "persona": "katrin",
+    "einwand": "Keine Regel für Mieter-Kommunikation, Datenschutz offen.",
+    "aenderung": "Regel gilt jetzt ausdrücklich ohne Mieterdaten im Text; „Datenschutz ist geklärt“ nicht umgesetzt: wäre eine ungeprüfte Zusicherung."
+  },
+  {
+    "tag": "Sa",
+    "art": "instagram_post",
+    "runde": 2,
+    "persona": "wolfgang",
+    "einwand": "Ohne Kosten der Lösung ist die Rechnung nur halb.",
+    "aenderung": "Caption sagt jetzt offen „Das ist die halbe Rechnung. Die andere Hälfte: Kosten, Aufwand und Datenschutz einer Lösung, geklärt vor dem Kauf.“; einen Preis nennen nicht umgesetzt: keine Preise laut Daniels Regeln."
+  },
+  {
+    "tag": "Sa",
+    "art": "instagram_post",
+    "runde": 2,
+    "persona": "sabine",
+    "einwand": "Büro-Rechnung hilft ihr nicht, Salon-Beispiel fehlt.",
+    "aenderung": "Caption nennt jetzt „im Salon die Erinnerung vor dem Termin“ als Handgriff; No-Show-Zahlen nicht umgesetzt: unbelegt."
+  },
+  {
+    "tag": "Sa",
+    "art": "instagram_post",
+    "runde": 2,
+    "persona": "andrea",
+    "einwand": "Sie zahlt kein Abo, Monatskosten fehlen.",
+    "aenderung": "Caption sagt jetzt, dass die Rechnung ohne Lösungskosten halb ist und Kosten vor dem Kauf geklärt werden; „der Check nennt die Monatskosten“ nicht umgesetzt: steht so nicht auf der Check-Seite."
+  },
+  {
+    "tag": "Sa",
+    "art": "instagram_post",
+    "runde": 2,
+    "persona": "katrin",
+    "einwand": "Ohne Kosten und Datenschutz rechnet sich nichts.",
+    "aenderung": "Caption nennt jetzt Kosten und Datenschutz als zweite Hälfte der Rechnung, geklärt vor dem Kauf; Slide 6 sagt „Der Aufwand für eine Lösung ist bei jedem Handgriff anders.“"
+  },
+  {
+    "tag": "Sa",
+    "art": "instagram_post",
+    "runde": 2,
+    "persona": "pruefer",
+    "einwand": "Slide 6 hat 21 Wörter.",
+    "aenderung": "Fließtext von Slide 6 jetzt „Der Aufwand für eine Lösung ist bei jedem Handgriff anders.“ (20 Wörter gesamt); Slide 1 zeigt den Persona-Sieger-Hook B."
+  },
+  {
+    "tag": "Sa",
+    "art": "story",
+    "runde": 2,
+    "persona": "wolfgang",
+    "einwand": "Wer zahlt die Lösung, grobe Kosten fehlen.",
+    "aenderung": "Story sagt jetzt „Ob sich eine Lösung lohnt, entscheiden dann ihre Kosten.“; Kostenangabe nicht umgesetzt: keine Preise."
+  },
+  {
+    "tag": "Sa",
+    "art": "story",
+    "runde": 2,
+    "persona": "sabine",
+    "einwand": "Büro-Beispiel statt Salon-Handgriff.",
+    "aenderung": "Story nennt jetzt Erinnerungen im Salon als Beispiel."
+  },
+  {
+    "tag": "Sa",
+    "art": "story",
+    "runde": 2,
+    "persona": "harald",
+    "einwand": "Umrechnung auf Euro fehlt.",
+    "aenderung": "Story sagt jetzt „für Euro noch mal deinem Stundensatz“, jeder rechnet seine Zahl selbst, ohne vorgegebenen Satz."
+  },
+  {
+    "tag": "Sa",
+    "art": "story",
+    "runde": 2,
+    "persona": "andrea",
+    "einwand": "Sie rechnet nicht gern, Monatskosten fehlen.",
+    "aenderung": "nicht umgesetzt: „der Check nennt die Monatskosten“ ist nicht belegt; die Formel steht jetzt kurz zum Einsetzen da und die Kosten als Entscheidungspunkt."
+  },
+  {
+    "tag": "Sa",
+    "art": "story",
+    "runde": 2,
+    "persona": "katrin",
+    "einwand": "Bezug zur Verwaltung fehlt.",
+    "aenderung": "Story nennt jetzt „in der Verwaltung die Belege für die Nebenkosten“ als Beispiel, ohne Zahl."
+  },
+  {
+    "tag": "Do",
+    "art": "instagram_post",
+    "runde": 3,
+    "persona": "wolfgang",
+    "einwand": "Unklar, ob die Liste auch am Telefon gilt.",
+    "aenderung": "Caption sagt jetzt „Ruft jemand an, gehst du sie am Telefon durch.“, Station 3 endet mit „Auch am Telefon.“"
+  },
+  {
+    "tag": "Do",
+    "art": "instagram_post",
+    "runde": 3,
+    "persona": "sabine",
+    "einwand": "Salon-Beispiel fehlt im ersten Satz, Ausstieg bei „Ein Schaden wird gemeldet“.",
+    "aenderung": "Caption beginnt nach dem Hook jetzt mit „Eine Terminanfrage kommt per WhatsApp, der Wunschtermin fehlt.“; Salon und Praxis stehen in der Liste an erster Stelle."
+  },
+  {
+    "tag": "Do",
+    "art": "instagram_post",
+    "runde": 3,
+    "persona": "harald",
+    "einwand": "Zahl zur Häufigkeit und Störungsmeldungen fehlen.",
+    "aenderung": "Zahl nicht umgesetzt: in recherche.md nicht belegt, dafür steht jetzt „Das ist ein Muster aus dem Alltag, keine Statistik.“; Störungsmeldung im Elektrobetrieb (Ort, Gerät, Foto) in Caption und Station 3."
+  },
+  {
+    "tag": "Do",
+    "art": "instagram_post",
+    "runde": 3,
+    "persona": "andrea",
+    "einwand": "Ausstieg bei „Die Liste hilft dann deinen Leuten“.",
+    "aenderung": "Satz ersetzt durch „Sie hilft dir auch, wenn du allein arbeitest.“; „deinen Leuten“ kommt im Post nicht mehr vor."
+  },
+  {
+    "tag": "Di",
+    "art": "story",
+    "runde": 3,
+    "persona": "wolfgang",
+    "einwand": "Zeitersparnis fehlt, Handgriff soll in einem Satz stehen.",
+    "aenderung": "Story beginnt mit dem Handgriff: „Eine Eingangsrechnung kommt per Mail, du speicherst sie gleich in einen fixen Ordner.“; Zeitangabe nicht umgesetzt: unbelegt."
+  },
+  {
+    "tag": "Di",
+    "art": "story",
+    "runde": 3,
+    "persona": "sabine",
+    "einwand": "Frage nur nach Belegen, nicht nach dem Papierkram im Salon.",
+    "aenderung": "Frage lautet jetzt „Welcher Papierkram nervt dich am meisten?“, Salon-Beispiel bleibt."
+  },
+  {
+    "tag": "Di",
+    "art": "story",
+    "runde": 3,
+    "persona": "harald",
+    "einwand": "Eingangsrechnungen als Beispiel fehlen.",
+    "aenderung": "Eingangsrechnung ist jetzt das Beispiel im ersten Satz, Ersatzteile sind gestrichen."
+  },
+  {
+    "tag": "Di",
+    "art": "story",
+    "runde": 3,
+    "persona": "andrea",
+    "einwand": "Honorarnoten statt Ersatzteile.",
+    "aenderung": "Story nennt jetzt „Honorarnote“ statt Ersatzteile."
+  },
+  {
+    "tag": "Di",
+    "art": "story",
+    "runde": 3,
+    "persona": "katrin",
+    "einwand": "Wo die Belege liegen und wer Zugriff hat.",
+    "aenderung": "Story sagt jetzt „Vorher festlegen: wo der Ordner liegt und wer Zugriff hat.“, ohne eigene Datenschutz-Zusage."
+  },
+  {
+    "tag": "Mi",
+    "art": "story",
+    "runde": 3,
+    "persona": "wolfgang",
+    "einwand": "Unklar, was nach dem einen Wort passiert.",
+    "aenderung": "Story sagt jetzt „Ein Wort reicht, ich schreib dir selbst zurück.“"
+  },
+  {
+    "tag": "Mi",
+    "art": "story",
+    "runde": 3,
+    "persona": "sabine",
+    "einwand": "Zusage fehlt, dass die Anrede persönlich bleibt.",
+    "aenderung": "Story sagt jetzt „Die Anrede bleibt persönlich.“"
+  },
+  {
+    "tag": "Mi",
+    "art": "story",
+    "runde": 3,
+    "persona": "harald",
+    "einwand": "Vorlagen sollen Tipparbeit abnehmen, nicht Leute ersetzen.",
+    "aenderung": "Story sagt jetzt „Die Vorlage nimmt nur Tipparbeit ab, niemandem den Platz.“"
+  },
+  {
+    "tag": "Mi",
+    "art": "story",
+    "runde": 3,
+    "persona": "andrea",
+    "einwand": "Salontermin schließt Einzelpraxen aus.",
+    "aenderung": "Salontermin gestrichen, Beispiele sind jetzt Terminbestätigung, Rechnung, Mieteranfrage."
+  },
+  {
+    "tag": "Mi",
+    "art": "story",
+    "runde": 3,
+    "persona": "katrin",
+    "einwand": "Verwaltungsbeispiel fehlt, Ausstieg bei „lesen tu ich sie selbst“.",
+    "aenderung": "Story nennt jetzt „Antwort auf eine Mieteranfrage“; der Satz lautet sachlicher „ich schreib dir selbst zurück“."
+  },
+  {
+    "tag": "Do",
+    "art": "story",
+    "runde": 3,
+    "persona": "wolfgang",
+    "einwand": "Ehrliche Angabe fehlt, dass Rückfragen bleiben.",
+    "aenderung": "Story beginnt jetzt mit „Eine feste Liste verringert Rückfragen, ganz weg sind sie nie.“"
+  },
+  {
+    "tag": "Do",
+    "art": "story",
+    "runde": 3,
+    "persona": "sabine",
+    "einwand": "Zusage fehlt, dass niemand gezwungen wird.",
+    "aenderung": "Story sagt jetzt „Frei schreiben darf jeder“."
+  },
+  {
+    "tag": "Do",
+    "art": "story",
+    "runde": 3,
+    "persona": "harald",
+    "einwand": "Elektro-Beispiel fehlt.",
+    "aenderung": "Story nennt jetzt „Im Elektrobetrieb Anschlussort, Leistung, Wunschtermin.“"
+  },
+  {
+    "tag": "Do",
+    "art": "story",
+    "runde": 3,
+    "persona": "andrea",
+    "einwand": "Liste soll auch bei Anrufen helfen.",
+    "aenderung": "Story sagt jetzt „am Telefon gehst du die Liste durch“."
+  },
+  {
+    "tag": "Do",
+    "art": "story",
+    "runde": 3,
+    "persona": "katrin",
+    "einwand": "Wo die Antwort gespeichert wird und wer sie liest.",
+    "aenderung": "Story sagt jetzt sachlich „Deine Antwort landet als DM in meinem Postfach.“; eine weitergehende Zusage zur Speicherung nicht umgesetzt: nicht geprüft."
+  },
+  {
+    "tag": "Fr",
+    "art": "story",
+    "runde": 3,
+    "persona": "wolfgang",
+    "einwand": "Satz zum Weitersagen fehlt.",
+    "aenderung": "Story gibt jetzt den Satz mit: „Von mir kommt nie ein Zahlungslink. Im Zweifel ruf an.“"
+  },
+  {
+    "tag": "Fr",
+    "art": "story",
+    "runde": 3,
+    "persona": "sabine",
+    "einwand": "Salon-Bezug fehlt, Ausstieg bei Befunden und Mieterdaten.",
+    "aenderung": "Regel gilt jetzt für „Terminerinnerungen“, das trifft den Salon direkt."
+  },
+  {
+    "tag": "Fr",
+    "art": "story",
+    "runde": 3,
+    "persona": "harald",
+    "einwand": "Neue Kontodaten fehlen in der Regel.",
+    "aenderung": "Story sagt jetzt „neue Kontodaten nie per Nachricht“."
+  },
+  {
+    "tag": "Fr",
+    "art": "story",
+    "runde": 3,
+    "persona": "andrea",
+    "einwand": "Patientendaten statt Mieterdaten.",
+    "aenderung": "Story nennt jetzt „Keine Patienten- oder Mieterdaten im Text.“"
+  },
+  {
+    "tag": "Fr",
+    "art": "story",
+    "runde": 3,
+    "persona": "katrin",
+    "einwand": "Regel nur für WhatsApp, Kanal für Mieter unklar.",
+    "aenderung": "Regel gilt jetzt „per WhatsApp, E-Mail oder Brief“; welcher Kanal für Mieter gilt, nicht festgelegt: hängt von der Verwaltung ab und ist nicht geprüft."
+  }
+]

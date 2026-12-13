@@ -1,0 +1,137 @@
+{
+ "tag": "Sa",
+ "art": "story",
+ "status": "manuell prüfen",
+ "grund": "Kunden Ø 5,4 → 5,6, keine Verbesserung um 0,5: bitte selbst ansehen",
+ "score_verlauf": [
+  5.4,
+  5.6
+ ],
+ "runden": [
+  {
+   "runde": 1,
+   "schnitt_handlung": 5.4,
+   "scores": {
+    "wolfgang": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 7,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 6
+    },
+    "sabine": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 6,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 5
+    },
+    "harald": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 7,
+     "relevanz": 8,
+     "vertrauen": 6,
+     "handlung": 6
+    },
+    "andrea": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 6,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 5
+    },
+    "katrin": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 6,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 5
+    }
+   },
+   "aenderungsgrund": []
+  },
+  {
+   "runde": 2,
+   "schnitt_handlung": 5.6,
+   "scores": {
+    "wolfgang": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 7,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 6
+    },
+    "sabine": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 6,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 5
+    },
+    "harald": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 8,
+     "relevanz": 8,
+     "vertrauen": 6,
+     "handlung": 6
+    },
+    "andrea": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 7,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 5
+    },
+    "katrin": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 7,
+     "relevanz": 8,
+     "vertrauen": 6,
+     "handlung": 6
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Sa",
+     "art": "story",
+     "runde": 2,
+     "persona": "wolfgang",
+     "einwand": "Wer zahlt die Lösung, grobe Kosten fehlen.",
+     "aenderung": "Story sagt jetzt „Ob sich eine Lösung lohnt, entscheiden dann ihre Kosten.“; Kostenangabe nicht umgesetzt: keine Preise."
+    },
+    {
+     "tag": "Sa",
+     "art": "story",
+     "runde": 2,
+     "persona": "sabine",
+     "einwand": "Büro-Beispiel statt Salon-Handgriff.",
+     "aenderung": "Story nennt jetzt Erinnerungen im Salon als Beispiel."
+    },
+    {
+     "tag": "Sa",
+     "art": "story",
+     "runde": 2,
+     "persona": "harald",
+     "einwand": "Umrechnung auf Euro fehlt.",
+     "aenderung": "Story sagt jetzt „für Euro noch mal deinem Stundensatz“, jeder rechnet seine Zahl selbst, ohne vorgegebenen Satz."
+    },
+    {
+     "tag": "Sa",
+     "art": "story",
+     "runde": 2,
+     "persona": "andrea",
+     "einwand": "Sie rechnet nicht gern, Monatskosten fehlen.",
+     "aenderung": "nicht umgesetzt: „der Check nennt die Monatskosten“ ist nicht belegt; die Formel steht jetzt kurz zum Einsetzen da und die Kosten als Entscheidungspunkt."
+    },
+    {
+     "tag": "Sa",
+     "art": "story",
+     "runde": 2,
+     "persona": "katrin",
+     "einwand": "Bezug zur Verwaltung fehlt.",
+     "aenderung": "Story nennt jetzt „in der Verwaltung die Belege für die Nebenkosten“ als Beispiel, ohne Zahl."
+    }
+   ]
+  }
+ ]
+}

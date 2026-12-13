@@ -322,7 +322,8 @@ function buildSplit() {
       let box;
       if (r.kind === 'h') {   // Szene: eng um die getroffenen Elemente, ohne den Textbereich
         const xs = r.stops.map(q => q.x), ys = r.stops.map(q => q.y), hb = L.heroBox || [0, 0, 1080, 1920];
-        box = [Math.max(hb[0], Math.min(...xs) - 310), Math.max(hb[1], Math.min(...ys) - 310), Math.min(hb[2], Math.max(...xs) + 310), Math.min(hb[3], Math.max(...ys) + 310)];
+        const hp = L.heroPad || 0;   // KW 51: heroPad weitet auch den Rahmen um die Treffer, sonst bleibt eine schmale Szene (Treffer eng beieinander) seitlich angeschnitten
+        box = [Math.max(hb[0], Math.min(...xs) - 310 - hp), Math.max(hb[1], Math.min(...ys) - 310), Math.min(hb[2], Math.max(...xs) + 310 + hp), Math.min(hb[3], Math.max(...ys) + 310)];
         const cyH = (box[1] + box[3]) / 2, cyT = (tb[1] + tb[3]) / 2;
         if (cyH < cyT) box[3] = Math.min(box[3], tb[1] - 24); else box[1] = Math.max(box[1], tb[3] + 24);
       } else box = [tb[0] - pad, tb[1] - pad, tb[2] + pad, tb[3] + pad];

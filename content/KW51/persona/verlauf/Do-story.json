@@ -1,0 +1,221 @@
+{
+ "tag": "Do",
+ "art": "story",
+ "status": "freigeben",
+ "grund": "",
+ "score_verlauf": [
+  5.0,
+  5.8,
+  7.4
+ ],
+ "runden": [
+  {
+   "runde": 1,
+   "schnitt_handlung": 5.0,
+   "scores": {
+    "wolfgang": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 7,
+     "relevanz": 8,
+     "vertrauen": 6,
+     "handlung": 6
+    },
+    "sabine": {
+     "aufmerksamkeit": 5,
+     "verstaendnis": 6,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 4
+    },
+    "harald": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 7,
+     "relevanz": 8,
+     "vertrauen": 6,
+     "handlung": 5
+    },
+    "andrea": {
+     "aufmerksamkeit": 5,
+     "verstaendnis": 6,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 4
+    },
+    "katrin": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 7,
+     "relevanz": 9,
+     "vertrauen": 6,
+     "handlung": 6
+    }
+   },
+   "aenderungsgrund": []
+  },
+  {
+   "runde": 2,
+   "schnitt_handlung": 5.8,
+   "scores": {
+    "wolfgang": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 7,
+     "relevanz": 8,
+     "vertrauen": 6,
+     "handlung": 6
+    },
+    "sabine": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 7,
+     "relevanz": 8,
+     "vertrauen": 6,
+     "handlung": 6
+    },
+    "harald": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 7,
+     "relevanz": 6,
+     "vertrauen": 6,
+     "handlung": 5
+    },
+    "andrea": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 7,
+     "relevanz": 8,
+     "vertrauen": 6,
+     "handlung": 6
+    },
+    "katrin": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 7,
+     "relevanz": 8,
+     "vertrauen": 5,
+     "handlung": 6
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Do",
+     "art": "story",
+     "runde": 2,
+     "persona": "wolfgang",
+     "einwand": "Was er davon hat, fehlt in einem Satz.",
+     "aenderung": "Erster Satz ist jetzt „Weniger Rückfragen, weniger Anrufe zwischendurch“."
+    },
+    {
+     "tag": "Do",
+     "art": "story",
+     "runde": 2,
+     "persona": "sabine",
+     "einwand": "Schadensmeldung ist nicht ihr Thema.",
+     "aenderung": "Story nennt jetzt Terminanfragen mit Name, Behandlung, Wunschtermin und fragt nach Anfragen allgemein."
+    },
+    {
+     "tag": "Do",
+     "art": "story",
+     "runde": 2,
+     "persona": "harald",
+     "einwand": "Er will eine Zahl, wie oft das passiert.",
+     "aenderung": "nicht umgesetzt: eine Beispielzahl ohne Beleg wäre erfunden; der Nutzen steht dafür jetzt im ersten Satz."
+    },
+    {
+     "tag": "Do",
+     "art": "story",
+     "runde": 2,
+     "persona": "andrea",
+     "einwand": "Sie hat keine Meldungen, sondern Termine.",
+     "aenderung": "Story fragt jetzt nach Anfragen und nennt Termine als Beispiel."
+    },
+    {
+     "tag": "Do",
+     "art": "story",
+     "runde": 2,
+     "persona": "katrin",
+     "einwand": "Wer nutzt die Antwort, und ist das DSGVO-konform.",
+     "aenderung": "Story sagt jetzt „Deine Antwort bleibt im Chat.“; „DSGVO-konform“ nicht umgesetzt: wäre eine ungeprüfte Zusicherung."
+    }
+   ]
+  },
+  {
+   "runde": 3,
+   "schnitt_handlung": 7.4,
+   "scores": {
+    "wolfgang": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 6,
+     "relevanz": 6,
+     "vertrauen": 6,
+     "handlung": 7
+    },
+    "sabine": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 7,
+     "relevanz": 8,
+     "vertrauen": 7,
+     "handlung": 8
+    },
+    "harald": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 7,
+     "relevanz": 8,
+     "vertrauen": 6,
+     "handlung": 7
+    },
+    "andrea": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 7,
+     "relevanz": 8,
+     "vertrauen": 7,
+     "handlung": 8
+    },
+    "katrin": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 7,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 7
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Do",
+     "art": "story",
+     "runde": 3,
+     "persona": "wolfgang",
+     "einwand": "Ehrliche Angabe fehlt, dass Rückfragen bleiben.",
+     "aenderung": "Story beginnt jetzt mit „Eine feste Liste verringert Rückfragen, ganz weg sind sie nie.“"
+    },
+    {
+     "tag": "Do",
+     "art": "story",
+     "runde": 3,
+     "persona": "sabine",
+     "einwand": "Zusage fehlt, dass niemand gezwungen wird.",
+     "aenderung": "Story sagt jetzt „Frei schreiben darf jeder“."
+    },
+    {
+     "tag": "Do",
+     "art": "story",
+     "runde": 3,
+     "persona": "harald",
+     "einwand": "Elektro-Beispiel fehlt.",
+     "aenderung": "Story nennt jetzt „Im Elektrobetrieb Anschlussort, Leistung, Wunschtermin.“"
+    },
+    {
+     "tag": "Do",
+     "art": "story",
+     "runde": 3,
+     "persona": "andrea",
+     "einwand": "Liste soll auch bei Anrufen helfen.",
+     "aenderung": "Story sagt jetzt „am Telefon gehst du die Liste durch“."
+    },
+    {
+     "tag": "Do",
+     "art": "story",
+     "runde": 3,
+     "persona": "katrin",
+     "einwand": "Wo die Antwort gespeichert wird und wer sie liest.",
+     "aenderung": "Story sagt jetzt sachlich „Deine Antwort landet als DM in meinem Postfach.“; eine weitergehende Zusage zur Speicherung nicht umgesetzt: nicht geprüft."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "tag": "Di",
+ "art": "linkedin",
+ "status": "verworfen",
+ "grund": "Kunden Ø 3,0, unter 4: verworfen",
+ "score_verlauf": [
+  3.0
+ ],
+ "runden": [
+  {
+   "runde": 1,
+   "schnitt_handlung": 3.0,
+   "scores": {
+    "wolfgang": {
+     "aufmerksamkeit": 3,
+     "verstaendnis": 6,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 3
+    },
+    "sabine": {
+     "aufmerksamkeit": 2,
+     "verstaendnis": 5,
+     "relevanz": 7,
+     "vertrauen": 5,
+     "handlung": 2
+    },
+    "harald": {
+     "aufmerksamkeit": 5,
+     "verstaendnis": 6,
+     "relevanz": 8,
+     "vertrauen": 6,
+     "handlung": 4
+    },
+    "andrea": {
+     "aufmerksamkeit": 2,
+     "verstaendnis": 5,
+     "relevanz": 7,
+     "vertrauen": 5,
+     "handlung": 2
+    },
+    "katrin": {
+     "aufmerksamkeit": 5,
+     "verstaendnis": 6,
+     "relevanz": 8,
+     "vertrauen": 5,
+     "handlung": 4
+    }
+   },
+   "aenderungsgrund": []
+  }
+ ]
+}

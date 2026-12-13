@@ -1,0 +1,119 @@
+{
+  "trends": [
+    {
+      "thema": "Digitaler Kassenbon in Deutschland",
+      "kernaussage": "Laut Bundestagsbeschluss fällt ab 2028 die Pflicht weg, den Kassenbon auf Papier auszugeben.",
+      "praxisbezug": "Salons, Werkstätten und Läden in Deutschland können jetzt planen, wie Belege digital zum Kunden und in die Buchhaltung kommen.",
+      "quelle": "https://www.heise.de/news/Bundestag-Kassenbon-wird-digital-ab-2028-keine-Papierpflicht-mehr-11558088.html"
+    },
+    {
+      "thema": "KI wird pro Aufgabe günstiger",
+      "kernaussage": "OpenAI stellt beim neuen Modell GPT-6.3 Astra vor allem die niedrigeren Kosten pro erledigter Aufgabe in den Vordergrund.",
+      "praxisbezug": "Passt zum Einwand „zu teuer“: Die laufenden Kosten für Routineaufgaben im Büro sinken, konkrete Preise sind hier unbelegt.",
+      "quelle": "https://www.heise.de/news/GPT-6-3-Astra-OpenAI-wirbt-vor-allem-mit-niedrigeren-Kosten-pro-Aufgabe-11558434.html"
+    },
+    {
+      "thema": "WhatsApp-Phishing nach Datenleck",
+      "kernaussage": "Nach einem Cyberangriff warnen die Jugendherbergen ihre Gäste vor gefälschten WhatsApp-Nachrichten.",
+      "praxisbezug": "Wer Termine und Kundenkontakt über WhatsApp abwickelt, braucht eine klare Regel, wie Kunden echte Nachrichten vom Betrieb erkennen.",
+      "quelle": "https://www.heise.de/news/Jugendherbergen-warnen-nach-Cyberangriff-vor-WhatsApp-Phishing-11558144.html"
+    },
+    {
+      "thema": "Datenleck beim Dienstleister",
+      "kernaussage": "Kundendaten mehrerer Airlines sind über einen externen Zahlungsdienstleister abgeflossen, nicht über die Airlines selbst.",
+      "praxisbezug": "Auch kleine Betriebe sollten wissen, welche Tools und Dienstleister ihre Kundendaten halten, bevor sie weitere Abläufe automatisieren.",
+      "quelle": "https://www.heise.de/news/Datenabfluss-bei-Zahlungsdienstleister-von-Ryanair-11558540.html"
+    },
+    {
+      "thema": "Windows-Updates vor dem Jahresende",
+      "kernaussage": "Microsoft hat ein ungeplantes Windows-Update nachgeschoben, begleitet von Problemen beim Aktualisieren.",
+      "praxisbezug": "Vor dem Betriebsurlaub lohnt ein kurzer Check, ob Büro-PCs laufen und automatische Abläufe nach Updates noch funktionieren.",
+      "quelle": "https://www.heise.de/news/Ungeplantes-Windows-Update-und-Update-Probleme-11558454.html"
+    }
+  ],
+  "luecken": [],
+  "saison": [
+    {
+      "anlass": "Letzte volle Arbeitswoche vor Weihnachten (14.–19.12.)",
+      "aufhaenger": "Was muss vor dem Zusperren noch raus: offene Angebote, Rechnungen, Rückrufe in einer Liste statt im Kopf."
+    },
+    {
+      "anlass": "4. Advent (20.12.)",
+      "aufhaenger": "Eine Wenn-dann-Regel, die dir in der stressigsten Woche des Jahres einen Handgriff abnimmt."
+    },
+    {
+      "anlass": "Betriebsurlaub über die Feiertage (ab ca. 21.12.)",
+      "aufhaenger": "Was mit Anfragen und Terminwünschen passiert, während du zu hast, und wie eine ehrliche Abwesenheitsantwort aussieht."
+    },
+    {
+      "anlass": "Weihnachten, Heiliger Abend bis Stefanitag (24.–26.12.)",
+      "aufhaenger": "Ruhe statt Posteingang: welche Routinen auch ohne dich laufen und welche bewusst warten dürfen."
+    },
+    {
+      "anlass": "Jahresende und Jahresabschluss (Vorbereitung bis 31.12.)",
+      "aufhaenger": "Belege, Rechnungen und Unterlagen fürs Steuerbüro gesammelt übergeben statt im Jänner suchen."
+    },
+    {
+      "anlass": "Ruhige Tage zwischen den Jahren (ab 27.12.)",
+      "aufhaenger": "Eine Stunde Zeit nehmen und aufschreiben, welcher Bürohandgriff dich 2026 am meisten genervt hat."
+    }
+  ],
+  "einwaende": [
+    {
+      "einwand": "Nachtrag an den Bauherrn: Wie sagst du, dass es teurer wird, ohne den Kunden zu verlieren?",
+      "anzahl": 2,
+      "quellen": [
+        "KW50"
+      ]
+    },
+    {
+      "einwand": "Was passiert mit den Terminanfragen, wenn die Chefin eine Woche krank ist?",
+      "anzahl": 2,
+      "quellen": [
+        "KW50"
+      ]
+    },
+    {
+      "einwand": "Einem Fremden „ROI“ schreiben bleibt für mich eine Hürde, auch wenn es kostenlos ist.",
+      "anzahl": 2,
+      "quellen": [
+        "KW50"
+      ]
+    },
+    {
+      "einwand": "Ich bin eine Woche krank: Was passiert mit meinen Terminanfragen und Absagen, ohne dass ein Bot mit meinen Patienten redet?",
+      "anzahl": 1,
+      "quellen": [
+        "KW50"
+      ]
+    },
+    {
+      "einwand": "Warum reicht mir nicht einfach die Erinnerung im Handykalender?",
+      "anzahl": 1,
+      "quellen": [
+        "KW50"
+      ]
+    },
+    {
+      "einwand": "Gesundheitsdaten und KI: Was darf ich als Praxis überhaupt eintippen und was nicht?",
+      "anzahl": 1,
+      "quellen": [
+        "KW50"
+      ]
+    },
+    {
+      "einwand": "Welche Wenn-dann-Regel kostet mich gar nichts extra, weil mein Terminkalender sie schon kann?",
+      "anzahl": 1,
+      "quellen": [
+        "KW50"
+      ]
+    },
+    {
+      "einwand": "Wenn ich ausfalle, steckt alles in meinem Kopf: Wie schreib ich das auf, ohne dass es ein Projekt wird?",
+      "anzahl": 1,
+      "quellen": [
+        "KW50"
+      ]
+    }
+  ]
+}

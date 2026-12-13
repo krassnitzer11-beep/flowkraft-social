@@ -1,0 +1,213 @@
+{
+ "tag": "Do",
+ "art": "instagram_post",
+ "status": "freigeben",
+ "grund": "",
+ "score_verlauf": [
+  5.4,
+  6.0,
+  7.0
+ ],
+ "runden": [
+  {
+   "runde": 1,
+   "schnitt_handlung": 5.4,
+   "scores": {
+    "wolfgang": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 7,
+     "relevanz": 8,
+     "vertrauen": 6,
+     "handlung": 6
+    },
+    "sabine": {
+     "aufmerksamkeit": 5,
+     "verstaendnis": 6,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 4
+    },
+    "harald": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 7,
+     "relevanz": 8,
+     "vertrauen": 6,
+     "handlung": 6
+    },
+    "andrea": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 6,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 5
+    },
+    "katrin": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 7,
+     "relevanz": 9,
+     "vertrauen": 6,
+     "handlung": 6
+    }
+   },
+   "aenderungsgrund": []
+  },
+  {
+   "runde": 2,
+   "schnitt_handlung": 6.0,
+   "scores": {
+    "wolfgang": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 8,
+     "relevanz": 8,
+     "vertrauen": 7,
+     "handlung": 6
+    },
+    "sabine": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 7,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 6
+    },
+    "harald": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 7,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 5
+    },
+    "andrea": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 7,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 6
+    },
+    "katrin": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 8,
+     "relevanz": 9,
+     "vertrauen": 6,
+     "handlung": 7
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Do",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "wolfgang",
+     "einwand": "Der Kunde ruft lieber an, und wer pflegt die Liste.",
+     "aenderung": "Caption sagt jetzt „Wer lieber anruft, ruft weiter an. Die Liste hilft dann deinen Leuten.“"
+    },
+    {
+     "tag": "Do",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "sabine",
+     "einwand": "Schadensmeldung ist nicht ihr Alltag, ihr fehlt die Terminanfrage.",
+     "aenderung": "Station 3 zeigt jetzt „Bei Terminen: Name, Behandlung, Wunschtermin.“, die Caption beginnt mit Schaden und Terminanfrage."
+    },
+    {
+     "tag": "Do",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "harald",
+     "einwand": "Ihm fehlt eine Stundenzahl als Beispiel.",
+     "aenderung": "nicht umgesetzt: keine belegte Zahl zu Rückfragen, und die einzige Beispielrechnung der Woche steht am Samstag; „zwei, drei Nachrichten“ bleibt als Bild."
+    },
+    {
+     "tag": "Do",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "andrea",
+     "einwand": "Termine statt Schäden, ein Praxis-Beispiel fehlt.",
+     "aenderung": "Station 3 und Caption nennen jetzt Salon und Praxis mit Name, Behandlung und Wunschtermin."
+    },
+    {
+     "tag": "Do",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "katrin",
+     "einwand": "Spielt das mit der Hausverwaltungssoftware zusammen.",
+     "aenderung": "Caption sagt jetzt: Ob ein Formular mit deiner Software zusammenspielt, klärst du vorher; die Liste selbst braucht keine Software."
+    }
+   ]
+  },
+  {
+   "runde": 3,
+   "schnitt_handlung": 7.0,
+   "scores": {
+    "wolfgang": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 7,
+     "relevanz": 8,
+     "vertrauen": 7,
+     "handlung": 7
+    },
+    "sabine": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 6,
+     "relevanz": 8,
+     "vertrauen": 6,
+     "handlung": 7
+    },
+    "harald": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 7,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 7
+    },
+    "andrea": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 7,
+     "relevanz": 8,
+     "vertrauen": 7,
+     "handlung": 7
+    },
+    "katrin": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 7,
+     "relevanz": 8,
+     "vertrauen": 6,
+     "handlung": 7
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Do",
+     "art": "instagram_post",
+     "runde": 3,
+     "persona": "wolfgang",
+     "einwand": "Unklar, ob die Liste auch am Telefon gilt.",
+     "aenderung": "Caption sagt jetzt „Ruft jemand an, gehst du sie am Telefon durch.“, Station 3 endet mit „Auch am Telefon.“"
+    },
+    {
+     "tag": "Do",
+     "art": "instagram_post",
+     "runde": 3,
+     "persona": "sabine",
+     "einwand": "Salon-Beispiel fehlt im ersten Satz, Ausstieg bei „Ein Schaden wird gemeldet“.",
+     "aenderung": "Caption beginnt nach dem Hook jetzt mit „Eine Terminanfrage kommt per WhatsApp, der Wunschtermin fehlt.“; Salon und Praxis stehen in der Liste an erster Stelle."
+    },
+    {
+     "tag": "Do",
+     "art": "instagram_post",
+     "runde": 3,
+     "persona": "harald",
+     "einwand": "Zahl zur Häufigkeit und Störungsmeldungen fehlen.",
+     "aenderung": "Zahl nicht umgesetzt: in recherche.md nicht belegt, dafür steht jetzt „Das ist ein Muster aus dem Alltag, keine Statistik.“; Störungsmeldung im Elektrobetrieb (Ort, Gerät, Foto) in Caption und Station 3."
+    },
+    {
+     "tag": "Do",
+     "art": "instagram_post",
+     "runde": 3,
+     "persona": "andrea",
+     "einwand": "Ausstieg bei „Die Liste hilft dann deinen Leuten“.",
+     "aenderung": "Satz ersetzt durch „Sie hilft dir auch, wenn du allein arbeitest.“; „deinen Leuten“ kommt im Post nicht mehr vor."
+    }
+   ]
+  }
+ ]
+}

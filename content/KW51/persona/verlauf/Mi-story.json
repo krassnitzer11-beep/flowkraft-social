@@ -1,0 +1,221 @@
+{
+ "tag": "Mi",
+ "art": "story",
+ "status": "freigeben",
+ "grund": "",
+ "score_verlauf": [
+  4.0,
+  5.8,
+  7.0
+ ],
+ "runden": [
+  {
+   "runde": 1,
+   "schnitt_handlung": 4.0,
+   "scores": {
+    "wolfgang": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 6,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 4
+    },
+    "sabine": {
+     "aufmerksamkeit": 5,
+     "verstaendnis": 6,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 4
+    },
+    "harald": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 6,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 4
+    },
+    "andrea": {
+     "aufmerksamkeit": 5,
+     "verstaendnis": 6,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 4
+    },
+    "katrin": {
+     "aufmerksamkeit": 5,
+     "verstaendnis": 6,
+     "relevanz": 7,
+     "vertrauen": 5,
+     "handlung": 4
+    }
+   },
+   "aenderungsgrund": []
+  },
+  {
+   "runde": 2,
+   "schnitt_handlung": 5.8,
+   "scores": {
+    "wolfgang": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 7,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 6
+    },
+    "sabine": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 7,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 6
+    },
+    "harald": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 7,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 6
+    },
+    "andrea": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 7,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 6
+    },
+    "katrin": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 7,
+     "relevanz": 6,
+     "vertrauen": 6,
+     "handlung": 5
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Mi",
+     "art": "story",
+     "runde": 2,
+     "persona": "wolfgang",
+     "einwand": "Keine Lust auf eine Befragung am Handy ohne Grund.",
+     "aenderung": "Erster Satz nennt jetzt den Nutzen (eine Vorlage übernimmt, was du nach jedem Auftrag gleich tippst), und ein Wort als Antwort reicht."
+    },
+    {
+     "tag": "Mi",
+     "art": "story",
+     "runde": 2,
+     "persona": "sabine",
+     "einwand": "Nutzen für Salons fehlt.",
+     "aenderung": "Story nennt jetzt die Erinnerung vor dem Salontermin als Beispiel."
+    },
+    {
+     "tag": "Mi",
+     "art": "story",
+     "runde": 2,
+     "persona": "harald",
+     "einwand": "Wofür die Antwort gebraucht wird, ist unklar.",
+     "aenderung": "Story nennt jetzt Terminbestätigung und Rechnung als Schritte, die eine Vorlage übernehmen kann; „der Check rechnet Angebot und Rechnung durch“ nicht umgesetzt: verspricht mehr, als der Check belegt liefert."
+    },
+    {
+     "tag": "Mi",
+     "art": "story",
+     "runde": 2,
+     "persona": "andrea",
+     "einwand": "Antworten kostet Zeit, der Grund fehlt.",
+     "aenderung": "Story sagt jetzt „Ein Wort als Antwort reicht“, der Nutzen steht im ersten Satz."
+    },
+    {
+     "tag": "Mi",
+     "art": "story",
+     "runde": 2,
+     "persona": "katrin",
+     "einwand": "Wer liest die Antworten und was passiert damit.",
+     "aenderung": "Story sagt jetzt „lesen tu ich sie selbst“."
+    }
+   ]
+  },
+  {
+   "runde": 3,
+   "schnitt_handlung": 7.0,
+   "scores": {
+    "wolfgang": {
+     "aufmerksamkeit": 5,
+     "verstaendnis": 6,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 7
+    },
+    "sabine": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 7,
+     "relevanz": 7,
+     "vertrauen": 7,
+     "handlung": 7
+    },
+    "harald": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 7,
+     "relevanz": 8,
+     "vertrauen": 6,
+     "handlung": 7
+    },
+    "andrea": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 7,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 7
+    },
+    "katrin": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 7,
+     "relevanz": 8,
+     "vertrauen": 6,
+     "handlung": 7
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Mi",
+     "art": "story",
+     "runde": 3,
+     "persona": "wolfgang",
+     "einwand": "Unklar, was nach dem einen Wort passiert.",
+     "aenderung": "Story sagt jetzt „Ein Wort reicht, ich schreib dir selbst zurück.“"
+    },
+    {
+     "tag": "Mi",
+     "art": "story",
+     "runde": 3,
+     "persona": "sabine",
+     "einwand": "Zusage fehlt, dass die Anrede persönlich bleibt.",
+     "aenderung": "Story sagt jetzt „Die Anrede bleibt persönlich.“"
+    },
+    {
+     "tag": "Mi",
+     "art": "story",
+     "runde": 3,
+     "persona": "harald",
+     "einwand": "Vorlagen sollen Tipparbeit abnehmen, nicht Leute ersetzen.",
+     "aenderung": "Story sagt jetzt „Die Vorlage nimmt nur Tipparbeit ab, niemandem den Platz.“"
+    },
+    {
+     "tag": "Mi",
+     "art": "story",
+     "runde": 3,
+     "persona": "andrea",
+     "einwand": "Salontermin schließt Einzelpraxen aus.",
+     "aenderung": "Salontermin gestrichen, Beispiele sind jetzt Terminbestätigung, Rechnung, Mieteranfrage."
+    },
+    {
+     "tag": "Mi",
+     "art": "story",
+     "runde": 3,
+     "persona": "katrin",
+     "einwand": "Verwaltungsbeispiel fehlt, Ausstieg bei „lesen tu ich sie selbst“.",
+     "aenderung": "Story nennt jetzt „Antwort auf eine Mieteranfrage“; der Satz lautet sachlicher „ich schreib dir selbst zurück“."
+    }
+   ]
+  }
+ ]
+}

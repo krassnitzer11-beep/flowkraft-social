@@ -1,0 +1,137 @@
+{
+ "tag": "Sa",
+ "art": "instagram_post",
+ "status": "manuell prüfen",
+ "grund": "Kunden Ø 6,0 → 5,8, keine Verbesserung um 0,5: bitte selbst ansehen",
+ "score_verlauf": [
+  6.0,
+  5.8
+ ],
+ "runden": [
+  {
+   "runde": 1,
+   "schnitt_handlung": 6.0,
+   "scores": {
+    "wolfgang": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 8,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 6
+    },
+    "sabine": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 6,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 5
+    },
+    "harald": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 7,
+     "relevanz": 8,
+     "vertrauen": 7,
+     "handlung": 7
+    },
+    "andrea": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 7,
+     "relevanz": 8,
+     "vertrauen": 6,
+     "handlung": 6
+    },
+    "katrin": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 7,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 6
+    }
+   },
+   "aenderungsgrund": []
+  },
+  {
+   "runde": 2,
+   "schnitt_handlung": 5.8,
+   "scores": {
+    "wolfgang": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 8,
+     "relevanz": 7,
+     "vertrauen": 7,
+     "handlung": 6
+    },
+    "sabine": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 6,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 5
+    },
+    "harald": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 8,
+     "relevanz": 8,
+     "vertrauen": 7,
+     "handlung": 7
+    },
+    "andrea": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 7,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 6
+    },
+    "katrin": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 7,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 5
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Sa",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "wolfgang",
+     "einwand": "Ohne Kosten der Lösung ist die Rechnung nur halb.",
+     "aenderung": "Caption sagt jetzt offen „Das ist die halbe Rechnung. Die andere Hälfte: Kosten, Aufwand und Datenschutz einer Lösung, geklärt vor dem Kauf.“; einen Preis nennen nicht umgesetzt: keine Preise laut Daniels Regeln."
+    },
+    {
+     "tag": "Sa",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "sabine",
+     "einwand": "Büro-Rechnung hilft ihr nicht, Salon-Beispiel fehlt.",
+     "aenderung": "Caption nennt jetzt „im Salon die Erinnerung vor dem Termin“ als Handgriff; No-Show-Zahlen nicht umgesetzt: unbelegt."
+    },
+    {
+     "tag": "Sa",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "andrea",
+     "einwand": "Sie zahlt kein Abo, Monatskosten fehlen.",
+     "aenderung": "Caption sagt jetzt, dass die Rechnung ohne Lösungskosten halb ist und Kosten vor dem Kauf geklärt werden; „der Check nennt die Monatskosten“ nicht umgesetzt: steht so nicht auf der Check-Seite."
+    },
+    {
+     "tag": "Sa",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "katrin",
+     "einwand": "Ohne Kosten und Datenschutz rechnet sich nichts.",
+     "aenderung": "Caption nennt jetzt Kosten und Datenschutz als zweite Hälfte der Rechnung, geklärt vor dem Kauf; Slide 6 sagt „Der Aufwand für eine Lösung ist bei jedem Handgriff anders.“"
+    },
+    {
+     "tag": "Sa",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "pruefer",
+     "einwand": "Slide 6 hat 21 Wörter.",
+     "aenderung": "Fließtext von Slide 6 jetzt „Der Aufwand für eine Lösung ist bei jedem Handgriff anders.“ (20 Wörter gesamt); Slide 1 zeigt den Persona-Sieger-Hook B."
+    }
+   ]
+  }
+ ]
+}

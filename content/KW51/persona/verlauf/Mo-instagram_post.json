@@ -1,0 +1,137 @@
+{
+ "tag": "Mo",
+ "art": "instagram_post",
+ "status": "manuell prüfen",
+ "grund": "Kunden Ø 5,4 → 5,4, keine Verbesserung um 0,5: bitte selbst ansehen",
+ "score_verlauf": [
+  5.4,
+  5.4
+ ],
+ "runden": [
+  {
+   "runde": 1,
+   "schnitt_handlung": 5.4,
+   "scores": {
+    "wolfgang": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 7,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 6
+    },
+    "sabine": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 6,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 5
+    },
+    "harald": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 7,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 5
+    },
+    "andrea": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 7,
+     "relevanz": 8,
+     "vertrauen": 6,
+     "handlung": 6
+    },
+    "katrin": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 7,
+     "relevanz": 8,
+     "vertrauen": 6,
+     "handlung": 5
+    }
+   },
+   "aenderungsgrund": []
+  },
+  {
+   "runde": 2,
+   "schnitt_handlung": 5.4,
+   "scores": {
+    "wolfgang": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 7,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 6
+    },
+    "sabine": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 6,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 5
+    },
+    "harald": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 7,
+     "relevanz": 6,
+     "vertrauen": 5,
+     "handlung": 5
+    },
+    "andrea": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 7,
+     "relevanz": 8,
+     "vertrauen": 6,
+     "handlung": 6
+    },
+    "katrin": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 7,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 5
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Mo",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "wolfgang",
+     "einwand": "Was hat KI mit dem Zettel zu tun, und eine Zahl zur Zeitersparnis fehlt.",
+     "aenderung": "Caption sagt jetzt „KI klingt groß. Der KI-ROI-Check fragt einfach, wo dir im Büro sonst etwas durchrutscht.“; Umbenennen des Checks und Beispielzahl nicht umgesetzt: Name ist fest, und es gibt keine belegte Zahl, die einzige Beispielrechnung der Woche steht am Samstag."
+    },
+    {
+     "tag": "Mo",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "sabine",
+     "einwand": "Bei ihr ist es das Terminbuch, und Kundinnen wollen eine Stimme statt eines Ablaufs.",
+     "aenderung": "Terminbuch steht jetzt auf Slide 2 und in der Caption, Slide 6 und Caption sagen klar: Den Anruf machst weiter du, persönlich."
+    },
+    {
+     "tag": "Mo",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "harald",
+     "einwand": "Unklar, wo die Liste im Angebotsprozess sitzt, und keine Zahl verlorener Angebote.",
+     "aenderung": "Caption nennt jetzt konkret „das Angebot nach der Besichtigung schicken“; Zahl verlorener Angebote nicht umgesetzt: unbelegt laut recherche.md."
+    },
+    {
+     "tag": "Mo",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "andrea",
+     "einwand": "Kostet das ein Abo, und wann soll sie das einrichten.",
+     "aenderung": "Slide 3 sagt jetzt „Papier reicht, kein Programm, kein Abo.“, die Caption „kostet nichts und braucht kein Programm“; „der Check nennt die Monatskosten“ nicht umgesetzt: steht so nicht auf der Check-Seite."
+    },
+    {
+     "tag": "Mo",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "katrin",
+     "einwand": "Wo liegt die Liste, und was ist mit Mieter- und Eigentümerdaten.",
+     "aenderung": "Slide 6 und Caption sagen jetzt: Die Liste bleibt bei dir im Betrieb, auf Papier oder am eigenen Handy."
+    }
+   ]
+  }
+ ]
+}

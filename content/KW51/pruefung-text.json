@@ -1,0 +1,17 @@
+[
+  {"tag": "Mo", "art": "instagram_post", "ok": false, "grund": "Slide 7 und beide Captions versprechen, der KI-ROI-Check frage, wo dir etwas durchrutscht; er fragt nach Zeitaufwand, also ändern auf z. B. „Wo dir im Büro sonst Zeit liegen bleibt, zeigt der KI-ROI-Check in ca. 3 Minuten.“ (Slide 7 Titel z. B. „Wo bleibt dir sonst Zeit hängen?“).", "ton": 6, "ton_stellen": ["„Der KI-ROI-Check fragt in ca. 3 Minuten einfach, wo dir im Büro sonst etwas durchrutscht.“: verspricht eine Abfrage vergessener Zusagen, die der Check nicht macht", "„Wo rutscht dir sonst etwas durch? Das fragt der KI-ROI-Check“: gleiche Überdehnung auf der Slide"]},
+  {"tag": "Mo", "art": "story", "ok": true, "grund": "", "ton": 7},
+  {"tag": "Di", "art": "instagram_post", "ok": true, "grund": "", "ton": 8},
+  {"tag": "Di", "art": "story", "ok": true, "grund": "", "ton": 7},
+  {"tag": "Di", "art": "linkedin", "ok": true, "grund": "", "ton": 8},
+  {"tag": "Mi", "art": "instagram_post", "ok": true, "grund": "", "ton": 8},
+  {"tag": "Mi", "art": "story", "ok": true, "grund": "", "ton": 7},
+  {"tag": "Mi", "art": "linkedin_firma", "ok": true, "grund": "", "ton": 7},
+  {"tag": "Do", "art": "instagram_post", "ok": true, "grund": "", "ton": 8},
+  {"tag": "Do", "art": "story", "ok": true, "grund": "", "ton": 7},
+  {"tag": "Do", "art": "linkedin", "ok": true, "grund": "", "ton": 8},
+  {"tag": "Fr", "art": "instagram_post", "ok": true, "grund": "", "ton": 8},
+  {"tag": "Fr", "art": "story", "ok": true, "grund": "", "ton": 7},
+  {"tag": "Sa", "art": "instagram_post", "ok": true, "grund": "", "ton": 8},
+  {"tag": "Sa", "art": "story", "ok": true, "grund": "", "ton": 6, "ton_stellen": ["„für Euro noch mal deinem Stundensatz“: holprig und widerspricht der Wochenvorgabe ohne Euro und Stundensatz, besser streichen"]}
+]

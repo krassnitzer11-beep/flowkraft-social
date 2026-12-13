@@ -1,0 +1,31 @@
+[
+  {"tag": "Mo", "thema": "Offene Zusagen vor dem Zusperren", "ampel": "rot", "grund": "Kunden nicht überzeugt, bitte selbst ansehen", "punkte": [
+    {"was": "Die Kundennote blieb nach der Überarbeitung bei 5,4 und wurde darum nicht produziert, Story und Karussell fehlen.", "vorschlag": "Lies den Text selbst und entscheide, ob er so geht oder ein neuer Hook her muss."},
+    {"was": "Slide 7 und beide Captions versprechen, der KI-ROI-Check frage, wo dir etwas durchrutscht, das tut er nicht.", "vorschlag": "Ändern auf „Wo dir im Büro sonst Zeit liegen bleibt, zeigt der KI-ROI-Check in ca. 3 Minuten.“"},
+    {"was": "Ohne dieses Karussell fehlen auch die Bilder für die LinkedIn-Firmenseite am Mittwoch.", "vorschlag": "Firmenseite erst planen, wenn das Montags-Karussell frei ist."}
+  ]},
+  {"tag": "Di", "thema": "Belege fürs Steuerbüro", "ampel": "rot", "grund": "Reel und LinkedIn nicht frei, Story schon", "punkte": [
+    {"was": "Das Reel blieb bei Kundennote 5,8 ohne Verbesserung und wurde nicht produziert.", "vorschlag": "Text selbst ansehen und entscheiden, ob er so geht."},
+    {"was": "Der LinkedIn-Text fiel mit 3,0 durch, teils weil die Kunden sagten, LinkedIn sei nicht ihr Kanal, was laut Bewertungsregel kein Grund sein soll.", "vorschlag": "Den LinkedIn-Text selbst beurteilen statt der Kundennote zu folgen."},
+    {"was": "Die Story ist frei und fertig, ihr Feed-Post erscheint aber nicht.", "vorschlag": "Story trotzdem posten, sie steht für sich und endet mit „Schreib mir ROI“."}
+  ]},
+  {"tag": "Mi", "thema": "Jeder Auftrag ist anders", "ampel": "rot", "grund": "Bild und Firmenseite nicht frei, Story schon", "punkte": [
+    {"was": "Das Standbild blieb bei Kundennote 5,6 und wurde nicht produziert.", "vorschlag": "Text selbst ansehen und entscheiden, ob er so geht."},
+    {"was": "Der Text für die Firmenseite fiel mit 3,0 durch, mit Gründen wie „LinkedIn ist nicht meins“, die laut Bewertungsregel nicht zählen sollen.", "vorschlag": "Den Firmenseiten-Text selbst beurteilen, er hat sonst keine Regelverstöße."},
+    {"was": "Die Story ist frei und fertig, ihr Feed-Post erscheint aber nicht.", "vorschlag": "Story trotzdem posten, sie steht für sich."}
+  ]},
+  {"tag": "Do", "thema": "Rückfragen bei Meldungen", "ampel": "gelb", "grund": "Reel postbereit, LinkedIn fällt aus", "punkte": [
+    {"was": "Der LinkedIn-Text fiel bei den Kunden mit 2,8 durch, und das Bild dafür (Mittwoch-Post) ist nicht produziert.", "vorschlag": "Am Donnerstag nur auf Instagram und Facebook posten oder den Text selbst prüfen und ein anderes Bild nehmen."},
+    {"was": "Station 3: Der kleine Text läuft bis knapp an den rechten Rand, wo Instagram seine Knöpfe zeigt, und eine Leuchtlinie geht durch ihn.", "vorschlag": "Text etwas weiter nach links und höher setzen, damit Knöpfe und Linie ihn nicht verdecken."},
+    {"was": "Sanduhr, Tippen und Kommentarfeld liefen schon letzte Woche, die Sanduhr sogar drei Wochen in Folge.", "vorschlag": "Kein Regelverstoß, aber nächste Woche andere Szenen und ein neu gezeichnetes Sanduhr-Bild nehmen."}
+  ]},
+  {"tag": "Fr", "thema": "Echt oder Phishing", "ampel": "rot", "grund": "Bild nicht frei, Story schon", "punkte": [
+    {"was": "Das Standbild blieb bei Kundennote 5,4 und wurde nicht produziert.", "vorschlag": "Text selbst ansehen und entscheiden, ob er so geht."},
+    {"was": "Die Story ist frei und fertig, ihr Feed-Post erscheint aber nicht.", "vorschlag": "Story trotzdem posten, sie steht für sich."},
+    {"was": "In der Story ist das Schmuckwort „Absender“ schwer lesbar, das A sieht aus wie ein umgedrehtes V.", "vorschlag": "Schmuckwort auf ein Wort ohne großes A legen, zum Beispiel „derselbe“."}
+  ]},
+  {"tag": "Sa", "thema": "Handgriff hochgerechnet", "ampel": "rot", "grund": "Kunden nicht überzeugt, bitte selbst ansehen", "punkte": [
+    {"was": "Karussell und Story blieben bei Kundennote 5,8 und 5,6 ohne Verbesserung und wurden nicht produziert.", "vorschlag": "Text selbst ansehen und entscheiden, ob er so geht."},
+    {"was": "Die Story sagt „für Euro noch mal deinem Stundensatz“, holprig und gegen die Vorgabe ohne Euro.", "vorschlag": "Den Halbsatz streichen."}
+  ]}
+]

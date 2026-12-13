@@ -1,0 +1,221 @@
+{
+ "tag": "Fr",
+ "art": "story",
+ "status": "freigeben",
+ "grund": "",
+ "score_verlauf": [
+  4.0,
+  5.2,
+  7.0
+ ],
+ "runden": [
+  {
+   "runde": 1,
+   "schnitt_handlung": 4.0,
+   "scores": {
+    "wolfgang": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 6,
+     "relevanz": 7,
+     "vertrauen": 5,
+     "handlung": 4
+    },
+    "sabine": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 6,
+     "relevanz": 7,
+     "vertrauen": 5,
+     "handlung": 4
+    },
+    "harald": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 6,
+     "relevanz": 7,
+     "vertrauen": 5,
+     "handlung": 4
+    },
+    "andrea": {
+     "aufmerksamkeit": 5,
+     "verstaendnis": 5,
+     "relevanz": 7,
+     "vertrauen": 5,
+     "handlung": 4
+    },
+    "katrin": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 6,
+     "relevanz": 7,
+     "vertrauen": 5,
+     "handlung": 4
+    }
+   },
+   "aenderungsgrund": []
+  },
+  {
+   "runde": 2,
+   "schnitt_handlung": 5.2,
+   "scores": {
+    "wolfgang": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 7,
+     "relevanz": 6,
+     "vertrauen": 6,
+     "handlung": 6
+    },
+    "sabine": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 6,
+     "relevanz": 6,
+     "vertrauen": 6,
+     "handlung": 5
+    },
+    "harald": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 7,
+     "relevanz": 6,
+     "vertrauen": 6,
+     "handlung": 5
+    },
+    "andrea": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 7,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 5
+    },
+    "katrin": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 7,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 5
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Fr",
+     "art": "story",
+     "runde": 2,
+     "persona": "wolfgang",
+     "einwand": "Frage ohne Lösung.",
+     "aenderung": "Story nennt jetzt die Regel: immer dieselbe Nummer, nie ein Zahlungslink, im Zweifel anrufen."
+    },
+    {
+     "tag": "Fr",
+     "art": "story",
+     "runde": 2,
+     "persona": "sabine",
+     "einwand": "Eine einfache Antwort für Kundinnen fehlt.",
+     "aenderung": "Story sagt jetzt in einem Satz, was Kunden tun: im Zweifel anrufen."
+    },
+    {
+     "tag": "Fr",
+     "art": "story",
+     "runde": 2,
+     "persona": "harald",
+     "einwand": "Keine Regel für Rechnungen und Zahlungsdaten.",
+     "aenderung": "Story nennt jetzt „nie ein Zahlungslink“ als feste Regel; Kontodaten stehen in der Caption, für die Story sind es 60 Wörter."
+    },
+    {
+     "tag": "Fr",
+     "art": "story",
+     "runde": 2,
+     "persona": "andrea",
+     "einwand": "Gesundheitsdaten im Chat sind ihre eigentliche Frage.",
+     "aenderung": "Story sagt jetzt „keine Befunde oder Mieterdaten im Text“."
+    },
+    {
+     "tag": "Fr",
+     "art": "story",
+     "runde": 2,
+     "persona": "katrin",
+     "einwand": "Keine Regel für Mieter-Kommunikation, Datenschutz offen.",
+     "aenderung": "Regel gilt jetzt ausdrücklich ohne Mieterdaten im Text; „Datenschutz ist geklärt“ nicht umgesetzt: wäre eine ungeprüfte Zusicherung."
+    }
+   ]
+  },
+  {
+   "runde": 3,
+   "schnitt_handlung": 7.0,
+   "scores": {
+    "wolfgang": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 7,
+     "relevanz": 7,
+     "vertrauen": 7,
+     "handlung": 7
+    },
+    "sabine": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 7,
+     "relevanz": 7,
+     "vertrauen": 7,
+     "handlung": 7
+    },
+    "harald": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 7,
+     "relevanz": 7,
+     "vertrauen": 7,
+     "handlung": 7
+    },
+    "andrea": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 7,
+     "relevanz": 8,
+     "vertrauen": 7,
+     "handlung": 7
+    },
+    "katrin": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 7,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 7
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Fr",
+     "art": "story",
+     "runde": 3,
+     "persona": "wolfgang",
+     "einwand": "Satz zum Weitersagen fehlt.",
+     "aenderung": "Story gibt jetzt den Satz mit: „Von mir kommt nie ein Zahlungslink. Im Zweifel ruf an.“"
+    },
+    {
+     "tag": "Fr",
+     "art": "story",
+     "runde": 3,
+     "persona": "sabine",
+     "einwand": "Salon-Bezug fehlt, Ausstieg bei Befunden und Mieterdaten.",
+     "aenderung": "Regel gilt jetzt für „Terminerinnerungen“, das trifft den Salon direkt."
+    },
+    {
+     "tag": "Fr",
+     "art": "story",
+     "runde": 3,
+     "persona": "harald",
+     "einwand": "Neue Kontodaten fehlen in der Regel.",
+     "aenderung": "Story sagt jetzt „neue Kontodaten nie per Nachricht“."
+    },
+    {
+     "tag": "Fr",
+     "art": "story",
+     "runde": 3,
+     "persona": "andrea",
+     "einwand": "Patientendaten statt Mieterdaten.",
+     "aenderung": "Story nennt jetzt „Keine Patienten- oder Mieterdaten im Text.“"
+    },
+    {
+     "tag": "Fr",
+     "art": "story",
+     "runde": 3,
+     "persona": "katrin",
+     "einwand": "Regel nur für WhatsApp, Kanal für Mieter unklar.",
+     "aenderung": "Regel gilt jetzt „per WhatsApp, E-Mail oder Brief“; welcher Kanal für Mieter gilt, nicht festgelegt: hängt von der Verwaltung ab und ist nicht geprüft."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,3644 @@
+{
+ "version": "2026-11",
+ "regeln": {
+  "freigabe_schwelle": 7,
+  "max_ueberarbeitungen": 3,
+  "hinweis": "Daniel, 07.12.2026: freigegeben ab Ø Handlung 7 (alle Personas), keine Einzel-Untergrenze. Höchstens 3 Überarbeitungen (Runde 1 + 3). Was danach unter 7 liegt, wird nicht gerendert.",
+  "modell_empfehlung": "Ein Agent pro Runde spielt alle Personas nacheinander, mit schnellem Modell (haiku). Spätere Runden nur für Posts, die noch nicht frei sind.",
+  "verwerfen_unter": 4,
+  "min_verbesserung": 0.5,
+  "hinweis_schleife": "Daniel, 09.12.2026 (Agenten-Ausbau Punkt 1): Ø unter 4 = verworfen, sofort Schluss. Steigt Ø zwischen zwei Runden um weniger als 0,5 = manuell prüfen, Schluss. Beides wird nicht gerendert. Keine Einzel-Untergrenze (07.12.2026 bleibt)."
+ },
+ "posts": [
+  {
+   "tag": "Mo",
+   "art": "instagram_post",
+   "urteil": "manuell prüfen",
+   "freigegeben": false,
+   "grund": "Kunden Ø 5,4 → 5,4, keine Verbesserung um 0,5: bitte selbst ansehen",
+   "schnitt_handlung": 5.4,
+   "ueberarbeitungen": 1,
+   "pruefer": {
+    "tag": "Mo",
+    "art": "instagram_post",
+    "ok": false,
+    "grund": "Slide 7 und beide Captions versprechen, der KI-ROI-Check frage, wo dir etwas durchrutscht; er fragt nach Zeitaufwand, also ändern auf z. B. „Wo dir im Büro sonst Zeit liegen bleibt, zeigt der KI-ROI-Check in ca. 3 Minuten.“ (Slide 7 Titel z. B. „Wo bleibt dir sonst Zeit hängen?“).",
+    "ton": 6,
+    "ton_stellen": [
+     "„Der KI-ROI-Check fragt in ca. 3 Minuten einfach, wo dir im Büro sonst etwas durchrutscht.“: verspricht eine Abfrage vergessener Zusagen, die der Check nicht macht",
+     "„Wo rutscht dir sonst etwas durch? Das fragt der KI-ROI-Check“: gleiche Überdehnung auf der Slide"
+    ]
+   },
+   "hook": {
+    "sieger": "C",
+    "stimmen": [
+     {
+      "persona": "Werkstatt-Wolfgang",
+      "gewaehlt": "C",
+      "warum": "Rückruf und Zettel kenn ich vom Telefon im Betrieb.",
+      "wuerdest_du_stoppen": false
+     },
+     {
+      "persona": "Salon-Sabine",
+      "gewaehlt": "B",
+      "warum": "Das kenn ich: Ich meld mich noch, dann vergess ich's.",
+      "wuerdest_du_stoppen": false
+     },
+     {
+      "persona": "Handwerks-Harald",
+      "gewaehlt": "A",
+      "warum": "Kurze Frage, die auf Angebote nach der Zusage zielt.",
+      "wuerdest_du_stoppen": false
+     },
+     {
+      "persona": "Solo-Andrea",
+      "gewaehlt": "C",
+      "warum": "Ich ruf abends zurück, das ist mein Alltag.",
+      "wuerdest_du_stoppen": false
+     },
+     {
+      "persona": "Verwaltungs-Katrin",
+      "gewaehlt": "C",
+      "warum": "Rückrufe an Mieter und Eigentümer sind mein Tagesgeschäft.",
+      "wuerdest_du_stoppen": false
+     }
+    ]
+   },
+   "aenderungen": [
+    {
+     "tag": "Mo",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "wolfgang",
+     "einwand": "Was hat KI mit dem Zettel zu tun, und eine Zahl zur Zeitersparnis fehlt.",
+     "aenderung": "Caption sagt jetzt „KI klingt groß. Der KI-ROI-Check fragt einfach, wo dir im Büro sonst etwas durchrutscht.“; Umbenennen des Checks und Beispielzahl nicht umgesetzt: Name ist fest, und es gibt keine belegte Zahl, die einzige Beispielrechnung der Woche steht am Samstag."
+    },
+    {
+     "tag": "Mo",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "sabine",
+     "einwand": "Bei ihr ist es das Terminbuch, und Kundinnen wollen eine Stimme statt eines Ablaufs.",
+     "aenderung": "Terminbuch steht jetzt auf Slide 2 und in der Caption, Slide 6 und Caption sagen klar: Den Anruf machst weiter du, persönlich."
+    },
+    {
+     "tag": "Mo",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "harald",
+     "einwand": "Unklar, wo die Liste im Angebotsprozess sitzt, und keine Zahl verlorener Angebote.",
+     "aenderung": "Caption nennt jetzt konkret „das Angebot nach der Besichtigung schicken“; Zahl verlorener Angebote nicht umgesetzt: unbelegt laut recherche.md."
+    },
+    {
+     "tag": "Mo",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "andrea",
+     "einwand": "Kostet das ein Abo, und wann soll sie das einrichten.",
+     "aenderung": "Slide 3 sagt jetzt „Papier reicht, kein Programm, kein Abo.“, die Caption „kostet nichts und braucht kein Programm“; „der Check nennt die Monatskosten“ nicht umgesetzt: steht so nicht auf der Check-Seite."
+    },
+    {
+     "tag": "Mo",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "katrin",
+     "einwand": "Wo liegt die Liste, und was ist mit Mieter- und Eigentümerdaten.",
+     "aenderung": "Slide 6 und Caption sagen jetzt: Die Liste bleibt bei dir im Betrieb, auf Papier oder am eigenen Handy."
+    }
+   ],
+   "runden": [
+    {
+     "runde": 1,
+     "schnitt_handlung": 5.4,
+     "reaktionen": [
+      {
+       "persona": "Werkstatt-Wolfgang",
+       "id": "wolfgang",
+       "erste_reaktion": "Zusagen auf dem Zettel, das kenn ich vom Firmenhandy.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 7,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 6,
+       "ausstiegspunkt": "Wo dir sonst noch etwas durchrutscht, fragt der KI-ROI-Check",
+       "hauptbedenken": "Der Zettel ist gut, aber was hat KI damit zu tun? Klingt nach Internetkram.",
+       "was_fehlt": "Eine Zahl, wie viel Zeit der Zettel pro Woche spart.",
+       "verbesserung": "Nenn den Check einfach Rechnung für deinen Betrieb in 3 Minuten, ohne KI. Eine Beispielzahl zur Zeitersparnis, als Beispiel gekennzeichnet, würde überzeugen."
+      },
+      {
+       "persona": "Salon-Sabine",
+       "id": "sabine",
+       "erste_reaktion": "Zusagen vergessen, das passiert mir mit den Kundinnen auch.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 6,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 5,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Bei mir ist's das Terminbuch, nicht Zettel und Mail. Kundinnen wollen eine Stimme, keinen Ablauf.",
+       "was_fehlt": "Wie das bei einem Salon mit Terminbuch geht.",
+       "verbesserung": "Zeig die Liste am Terminbuch und sag, dass die Kundin trotzdem persönlich angerufen wird."
+      },
+      {
+       "persona": "Handwerks-Harald",
+       "id": "harald",
+       "erste_reaktion": "Zusagen vergessen ist bei uns die liegengebliebene Angebotsnachverfolgung. Ohne Zahl nichts.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 7,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 5,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Keine Zahl, wie viele Angebote nach einer Zusage verloren gehen.",
+       "was_fehlt": "Eine Beispielrechnung für Angebote.",
+       "verbesserung": "Sag konkret, wo die Liste im Angebotsprozess sitzt, und nenne eine Beispielzahl, als Beispiel gekennzeichnet."
+      },
+      {
+       "persona": "Solo-Andrea",
+       "id": "andrea",
+       "erste_reaktion": "Ich ruf abends zurück, und die Liste ist genau mein Problem, ohne Team.",
+       "aufmerksamkeit": 8,
+       "verstaendnis": 7,
+       "relevanz": 8,
+       "vertrauen": 6,
+       "handlung": 6,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Kostet das ein Abo? Und wann richte ich das ein, ich hab keine Zeit.",
+       "was_fehlt": "Die Monatskosten vorab und dass es an einem Abend eingerichtet ist.",
+       "verbesserung": "Sag, dass die Liste ohne Programm geht, und dass der Check die laufenden Kosten vorab nennt."
+      },
+      {
+       "persona": "Verwaltungs-Katrin",
+       "id": "katrin",
+       "erste_reaktion": "Rückrufe an Eigentümer und Mieter: das ist bei mir täglich, auch wenn es hier um Handwerk geht.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 7,
+       "relevanz": 8,
+       "vertrauen": 6,
+       "handlung": 5,
+       "ausstiegspunkt": "Wo dir sonst noch etwas durchrutscht, fragt der KI-ROI-Check",
+       "hauptbedenken": "Wo sind die Zusagen dokumentiert, und wo liegen die Mieterdaten dabei?",
+       "was_fehlt": "Der Hinweis, wie es mit Mieter- und Eigentümerdaten aussieht.",
+       "verbesserung": "Sag, wo die Liste liegt und dass die Daten im eigenen Betrieb bleiben. Dann ist es für eine Verwaltung nachvollziehbar."
+      }
+     ]
+    },
+    {
+     "runde": 2,
+     "schnitt_handlung": 5.4,
+     "reaktionen": [
+      {
+       "persona": "Werkstatt-Wolfgang",
+       "id": "wolfgang",
+       "erste_reaktion": "Rückrufe und Zusagen kenn ich, der Zettel stimmt.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 7,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 6,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Der KI-Check klingt nach Verkauf, ob der was Brauchbares bringt, seh ich erst danach.",
+       "was_fehlt": "Ein Satz, was ich danach konkret bekomme.",
+       "verbesserung": "Den Nutzen des Checks in einem Satz nennen, zum Beispiel: Du siehst danach, wo bei dir die Zeit hängen bleibt."
+      },
+      {
+       "persona": "Salon-Sabine",
+       "id": "sabine",
+       "erste_reaktion": "Rückrufe und offene Termine, das kenn ich vom Sofa um 22 Uhr.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 6,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 5,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Das Thema passt, aber ob das für einen Salon mit Terminbuch taugt, bleibt offen.",
+       "was_fehlt": "Ein Beispiel aus dem Salon.",
+       "verbesserung": "Im Salon-Beispiel Terminbuch und Rückruf zu einer Kundin nennen, dann ist klar, wem es hilft."
+      },
+      {
+       "persona": "Handwerks-Harald",
+       "id": "harald",
+       "erste_reaktion": "Eine Liste für offene Zusagen, nett, aber ohne Zahl ist das für mich Stimmung.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 7,
+       "relevanz": 6,
+       "vertrauen": 5,
+       "handlung": 5,
+       "ausstiegspunkt": "KI klingt groß.",
+       "hauptbedenken": "Keine Zahl, wie viel Zeit oder Geld so eine Liste bringt.",
+       "was_fehlt": "Der Ablauf an einem Angebot, mit Schritten und Zeit.",
+       "verbesserung": "Den Handgriff am Beispiel eines Angebots nach der Besichtigung zeigen, mit den Schritten statt mit Stimmung."
+      },
+      {
+       "persona": "Solo-Andrea",
+       "id": "andrea",
+       "erste_reaktion": "Abends Rückrufe machen, das kenn ich, und ohne Programm geht's.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 7,
+       "relevanz": 8,
+       "vertrauen": 6,
+       "handlung": 6,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Der Text meint eher Betriebe mit Team, nicht eine Einzelpraxis.",
+       "was_fehlt": "Ein Satz, dass das auch allein funktioniert.",
+       "verbesserung": "Einen Satz dazusetzen, dass der Anruf auch bei einer Einzelperson bei dir bleibt und die Liste nur dir hilft."
+      },
+      {
+       "persona": "Verwaltungs-Katrin",
+       "id": "katrin",
+       "erste_reaktion": "Rückrufe und Zusagen, bei uns sind es Mieteranfragen, das kenn ich.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 7,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 5,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Ein Zettel mit drei Spalten ist für neun Leute kein Prozess.",
+       "was_fehlt": "Wie das im Team geteilt wird.",
+       "verbesserung": "Für Büros mit mehreren Leuten einen Satz ergänzen: Die Liste lässt sich im Team teilen und ersetzt keine Software."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Mo",
+   "art": "story",
+   "urteil": "manuell prüfen",
+   "freigegeben": false,
+   "grund": "Kunden Ø 5,0 → 5,4, keine Verbesserung um 0,5: bitte selbst ansehen",
+   "schnitt_handlung": 5.4,
+   "ueberarbeitungen": 1,
+   "pruefer": {
+    "tag": "Mo",
+    "art": "story",
+    "ok": true,
+    "grund": "",
+    "ton": 7
+   },
+   "hook": null,
+   "aenderungen": [
+    {
+     "tag": "Mo",
+     "art": "story",
+     "runde": 2,
+     "persona": "wolfgang",
+     "einwand": "Er schreibt keinem Fremden, Name und Telefonnummer fehlen.",
+     "aenderung": "Story nennt jetzt „Daniel von flowkraft aus Kärnten“, der selbst antwortet; Telefonnummer nicht umgesetzt: keine freigegebene Nummer vorhanden."
+    },
+    {
+     "tag": "Mo",
+     "art": "story",
+     "runde": 2,
+     "persona": "sabine",
+     "einwand": "Zettel passt nicht, sie hat ein Terminbuch.",
+     "aenderung": "Die Frage nennt jetzt Terminbuch, WhatsApp und Zettel."
+    },
+    {
+     "tag": "Mo",
+     "art": "story",
+     "runde": 2,
+     "persona": "harald",
+     "einwand": "Nur eine Frage ohne Nutzen im ersten Satz.",
+     "aenderung": "Erster Satz ist jetzt der Nutzen: Eine Liste mit wer, was, bis wann fängt jeden offenen Rückruf auf."
+    },
+    {
+     "tag": "Mo",
+     "art": "story",
+     "runde": 2,
+     "persona": "andrea",
+     "einwand": "„Schreib mir ROI“ klingt nach Bot.",
+     "aenderung": "Story sagt jetzt „Hier antwortet Daniel von flowkraft aus Kärnten selbst, kein Bot.“; Anrufen nicht umgesetzt: keine freigegebene Nummer."
+    },
+    {
+     "tag": "Mo",
+     "art": "story",
+     "runde": 2,
+     "persona": "katrin",
+     "einwand": "Ansprechpartner, Sitz und Datenschutz fehlen.",
+     "aenderung": "Ansprechpartner und Sitz (Daniel, flowkraft, Kärnten) stehen jetzt da; eine Datenschutz-Zusage nicht umgesetzt, weil sie in die Story nicht belegt passt, die Liste aus dem Post bleibt ohnehin im Betrieb."
+    }
+   ],
+   "runden": [
+    {
+     "runde": 1,
+     "schnitt_handlung": 5.0,
+     "reaktionen": [
+      {
+       "persona": "Werkstatt-Wolfgang",
+       "id": "wolfgang",
+       "erste_reaktion": "Rückruf versprochen, ja, das pass. Aber ROI schreib ich keinem Unbekannten.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 7,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 5,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Wer steckt dahinter? Ich schreib nicht einem Fremden.",
+       "was_fehlt": "Einen Namen und eine Telefonnummer, dann ruf ich zurück.",
+       "verbesserung": "Nenn, wer dahintersteht (flowkraft, Kärnten), und dass man auch anrufen kann."
+      },
+      {
+       "persona": "Salon-Sabine",
+       "id": "sabine",
+       "erste_reaktion": "Rückruf vor den Feiertagen, bei mir ist es die Nachricht um 22 Uhr.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 6,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 5,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Zettel passt bei mir nicht, ich hab ein Terminbuch.",
+       "was_fehlt": "Einen Salon-Bezug.",
+       "verbesserung": "Sag: Auch für den Salon, Nachrichten nach Feierabend sortieren."
+      },
+      {
+       "persona": "Handwerks-Harald",
+       "id": "harald",
+       "erste_reaktion": "Rückruf, ja, aber für mich sind das Angebote, die liegen bleiben.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 6,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 5,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Nur eine Frage ohne Nutzen im ersten Satz.",
+       "was_fehlt": "Was der Check konkret bringt.",
+       "verbesserung": "Nenn zuerst den Nutzen: welcher Angebotsschritt stockt. Dann erst die Frage."
+      },
+      {
+       "persona": "Solo-Andrea",
+       "id": "andrea",
+       "erste_reaktion": "Rückruf vor den Feiertagen, ja, ich ruf abends zurück.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 6,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 5,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Schreib mir ROI klingt nach Bot.",
+       "was_fehlt": "Den Hinweis, dass ein Mensch antwortet.",
+       "verbesserung": "Sag, wer antwortet, nämlich ein Mensch, und dass Anrufen auch geht."
+      },
+      {
+       "persona": "Verwaltungs-Katrin",
+       "id": "katrin",
+       "erste_reaktion": "Rückruf vor den Feiertagen: Mieter und Eigentümer, das kenn ich.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 6,
+       "relevanz": 8,
+       "vertrauen": 5,
+       "handlung": 5,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Wer steckt dahinter? Ein Ansprechpartner fehlt.",
+       "was_fehlt": "Einen festen Ansprechpartner und den Sitz des Anbieters.",
+       "verbesserung": "Nenn, wer dahintersteht und in welchem Land der Anbieter arbeitet, mit einem Datenschutz-Hinweis."
+      }
+     ]
+    },
+    {
+     "runde": 2,
+     "schnitt_handlung": 5.4,
+     "reaktionen": [
+      {
+       "persona": "Werkstatt-Wolfgang",
+       "id": "wolfgang",
+       "erste_reaktion": "Gut, dass da jetzt ein Mensch selber antwortet.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 7,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 5,
+       "ausstiegspunkt": "Schreib mir ROI, dann schick ich dir den Link zum KI-ROI-Check.",
+       "hauptbedenken": "Schreiben am Handy in der Pause, dafür hab ich keine Zeit.",
+       "was_fehlt": "Dass man mit einem Wort antworten kann.",
+       "verbesserung": "Sagen, dass ein einziges Wort als Antwort reicht."
+      },
+      {
+       "persona": "Salon-Sabine",
+       "id": "sabine",
+       "erste_reaktion": "Terminbuch, WhatsApp, Zettel, genau so läuft es bei mir.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 7,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 6,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Ich weiß nicht, was der ROI-Schluss von mir will.",
+       "was_fehlt": "Ein Satz, was die Antwort bringt.",
+       "verbesserung": "Am Schluss kurz sagen, was man nach dem Antworten bekommt, etwa einen Vorschlag für den eigenen Ablauf."
+      },
+      {
+       "persona": "Handwerks-Harald",
+       "id": "harald",
+       "erste_reaktion": "Gut, der Nutzen steht vorne, aber Rückrufe sind bei mir Nebensache.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 7,
+       "relevanz": 6,
+       "vertrauen": 6,
+       "handlung": 5,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Rückrufe vor dem Urlaub sind nicht mein Engpass, die Angebote schon.",
+       "was_fehlt": "Angebote nach der Besichtigung.",
+       "verbesserung": "Im Satz nach dem Nutzen Angebote nach der Besichtigung nennen, damit klar ist, wo es bei einem Elektrobetrieb hängt."
+      },
+      {
+       "persona": "Solo-Andrea",
+       "id": "andrea",
+       "erste_reaktion": "Daniel antwortet selber, das ist ehrlicher als ein Bot.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 7,
+       "relevanz": 7,
+       "vertrauen": 7,
+       "handlung": 6,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Schreib mir ROI klingt nach Kaufabsicht.",
+       "was_fehlt": "Was ich nach dem Schreiben bekomme.",
+       "verbesserung": "Vor dem Schlusssatz sagen, was man nach der Antwort bekommt, dann klingt das Schreiben nicht nach Verkauf."
+      },
+      {
+       "persona": "Verwaltungs-Katrin",
+       "id": "katrin",
+       "erste_reaktion": "Ein Anbieter aus Kärnten, da frag ich mich gleich nach DATEV und Datenschutz.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 7,
+       "relevanz": 6,
+       "vertrauen": 5,
+       "handlung": 5,
+       "ausstiegspunkt": "Hier antwortet Daniel von flowkraft aus Kärnten selbst, kein Bot.",
+       "hauptbedenken": "Ein Anbieter aus Österreich: kennt der DATEV und den deutschen Markt?",
+       "was_fehlt": "Ein Hinweis zu Deutschland.",
+       "verbesserung": "Den Herkunftsort weglassen und dafür sagen, wie es mit DATEV und deutschem Datenschutz aussieht."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Di",
+   "art": "instagram_post",
+   "urteil": "manuell prüfen",
+   "freigegeben": false,
+   "grund": "Kunden Ø 5,8 → 5,8, keine Verbesserung um 0,5: bitte selbst ansehen",
+   "schnitt_handlung": 5.8,
+   "ueberarbeitungen": 1,
+   "pruefer": {
+    "tag": "Di",
+    "art": "instagram_post",
+    "ok": true,
+    "grund": "",
+    "ton": 8
+   },
+   "hook": {
+    "sieger": "B",
+    "stimmen": [
+     {
+      "persona": "Werkstatt-Wolfgang",
+      "gewaehlt": "B",
+      "warum": "Die Suche nach dem Beleg kenn ich, das passiert abends.",
+      "wuerdest_du_stoppen": false
+     },
+     {
+      "persona": "Salon-Sabine",
+      "gewaehlt": "A",
+      "warum": "Das Bild kenn ich, bei mir ist es der Umschlag vom Steuerberater.",
+      "wuerdest_du_stoppen": false
+     },
+     {
+      "persona": "Handwerks-Harald",
+      "gewaehlt": "B",
+      "warum": "Eingangsrechnungen händisch erfassen, genau das kostet bei uns Stunden.",
+      "wuerdest_du_stoppen": false
+     },
+     {
+      "persona": "Solo-Andrea",
+      "gewaehlt": "A",
+      "warum": "Mein Schuhkarton, genau so sieht meine Ablage aus.",
+      "wuerdest_du_stoppen": false
+     },
+     {
+      "persona": "Verwaltungs-Katrin",
+      "gewaehlt": "B",
+      "warum": "Belege für die Nebenkostenabrechnung suchen, das kenn ich.",
+      "wuerdest_du_stoppen": false
+     }
+    ]
+   },
+   "aenderungen": [
+    {
+     "tag": "Di",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "wolfgang",
+     "einwand": "Was kostet das, wer macht es, wenn die Teilzeitkraft krank ist, und wie viele Stunden gehen drauf.",
+     "aenderung": "Caption sagt jetzt „Der erste Schritt kostet nichts: ein fixer Ordner im Postfach, nur für Belege.“ und „auch wenn einmal wer anderer ablegt“; Stundenzahl nicht umgesetzt: keine belegte Zahl, Beispielrechnung der Woche ist am Samstag."
+    },
+    {
+     "tag": "Di",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "sabine",
+     "einwand": "Für sie zählen Terminanfragen, nicht Belege.",
+     "aenderung": "Thema Terminanfrage nicht umgesetzt: Dienstag bleibt bei Belegen, Terminanfragen kommen am Donnerstag; dafür steht jetzt „Farbe für den Salon“ als Salon-Beleg in der Caption."
+    },
+    {
+     "tag": "Di",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "andrea",
+     "einwand": "Unklar, ob bei den Belegen Patientendaten dabei sind.",
+     "aenderung": "Caption sagt jetzt: Gemeint sind Rechnungen und Quittungen, keine Patienten- oder Kundenakten."
+    },
+    {
+     "tag": "Di",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "katrin",
+     "einwand": "Welches Format, passt es zu DATEV und zum deutschen Markt.",
+     "aenderung": "Caption nennt jetzt DATEV und BMD und sagt, dass das Format vorab mit dem Steuerbüro geklärt wird."
+    }
+   ],
+   "runden": [
+    {
+     "runde": 1,
+     "schnitt_handlung": 5.8,
+     "reaktionen": [
+      {
+       "persona": "Werkstatt-Wolfgang",
+       "id": "wolfgang",
+       "erste_reaktion": "Belege suchen, Steuerbüro: das nervt auch bei mir.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 7,
+       "relevanz": 7,
+       "vertrauen": 7,
+       "handlung": 6,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Was kostet das, und wer macht das bei mir, wenn die Teilzeitkraft krank ist?",
+       "was_fehlt": "Eine Zahl, wie viele Stunden im Monat für Belege draufgehen.",
+       "verbesserung": "Die Ehrlichkeit mit dem Steuerbüro ist gut. Zeig eine Beispielrechnung, wie viele Stunden im Monat für Belege draufgehen (als Beispiel gekennzeichnet)."
+      },
+      {
+       "persona": "Salon-Sabine",
+       "id": "sabine",
+       "erste_reaktion": "Schuhkarton mit Belegen: das hab ich auch, aber das Steuerbüro wartet bei mir nicht.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 6,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 4,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Für mich zählt der Abend mit Terminanfragen, nicht die Belege.",
+       "was_fehlt": "Ein Beispiel aus dem Salon.",
+       "verbesserung": "Nimm die Terminanfrage aus WhatsApp als Beispiel, das betrifft meine Abende."
+      },
+      {
+       "persona": "Handwerks-Harald",
+       "id": "harald",
+       "erste_reaktion": "Belege und Eingangsrechnungen von Hand, das ist bei uns meine Baustelle.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 7,
+       "relevanz": 8,
+       "vertrauen": 7,
+       "handlung": 7,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Erfasst die Lösung die Belege so, dass sie in BMD passen, oder nur 'ausgelesen'?",
+       "was_fehlt": "Die BMD-Anbindung und wie viel Zeit pro Monat das spart.",
+       "verbesserung": "Nenn die Eingangsrechnung als Beispiel und sag, dass die Übergabe ans Steuerbüro vorab geprüft wird."
+      },
+      {
+       "persona": "Solo-Andrea",
+       "id": "andrea",
+       "erste_reaktion": "Mein Schuhkarton, und abends sitz ich wieder davor. Aber wo landen die Belege?",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 7,
+       "relevanz": 8,
+       "vertrauen": 7,
+       "handlung": 6,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Sind bei den Belegen Patientendaten dabei? Das hat der Text nicht geklärt.",
+       "was_fehlt": "Ein Satz zum Datenschutz: wo die Daten bleiben.",
+       "verbesserung": "Sag offen, wo die Belege liegen und ob dabei Patientendaten sind. Dann passt es auch für Einzelpraxen."
+      },
+      {
+       "persona": "Verwaltungs-Katrin",
+       "id": "katrin",
+       "erste_reaktion": "Belege für die Nebenkostenabrechnung wochenlang suchen: das kenn ich genau.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 7,
+       "relevanz": 8,
+       "vertrauen": 6,
+       "handlung": 6,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Welches Format will das Steuerbüro, und passt das zu DATEV?",
+       "was_fehlt": "Ob das mit DATEV und deutschem Steuerrecht zusammenpasst.",
+       "verbesserung": "Nenn den Markt, für den das gilt, und dass der Abgleich mit DATEV vorab mit dem Steuerberater geklärt wird."
+      }
+     ]
+    },
+    {
+     "runde": 2,
+     "schnitt_handlung": 5.8,
+     "reaktionen": [
+      {
+       "persona": "Werkstatt-Wolfgang",
+       "id": "wolfgang",
+       "erste_reaktion": "Belege im Schuhkarton, genau mein Problem am Abend.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 7,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 6,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Wer räumt das ein, wenn die Teilzeitkraft krank ist?",
+       "was_fehlt": "Der Satz, dass auch ein Kollege ablegen kann, kommt zu spät.",
+       "verbesserung": "Den Satz zu Krankheit oder Urlaub früher im Text bringen, direkt nach dem Problem."
+      },
+      {
+       "persona": "Salon-Sabine",
+       "id": "sabine",
+       "erste_reaktion": "Belege sind lästig, aber mein Problem sind eher die Terminanfragen.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 7,
+       "relevanz": 6,
+       "vertrauen": 6,
+       "handlung": 5,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Für meinen Salon ist der Schuhkarton nicht das größte Thema.",
+       "was_fehlt": "Ein Salon-Beleg ganz vorne.",
+       "verbesserung": "Im Hook oder in Slide 1 einen Salon-Beleg nennen, etwa Farbe oder Produkte, damit sich der Salon gleich angesprochen fühlt."
+      },
+      {
+       "persona": "Handwerks-Harald",
+       "id": "harald",
+       "erste_reaktion": "Eingangsrechnungen händisch erfassen, genau das frisst bei uns Zeit.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 8,
+       "relevanz": 8,
+       "vertrauen": 6,
+       "handlung": 6,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Wie genau ist das Auslesen, wenn Fehler am Ende bei mir landen?",
+       "was_fehlt": "Wie die Prüfung abläuft und wer freigibt.",
+       "verbesserung": "Sagen, wie die Prüfung abläuft: ausgelesen, ein Mensch prüft, danach geht es in die Buchhaltung."
+      },
+      {
+       "persona": "Solo-Andrea",
+       "id": "andrea",
+       "erste_reaktion": "Abrechnung am Wochenende, genau das schieb ich vor mir her.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 7,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 6,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Ob das mit meiner Abrechnung über die Kassen zusammenpasst, bleibt offen.",
+       "was_fehlt": "Ein Hinweis für Einzelpersonen mit Abrechnung.",
+       "verbesserung": "Bei den Rechnungen die Abrechnung mit Kassen oder Versicherungen erwähnen, mit dem Hinweis, dass die Form vorab geklärt wird."
+      },
+      {
+       "persona": "Verwaltungs-Katrin",
+       "id": "katrin",
+       "erste_reaktion": "Belege wochenlang zusammensuchen, das ist bei der Nebenkostenabrechnung unser Problem.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 7,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 6,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Der Text nennt das Steuerbüro, für mich zählt die Nebenkostenabrechnung.",
+       "was_fehlt": "Der Bezug zur Abrechnung.",
+       "verbesserung": "Den Satz mit dem Steuerbüro um die Nebenkostenabrechnung erweitern, dann passt es zur Verwaltung."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Di",
+   "art": "linkedin",
+   "urteil": "verworfen",
+   "freigegeben": false,
+   "grund": "Kunden Ø 3,0, unter 4: verworfen",
+   "schnitt_handlung": 3.0,
+   "ueberarbeitungen": 0,
+   "pruefer": {
+    "tag": "Di",
+    "art": "linkedin",
+    "ok": true,
+    "grund": "",
+    "ton": 8
+   },
+   "hook": null,
+   "aenderungen": [],
+   "runden": [
+    {
+     "runde": 1,
+     "schnitt_handlung": 3.0,
+     "reaktionen": [
+      {
+       "persona": "Werkstatt-Wolfgang",
+       "id": "wolfgang",
+       "erste_reaktion": "LinkedIn? Da hab ich keine Kunden, das ist nichts für mich.",
+       "aufmerksamkeit": 3,
+       "verstaendnis": 6,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 3,
+       "ausstiegspunkt": "Den KI-ROI-Check findest du über den Link in meinem Profil.",
+       "hauptbedenken": "Auf LinkedIn sind meine Kunden nicht, da such ich nichts.",
+       "was_fehlt": "Einen Grund, warum ich da schauen sollte.",
+       "verbesserung": "Auf LinkedIn Gewerbe-Themen für Betriebe wie deinen, sonst den Text auf Facebook zeigen, dort liest der Kunde."
+      },
+      {
+       "persona": "Salon-Sabine",
+       "id": "sabine",
+       "erste_reaktion": "LinkedIn, da bin ich nicht. Ich hab Instagram.",
+       "aufmerksamkeit": 2,
+       "verstaendnis": 5,
+       "relevanz": 7,
+       "vertrauen": 5,
+       "handlung": 2,
+       "ausstiegspunkt": "Ein Beleg ist am leichtesten abgelegt, wenn er gerade ankommt.",
+       "hauptbedenken": "Auf LinkedIn bin ich nicht, und Belege sind nicht mein Hauptthema.",
+       "was_fehlt": "Den Bezug über Instagram.",
+       "verbesserung": "Auf LinkedIn wenig, lieber das Thema für Salons auf Instagram."
+      },
+      {
+       "persona": "Handwerks-Harald",
+       "id": "harald",
+       "erste_reaktion": "Belege auf LinkedIn, mit Video: schön, aber ohne Zahl bleibt es Gerede.",
+       "aufmerksamkeit": 5,
+       "verstaendnis": 6,
+       "relevanz": 8,
+       "vertrauen": 6,
+       "handlung": 4,
+       "ausstiegspunkt": "Ein Beleg ist am leichtesten abgelegt, wenn er gerade ankommt.",
+       "hauptbedenken": "Eine Zahl fehlt, das Video ist allgemein.",
+       "was_fehlt": "Eine Zahl oder Erfahrung aus der Branche.",
+       "verbesserung": "Mit einer gekennzeichneten Beispielzahl arbeiten, z.B. Eingangsrechnungen pro Monat."
+      },
+      {
+       "persona": "Solo-Andrea",
+       "id": "andrea",
+       "erste_reaktion": "LinkedIn kaum. Belege betreffen mich, aber hier nicht.",
+       "aufmerksamkeit": 2,
+       "verstaendnis": 5,
+       "relevanz": 7,
+       "vertrauen": 5,
+       "handlung": 2,
+       "ausstiegspunkt": "Das betrifft den Ein-Personen-Betrieb genauso wie den Betrieb mit eigener Bürokraft.",
+       "hauptbedenken": "Auf LinkedIn bin ich nicht, und das Video klingt nach Büro.",
+       "was_fehlt": "Den Post auf Instagram.",
+       "verbesserung": "Auf LinkedIn wenig, lieber auf Instagram mit dem Ein-Personen-Beispiel."
+      },
+      {
+       "persona": "Verwaltungs-Katrin",
+       "id": "katrin",
+       "erste_reaktion": "Ein Beleg am Eingang, schön, aber DATEV und Datenschutz fehlen.",
+       "aufmerksamkeit": 5,
+       "verstaendnis": 6,
+       "relevanz": 8,
+       "vertrauen": 5,
+       "handlung": 4,
+       "ausstiegspunkt": "Wo in deinem Büro Zeit liegen bleibt, zeigt der KI-ROI-Check.",
+       "hauptbedenken": "Die Belegablage bleibt unkonkret, ohne Angabe zu DATEV und Datenschutz.",
+       "was_fehlt": "DATEV-Bezug und Datenschutz.",
+       "verbesserung": "Den Ablauf mit Steuerberater (DATEV) und Datenschutz (Auftragsverarbeitung) benennen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Di",
+   "art": "story",
+   "urteil": "freigeben",
+   "freigegeben": true,
+   "grund": "",
+   "schnitt_handlung": 7.4,
+   "ueberarbeitungen": 2,
+   "pruefer": {
+    "tag": "Di",
+    "art": "story",
+    "ok": true,
+    "grund": "",
+    "ton": 7
+   },
+   "hook": null,
+   "aenderungen": [
+    {
+     "tag": "Di",
+     "art": "story",
+     "runde": 2,
+     "persona": "wolfgang",
+     "einwand": "Keine Zeit zum Schreiben, eine Zeitersparnis-Zahl fehlt.",
+     "aenderung": "Nutzen steht jetzt im ersten Satz (einmal abgelegt, nie am Wochenende gesucht); Stundenzahl nicht umgesetzt: unbelegt."
+    },
+    {
+     "tag": "Di",
+     "art": "story",
+     "runde": 2,
+     "persona": "sabine",
+     "einwand": "Kaum Bezug zum Salon.",
+     "aenderung": "Story nennt jetzt „Farbe für den Salon“ als Beleg; Terminanfrage nicht umgesetzt, weil das Thema am Donnerstag läuft."
+    },
+    {
+     "tag": "Di",
+     "art": "story",
+     "runde": 2,
+     "persona": "harald",
+     "einwand": "Nutzen fehlt in der Story selbst.",
+     "aenderung": "Story beginnt jetzt mit dem Nutzen: jeder Beleg beim Eingang in einen fixen Ordner, einmal abgelegt."
+    },
+    {
+     "tag": "Di",
+     "art": "story",
+     "runde": 2,
+     "persona": "andrea",
+     "einwand": "Kein konkreter Nutzen für Einzelpersonen.",
+     "aenderung": "Story sagt jetzt „nie am Wochenende gesucht“, das trifft gerade den Ein-Personen-Betrieb."
+    },
+    {
+     "tag": "Di",
+     "art": "story",
+     "runde": 2,
+     "persona": "katrin",
+     "einwand": "Nutzen für die Nebenkostenabrechnung fehlt.",
+     "aenderung": "Story nennt jetzt „Rechnungen fürs Abrechnungsjahr“ als Beispiel."
+    },
+    {
+     "tag": "Di",
+     "art": "story",
+     "runde": 3,
+     "persona": "wolfgang",
+     "einwand": "Zeitersparnis fehlt, Handgriff soll in einem Satz stehen.",
+     "aenderung": "Story beginnt mit dem Handgriff: „Eine Eingangsrechnung kommt per Mail, du speicherst sie gleich in einen fixen Ordner.“; Zeitangabe nicht umgesetzt: unbelegt."
+    },
+    {
+     "tag": "Di",
+     "art": "story",
+     "runde": 3,
+     "persona": "sabine",
+     "einwand": "Frage nur nach Belegen, nicht nach dem Papierkram im Salon.",
+     "aenderung": "Frage lautet jetzt „Welcher Papierkram nervt dich am meisten?“, Salon-Beispiel bleibt."
+    },
+    {
+     "tag": "Di",
+     "art": "story",
+     "runde": 3,
+     "persona": "harald",
+     "einwand": "Eingangsrechnungen als Beispiel fehlen.",
+     "aenderung": "Eingangsrechnung ist jetzt das Beispiel im ersten Satz, Ersatzteile sind gestrichen."
+    },
+    {
+     "tag": "Di",
+     "art": "story",
+     "runde": 3,
+     "persona": "andrea",
+     "einwand": "Honorarnoten statt Ersatzteile.",
+     "aenderung": "Story nennt jetzt „Honorarnote“ statt Ersatzteile."
+    },
+    {
+     "tag": "Di",
+     "art": "story",
+     "runde": 3,
+     "persona": "katrin",
+     "einwand": "Wo die Belege liegen und wer Zugriff hat.",
+     "aenderung": "Story sagt jetzt „Vorher festlegen: wo der Ordner liegt und wer Zugriff hat.“, ohne eigene Datenschutz-Zusage."
+    }
+   ],
+   "runden": [
+    {
+     "runde": 1,
+     "schnitt_handlung": 4.4,
+     "reaktionen": [
+      {
+       "persona": "Werkstatt-Wolfgang",
+       "id": "wolfgang",
+       "erste_reaktion": "Belege bis das Steuerbüro sie will, da such ich auch. Frag mich, wo.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 7,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 5,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Ich hab keine Zeit zum Schreiben am Handy, ich steh in der Grube.",
+       "was_fehlt": "Eine Zahl, wie viel Zeit das spart.",
+       "verbesserung": "Sag in einem Satz, was der Check in Stunden bringt (als Beispiel gekennzeichnet), dann klick ich drauf."
+      },
+      {
+       "persona": "Salon-Sabine",
+       "id": "sabine",
+       "erste_reaktion": "Belege und Steuerbüro? Das ist bei mir zweitrangig.",
+       "aufmerksamkeit": 4,
+       "verstaendnis": 6,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 3,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Kaum Bezug zu meinem Salon.",
+       "was_fehlt": "Ein Salon-Beispiel.",
+       "verbesserung": "Nimm eine Terminanfrage als Beispiel, dann klick ich drauf."
+      },
+      {
+       "persona": "Handwerks-Harald",
+       "id": "harald",
+       "erste_reaktion": "Belege bis zum Steuerbüro: Eingangsrechnungen händisch, das ist meins.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 7,
+       "relevanz": 8,
+       "vertrauen": 6,
+       "handlung": 5,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Schreib, was der Report bringt, sonst bleibt es eine Frage.",
+       "was_fehlt": "Den Nutzen in der Story selbst.",
+       "verbesserung": "Schreib zuerst den Nutzen: Eingangsrechnungen einmal erfassen, nicht zweimal."
+      },
+      {
+       "persona": "Solo-Andrea",
+       "id": "andrea",
+       "erste_reaktion": "Belege bis Steuerbüro: das schieb ich aufs Wochenende, ja.",
+       "aufmerksamkeit": 5,
+       "verstaendnis": 6,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 4,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Ich bin allein, eine Story über Belege bringt mir nichts Konkretes.",
+       "was_fehlt": "Den Nutzen für Einzelpersonen.",
+       "verbesserung": "Nenn den Nutzen für Einzelpersonen: Belege am Ort ablegen, nicht am Wochenende suchen."
+      },
+      {
+       "persona": "Verwaltungs-Katrin",
+       "id": "katrin",
+       "erste_reaktion": "Belege für die Nebenkostenabrechnung wochenlang suchen: ja, das kenn ich.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 6,
+       "relevanz": 8,
+       "vertrauen": 6,
+       "handlung": 5,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Eine Frage ohne Nutzen, und ich hab keine Zeit für Beratung am Handy.",
+       "was_fehlt": "Den Nutzen für die Nebenkostenabrechnung.",
+       "verbesserung": "Zeig den Nutzen konkret: Belege je Abrechnungsjahr auffindbar, mit Beispiel gekennzeichnet."
+      }
+     ]
+    },
+    {
+     "runde": 2,
+     "schnitt_handlung": 5.6,
+     "reaktionen": [
+      {
+       "persona": "Werkstatt-Wolfgang",
+       "id": "wolfgang",
+       "erste_reaktion": "Ordner im Postfach, einmal anlegen, das ist machbar.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 7,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 6,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Ob das bei mir wirklich ohne Programm läuft, bleibt offen.",
+       "was_fehlt": "Eine Aussage, wie viel Zeit das spart.",
+       "verbesserung": "Den Handgriff in einem Satz zeigen, zum Beispiel: Die Rechnung kommt per Mail, du speicherst sie gleich im Ordner."
+      },
+      {
+       "persona": "Salon-Sabine",
+       "id": "sabine",
+       "erste_reaktion": "Ordner für Belege, ja, aber meine Kundinnen schreiben mir ja ständig.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 7,
+       "relevanz": 6,
+       "vertrauen": 6,
+       "handlung": 5,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Für meinen Salon ist das ein Nebenschauplatz.",
+       "was_fehlt": "Die Frage, was im Salon nervt.",
+       "verbesserung": "Am Schluss fragen, welcher Papierkram im Salon am meisten nervt, statt nur nach Belegen."
+      },
+      {
+       "persona": "Handwerks-Harald",
+       "id": "harald",
+       "erste_reaktion": "Ordner im Postfach, bei 25 Leuten gehört das aber anders organisiert.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 7,
+       "relevanz": 6,
+       "vertrauen": 6,
+       "handlung": 5,
+       "ausstiegspunkt": "Ob Ersatzteile, Farbe für den Salon oder Rechnungen fürs Abrechnungsjahr.",
+       "hauptbedenken": "Das klingt nach Haushalt, nicht nach einem Betrieb mit Bürokraft.",
+       "was_fehlt": "Eingangsrechnungen als Beispiel.",
+       "verbesserung": "Eingangsrechnungen nennen, weil das bei Betrieben mit Bürokraft der Alltag ist."
+      },
+      {
+       "persona": "Solo-Andrea",
+       "id": "andrea",
+       "erste_reaktion": "Nie am Wochenende suchen, das ist mein Problem.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 7,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 6,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Ersatzteile und Salon-Farbe sind nicht meine Belege.",
+       "was_fehlt": "Honorarnoten als Beispiel.",
+       "verbesserung": "Honorarnoten und Abrechnungsbelege als Beispiel nennen statt Ersatzteile."
+      },
+      {
+       "persona": "Verwaltungs-Katrin",
+       "id": "katrin",
+       "erste_reaktion": "Rechnungen fürs Abrechnungsjahr, das ist mein Thema.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 7,
+       "relevanz": 8,
+       "vertrauen": 6,
+       "handlung": 6,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Ein Ordner, ja, aber wo liegen die Belege und wer hat Zugriff?",
+       "was_fehlt": "Wo die Daten liegen.",
+       "verbesserung": "Dazu sagen, wo die Belege liegen und wer Zugriff hat, bevor man den Ordner anlegt."
+      }
+     ]
+    },
+    {
+     "runde": 3,
+     "schnitt_handlung": 7.4,
+     "reaktionen": [
+      {
+       "persona": "Werkstatt-Wolfgang",
+       "id": "wolfgang",
+       "erste_reaktion": "Eingangsrechnung per Mail im fixen Ordner, das ist brauchbar, aber Salon-Farbe ist nicht meins.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 7,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 7,
+       "ausstiegspunkt": "Ob Honorarnote, Farbe für den Salon",
+       "hauptbedenken": "Die Beispiele passen nicht zu meiner Werkstatt, und Zugriffsrechte klingen mir nach Technik.",
+       "was_fehlt": "Ein Ersatzteil-Beispiel statt Salon-Farbe.",
+       "verbesserung": "Nenn die Ersatzteilrechnung statt Honorarnote und Salon-Farbe. Den Satz zu Zugriff kannst du streichen oder in einen Halbsatz packen."
+      },
+      {
+       "persona": "Salon-Sabine",
+       "id": "sabine",
+       "erste_reaktion": "Farbe für den Salon, das bin ich, aber Ordner und Zugriff klingen nach Technik.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 6,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 7,
+       "ausstiegspunkt": "Vorher festlegen: wo der Ordner liegt und wer Zugriff hat.",
+       "hauptbedenken": "Ordner, Zugriff, Postfach: das klingt nach Einarbeiten, und dafür hab ich keine Zeit.",
+       "was_fehlt": "Ein Satz, wie der erste Schritt ohne Einrichtung aussieht.",
+       "verbesserung": "Ersetze den Zugriffs-Satz durch: Am Anfang reicht ein Ordner, den du mit einem Handgriff anlegst. Den Salon-Beleg lass stehen."
+      },
+      {
+       "persona": "Handwerks-Harald",
+       "id": "harald",
+       "erste_reaktion": "Eingangsrechnungen händisch erfassen ist mein Problem, und der fixe Ordner trifft das.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 7,
+       "relevanz": 8,
+       "vertrauen": 6,
+       "handlung": 8,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Die Story sagt nicht, was mit der Erfassung passiert und ob das zu BMD passt.",
+       "was_fehlt": "Ein Satz zur Anbindung an Branchensoftware und BMD.",
+       "verbesserung": "Ergänze, dass das Format vorab mit dem Steuerberater geklärt wird, wie in der Caption. Das Salon-Beispiel kannst du gegen Elektro-Material tauschen."
+      },
+      {
+       "persona": "Solo-Andrea",
+       "id": "andrea",
+       "erste_reaktion": "Nie am Wochenende gesucht, das ist genau mein Problem mit der Abrechnung.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 7,
+       "relevanz": 8,
+       "vertrauen": 7,
+       "handlung": 8,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Wer hat Zugriff, wenn ich allein bin? Das klingt nach Team, und ich frag mich, was das kostet.",
+       "was_fehlt": "Ein Satz, dass das für eine Person ohne Abo reicht.",
+       "verbesserung": "Ersetze den Zugriffs-Satz durch: Einmal festlegen, wo der Ordner liegt. Allein reicht das."
+      },
+      {
+       "persona": "Verwaltungs-Katrin",
+       "id": "katrin",
+       "erste_reaktion": "Belege für die Nebenkostenabrechnung zusammensuchen, das kenn ich, aber Salon-Farbe ist nicht meins.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 7,
+       "relevanz": 8,
+       "vertrauen": 6,
+       "handlung": 7,
+       "ausstiegspunkt": "Ob Honorarnote, Farbe für den Salon",
+       "hauptbedenken": "Keine Aussage zu DSGVO und Ablage, und Salon und Honorarnote wirken auf mich fremd.",
+       "was_fehlt": "Ein Verwaltungs-Beispiel mit DATEV oder Nebenkostenabrechnung.",
+       "verbesserung": "Nenne in der Story die Nebenkostenbelege und DATEV statt Honorarnote und Salon. Den Satz zum Ordner-Zugriff kannst du auf Datenschutz umstellen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Mi",
+   "art": "instagram_post",
+   "urteil": "manuell prüfen",
+   "freigegeben": false,
+   "grund": "Kunden Ø 5,4 → 5,6, keine Verbesserung um 0,5: bitte selbst ansehen",
+   "schnitt_handlung": 5.6,
+   "ueberarbeitungen": 1,
+   "pruefer": {
+    "tag": "Mi",
+    "art": "instagram_post",
+    "ok": true,
+    "grund": "",
+    "ton": 8
+   },
+   "hook": {
+    "sieger": "A",
+    "stimmen": [
+     {
+      "persona": "Werkstatt-Wolfgang",
+      "gewaehlt": "A",
+      "warum": "Das sag ich selbst, da lese ich weiter.",
+      "wuerdest_du_stoppen": false
+     },
+     {
+      "persona": "Salon-Sabine",
+      "gewaehlt": "C",
+      "warum": "Passt zu meiner Arbeit, jede Kundin ist anders.",
+      "wuerdest_du_stoppen": false
+     },
+     {
+      "persona": "Handwerks-Harald",
+      "gewaehlt": "A",
+      "warum": "Das ist mein Einwand, und ich will wissen, wie das gemeint ist.",
+      "wuerdest_du_stoppen": false
+     },
+     {
+      "persona": "Solo-Andrea",
+      "gewaehlt": "A",
+      "warum": "Das ist meine Lage, ich mach alles allein.",
+      "wuerdest_du_stoppen": false
+     },
+     {
+      "persona": "Verwaltungs-Katrin",
+      "gewaehlt": "A",
+      "warum": "Bei mir ist jeder Fall anders, der Papierkram auch. Das interessiert mich.",
+      "wuerdest_du_stoppen": false
+     }
+    ]
+   },
+   "aenderungen": [
+    {
+     "tag": "Mi",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "wolfgang",
+     "einwand": "Die Teilzeitkraft ist voll, Kosten und erster Schritt fehlen.",
+     "aenderung": "Caption sagt jetzt „Anfangen geht ohne Programm: eine Vorlage für den Schritt, der am öftesten kommt“ und dass das der Bürokraft Tipparbeit abnimmt; „der Check klärt die Kosten“ nicht umgesetzt: steht so nicht auf der Check-Seite."
+    },
+    {
+     "tag": "Mi",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "sabine",
+     "einwand": "Kaum Angebote und Rechnungen, bei ihr geht es um No-Shows.",
+     "aenderung": "Caption nennt jetzt den Salon-Ablauf „Termin, Erinnerung, Absage“."
+    },
+    {
+     "tag": "Mi",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "harald",
+     "einwand": "Welche Schritte genau, und passt es zu BMD.",
+     "aenderung": "Caption nennt jetzt Angebot schicken und Rechnung schreiben und sagt, dass das Andocken an Branchensoftware wie BMD oder DATEV vorher geprüft gehört."
+    },
+    {
+     "tag": "Mi",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "andrea",
+     "einwand": "Was bringt das, wenn sie ohnehin alles selbst macht.",
+     "aenderung": "Caption sagt jetzt „Wer allein arbeitet, tippt das alles selbst.“, die Vorlage als erster Schritt ohne Programm gilt genau dafür."
+    },
+    {
+     "tag": "Mi",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "katrin",
+     "einwand": "Das ist Handwerk, nicht Hausverwaltung.",
+     "aenderung": "Caption zeigt jetzt den Verwaltungs-Ablauf „Mieteranfrage, Auftrag an den Handwerker, Abrechnung“."
+    }
+   ],
+   "runden": [
+    {
+     "runde": 1,
+     "schnitt_handlung": 5.4,
+     "reaktionen": [
+      {
+       "persona": "Werkstatt-Wolfgang",
+       "id": "wolfgang",
+       "erste_reaktion": "Jeder Auftrag anders, stimmt, aber der Papierkram ist bei mir der Abend.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 7,
+       "relevanz": 8,
+       "vertrauen": 6,
+       "handlung": 6,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Wer tippt bei mir die Angebote, die Teilzeitkraft? Die ist schon voll.",
+       "was_fehlt": "Was das grob kostet und was am Samstag passiert, wenn's hakt.",
+       "verbesserung": "Sag, dass es ohne Programm geht und welcher Schritt zuerst dran ist. Zu den Kosten ein Satz, dass der Check sie mit dir klärt."
+      },
+      {
+       "persona": "Salon-Sabine",
+       "id": "sabine",
+       "erste_reaktion": "Jede Kundin anders, und der Papierkram bei mir sind Erinnerung und Terminbuch.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 6,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 5,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Angebote und Rechnungen hab ich kaum, das Thema bei mir ist der No-Show.",
+       "was_fehlt": "Ein Beispiel für Friseurinnen: Termin, Erinnerung, Absage.",
+       "verbesserung": "Mach es am No-Show fest: Erinnerung vor dem Termin, das kostet bei mir Umsatz."
+      },
+      {
+       "persona": "Handwerks-Harald",
+       "id": "harald",
+       "erste_reaktion": "Der Papierkram gleich ist ehrlich, die Schritte sind bei uns auch gleich.",
+       "aufmerksamkeit": 8,
+       "verstaendnis": 7,
+       "relevanz": 8,
+       "vertrauen": 6,
+       "handlung": 6,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Angebot und Rechnung bei 25 Leuten: wo genau automatisiert das, und passt es zu BMD?",
+       "was_fehlt": "Die Schnittstelle zu Branchensoftware und BMD, ehrlich benannt.",
+       "verbesserung": "Sag konkret, welche Schritte (Angebot, Rechnung) gemeint sind und dass die Anbindung an Branchensoftware vorab geprüft wird."
+      },
+      {
+       "persona": "Solo-Andrea",
+       "id": "andrea",
+       "erste_reaktion": "Jeder Auftrag anders, der Papierkram gleich: das ist bei mir die Doku am Wochenende.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 7,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 6,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Was spart das konkret, wenn ich eh alles selbst mache?",
+       "was_fehlt": "Wie das für eine Person ohne Büro aussieht.",
+       "verbesserung": "Zeig den Ablauf für eine Person: Termin, Doku, Rechnung, eine Liste. Ohne Büro-Sprache."
+      },
+      {
+       "persona": "Verwaltungs-Katrin",
+       "id": "katrin",
+       "erste_reaktion": "Handwerk-Bild, aber der Papierkram gleich: das kenn ich von der Abrechnung.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 6,
+       "relevanz": 7,
+       "vertrauen": 5,
+       "handlung": 4,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Das ist Handwerk, nicht Hausverwaltung. Und Angebot und Rechnung: DATEV?",
+       "was_fehlt": "Den Bezug zur Verwaltung.",
+       "verbesserung": "Zeig einen Verwaltungs-Ablauf (Mieteranfrage, Auftrag, Abrechnung), dann passt es für mich."
+      }
+     ]
+    },
+    {
+     "runde": 2,
+     "schnitt_handlung": 5.6,
+     "reaktionen": [
+      {
+       "persona": "Werkstatt-Wolfgang",
+       "id": "wolfgang",
+       "erste_reaktion": "Jeder Auftrag anders, stimmt, aber die Schritte drumherum sind gleich.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 6,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 5,
+       "ausstiegspunkt": "Welche Schritte dir am meisten Zeit nehmen, fragt der KI-ROI-Check ab.",
+       "hauptbedenken": "Was genau soll ich da tun, und was kostet die Vorlage?",
+       "was_fehlt": "Ein Beispiel aus der Werkstatt, Auftrag bis Rechnung.",
+       "verbesserung": "Einen Werkstatt-Ablauf nennen, zum Beispiel: Termin, Auftrag, Rechnung. Dann sagen, welcher Schritt zuerst eine Vorlage bekommt."
+      },
+      {
+       "persona": "Salon-Sabine",
+       "id": "sabine",
+       "erste_reaktion": "Termin, Erinnerung, Absage, das ist mein Salonalltag.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 7,
+       "relevanz": 8,
+       "vertrauen": 6,
+       "handlung": 6,
+       "ausstiegspunkt": "Ob später etwas an deine Branchensoftware andockt, etwa BMD oder DATEV, gehört vorher geprüft.",
+       "hauptbedenken": "Wird der Salon unpersönlich, wenn eine Vorlage erinnert?",
+       "was_fehlt": "Wie die Kundin davon merkt, dass es nicht unpersönlich wird.",
+       "verbesserung": "Einen Satz ergänzen, dass die Erinnerung weiterhin mit dem Namen der Kundin und der eigenen Stimme kommt."
+      },
+      {
+       "persona": "Handwerks-Harald",
+       "id": "harald",
+       "erste_reaktion": "Angebot schicken, Rechnung schreiben, genau das ist bei uns der Papierkram.",
+       "aufmerksamkeit": 8,
+       "verstaendnis": 8,
+       "relevanz": 8,
+       "vertrauen": 6,
+       "handlung": 6,
+       "ausstiegspunkt": "Welche Schritte dir am meisten Zeit nehmen, fragt der KI-ROI-Check ab.",
+       "hauptbedenken": "Wie schnell rechnet sich das, das sagt der Text nicht.",
+       "was_fehlt": "Wo ein Angebot typisch hängen bleibt, mit Zeitangabe.",
+       "verbesserung": "Sagen, an welcher Stelle ein Angebot bei Handwerksbetrieben typisch liegen bleibt, und welcher Schritt zuerst eine Vorlage bekommt."
+      },
+      {
+       "persona": "Solo-Andrea",
+       "id": "andrea",
+       "erste_reaktion": "Wer allein arbeitet, tippt das alles selbst, das stimmt.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 7,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 5,
+       "ausstiegspunkt": "Das nimmt auch deiner Bürokraft Tipparbeit ab.",
+       "hauptbedenken": "Ich hab keine Bürokraft, der Satz gilt für mich nicht.",
+       "was_fehlt": "Ein Satz, was es mir am Abend bringt.",
+       "verbesserung": "Den Bürokraft-Satz ersetzen durch: Auch allein spart es dir Tipparbeit am Abend."
+      },
+      {
+       "persona": "Verwaltungs-Katrin",
+       "id": "katrin",
+       "erste_reaktion": "Mieteranfrage, Auftrag an den Handwerker, Abrechnung, das ist mein Büro.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 7,
+       "relevanz": 8,
+       "vertrauen": 6,
+       "handlung": 6,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Mein größtes Problem sind Tools, die nicht zusammenspielen, das fehlt hier.",
+       "was_fehlt": "Welche Tools zusammenpassen müssen.",
+       "verbesserung": "Dazusagen, dass vor jeder Vorlage geklärt wird, welche bestehenden Tools zusammenspielen müssen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Mi",
+   "art": "linkedin_firma",
+   "urteil": "verworfen",
+   "freigegeben": false,
+   "grund": "Kunden Ø 3,0, unter 4: verworfen",
+   "schnitt_handlung": 3.0,
+   "ueberarbeitungen": 0,
+   "pruefer": {
+    "tag": "Mi",
+    "art": "linkedin_firma",
+    "ok": true,
+    "grund": "",
+    "ton": 7
+   },
+   "hook": null,
+   "aenderungen": [],
+   "runden": [
+    {
+     "runde": 1,
+     "schnitt_handlung": 3.0,
+     "reaktionen": [
+      {
+       "persona": "Werkstatt-Wolfgang",
+       "id": "wolfgang",
+       "erste_reaktion": "Firmenseite auf LinkedIn? Ich bin Werkstatt, nicht Büro.",
+       "aufmerksamkeit": 4,
+       "verstaendnis": 6,
+       "relevanz": 7,
+       "vertrauen": 5,
+       "handlung": 3,
+       "ausstiegspunkt": "Eine Liste mit drei Spalten reicht. Wer, was, bis wann.",
+       "hauptbedenken": "Das ist für Büros, nicht für Werkstätten.",
+       "was_fehlt": "Einen Grund, warum die Firmenseite auf LinkedIn Werkstätten erreicht.",
+       "verbesserung": "Auf LinkedIn Themen für Firmenkunden, Werkstatt-Themen gehören auf Facebook."
+      },
+      {
+       "persona": "Salon-Sabine",
+       "id": "sabine",
+       "erste_reaktion": "Firmenseite auf LinkedIn? Nein, danke.",
+       "aufmerksamkeit": 2,
+       "verstaendnis": 5,
+       "relevanz": 7,
+       "vertrauen": 5,
+       "handlung": 2,
+       "ausstiegspunkt": "Eine Liste mit drei Spalten reicht. Wer, was, bis wann.",
+       "hauptbedenken": "LinkedIn ist nicht meins, und Liste klingt nach Büro.",
+       "was_fehlt": "Den Bezug zu einem Salon.",
+       "verbesserung": "Auf Instagram zeigen, mit Terminbuch statt Liste."
+      },
+      {
+       "persona": "Handwerks-Harald",
+       "id": "harald",
+       "erste_reaktion": "Liste mit drei Spalten: Das ist Kleinkram, kein Angebot.",
+       "aufmerksamkeit": 4,
+       "verstaendnis": 6,
+       "relevanz": 7,
+       "vertrauen": 5,
+       "handlung": 3,
+       "ausstiegspunkt": "Eine Liste mit drei Spalten reicht. Wer, was, bis wann.",
+       "hauptbedenken": "Das ist für Einzelunternehmer, nicht für meinen Betrieb mit 25 Leuten.",
+       "was_fehlt": "Den Hinweis auf Angebote und Eingangsrechnungen.",
+       "verbesserung": "Nenne Angebote und Rechnungen als Beispiel, mit einer gekennzeichneten Zahl."
+      },
+      {
+       "persona": "Solo-Andrea",
+       "id": "andrea",
+       "erste_reaktion": "Firmenseite? Ich bin allein, da wär ich falsch.",
+       "aufmerksamkeit": 2,
+       "verstaendnis": 5,
+       "relevanz": 7,
+       "vertrauen": 5,
+       "handlung": 2,
+       "ausstiegspunkt": "Eine Liste mit drei Spalten reicht. Wer, was, bis wann.",
+       "hauptbedenken": "Eine Liste für Teams ist nichts für mich allein.",
+       "was_fehlt": "Den Hinweis für Einzelpersonen.",
+       "verbesserung": "Für Einzelpersonen formulieren: deine eigene Liste, kein Team."
+      },
+      {
+       "persona": "Verwaltungs-Katrin",
+       "id": "katrin",
+       "erste_reaktion": "Liste mit drei Spalten, sachlich, das taugt mir. Aber wer steckt dahinter?",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 7,
+       "relevanz": 7,
+       "vertrauen": 5,
+       "handlung": 5,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Ein Anbieter aus Österreich: Kennt der den deutschen Markt?",
+       "was_fehlt": "Ein Hinweis auf Deutschland und DATEV.",
+       "verbesserung": "Nenn den Markt, für den es gedacht ist, und ob die Beispiele auch für Deutschland gelten."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Mi",
+   "art": "story",
+   "urteil": "freigeben",
+   "freigegeben": true,
+   "grund": "",
+   "schnitt_handlung": 7.0,
+   "ueberarbeitungen": 2,
+   "pruefer": {
+    "tag": "Mi",
+    "art": "story",
+    "ok": true,
+    "grund": "",
+    "ton": 7
+   },
+   "hook": null,
+   "aenderungen": [
+    {
+     "tag": "Mi",
+     "art": "story",
+     "runde": 2,
+     "persona": "wolfgang",
+     "einwand": "Keine Lust auf eine Befragung am Handy ohne Grund.",
+     "aenderung": "Erster Satz nennt jetzt den Nutzen (eine Vorlage übernimmt, was du nach jedem Auftrag gleich tippst), und ein Wort als Antwort reicht."
+    },
+    {
+     "tag": "Mi",
+     "art": "story",
+     "runde": 2,
+     "persona": "sabine",
+     "einwand": "Nutzen für Salons fehlt.",
+     "aenderung": "Story nennt jetzt die Erinnerung vor dem Salontermin als Beispiel."
+    },
+    {
+     "tag": "Mi",
+     "art": "story",
+     "runde": 2,
+     "persona": "harald",
+     "einwand": "Wofür die Antwort gebraucht wird, ist unklar.",
+     "aenderung": "Story nennt jetzt Terminbestätigung und Rechnung als Schritte, die eine Vorlage übernehmen kann; „der Check rechnet Angebot und Rechnung durch“ nicht umgesetzt: verspricht mehr, als der Check belegt liefert."
+    },
+    {
+     "tag": "Mi",
+     "art": "story",
+     "runde": 2,
+     "persona": "andrea",
+     "einwand": "Antworten kostet Zeit, der Grund fehlt.",
+     "aenderung": "Story sagt jetzt „Ein Wort als Antwort reicht“, der Nutzen steht im ersten Satz."
+    },
+    {
+     "tag": "Mi",
+     "art": "story",
+     "runde": 2,
+     "persona": "katrin",
+     "einwand": "Wer liest die Antworten und was passiert damit.",
+     "aenderung": "Story sagt jetzt „lesen tu ich sie selbst“."
+    },
+    {
+     "tag": "Mi",
+     "art": "story",
+     "runde": 3,
+     "persona": "wolfgang",
+     "einwand": "Unklar, was nach dem einen Wort passiert.",
+     "aenderung": "Story sagt jetzt „Ein Wort reicht, ich schreib dir selbst zurück.“"
+    },
+    {
+     "tag": "Mi",
+     "art": "story",
+     "runde": 3,
+     "persona": "sabine",
+     "einwand": "Zusage fehlt, dass die Anrede persönlich bleibt.",
+     "aenderung": "Story sagt jetzt „Die Anrede bleibt persönlich.“"
+    },
+    {
+     "tag": "Mi",
+     "art": "story",
+     "runde": 3,
+     "persona": "harald",
+     "einwand": "Vorlagen sollen Tipparbeit abnehmen, nicht Leute ersetzen.",
+     "aenderung": "Story sagt jetzt „Die Vorlage nimmt nur Tipparbeit ab, niemandem den Platz.“"
+    },
+    {
+     "tag": "Mi",
+     "art": "story",
+     "runde": 3,
+     "persona": "andrea",
+     "einwand": "Salontermin schließt Einzelpraxen aus.",
+     "aenderung": "Salontermin gestrichen, Beispiele sind jetzt Terminbestätigung, Rechnung, Mieteranfrage."
+    },
+    {
+     "tag": "Mi",
+     "art": "story",
+     "runde": 3,
+     "persona": "katrin",
+     "einwand": "Verwaltungsbeispiel fehlt, Ausstieg bei „lesen tu ich sie selbst“.",
+     "aenderung": "Story nennt jetzt „Antwort auf eine Mieteranfrage“; der Satz lautet sachlicher „ich schreib dir selbst zurück“."
+    }
+   ],
+   "runden": [
+    {
+     "runde": 1,
+     "schnitt_handlung": 4.0,
+     "reaktionen": [
+      {
+       "persona": "Werkstatt-Wolfgang",
+       "id": "wolfgang",
+       "erste_reaktion": "Was läuft nach jedem Auftrag gleich ab? Das ist eine Frage, die ich nicht am Handy beantworte.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 6,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 4,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Ich hab keine Lust auf eine Befragung am Handy.",
+       "was_fehlt": "Warum ich das beantworten sollte.",
+       "verbesserung": "Sag, was man davon hat, z.B. Rechnung und Termin schneller, und dass die Antwort nur für dich selbst ist."
+      },
+      {
+       "persona": "Salon-Sabine",
+       "id": "sabine",
+       "erste_reaktion": "Nach jedem Termin gleich ablaufen: bei mir Nachfrage, Foto.",
+       "aufmerksamkeit": 5,
+       "verstaendnis": 6,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 4,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Ich beantworte keine Befragung am Handy, wenn ich gerade färbe.",
+       "was_fehlt": "Den Nutzen für Salons.",
+       "verbesserung": "Nenn den Nutzen für Salons: weniger Nachfragen zu Terminen."
+      },
+      {
+       "persona": "Handwerks-Harald",
+       "id": "harald",
+       "erste_reaktion": "Angebot, Auftrag, Rechnung: das ist bei uns Standard, aber die Frage hat keinen Nutzen.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 6,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 4,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Keine Zahl, was es bringt.",
+       "was_fehlt": "Den Nutzen der Befragung.",
+       "verbesserung": "Sag im ersten Satz, wofür die Antwort gebraucht wird, nämlich damit der Check Angebot und Rechnung durchrechnen kann."
+      },
+      {
+       "persona": "Solo-Andrea",
+       "id": "andrea",
+       "erste_reaktion": "Termin, Doku, Rechnung, bei mir allein: alles gleich, ja.",
+       "aufmerksamkeit": 5,
+       "verstaendnis": 6,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 4,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Befragung am Handy kostet Zeit, die ich nicht hab.",
+       "was_fehlt": "Den Grund, warum ich antworten soll.",
+       "verbesserung": "Im ersten Satz sagen, was die Antwort bringt, z.B. eine Liste für deinen Ablauf."
+      },
+      {
+       "persona": "Verwaltungs-Katrin",
+       "id": "katrin",
+       "erste_reaktion": "Ablauf nach jedem Auftrag: bei uns Schadensfall, dann Abrechnung.",
+       "aufmerksamkeit": 5,
+       "verstaendnis": 6,
+       "relevanz": 7,
+       "vertrauen": 5,
+       "handlung": 4,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Befragung per Handy: wer liest das, und was passiert mit den Antworten?",
+       "was_fehlt": "Wer das auswertet und was damit passiert.",
+       "verbesserung": "Sag in einem Satz, was mit den Antworten passiert, sonst bleibt es unklar."
+      }
+     ]
+    },
+    {
+     "runde": 2,
+     "schnitt_handlung": 5.8,
+     "reaktionen": [
+      {
+       "persona": "Werkstatt-Wolfgang",
+       "id": "wolfgang",
+       "erste_reaktion": "Ein Wort als Antwort, das schaff ich in der Pause.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 7,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 6,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Was dann passiert, bleibt offen.",
+       "was_fehlt": "Was er mit der Antwort macht.",
+       "verbesserung": "Nach dem Wort sagen, was danach passiert, etwa dass Daniel selbst zurückschreibt."
+      },
+      {
+       "persona": "Salon-Sabine",
+       "id": "sabine",
+       "erste_reaktion": "Erinnerung vor dem Salontermin, das wäre eine echte Hilfe.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 7,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 6,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Eine Vorlage darf nicht nach Serienbrief klingen.",
+       "was_fehlt": "Die Zusage, dass die Anrede persönlich bleibt.",
+       "verbesserung": "Sagen, dass nur der Ablauf eine Vorlage bekommt, die Ansprache bleibt persönlich."
+      },
+      {
+       "persona": "Handwerks-Harald",
+       "id": "harald",
+       "erste_reaktion": "Terminbestätigung und Rechnung als Vorlage, das passt zum Büro.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 7,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 6,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Meine Bürokraft könnte sich bedroht fühlen.",
+       "was_fehlt": "Dass Vorlagen Tipparbeit abnehmen, nicht Leute ersetzen.",
+       "verbesserung": "Sagen, dass Vorlagen der Bürokraft die Tipparbeit abnehmen und nicht ihren Platz."
+      },
+      {
+       "persona": "Solo-Andrea",
+       "id": "andrea",
+       "erste_reaktion": "Terminbestätigung als Vorlage, ein Wort als Antwort, das schaff ich am Abend.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 7,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 6,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Salontermin ist nicht meins.",
+       "was_fehlt": "Ein Beispiel aus einer Einzelpraxis.",
+       "verbesserung": "Den Salontermin durch Termin allgemein ersetzen, damit sich jede Einzelperson gemeint fühlt."
+      },
+      {
+       "persona": "Verwaltungs-Katrin",
+       "id": "katrin",
+       "erste_reaktion": "Terminbestätigung und Salontermin, das ist nicht meine Welt.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 7,
+       "relevanz": 6,
+       "vertrauen": 6,
+       "handlung": 5,
+       "ausstiegspunkt": "lesen tu ich sie selbst.",
+       "hauptbedenken": "Der Salontermin passt nicht zu Mietern und Eigentümern.",
+       "was_fehlt": "Ein Verwaltungsbeispiel.",
+       "verbesserung": "Mieteranfrage oder Abrechnung als Beispiel nennen und den Satz zu lese sie selbst formulieren, das liest sich sachlicher."
+      }
+     ]
+    },
+    {
+     "runde": 3,
+     "schnitt_handlung": 7.0,
+     "reaktionen": [
+      {
+       "persona": "Werkstatt-Wolfgang",
+       "id": "wolfgang",
+       "erste_reaktion": "Terminbestätigung und Rechnung nimmt mir die Vorlage ab, das ist was Handfestes.",
+       "aufmerksamkeit": 5,
+       "verstaendnis": 6,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 7,
+       "ausstiegspunkt": "Antwort auf eine Mieteranfrage",
+       "hauptbedenken": "Mieteranfragen sind nicht mein Geschäft, und Schreib mir ROI klingt nach Verkaufsbot.",
+       "was_fehlt": "Ein Werkstatt-Beispiel, zum Beispiel die Bestätigung für den Reifenwechsel.",
+       "verbesserung": "Statt Mieteranfrage die Terminbestätigung für den Reifenwechsel nennen. Der Schluss kann sachlicher sein: Schreib mir, welcher Schritt bei dir am meisten Tipparbeit macht."
+      },
+      {
+       "persona": "Salon-Sabine",
+       "id": "sabine",
+       "erste_reaktion": "Die Anrede bleibt persönlich, das beruhigt mich, aber Mieteranfrage ist nicht mein Thema.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 7,
+       "relevanz": 7,
+       "vertrauen": 7,
+       "handlung": 7,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Ich will nicht, dass meine Nachrichten nach Serienbrief klingen, und das bleibt offen.",
+       "was_fehlt": "Ein Salon-Beispiel, etwa die Terminbestätigung nach dem Schnitt.",
+       "verbesserung": "Nenne im Text die Terminbestätigung nach dem Salontermin statt Mieteranfrage. Dazu ein Satz: Du änderst die Vorlage, bevor sie rausgeht."
+      },
+      {
+       "persona": "Handwerks-Harald",
+       "id": "harald",
+       "erste_reaktion": "Die Vorlage nimmt Tipparbeit ab und keinem den Platz, das beruhigt meine Bürokraft.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 7,
+       "relevanz": 8,
+       "vertrauen": 6,
+       "handlung": 7,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Ohne Angabe, wie viel Zeit das spart, bleibt es ein Versprechen.",
+       "was_fehlt": "Das Angebot als Beispiel, das bei uns abends liegt.",
+       "verbesserung": "Nenne das Angebot neben Terminbestätigung und Rechnung, weil es bei dir am Abend liegt. Die Mieteranfrage kann raus."
+      },
+      {
+       "persona": "Solo-Andrea",
+       "id": "andrea",
+       "erste_reaktion": "Tipparbeit nimmt mir die Vorlage ab, das ist meine, weil ich alles selbst tippe.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 7,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 7,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Die Story sagt nicht, ob eine Vorlage Geld kostet, und ich zahle kein Abo.",
+       "was_fehlt": "Der Hinweis, dass der Start ohne Abo geht.",
+       "verbesserung": "Ergänze: Anfangen geht ohne Programm und ohne Abo, nur mit einer Vorlage für den Schritt, den du am öftesten tippst. Die Mieteranfrage kann raus."
+      },
+      {
+       "persona": "Verwaltungs-Katrin",
+       "id": "katrin",
+       "erste_reaktion": "Mieteranfragen mit einer Vorlage beantworten, das betrifft mich direkt, aber wer prüft den Text?",
+       "aufmerksamkeit": 8,
+       "verstaendnis": 7,
+       "relevanz": 8,
+       "vertrauen": 6,
+       "handlung": 7,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Wer prüft die Antwort an den Mieter, bevor sie rausgeht, und wer haftet bei einem Fehler?",
+       "was_fehlt": "Ein Satz, dass ein Mensch jede Vorlage vor dem Versand prüft.",
+       "verbesserung": "Ergänze: Du prüfst jede Vorlage, bevor sie rausgeht. Die Mieteranfrage als Beispiel bleibt, sie trifft meinen Alltag."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Do",
+   "art": "instagram_post",
+   "urteil": "freigeben",
+   "freigegeben": true,
+   "grund": "",
+   "schnitt_handlung": 7.0,
+   "ueberarbeitungen": 2,
+   "pruefer": {
+    "tag": "Do",
+    "art": "instagram_post",
+    "ok": true,
+    "grund": "",
+    "ton": 8
+   },
+   "hook": {
+    "sieger": "A",
+    "stimmen": [
+     {
+      "persona": "Werkstatt-Wolfgang",
+      "gewaehlt": "A",
+      "warum": "Foto und Adresse fehlen dauernd, das kenn ich aus der Werkstatt.",
+      "wuerdest_du_stoppen": false
+     },
+     {
+      "persona": "Salon-Sabine",
+      "gewaehlt": "B",
+      "warum": "Nachfragen bei Terminanfragen per WhatsApp, das kenn ich.",
+      "wuerdest_du_stoppen": false
+     },
+     {
+      "persona": "Handwerks-Harald",
+      "gewaehlt": "B",
+      "warum": "Fehlende Angaben kenn ich von Regieberichten, da gehen Stunden verloren.",
+      "wuerdest_du_stoppen": false
+     },
+     {
+      "persona": "Solo-Andrea",
+      "gewaehlt": "C",
+      "warum": "Nachfragen kostet mich Abende, das ist mein Alltag.",
+      "wuerdest_du_stoppen": false
+     },
+     {
+      "persona": "Verwaltungs-Katrin",
+      "gewaehlt": "A",
+      "warum": "Schadensmeldung ohne Foto, genau das bekomme ich jede Woche.",
+      "wuerdest_du_stoppen": false
+     }
+    ]
+   },
+   "aenderungen": [
+    {
+     "tag": "Do",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "wolfgang",
+     "einwand": "Der Kunde ruft lieber an, und wer pflegt die Liste.",
+     "aenderung": "Caption sagt jetzt „Wer lieber anruft, ruft weiter an. Die Liste hilft dann deinen Leuten.“"
+    },
+    {
+     "tag": "Do",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "sabine",
+     "einwand": "Schadensmeldung ist nicht ihr Alltag, ihr fehlt die Terminanfrage.",
+     "aenderung": "Station 3 zeigt jetzt „Bei Terminen: Name, Behandlung, Wunschtermin.“, die Caption beginnt mit Schaden und Terminanfrage."
+    },
+    {
+     "tag": "Do",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "harald",
+     "einwand": "Ihm fehlt eine Stundenzahl als Beispiel.",
+     "aenderung": "nicht umgesetzt: keine belegte Zahl zu Rückfragen, und die einzige Beispielrechnung der Woche steht am Samstag; „zwei, drei Nachrichten“ bleibt als Bild."
+    },
+    {
+     "tag": "Do",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "andrea",
+     "einwand": "Termine statt Schäden, ein Praxis-Beispiel fehlt.",
+     "aenderung": "Station 3 und Caption nennen jetzt Salon und Praxis mit Name, Behandlung und Wunschtermin."
+    },
+    {
+     "tag": "Do",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "katrin",
+     "einwand": "Spielt das mit der Hausverwaltungssoftware zusammen.",
+     "aenderung": "Caption sagt jetzt: Ob ein Formular mit deiner Software zusammenspielt, klärst du vorher; die Liste selbst braucht keine Software."
+    },
+    {
+     "tag": "Do",
+     "art": "instagram_post",
+     "runde": 3,
+     "persona": "wolfgang",
+     "einwand": "Unklar, ob die Liste auch am Telefon gilt.",
+     "aenderung": "Caption sagt jetzt „Ruft jemand an, gehst du sie am Telefon durch.“, Station 3 endet mit „Auch am Telefon.“"
+    },
+    {
+     "tag": "Do",
+     "art": "instagram_post",
+     "runde": 3,
+     "persona": "sabine",
+     "einwand": "Salon-Beispiel fehlt im ersten Satz, Ausstieg bei „Ein Schaden wird gemeldet“.",
+     "aenderung": "Caption beginnt nach dem Hook jetzt mit „Eine Terminanfrage kommt per WhatsApp, der Wunschtermin fehlt.“; Salon und Praxis stehen in der Liste an erster Stelle."
+    },
+    {
+     "tag": "Do",
+     "art": "instagram_post",
+     "runde": 3,
+     "persona": "harald",
+     "einwand": "Zahl zur Häufigkeit und Störungsmeldungen fehlen.",
+     "aenderung": "Zahl nicht umgesetzt: in recherche.md nicht belegt, dafür steht jetzt „Das ist ein Muster aus dem Alltag, keine Statistik.“; Störungsmeldung im Elektrobetrieb (Ort, Gerät, Foto) in Caption und Station 3."
+    },
+    {
+     "tag": "Do",
+     "art": "instagram_post",
+     "runde": 3,
+     "persona": "andrea",
+     "einwand": "Ausstieg bei „Die Liste hilft dann deinen Leuten“.",
+     "aenderung": "Satz ersetzt durch „Sie hilft dir auch, wenn du allein arbeitest.“; „deinen Leuten“ kommt im Post nicht mehr vor."
+    }
+   ],
+   "runden": [
+    {
+     "runde": 1,
+     "schnitt_handlung": 5.4,
+     "reaktionen": [
+      {
+       "persona": "Werkstatt-Wolfgang",
+       "id": "wolfgang",
+       "erste_reaktion": "Schaden gemeldet, Foto fehlt, wieder Telefon. Kenn ich.",
+       "aufmerksamkeit": 8,
+       "verstaendnis": 7,
+       "relevanz": 8,
+       "vertrauen": 6,
+       "handlung": 6,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Ein Formular für den Kunden? Der ruft lieber an, das will ich nicht ändern.",
+       "was_fehlt": "Ob der Kunde dann noch anruft und wer die Liste pflegt.",
+       "verbesserung": "Sag klar, dass der Kunde weiter anrufen darf und die Liste nur ein Zettel für deine Leute ist."
+      },
+      {
+       "persona": "Salon-Sabine",
+       "id": "sabine",
+       "erste_reaktion": "Adresse fehlt, Nachfragen: bei mir die Wunschzeit, das kenn ich.",
+       "aufmerksamkeit": 5,
+       "verstaendnis": 6,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 4,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Schadensmeldung ist nicht mein Alltag, das ist eher Werkstatt.",
+       "was_fehlt": "Eine Liste für Terminanfragen: Name, Behandlung, Wunschtermin.",
+       "verbesserung": "Mach die Liste am Beispiel Terminanfrage fest, dann passt es auch zu Salons."
+      },
+      {
+       "persona": "Handwerks-Harald",
+       "id": "harald",
+       "erste_reaktion": "Fehlende Angaben wie im Regiebericht: genau mein Problem.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 7,
+       "relevanz": 8,
+       "vertrauen": 6,
+       "handlung": 6,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Pflichtfelder sind nicht das Problem, sondern die Zahl: wie viele Stunden spart das?",
+       "was_fehlt": "Eine Stunden-Zahl als Beispiel.",
+       "verbesserung": "Sag, dass Pflichtfelder bei Regieberichten Stunden sparen, und zeig das mit einer gekennzeichneten Beispielrechnung."
+      },
+      {
+       "persona": "Solo-Andrea",
+       "id": "andrea",
+       "erste_reaktion": "Nachfragen, warten, nachfragen: bei Terminen genau so.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 6,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 5,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Schaden und Auftrag ist nicht meine Welt, bei mir sind es Termine.",
+       "was_fehlt": "Ein Beispiel aus der Praxis: Terminanfrage mit fehlenden Angaben.",
+       "verbesserung": "Nimm eine Terminanfrage als Beispiel, dann passt es auch zu Einzelpraxen."
+      },
+      {
+       "persona": "Verwaltungs-Katrin",
+       "id": "katrin",
+       "erste_reaktion": "Schadensmeldung ohne Foto und ohne Adresse: das ist mein Alltag.",
+       "aufmerksamkeit": 8,
+       "verstaendnis": 7,
+       "relevanz": 9,
+       "vertrauen": 6,
+       "handlung": 6,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Hat die Liste eine Schnittstelle zu meiner Hausverwaltungssoftware, oder ist es eine Insel?",
+       "was_fehlt": "Die Anbindung an Hausverwaltungssoftware.",
+       "verbesserung": "Sag, ob das mit gängiger Hausverwaltungssoftware zusammenspielt. Sonst ist es nur ein weiteres Tool."
+      }
+     ]
+    },
+    {
+     "runde": 2,
+     "schnitt_handlung": 6.0,
+     "reaktionen": [
+      {
+       "persona": "Werkstatt-Wolfgang",
+       "id": "wolfgang",
+       "erste_reaktion": "Foto und Kennzeichen fehlen immer, genau so ist es in der Werkstatt.",
+       "aufmerksamkeit": 8,
+       "verstaendnis": 8,
+       "relevanz": 8,
+       "vertrauen": 7,
+       "handlung": 6,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Ob das mit meiner Werkstattsoftware zusammenpasst.",
+       "was_fehlt": "Dass die Liste auch am Telefon genutzt werden kann.",
+       "verbesserung": "Sagen, dass die Liste auch für Anrufe gilt, damit klar ist, dass Telefon bleibt."
+      },
+      {
+       "persona": "Salon-Sabine",
+       "id": "sabine",
+       "erste_reaktion": "Terminanfragen mit Name, Behandlung, Wunschtermin, das ist bei mir täglich.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 7,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 6,
+       "ausstiegspunkt": "Ein Schaden wird gemeldet, eine Terminanfrage kommt rein.",
+       "hauptbedenken": "Der Anfang klingt nach Werkstatt, nicht nach Salon.",
+       "was_fehlt": "Ein Salon-Beispiel schon im ersten Satz.",
+       "verbesserung": "Den Anfang auf Terminanfragen stellen: Die Anfrage kommt per WhatsApp, der Wunschtermin fehlt."
+      },
+      {
+       "persona": "Handwerks-Harald",
+       "id": "harald",
+       "erste_reaktion": "Das Foto fehlt immer, das Problem kenn ich von Störungsmeldungen.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 7,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 5,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Zwei, drei Nachrichten ist ein Bild, keine Zahl aus einem Betrieb.",
+       "was_fehlt": "Eine Zahl, wie oft das bei uns passiert.",
+       "verbesserung": "Den Fall mit Pflichtangaben für Störungsmeldungen oder Regieberichte nennen, und sagen, dass es ein Muster ist, keine Statistik."
+      },
+      {
+       "persona": "Solo-Andrea",
+       "id": "andrea",
+       "erste_reaktion": "Terminanfragen mit Name, Behandlung, Wunschtermin, das passt zur Praxis.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 7,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 6,
+       "ausstiegspunkt": "Die Liste hilft dann deinen Leuten.",
+       "hauptbedenken": "Deinen Leuten, ich hab keine Leute.",
+       "was_fehlt": "Eine Zeile für Einzelpersonen.",
+       "verbesserung": "Den Satz ersetzen: Die Liste hilft dir, auch wenn du allein arbeitest."
+      },
+      {
+       "persona": "Verwaltungs-Katrin",
+       "id": "katrin",
+       "erste_reaktion": "Schadensmeldungen ohne Foto und ohne Adresse, genau das habe ich jede Woche.",
+       "aufmerksamkeit": 8,
+       "verstaendnis": 8,
+       "relevanz": 9,
+       "vertrauen": 6,
+       "handlung": 7,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Fotos und Adressen von Mietern, wo liegen die dann?",
+       "was_fehlt": "Wo Fotos und Daten landen.",
+       "verbesserung": "Ergänzen, dass Fotos und Adressen nur dort liegen, wo du es bestimmst, und dass Mieterdaten nicht in der Nachricht stehen."
+      }
+     ]
+    },
+    {
+     "runde": 3,
+     "schnitt_handlung": 7.0,
+     "reaktionen": [
+      {
+       "persona": "Werkstatt-Wolfgang",
+       "id": "wolfgang",
+       "erste_reaktion": "Die Meldung ohne Foto kenn ich aus der Werkstatt, das stimmt.",
+       "aufmerksamkeit": 8,
+       "verstaendnis": 7,
+       "relevanz": 8,
+       "vertrauen": 7,
+       "handlung": 7,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Ob die Liste mit meiner Werkstattsoftware geht, bleibt offen, und was das kostet auch.",
+       "was_fehlt": "Ein Satz, wie lange das Aufschreiben pro Auftrag dauert.",
+       "verbesserung": "Den Satz zur Software mit einem Werkstatt-Beispiel verbinden, etwa: Kennzeichen und Foto kommen in die Liste, bevor der Kunde anruft. Die Stundenzahl bleibt weg, solange sie nicht belegt ist."
+      },
+      {
+       "persona": "Salon-Sabine",
+       "id": "sabine",
+       "erste_reaktion": "Terminanfrage per WhatsApp mit fehlendem Wunschtermin, das kenn ich vom Sofa aus.",
+       "aufmerksamkeit": 8,
+       "verstaendnis": 6,
+       "relevanz": 8,
+       "vertrauen": 6,
+       "handlung": 7,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Die Werkstatt-Beispiele mit Foto und Kennzeichen sind nicht meine Welt, und ob das ohne Technik geht, frag ich mich.",
+       "was_fehlt": "Ein Satz, dass ein Zettel neben dem Terminbuch reicht.",
+       "verbesserung": "Ergänze in der Caption: Die Liste darf ein Zettel neben dem Terminbuch sein. Dann kannst du sie bei jeder Anfrage gleich mitschicken."
+      },
+      {
+       "persona": "Handwerks-Harald",
+       "id": "harald",
+       "erste_reaktion": "Störungsmeldung ohne Foto und Ort, das ist bei uns Alltag, aber ohne Zahl bleibt es ein Gefühl.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 7,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 7,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Keine Zahl, wie oft die Rückfrage bei uns vorkommt; Muster aus dem Alltag ist ehrlich, aber nicht belegt.",
+       "was_fehlt": "Die Stelle im Ablauf, an der meine Leute heute nachfragen müssen.",
+       "verbesserung": "Zeig in Station 2 eine Elektro-Rückfrage zu einem fehlenden Anschlussort, damit klar ist, wo sie anfällt. Eine Zahl lass weg, solange sie nicht belegt ist."
+      },
+      {
+       "persona": "Solo-Andrea",
+       "id": "andrea",
+       "erste_reaktion": "Praxis steht jetzt im Beispiel, und 'hilft dir, wenn du allein arbeitest' spricht mich an.",
+       "aufmerksamkeit": 8,
+       "verstaendnis": 7,
+       "relevanz": 8,
+       "vertrauen": 7,
+       "handlung": 7,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Die Beispiele sind Werkstatt und Elektro, und ob das ohne Abo für mich allein läuft, bleibt offen.",
+       "was_fehlt": "Ein Satz, dass es ohne Abo und ohne Einarbeitung startet.",
+       "verbesserung": "Ergänze in der Caption: Den Anfang machst du an einem Abend, ohne Abo, nur mit einer Liste. Das passt auch zum Satz über allein Arbeitende."
+      },
+      {
+       "persona": "Verwaltungs-Katrin",
+       "id": "katrin",
+       "erste_reaktion": "Schadensmeldung ohne Foto und Adresse, genau mein Problem, aber das Beispiel ist Werkstatt und Elektro.",
+       "aufmerksamkeit": 8,
+       "verstaendnis": 7,
+       "relevanz": 8,
+       "vertrauen": 6,
+       "handlung": 7,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Ob eine Liste mit unserer Hausverwaltungssoftware zusammenspielt, bleibt offen, und Hausverwaltung kommt im Beispiel nicht vor.",
+       "was_fehlt": "Ein Hausverwaltungs-Beispiel: Schadensmeldung mit Foto und Adresse.",
+       "verbesserung": "Benenne in Station 3 die Schadensmeldung aus der Hausverwaltung: Foto, Adresse, Schadensort. Der Satz zur Software bleibt, er ist hier wichtig."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Do",
+   "art": "linkedin",
+   "urteil": "verworfen",
+   "freigegeben": false,
+   "grund": "Kunden Ø 2,8, unter 4: verworfen",
+   "schnitt_handlung": 2.8,
+   "ueberarbeitungen": 0,
+   "pruefer": {
+    "tag": "Do",
+    "art": "linkedin",
+    "ok": true,
+    "grund": "",
+    "ton": 8
+   },
+   "hook": null,
+   "aenderungen": [],
+   "runden": [
+    {
+     "runde": 1,
+     "schnitt_handlung": 2.8,
+     "reaktionen": [
+      {
+       "persona": "Werkstatt-Wolfgang",
+       "id": "wolfgang",
+       "erste_reaktion": "Bremse, Dachrinne, Termin, Rechnung: das kenn ich, aber auf LinkedIn?",
+       "aufmerksamkeit": 5,
+       "verstaendnis": 6,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 3,
+       "ausstiegspunkt": "Wie viel davon gleich ist, unterscheidet sich von Betrieb zu Betrieb.",
+       "hauptbedenken": "Das Bild ist nett, aber LinkedIn ist nicht meins.",
+       "was_fehlt": "Warum LinkedIn für einen Werkstattbetrieb.",
+       "verbesserung": "Den Text auf Facebook zeigen, dort liest der Kunde, nicht auf LinkedIn."
+      },
+      {
+       "persona": "Salon-Sabine",
+       "id": "sabine",
+       "erste_reaktion": "Bad, Bremse, Dachrinne. Ich bin Friseurin, das passt nicht.",
+       "aufmerksamkeit": 2,
+       "verstaendnis": 5,
+       "relevanz": 7,
+       "vertrauen": 5,
+       "handlung": 2,
+       "ausstiegspunkt": "Bad, Bremse, Dachrinne: Jeder Auftrag ist anders.",
+       "hauptbedenken": "Das Beispiel ist Handwerk, nicht Salon.",
+       "was_fehlt": "Ein Salon-Beispiel.",
+       "verbesserung": "Die Bilder mit Salon-Beispielen zeigen, auf Instagram."
+      },
+      {
+       "persona": "Handwerks-Harald",
+       "id": "harald",
+       "erste_reaktion": "Bad, Bremse, Dachrinne: Angebote und Rechnungen laufen gleich, das stimmt. Aber keine Zahl.",
+       "aufmerksamkeit": 5,
+       "verstaendnis": 6,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 3,
+       "ausstiegspunkt": "Eine feste Zahl dafür gibt es nicht.",
+       "hauptbedenken": "Ohne Zahl gibt es für mich keinen Grund, den Check zu machen.",
+       "was_fehlt": "Eine gekennzeichnete Beispielrechnung.",
+       "verbesserung": "Arbeite mit einer Beispielrechnung, z.B. Angebote pro Woche, als Beispiel gekennzeichnet."
+      },
+      {
+       "persona": "Solo-Andrea",
+       "id": "andrea",
+       "erste_reaktion": "Bad, Bremse, Dachrinne: Ich hab Physio, das passt nicht.",
+       "aufmerksamkeit": 3,
+       "verstaendnis": 5,
+       "relevanz": 7,
+       "vertrauen": 5,
+       "handlung": 2,
+       "ausstiegspunkt": "Wie viel davon gleich ist, unterscheidet sich von Betrieb zu Betrieb.",
+       "hauptbedenken": "Handwerk, nicht Praxis, und auf LinkedIn sowieso nicht.",
+       "was_fehlt": "Ein Beispiel aus einer Einzelpraxis.",
+       "verbesserung": "Ein Beispiel für Einzelpraxen auf Instagram zeigen."
+      },
+      {
+       "persona": "Verwaltungs-Katrin",
+       "id": "katrin",
+       "erste_reaktion": "Handwerker-Aufträge: Termin, Rechnung, bei uns ähnlich. Aber Handwerk ist nicht meine Branche.",
+       "aufmerksamkeit": 5,
+       "verstaendnis": 6,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 4,
+       "ausstiegspunkt": "Wie viel davon gleich ist, unterscheidet sich von Betrieb zu Betrieb.",
+       "hauptbedenken": "Ein Handwerkerbeispiel, für Hausverwaltung fehlt mir der Bezug.",
+       "was_fehlt": "Ein Beispiel aus der Verwaltung.",
+       "verbesserung": "Ein Beispiel aus der Verwaltung zeigen: Handwerkerauftrag, Freigabe, Abrechnung."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Do",
+   "art": "story",
+   "urteil": "freigeben",
+   "freigegeben": true,
+   "grund": "",
+   "schnitt_handlung": 7.4,
+   "ueberarbeitungen": 2,
+   "pruefer": {
+    "tag": "Do",
+    "art": "story",
+    "ok": true,
+    "grund": "",
+    "ton": 7
+   },
+   "hook": null,
+   "aenderungen": [
+    {
+     "tag": "Do",
+     "art": "story",
+     "runde": 2,
+     "persona": "wolfgang",
+     "einwand": "Was er davon hat, fehlt in einem Satz.",
+     "aenderung": "Erster Satz ist jetzt „Weniger Rückfragen, weniger Anrufe zwischendurch“."
+    },
+    {
+     "tag": "Do",
+     "art": "story",
+     "runde": 2,
+     "persona": "sabine",
+     "einwand": "Schadensmeldung ist nicht ihr Thema.",
+     "aenderung": "Story nennt jetzt Terminanfragen mit Name, Behandlung, Wunschtermin und fragt nach Anfragen allgemein."
+    },
+    {
+     "tag": "Do",
+     "art": "story",
+     "runde": 2,
+     "persona": "harald",
+     "einwand": "Er will eine Zahl, wie oft das passiert.",
+     "aenderung": "nicht umgesetzt: eine Beispielzahl ohne Beleg wäre erfunden; der Nutzen steht dafür jetzt im ersten Satz."
+    },
+    {
+     "tag": "Do",
+     "art": "story",
+     "runde": 2,
+     "persona": "andrea",
+     "einwand": "Sie hat keine Meldungen, sondern Termine.",
+     "aenderung": "Story fragt jetzt nach Anfragen und nennt Termine als Beispiel."
+    },
+    {
+     "tag": "Do",
+     "art": "story",
+     "runde": 2,
+     "persona": "katrin",
+     "einwand": "Wer nutzt die Antwort, und ist das DSGVO-konform.",
+     "aenderung": "Story sagt jetzt „Deine Antwort bleibt im Chat.“; „DSGVO-konform“ nicht umgesetzt: wäre eine ungeprüfte Zusicherung."
+    },
+    {
+     "tag": "Do",
+     "art": "story",
+     "runde": 3,
+     "persona": "wolfgang",
+     "einwand": "Ehrliche Angabe fehlt, dass Rückfragen bleiben.",
+     "aenderung": "Story beginnt jetzt mit „Eine feste Liste verringert Rückfragen, ganz weg sind sie nie.“"
+    },
+    {
+     "tag": "Do",
+     "art": "story",
+     "runde": 3,
+     "persona": "sabine",
+     "einwand": "Zusage fehlt, dass niemand gezwungen wird.",
+     "aenderung": "Story sagt jetzt „Frei schreiben darf jeder“."
+    },
+    {
+     "tag": "Do",
+     "art": "story",
+     "runde": 3,
+     "persona": "harald",
+     "einwand": "Elektro-Beispiel fehlt.",
+     "aenderung": "Story nennt jetzt „Im Elektrobetrieb Anschlussort, Leistung, Wunschtermin.“"
+    },
+    {
+     "tag": "Do",
+     "art": "story",
+     "runde": 3,
+     "persona": "andrea",
+     "einwand": "Liste soll auch bei Anrufen helfen.",
+     "aenderung": "Story sagt jetzt „am Telefon gehst du die Liste durch“."
+    },
+    {
+     "tag": "Do",
+     "art": "story",
+     "runde": 3,
+     "persona": "katrin",
+     "einwand": "Wo die Antwort gespeichert wird und wer sie liest.",
+     "aenderung": "Story sagt jetzt sachlich „Deine Antwort landet als DM in meinem Postfach.“; eine weitergehende Zusage zur Speicherung nicht umgesetzt: nicht geprüft."
+    }
+   ],
+   "runden": [
+    {
+     "runde": 1,
+     "schnitt_handlung": 5.0,
+     "reaktionen": [
+      {
+       "persona": "Werkstatt-Wolfgang",
+       "id": "wolfgang",
+       "erste_reaktion": "Foto, Adresse oder Nummer: das weiß ich, jeden Tag.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 7,
+       "relevanz": 8,
+       "vertrauen": 6,
+       "handlung": 6,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Ich hab nicht Zeit, das am Handy zu beantworten.",
+       "was_fehlt": "Was ich davon hab, in einem Satz.",
+       "verbesserung": "Schreib den Nutzen dazu: weniger Rückfragen, weniger Anrufe bei dir in der Werkstatt."
+      },
+      {
+       "persona": "Salon-Sabine",
+       "id": "sabine",
+       "erste_reaktion": "Adresse fehlt, Foto fehlt: bei mir ist es der Wunschtermin.",
+       "aufmerksamkeit": 5,
+       "verstaendnis": 6,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 4,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Schadensmeldung ist nicht mein Thema.",
+       "was_fehlt": "Ein Termin-Beispiel.",
+       "verbesserung": "Schreib die Frage für Terminanfragen: Name, Behandlung, Wunschtermin."
+      },
+      {
+       "persona": "Handwerks-Harald",
+       "id": "harald",
+       "erste_reaktion": "Regieberichte fehlen bei mir ständig, Foto oder Nummer.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 7,
+       "relevanz": 8,
+       "vertrauen": 6,
+       "handlung": 5,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Ich will die Zahl, wie oft das bei uns passiert.",
+       "was_fehlt": "Eine Stunden-Zahl.",
+       "verbesserung": "Zeig die Frage mit einer gekennzeichneten Beispielzahl, wie oft Regieberichte nachgefragt werden."
+      },
+      {
+       "persona": "Solo-Andrea",
+       "id": "andrea",
+       "erste_reaktion": "Adresse, Foto, Nummer: bei mir ist es die Terminnummer.",
+       "aufmerksamkeit": 5,
+       "verstaendnis": 6,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 4,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Ich hab keine Meldungen, ich hab Termine.",
+       "was_fehlt": "Ein Beispiel aus der Praxis.",
+       "verbesserung": "Frag nach Terminanfragen: Name, Behandlung, Wunschtermin."
+      },
+      {
+       "persona": "Verwaltungs-Katrin",
+       "id": "katrin",
+       "erste_reaktion": "Foto, Adresse oder Nummer: das fehlt bei uns ständig.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 7,
+       "relevanz": 9,
+       "vertrauen": 6,
+       "handlung": 6,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Wer nutzt die Antwort, und ist das DSGVO-konform?",
+       "was_fehlt": "Die Datenschutz-Frage geklärt.",
+       "verbesserung": "Schreib in einem Satz, wie die Antwort gespeichert wird."
+      }
+     ]
+    },
+    {
+     "runde": 2,
+     "schnitt_handlung": 5.8,
+     "reaktionen": [
+      {
+       "persona": "Werkstatt-Wolfgang",
+       "id": "wolfgang",
+       "erste_reaktion": "Weniger Anrufe zwischendurch, das will ich.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 7,
+       "relevanz": 8,
+       "vertrauen": 6,
+       "handlung": 6,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Wie viel von den Anrufen bleibt, wenn die Liste da ist?",
+       "was_fehlt": "Eine ehrliche Angabe, wie oft man nachfragen muss.",
+       "verbesserung": "Sagen, dass die Liste Rückfragen verringert, aber nicht alle wegbringt."
+      },
+      {
+       "persona": "Salon-Sabine",
+       "id": "sabine",
+       "erste_reaktion": "Name, Behandlung, Wunschtermin, das schreib ich mir auf.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 7,
+       "relevanz": 8,
+       "vertrauen": 6,
+       "handlung": 6,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Ob meine Kundinnen dann noch schreiben, wenn sie ein Formular ausfüllen sollen.",
+       "was_fehlt": "Die Zusage, dass niemand gezwungen wird.",
+       "verbesserung": "Dazusagen, dass die Liste nur die Rückfragen verkürzt und die Kundin frei schreiben darf."
+      },
+      {
+       "persona": "Handwerks-Harald",
+       "id": "harald",
+       "erste_reaktion": "Pflichtangaben, gut, aber Wunschtermin und Behandlung sagen mir nichts.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 7,
+       "relevanz": 6,
+       "vertrauen": 6,
+       "handlung": 5,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Bei mir sind das Anschlussort und die Leistung, nicht Behandlung.",
+       "was_fehlt": "Ein Beispiel aus dem Elektrobetrieb.",
+       "verbesserung": "Ein Elektro-Beispiel dazusetzen: Anschlussort, Leistung, Wunschtermin."
+      },
+      {
+       "persona": "Solo-Andrea",
+       "id": "andrea",
+       "erste_reaktion": "Anrufe zwischendurch, genau wenn das Handy läutet.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 7,
+       "relevanz": 8,
+       "vertrauen": 6,
+       "handlung": 6,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Die Liste kostet Zeit, bis ich sie im Kopf habe.",
+       "was_fehlt": "Dass die Liste auch bei Anrufen hilft.",
+       "verbesserung": "Sagen, dass die Liste auch bei Anrufen während der Behandlung hilft, damit man nicht dauernd nachfragt."
+      },
+      {
+       "persona": "Verwaltungs-Katrin",
+       "id": "katrin",
+       "erste_reaktion": "Weniger Rückfragen, das will ich, aber wo bleibt die Antwort?",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 7,
+       "relevanz": 8,
+       "vertrauen": 5,
+       "handlung": 6,
+       "ausstiegspunkt": "Deine Antwort bleibt im Chat.",
+       "hauptbedenken": "Im Chat: welcher Chat, auf welchem Server?",
+       "was_fehlt": "Wo die Antwort gespeichert wird.",
+       "verbesserung": "Konkret sagen, wo die Antwort gespeichert wird und wer sie liest, ohne eine Zusicherung, die nicht geprüft ist."
+      }
+     ]
+    },
+    {
+     "runde": 3,
+     "schnitt_handlung": 7.4,
+     "reaktionen": [
+      {
+       "persona": "Werkstatt-Wolfgang",
+       "id": "wolfgang",
+       "erste_reaktion": "Rückfragen wegen fehlender Angaben nerven, aber das Beispiel ist Salon und Elektro, nicht Werkstatt.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 6,
+       "relevanz": 6,
+       "vertrauen": 6,
+       "handlung": 7,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Keine Werkstatt drin, obwohl Kennzeichen und Foto mein täglicher Ärger sind.",
+       "was_fehlt": "Foto und Kennzeichen aus der Werkstatt.",
+       "verbesserung": "Im Beispiel Werkstatt nennen: Kennzeichen, Fahrzeug, Wunschtermin. Die Frage am Schluss kann bleiben, ich würde sie beantworten."
+      },
+      {
+       "persona": "Salon-Sabine",
+       "id": "sabine",
+       "erste_reaktion": "Terminanfragen mit Name, Behandlung und Wunschtermin, das ist genau meine Arbeit.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 7,
+       "relevanz": 8,
+       "vertrauen": 7,
+       "handlung": 8,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Meine älteren Kundinnen schreiben nicht gern in eine Liste, das muss am Telefon gehen.",
+       "was_fehlt": "Ein Satz, dass ein Anruf genauso zählt.",
+       "verbesserung": "Ergänze: Ruft eine Kundin an, schreibst du die Liste selbst mit. Dann bleibt der Anruf persönlich."
+      },
+      {
+       "persona": "Handwerks-Harald",
+       "id": "harald",
+       "erste_reaktion": "Der Elektro-Satz passt, die Frage am Schluss ist gut, aber ohne Zahl ist es nur ein Gefühl.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 7,
+       "relevanz": 8,
+       "vertrauen": 6,
+       "handlung": 7,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Wie viel Rückfragen bei uns kosten, steht nicht da, und das ist meine erste Frage.",
+       "was_fehlt": "Die Pflichtangaben für den Elektrobetrieb, die bei uns am häufigsten fehlen.",
+       "verbesserung": "Nenn im Elektro-Beispiel Anschlussort, Leistung und Zählernummer, und frag: Welche Angabe fehlt bei euch am häufigsten?"
+      },
+      {
+       "persona": "Solo-Andrea",
+       "id": "andrea",
+       "erste_reaktion": "Name, Behandlung, Wunschtermin, das ist meine Praxis, auch wenn es Salon heißt.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 7,
+       "relevanz": 8,
+       "vertrauen": 7,
+       "handlung": 8,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Die Story nennt Salon und Elektro, nicht Praxis, ich muss selbst übertragen.",
+       "was_fehlt": "Die Praxis als Beispiel im Story-Text selbst.",
+       "verbesserung": "Nenne Praxis neben Salon: Name, Behandlung, Wunschtermin. Der Satz mit dem Telefon bleibt, dann passt es für Einzelbetriebe."
+      },
+      {
+       "persona": "Verwaltungs-Katrin",
+       "id": "katrin",
+       "erste_reaktion": "Schadensmeldungen mit Name, Ort und Foto, das passt zu mir, aber Hausverwaltung fehlt.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 7,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 7,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Der DM-Satz wirkt nach Chatbot, und Schadensmeldungen aus der Hausverwaltung fehlen im Beispiel.",
+       "was_fehlt": "Eine Schadensmeldung mit Foto und Adresse als Beispiel.",
+       "verbesserung": "Nenne Schadensmeldung neben Salon und Elektro: Foto, Adresse, Schadensort. Ergänze, dass du die Antwort selbst liest."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Fr",
+   "art": "instagram_post",
+   "urteil": "manuell prüfen",
+   "freigegeben": false,
+   "grund": "Kunden Ø 5,6 → 5,4, keine Verbesserung um 0,5: bitte selbst ansehen",
+   "schnitt_handlung": 5.4,
+   "ueberarbeitungen": 1,
+   "pruefer": {
+    "tag": "Fr",
+    "art": "instagram_post",
+    "ok": true,
+    "grund": "",
+    "ton": 8
+   },
+   "hook": {
+    "sieger": "B",
+    "stimmen": [
+     {
+      "persona": "Werkstatt-Wolfgang",
+      "gewaehlt": "B",
+      "warum": "WhatsApp am Firmenhandy, da will ich wissen, woran man Betrug erkennt.",
+      "wuerdest_du_stoppen": false
+     },
+     {
+      "persona": "Salon-Sabine",
+      "gewaehlt": "B",
+      "warum": "Ich schick Terminerinnerungen per WhatsApp, da ist das ein echtes Thema.",
+      "wuerdest_du_stoppen": false
+     },
+     {
+      "persona": "Handwerks-Harald",
+      "gewaehlt": "B",
+      "warum": "Gefälschte Rechnungen mit Zahlungslink sind bei uns ein echtes Thema.",
+      "wuerdest_du_stoppen": false
+     },
+     {
+      "persona": "Solo-Andrea",
+      "gewaehlt": "B",
+      "warum": "Meine Patientinnen bekommen Erinnerungen per WhatsApp, das betrifft mich.",
+      "wuerdest_du_stoppen": false
+     },
+     {
+      "persona": "Verwaltungs-Katrin",
+      "gewaehlt": "B",
+      "warum": "Die Fälle sind in Deutschland, das betrifft mich direkt.",
+      "wuerdest_du_stoppen": false
+     }
+    ]
+   },
+   "aenderungen": [
+    {
+     "tag": "Fr",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "wolfgang",
+     "einwand": "Der Fall ist in Deutschland, ein Werkstatt-Beispiel fehlt.",
+     "aenderung": "Der Fall ist auf einen Satz gekürzt, die Caption nennt jetzt die Abholung in der Werkstatt als Beispiel für Erinnerungen."
+    },
+    {
+     "tag": "Fr",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "sabine",
+     "einwand": "Für ältere Kundinnen zu technisch, ein Satz zum Weitersagen fehlt.",
+     "aenderung": "Caption gibt jetzt den Satz vor: „Von mir kommt nie ein Zahlungslink. Im Zweifel ruf an.“"
+    },
+    {
+     "tag": "Fr",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "harald",
+     "einwand": "Bezug zu Rechnungen und Zahlungsdaten fehlt.",
+     "aenderung": "Caption sagt jetzt „neue Kontodaten nie per Nachricht“."
+    },
+    {
+     "tag": "Fr",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "andrea",
+     "einwand": "Darf sie Gesundheitsdaten per WhatsApp schicken.",
+     "aenderung": "Caption ergänzt „Keine Befunde oder Mieterdaten im Text.“ und dass vorab beim Datenschutz geklärt wird, was in Erinnerungen stehen darf."
+    },
+    {
+     "tag": "Fr",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "katrin",
+     "einwand": "Wo bleiben Mieterdaten, Datenschutz-Check fehlt.",
+     "aenderung": "Caption sagt jetzt: keine Mieterdaten im Text, und was in Erinnerungen stehen darf, klärst du vorab beim Datenschutz."
+    },
+    {
+     "tag": "Fr",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "pruefer",
+     "einwand": "„Ob deine Erinnerungen schon so laufen, kannst du im KI-ROI-Check durchgehen“ verspricht eine Prüfung, die der Check nicht liefert; „eine Regel“ mit vier Punkten wirkt holprig.",
+     "aenderung": "In beiden Captions ersetzt durch „Wo dir im Büro sonst Zeit hängen bleibt, zeigt der KI-ROI-Check.“, die Aufzählung beginnt mit „Vier Dinge helfen beim Erkennen.“"
+    }
+   ],
+   "runden": [
+    {
+     "runde": 1,
+     "schnitt_handlung": 5.6,
+     "reaktionen": [
+      {
+       "persona": "Werkstatt-Wolfgang",
+       "id": "wolfgang",
+       "erste_reaktion": "Betrüger per WhatsApp in Deutschland, das ist weit weg, aber die Regel stimmt.",
+       "aufmerksamkeit": 8,
+       "verstaendnis": 7,
+       "relevanz": 7,
+       "vertrauen": 5,
+       "handlung": 5,
+       "ausstiegspunkt": "Immer dieselbe Absendernummer.",
+       "hauptbedenken": "Die Fälle sind in Deutschland, was hat das mit meiner Werkstatt zu tun?",
+       "was_fehlt": "Ein Beispiel für meine Werkstatt: Was schreib ich den Kunden konkret?",
+       "verbesserung": "Zeig die Regel an einer Werkstatt-Erinnerung (Termin, Abholung) mit dem Satz, den der Kunde kennt. Der Fall aus Deutschland kann kürzer sein."
+      },
+      {
+       "persona": "Salon-Sabine",
+       "id": "sabine",
+       "erste_reaktion": "Stimmt, meine Erinnerungen kommen per WhatsApp, die Kundinnen sollen mich erkennen.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 6,
+       "relevanz": 7,
+       "vertrauen": 5,
+       "handlung": 6,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Die Fälle sind in Deutschland, und die Regel ist für ältere Kundinnen zu technisch.",
+       "was_fehlt": "Einen Satz, den ich meinen Kundinnen sagen kann.",
+       "verbesserung": "Nenn die eine Regel für Salon-Erinnerungen und den Satz, den die Kundin wiedererkennt."
+      },
+      {
+       "persona": "Handwerks-Harald",
+       "id": "harald",
+       "erste_reaktion": "Betrug per WhatsApp in Deutschland ist nicht meine Baustelle, aber Zahlungslink macht mich hellhörig.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 7,
+       "relevanz": 7,
+       "vertrauen": 5,
+       "handlung": 5,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Der Fall ist Jugendherberge, nicht Handwerk. Wie groß ist das Risiko bei uns?",
+       "was_fehlt": "Den Bezug zu Rechnungen und BMD.",
+       "verbesserung": "Zeig die Regel an Rechnungen: Zahlungsdaten ändern sich nie per Nachricht, sondern werden im Büro geprüft."
+      },
+      {
+       "persona": "Solo-Andrea",
+       "id": "andrea",
+       "erste_reaktion": "Meine Erinnerungen gehen per WhatsApp raus, das muss ich prüfen.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 6,
+       "relevanz": 7,
+       "vertrauen": 5,
+       "handlung": 6,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Bei Gesundheitsdaten und WhatsApp: darf ich das überhaupt? Der Post sagt dazu nichts.",
+       "was_fehlt": "Ein Satz, dass Terminerinnerungen ohne Befunde auskommen.",
+       "verbesserung": "Ergänz eine Regel für Terminerinnerungen: gleicher Absender, keine Befunde im Text. Den Fall aus Deutschland kannst du kürzen."
+      },
+      {
+       "persona": "Verwaltungs-Katrin",
+       "id": "katrin",
+       "erste_reaktion": "Betrug an Mietern per Nachricht: das ist bei uns real, und der Fall ist in Deutschland.",
+       "aufmerksamkeit": 8,
+       "verstaendnis": 7,
+       "relevanz": 8,
+       "vertrauen": 6,
+       "handlung": 6,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Die Regel mit Mieterdaten: Wie ist das DSGVO-konform, und was passiert mit den Daten?",
+       "was_fehlt": "Den Hinweis zu Datenschutz und Auftragsverarbeitung.",
+       "verbesserung": "Ergänz, wo Mieterdaten bleiben, und dass die Regel vor dem Einsatz einen Datenschutz-Check braucht."
+      }
+     ]
+    },
+    {
+     "runde": 2,
+     "schnitt_handlung": 5.4,
+     "reaktionen": [
+      {
+       "persona": "Werkstatt-Wolfgang",
+       "id": "wolfgang",
+       "erste_reaktion": "Betrüger auf WhatsApp, das kenn ich von Kunden, Jugendherberge ist mir egal.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 6,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 5,
+       "ausstiegspunkt": "In Deutschland schreiben Betrüger Gäste von Jugendherbergen per WhatsApp an, berichtet heise online.",
+       "hauptbedenken": "Die Jugendherberge hat mit meiner Werkstatt nichts zu tun.",
+       "was_fehlt": "Ein Beispiel aus einem Handwerksbetrieb.",
+       "verbesserung": "Den Fall auf einen Satz kürzen und gleich zur Werkstatt wechseln, etwa: Auch Abholungen per WhatsApp kann ein Betrüger nachmachen."
+      },
+      {
+       "persona": "Salon-Sabine",
+       "id": "sabine",
+       "erste_reaktion": "WhatsApp-Erinnerungen hab ich auch, da ist Vorsicht richtig.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 7,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 6,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Meine älteren Kundinnen verstehen so einen Satz vielleicht nicht.",
+       "was_fehlt": "Ein Satz in einfachen Worten für die Kundinnen.",
+       "verbesserung": "Den Satz für die Kundinnen als erste Zeile in der Caption setzen, damit er gleich verständlich ist."
+      },
+      {
+       "persona": "Handwerks-Harald",
+       "id": "harald",
+       "erste_reaktion": "Kontodaten per Nachricht nie ändern, das gilt für Rechnungen an Firmenkunden.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 6,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 5,
+       "ausstiegspunkt": "In Deutschland schreiben Betrüger Gäste von Jugendherbergen per WhatsApp an, berichtet heise online.",
+       "hauptbedenken": "Jugendherberge ist weit weg von meinem Betrieb.",
+       "was_fehlt": "Ein Fall mit Rechnungen an Firmenkunden.",
+       "verbesserung": "Den Fall auf Rechnungen an Firmenkunden übertragen: Kontodaten nie per Nachricht ändern, vorher telefonisch rückfragen."
+      },
+      {
+       "persona": "Solo-Andrea",
+       "id": "andrea",
+       "erste_reaktion": "WhatsApp-Erinnerungen an Patienten, da bin ich vorsichtig.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 6,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 5,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Was genau darf in Erinnerungen stehen, bleibt offen.",
+       "was_fehlt": "Ein klarer Hinweis zu Gesundheitsdaten.",
+       "verbesserung": "Den Satz so schreiben: Was in Erinnerungen stehen darf, klärst du vorab mit dem Datenschutz, gerade bei Gesundheitsdaten."
+      },
+      {
+       "persona": "Verwaltungs-Katrin",
+       "id": "katrin",
+       "erste_reaktion": "Betrug per WhatsApp an Mieter, das ist real, auch in Deutschland.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 6,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 6,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Ein Satz zum Datenschutz ist kein Konzept, was passiert mit meinen Daten?",
+       "was_fehlt": "Der Hinweis, wo Daten bei der Lösung liegen.",
+       "verbesserung": "Sagen, dass man vorab mit dem Datenschutzbeauftragten klärt, wo Daten liegen und was in Erinnerungen stehen darf."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Fr",
+   "art": "story",
+   "urteil": "freigeben",
+   "freigegeben": true,
+   "grund": "",
+   "schnitt_handlung": 7.0,
+   "ueberarbeitungen": 2,
+   "pruefer": {
+    "tag": "Fr",
+    "art": "story",
+    "ok": true,
+    "grund": "",
+    "ton": 7
+   },
+   "hook": null,
+   "aenderungen": [
+    {
+     "tag": "Fr",
+     "art": "story",
+     "runde": 2,
+     "persona": "wolfgang",
+     "einwand": "Frage ohne Lösung.",
+     "aenderung": "Story nennt jetzt die Regel: immer dieselbe Nummer, nie ein Zahlungslink, im Zweifel anrufen."
+    },
+    {
+     "tag": "Fr",
+     "art": "story",
+     "runde": 2,
+     "persona": "sabine",
+     "einwand": "Eine einfache Antwort für Kundinnen fehlt.",
+     "aenderung": "Story sagt jetzt in einem Satz, was Kunden tun: im Zweifel anrufen."
+    },
+    {
+     "tag": "Fr",
+     "art": "story",
+     "runde": 2,
+     "persona": "harald",
+     "einwand": "Keine Regel für Rechnungen und Zahlungsdaten.",
+     "aenderung": "Story nennt jetzt „nie ein Zahlungslink“ als feste Regel; Kontodaten stehen in der Caption, für die Story sind es 60 Wörter."
+    },
+    {
+     "tag": "Fr",
+     "art": "story",
+     "runde": 2,
+     "persona": "andrea",
+     "einwand": "Gesundheitsdaten im Chat sind ihre eigentliche Frage.",
+     "aenderung": "Story sagt jetzt „keine Befunde oder Mieterdaten im Text“."
+    },
+    {
+     "tag": "Fr",
+     "art": "story",
+     "runde": 2,
+     "persona": "katrin",
+     "einwand": "Keine Regel für Mieter-Kommunikation, Datenschutz offen.",
+     "aenderung": "Regel gilt jetzt ausdrücklich ohne Mieterdaten im Text; „Datenschutz ist geklärt“ nicht umgesetzt: wäre eine ungeprüfte Zusicherung."
+    },
+    {
+     "tag": "Fr",
+     "art": "story",
+     "runde": 3,
+     "persona": "wolfgang",
+     "einwand": "Satz zum Weitersagen fehlt.",
+     "aenderung": "Story gibt jetzt den Satz mit: „Von mir kommt nie ein Zahlungslink. Im Zweifel ruf an.“"
+    },
+    {
+     "tag": "Fr",
+     "art": "story",
+     "runde": 3,
+     "persona": "sabine",
+     "einwand": "Salon-Bezug fehlt, Ausstieg bei Befunden und Mieterdaten.",
+     "aenderung": "Regel gilt jetzt für „Terminerinnerungen“, das trifft den Salon direkt."
+    },
+    {
+     "tag": "Fr",
+     "art": "story",
+     "runde": 3,
+     "persona": "harald",
+     "einwand": "Neue Kontodaten fehlen in der Regel.",
+     "aenderung": "Story sagt jetzt „neue Kontodaten nie per Nachricht“."
+    },
+    {
+     "tag": "Fr",
+     "art": "story",
+     "runde": 3,
+     "persona": "andrea",
+     "einwand": "Patientendaten statt Mieterdaten.",
+     "aenderung": "Story nennt jetzt „Keine Patienten- oder Mieterdaten im Text.“"
+    },
+    {
+     "tag": "Fr",
+     "art": "story",
+     "runde": 3,
+     "persona": "katrin",
+     "einwand": "Regel nur für WhatsApp, Kanal für Mieter unklar.",
+     "aenderung": "Regel gilt jetzt „per WhatsApp, E-Mail oder Brief“; welcher Kanal für Mieter gilt, nicht festgelegt: hängt von der Verwaltung ab und ist nicht geprüft."
+    }
+   ],
+   "runden": [
+    {
+     "runde": 1,
+     "schnitt_handlung": 4.0,
+     "reaktionen": [
+      {
+       "persona": "Werkstatt-Wolfgang",
+       "id": "wolfgang",
+       "erste_reaktion": "Erkennt die Kundschaft meine Nachricht? Keine Ahnung, das ist mir zu hoch.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 6,
+       "relevanz": 7,
+       "vertrauen": 5,
+       "handlung": 4,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Frage nach Betrug, aber keine Lösung, die ich kenn.",
+       "was_fehlt": "Eine konkrete Regel, die ich heute umsetzen kann.",
+       "verbesserung": "Nenn die Regel in einem Satz (immer gleiche Nummer, nie ein Zahlungslink) und dass Anrufen die Sicherheit ist."
+      },
+      {
+       "persona": "Salon-Sabine",
+       "id": "sabine",
+       "erste_reaktion": "Meine Kundinnen kennen meine Nummer, das ist wichtig.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 6,
+       "relevanz": 7,
+       "vertrauen": 5,
+       "handlung": 4,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Den älteren Kundinnen würde ich das so nicht erklären.",
+       "was_fehlt": "Eine einfache Antwort, die ich ihnen sagen kann.",
+       "verbesserung": "Sag, was die Kundin konkret tun kann, in einem Satz."
+      },
+      {
+       "persona": "Handwerks-Harald",
+       "id": "harald",
+       "erste_reaktion": "Betrug per Nachricht, viel Schlagwort, wenig Konkretes.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 6,
+       "relevanz": 7,
+       "vertrauen": 5,
+       "handlung": 4,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Keine Regel, die man im Büro umsetzt.",
+       "was_fehlt": "Eine Regel für Rechnungen.",
+       "verbesserung": "Nenn die Regel für Rechnungen und Zahlungsdaten, die man im Büro umsetzt."
+      },
+      {
+       "persona": "Solo-Andrea",
+       "id": "andrea",
+       "erste_reaktion": "Woran erkennen Kunden meine Nachricht? Gute Frage, ich weiß es nicht.",
+       "aufmerksamkeit": 5,
+       "verstaendnis": 5,
+       "relevanz": 7,
+       "vertrauen": 5,
+       "handlung": 4,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Gesundheitsdaten im Chat: das ist für mich die eigentliche Frage.",
+       "was_fehlt": "Eine Regel, die ich heute übernehmen kann.",
+       "verbesserung": "Nenn eine Regel für Terminerinnerungen: gleicher Absender, keine Befunde im Text."
+      },
+      {
+       "persona": "Verwaltungs-Katrin",
+       "id": "katrin",
+       "erste_reaktion": "Woran erkennen Mieter die echte Nachricht? Das ist ein echtes Problem.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 6,
+       "relevanz": 7,
+       "vertrauen": 5,
+       "handlung": 4,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Keine Lösung, nur Frage. Mit Mietern habe ich Haftungsfragen.",
+       "was_fehlt": "Die Regel für Hausverwaltungen.",
+       "verbesserung": "Nenn eine Regel für Mieter-Kommunikation und sag, dass Datenschutz geklärt ist."
+      }
+     ]
+    },
+    {
+     "runde": 2,
+     "schnitt_handlung": 5.2,
+     "reaktionen": [
+      {
+       "persona": "Werkstatt-Wolfgang",
+       "id": "wolfgang",
+       "erste_reaktion": "Im Zweifel anrufen, das sag ich meinen Kunden auch.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 7,
+       "relevanz": 6,
+       "vertrauen": 6,
+       "handlung": 6,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Wie soll ich das bei den Kunden umsetzen, ohne dass sie verwirrt sind?",
+       "was_fehlt": "Ein Satz zum Weitersagen.",
+       "verbesserung": "Den Satz für Kunden gleich mitgeben: Von mir kommt nie ein Zahlungslink, im Zweifel ruf an."
+      },
+      {
+       "persona": "Salon-Sabine",
+       "id": "sabine",
+       "erste_reaktion": "Immer dieselbe Nummer, im Zweifel anrufen, das ist einfach.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 6,
+       "relevanz": 6,
+       "vertrauen": 6,
+       "handlung": 5,
+       "ausstiegspunkt": "keine Befunde oder Mieterdaten im Text.",
+       "hauptbedenken": "Befunde und Mieterdaten haben mit meinem Salon nichts zu tun.",
+       "was_fehlt": "Ein Beispiel aus dem Salon.",
+       "verbesserung": "Die Regel auf Terminbestätigung und Erinnerung beziehen, etwa Nummer gleich lassen, im Zweifel anrufen."
+      },
+      {
+       "persona": "Handwerks-Harald",
+       "id": "harald",
+       "erste_reaktion": "Regel fürs Versenden ist klar, aber Kontodaten fehlen in der Story.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 7,
+       "relevanz": 6,
+       "vertrauen": 6,
+       "handlung": 5,
+       "ausstiegspunkt": "keine Befunde oder Mieterdaten im Text.",
+       "hauptbedenken": "Für Rechnungen an Firmen fehlt die Regel für neue Kontodaten.",
+       "was_fehlt": "Kontodaten bei Rechnungen.",
+       "verbesserung": "Die Regel um neue Kontodaten erweitern, damit sie für Rechnungen an Firmen passt."
+      },
+      {
+       "persona": "Solo-Andrea",
+       "id": "andrea",
+       "erste_reaktion": "Keine Befunde im Text, gut, aber Mieterdaten sind nicht meins.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 7,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 5,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Mieterdaten, mit meiner Praxis hat das nichts zu tun.",
+       "was_fehlt": "Patientendaten.",
+       "verbesserung": "Mieterdaten durch Patientendaten ersetzen oder beides nennen."
+      },
+      {
+       "persona": "Verwaltungs-Katrin",
+       "id": "katrin",
+       "erste_reaktion": "Erinnerungen an Mieter per WhatsApp, das ist für eine Verwaltung heikel.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 7,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 5,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Für Mieter per WhatsApp zu schreiben, ist bei uns nicht einfach.",
+       "was_fehlt": "Der Kanal, den Mieter nutzen.",
+       "verbesserung": "Die Regel auf E-Mail und Brief erweitern und sagen, welcher Kanal für Mieter gilt."
+      }
+     ]
+    },
+    {
+     "runde": 3,
+     "schnitt_handlung": 7.0,
+     "reaktionen": [
+      {
+       "persona": "Werkstatt-Wolfgang",
+       "id": "wolfgang",
+       "erste_reaktion": "Der Satz mit dem Zahlungslink ist gut, das kann ich meinen Kunden auch sagen.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 7,
+       "relevanz": 7,
+       "vertrauen": 7,
+       "handlung": 7,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Keine Werkstatt-Erinnerung drin, die Abholung per WhatsApp ist bei mir der Alltag.",
+       "was_fehlt": "Ein Hinweis, dass Kunden mich weiter telefonisch erreichen.",
+       "verbesserung": "Ein Beispiel aus der Werkstatt nennen, etwa die Abholungs-Erinnerung. Dazu ein Satz: Wer lieber anruft, ruft weiter an."
+      },
+      {
+       "persona": "Salon-Sabine",
+       "id": "sabine",
+       "erste_reaktion": "Ein Satz zum Weitersagen an die Kundinnen, das ist gut, aber Zahlungslinks gibt es bei mir nicht.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 7,
+       "relevanz": 7,
+       "vertrauen": 7,
+       "handlung": 7,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Meine Kundinnen zahlen bar oder mit Karte vor Ort, die Regel wirkt auf mich weit weg.",
+       "was_fehlt": "Ein Salon-Beispiel, bei dem die Regel konkret greift.",
+       "verbesserung": "Nenne die Terminerinnerung für den Schnitt als Beispiel, bei dem die Regel gilt. Den Satz für Kundinnen lass stehen."
+      },
+      {
+       "persona": "Handwerks-Harald",
+       "id": "harald",
+       "erste_reaktion": "Neue Kontodaten nie per Nachricht, das ist eine klare Regel, die bei Rechnungen zählt.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 7,
+       "relevanz": 7,
+       "vertrauen": 7,
+       "handlung": 7,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Die Regel passt, aber ich brauche den Schritt, wenn eine Rechnung mit neuer Kontoangabe kommt.",
+       "was_fehlt": "Was ich bei einer neuen Kontoangabe konkret tun soll.",
+       "verbesserung": "Ergänze: Bei neuen Kontodaten rufst du den Kunden vorher an und prüfst die Nummer. Die Erinnerung selbst bleibt ohne Zahlungslink."
+      },
+      {
+       "persona": "Solo-Andrea",
+       "id": "andrea",
+       "erste_reaktion": "Keine Gesundheitsdaten im Text, das ist die Antwort auf meine Frage, aber was schreibe ich dann?",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 7,
+       "relevanz": 8,
+       "vertrauen": 7,
+       "handlung": 7,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Die Regel sagt, was nicht drinstehen darf, aber nicht, wie eine erlaubte Erinnerung aussieht.",
+       "was_fehlt": "Ein Beispiel für eine Erinnerung ohne Befund oder Diagnose.",
+       "verbesserung": "Ergänze ein Beispiel: Termin am Dienstag um 9 Uhr, bitte kurz bestätigen. Ohne Befund, ohne Diagnose."
+      },
+      {
+       "persona": "Verwaltungs-Katrin",
+       "id": "katrin",
+       "erste_reaktion": "Keine Mieterdaten im Text ist richtig, aber welcher Kanal für Mieter gilt, bleibt offen.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 7,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 7,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Die Regel nennt Kanäle, aber nicht, wie der Datenschutz für Mieter geklärt ist.",
+       "was_fehlt": "Ein Satz, dass der Kanal vorab mit dem Datenschutzbeauftragten geklärt wird.",
+       "verbesserung": "Ergänze: Welcher Kanal für Mieter gilt, klärst du vorab mit deinem Datenschutzbeauftragten. Die Regel zum gleichen Absender bleibt."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Sa",
+   "art": "instagram_post",
+   "urteil": "manuell prüfen",
+   "freigegeben": false,
+   "grund": "Kunden Ø 6,0 → 5,8, keine Verbesserung um 0,5: bitte selbst ansehen",
+   "schnitt_handlung": 5.8,
+   "ueberarbeitungen": 1,
+   "pruefer": {
+    "tag": "Sa",
+    "art": "instagram_post",
+    "ok": true,
+    "grund": "",
+    "ton": 8
+   },
+   "hook": {
+    "sieger": "B",
+    "stimmen": [
+     {
+      "persona": "Werkstatt-Wolfgang",
+      "gewaehlt": "B",
+      "warum": "Die Rechnung aufs Jahr will ich gleich sehen.",
+      "wuerdest_du_stoppen": false
+     },
+     {
+      "persona": "Salon-Sabine",
+      "gewaehlt": "A",
+      "warum": "Die Frage stell ich mir auch, wie oft ich Erinnerungen schreib.",
+      "wuerdest_du_stoppen": false
+     },
+     {
+      "persona": "Handwerks-Harald",
+      "gewaehlt": "B",
+      "warum": "Er rechnet, was ich wissen will.",
+      "wuerdest_du_stoppen": false
+     },
+     {
+      "persona": "Solo-Andrea",
+      "gewaehlt": "B",
+      "warum": "Meine Dokumentation am Wochenende, die rechne ich mal.",
+      "wuerdest_du_stoppen": false
+     },
+     {
+      "persona": "Verwaltungs-Katrin",
+      "gewaehlt": "B",
+      "warum": "Eine Zahl aufs Jahr, sachlich, das will ich prüfen.",
+      "wuerdest_du_stoppen": false
+     }
+    ]
+   },
+   "aenderungen": [
+    {
+     "tag": "Sa",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "wolfgang",
+     "einwand": "Ohne Kosten der Lösung ist die Rechnung nur halb.",
+     "aenderung": "Caption sagt jetzt offen „Das ist die halbe Rechnung. Die andere Hälfte: Kosten, Aufwand und Datenschutz einer Lösung, geklärt vor dem Kauf.“; einen Preis nennen nicht umgesetzt: keine Preise laut Daniels Regeln."
+    },
+    {
+     "tag": "Sa",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "sabine",
+     "einwand": "Büro-Rechnung hilft ihr nicht, Salon-Beispiel fehlt.",
+     "aenderung": "Caption nennt jetzt „im Salon die Erinnerung vor dem Termin“ als Handgriff; No-Show-Zahlen nicht umgesetzt: unbelegt."
+    },
+    {
+     "tag": "Sa",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "andrea",
+     "einwand": "Sie zahlt kein Abo, Monatskosten fehlen.",
+     "aenderung": "Caption sagt jetzt, dass die Rechnung ohne Lösungskosten halb ist und Kosten vor dem Kauf geklärt werden; „der Check nennt die Monatskosten“ nicht umgesetzt: steht so nicht auf der Check-Seite."
+    },
+    {
+     "tag": "Sa",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "katrin",
+     "einwand": "Ohne Kosten und Datenschutz rechnet sich nichts.",
+     "aenderung": "Caption nennt jetzt Kosten und Datenschutz als zweite Hälfte der Rechnung, geklärt vor dem Kauf; Slide 6 sagt „Der Aufwand für eine Lösung ist bei jedem Handgriff anders.“"
+    },
+    {
+     "tag": "Sa",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "pruefer",
+     "einwand": "Slide 6 hat 21 Wörter.",
+     "aenderung": "Fließtext von Slide 6 jetzt „Der Aufwand für eine Lösung ist bei jedem Handgriff anders.“ (20 Wörter gesamt); Slide 1 zeigt den Persona-Sieger-Hook B."
+    }
+   ],
+   "runden": [
+    {
+     "runde": 1,
+     "schnitt_handlung": 6.0,
+     "reaktionen": [
+      {
+       "persona": "Werkstatt-Wolfgang",
+       "id": "wolfgang",
+       "erste_reaktion": "37,5 Stunden im Jahr für einen Handgriff, das ist ein Brocken. Was kostet die Lösung?",
+       "aufmerksamkeit": 8,
+       "verstaendnis": 8,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 6,
+       "ausstiegspunkt": "Was eine Lösung an Aufwand braucht, ist bei jedem Handgriff anders.",
+       "hauptbedenken": "Und was kostet die Lösung? Die Rechnung ohne Euro ist nur halb.",
+       "was_fehlt": "Grob, was es kostet, und was passiert, wenn's am Samstag hakt.",
+       "verbesserung": "Die Beispielrechnung ist gut. Ergänz einen Satz, dass die Lösung grob etwas kostet und du das im Check mit dem Betrieb selbst gegenrechnest."
+      },
+      {
+       "persona": "Salon-Sabine",
+       "id": "sabine",
+       "erste_reaktion": "Fünf Minuten, zehnmal die Woche: das summiert sich bei mir auch.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 6,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 5,
+       "ausstiegspunkt": "Was eine Lösung an Aufwand braucht, ist bei jedem Handgriff anders.",
+       "hauptbedenken": "Ich hab keinen Stundensatz im Kopf, und die Büro-Rechnung hilft mir nicht.",
+       "was_fehlt": "Ein Salon-Beispiel mit Erinnerungen oder No-Shows.",
+       "verbesserung": "Nimm Erinnerung und No-Show als Salon-Beispiel (als Beispiel gekennzeichnet)."
+      },
+      {
+       "persona": "Handwerks-Harald",
+       "id": "harald",
+       "erste_reaktion": "Der Handgriff aufs Jahr gerechnet, das will ich sehen. Aber wie schnell rechnet sich die Lösung?",
+       "aufmerksamkeit": 8,
+       "verstaendnis": 7,
+       "relevanz": 8,
+       "vertrauen": 7,
+       "handlung": 7,
+       "ausstiegspunkt": "Was eine Lösung an Aufwand braucht, ist bei jedem Handgriff anders.",
+       "hauptbedenken": "Die Rechnung ist gut, aber die Gegenrechnung fehlt: was kostet die Umstellung?",
+       "was_fehlt": "Die Gegenrechnung: Aufwand für die Umstellung in Stunden.",
+       "verbesserung": "Ergänze, wie man die Gegenrechnung macht (Einrichtung in Stunden plus laufende Kosten), ohne eine erfundene Zahl."
+      },
+      {
+       "persona": "Solo-Andrea",
+       "id": "andrea",
+       "erste_reaktion": "Fünf Minuten mal zehn mal fünfzig Wochen: das kann ich nachrechnen, und es stimmt bei mir ungefähr.",
+       "aufmerksamkeit": 8,
+       "verstaendnis": 7,
+       "relevanz": 8,
+       "vertrauen": 6,
+       "handlung": 6,
+       "ausstiegspunkt": "Was eine Lösung an Aufwand braucht, ist bei jedem Handgriff anders.",
+       "hauptbedenken": "Ich zahl kein Abo. Was kostet die Lösung im Monat?",
+       "was_fehlt": "Die Monatskosten vorab und die Einrichtung an einem Abend.",
+       "verbesserung": "Sag, dass die Rechnung ohne Lösungskosten nur halb ist und der Check die Monatskosten vorab nennt."
+      },
+      {
+       "persona": "Verwaltungs-Katrin",
+       "id": "katrin",
+       "erste_reaktion": "Der Handgriff aufs Jahr gerechnet ist plausibel, aber Kosten und Datenschutz fehlen.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 7,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 6,
+       "ausstiegspunkt": "Was eine Lösung an Aufwand braucht, ist bei jedem Handgriff anders.",
+       "hauptbedenken": "Die Rechnung ist ok, aber ohne Kosten und Datenschutz rechnet sich für mich nichts.",
+       "was_fehlt": "Kosten und ein Datenschutz-Hinweis.",
+       "verbesserung": "Ergänz, dass Kosten und Datenschutz vorab geklärt werden. Dann rechnet es sich für eine Verwaltung."
+      }
+     ]
+    },
+    {
+     "runde": 2,
+     "schnitt_handlung": 5.8,
+     "reaktionen": [
+      {
+       "persona": "Werkstatt-Wolfgang",
+       "id": "wolfgang",
+       "erste_reaktion": "Endlich eine Zahl: 37,5 Stunden im Jahr, das rechnet man nach.",
+       "aufmerksamkeit": 8,
+       "verstaendnis": 8,
+       "relevanz": 7,
+       "vertrauen": 7,
+       "handlung": 6,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Die fünf Minuten sind eine Annahme, meine Zahl ist anders.",
+       "was_fehlt": "Eine Angabe, was eine Lösung kostet.",
+       "verbesserung": "Klar sagen, dass er die Rechnung mit der eigenen Zahl machen soll, und den Kostenpunkt als eigenen Schritt davor nennen."
+      },
+      {
+       "persona": "Salon-Sabine",
+       "id": "sabine",
+       "erste_reaktion": "Rechnen mit Minuten hilft mir als Salon eher wenig, ich denk in Terminen.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 6,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 5,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Eine Minuten-Rechnung sagt mir nicht, wie viele Termine ich verliere.",
+       "was_fehlt": "Was ein vergessener Termin kostet.",
+       "verbesserung": "Die Salon-Erinnerung als Beispiel mit einem Satz, was ein vergessener Termin im Salon bedeutet, und eine Frage, die jede Salonchefin für sich einsetzen kann."
+      },
+      {
+       "persona": "Handwerks-Harald",
+       "id": "harald",
+       "erste_reaktion": "Endlich mit Zahlen gerechnet, Annahmen stehen dabei, das schau ich mir an.",
+       "aufmerksamkeit": 8,
+       "verstaendnis": 8,
+       "relevanz": 8,
+       "vertrauen": 7,
+       "handlung": 7,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Die Rechnung ist halb, wie schnell rechnet sich dann die Lösung?",
+       "was_fehlt": "Eine Aussage, wie man die Kosten der Lösung gegenrechnet.",
+       "verbesserung": "Zu den Annahmen einen Satz dazu, dass jeder die eigene Zahl einsetzt, und die Gegenrechnung mit den Kosten als nächsten Schritt nennen."
+      },
+      {
+       "persona": "Solo-Andrea",
+       "id": "andrea",
+       "erste_reaktion": "Die halbe Rechnung, und Kosten kommen dazu, das ist fair.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 7,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 6,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Wie viel eine Lösung im Monat kostet, sagt der Text nicht.",
+       "was_fehlt": "Die laufenden Kosten.",
+       "verbesserung": "Sagen, dass man die laufenden Monatskosten einer Lösung vorab selbst nachschaut, bevor man sich entscheidet."
+      },
+      {
+       "persona": "Verwaltungs-Katrin",
+       "id": "katrin",
+       "erste_reaktion": "Minuten mal Wochen rechne ich mit den Belegen, das passt.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 7,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 5,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Die Beispiele sind Salon, für die Verwaltung fehlt der Bezug.",
+       "was_fehlt": "Ein Verwaltungsbeispiel bei den Handgriffen.",
+       "verbesserung": "Den Handgriff um Nebenkostenbelege oder Mieteranfragen ergänzen, damit die Rechnung für Verwaltungen greift."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "Sa",
+   "art": "story",
+   "urteil": "manuell prüfen",
+   "freigegeben": false,
+   "grund": "Kunden Ø 5,4 → 5,6, keine Verbesserung um 0,5: bitte selbst ansehen",
+   "schnitt_handlung": 5.6,
+   "ueberarbeitungen": 1,
+   "pruefer": {
+    "tag": "Sa",
+    "art": "story",
+    "ok": true,
+    "grund": "",
+    "ton": 6,
+    "ton_stellen": [
+     "„für Euro noch mal deinem Stundensatz“: holprig und widerspricht der Wochenvorgabe ohne Euro und Stundensatz, besser streichen"
+    ]
+   },
+   "hook": null,
+   "aenderungen": [
+    {
+     "tag": "Sa",
+     "art": "story",
+     "runde": 2,
+     "persona": "wolfgang",
+     "einwand": "Wer zahlt die Lösung, grobe Kosten fehlen.",
+     "aenderung": "Story sagt jetzt „Ob sich eine Lösung lohnt, entscheiden dann ihre Kosten.“; Kostenangabe nicht umgesetzt: keine Preise."
+    },
+    {
+     "tag": "Sa",
+     "art": "story",
+     "runde": 2,
+     "persona": "sabine",
+     "einwand": "Büro-Beispiel statt Salon-Handgriff.",
+     "aenderung": "Story nennt jetzt Erinnerungen im Salon als Beispiel."
+    },
+    {
+     "tag": "Sa",
+     "art": "story",
+     "runde": 2,
+     "persona": "harald",
+     "einwand": "Umrechnung auf Euro fehlt.",
+     "aenderung": "Story sagt jetzt „für Euro noch mal deinem Stundensatz“, jeder rechnet seine Zahl selbst, ohne vorgegebenen Satz."
+    },
+    {
+     "tag": "Sa",
+     "art": "story",
+     "runde": 2,
+     "persona": "andrea",
+     "einwand": "Sie rechnet nicht gern, Monatskosten fehlen.",
+     "aenderung": "nicht umgesetzt: „der Check nennt die Monatskosten“ ist nicht belegt; die Formel steht jetzt kurz zum Einsetzen da und die Kosten als Entscheidungspunkt."
+    },
+    {
+     "tag": "Sa",
+     "art": "story",
+     "runde": 2,
+     "persona": "katrin",
+     "einwand": "Bezug zur Verwaltung fehlt.",
+     "aenderung": "Story nennt jetzt „in der Verwaltung die Belege für die Nebenkosten“ als Beispiel, ohne Zahl."
+    }
+   ],
+   "runden": [
+    {
+     "runde": 1,
+     "schnitt_handlung": 5.4,
+     "reaktionen": [
+      {
+       "persona": "Werkstatt-Wolfgang",
+       "id": "wolfgang",
+       "erste_reaktion": "Den Handgriff nachrechnen, mach ich grad im Kopf. Gut, dass man's sieht.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 7,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 6,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Rechnung ja, aber wer zahlt die Lösung?",
+       "was_fehlt": "Eine grobe Vorstellung von den Kosten.",
+       "verbesserung": "Ergänz, dass sich eine Lösung nur lohnt, wenn der Handgriff danach wirklich weg ist, und dass du das im Check mit ihm durchrechnest."
+      },
+      {
+       "persona": "Salon-Sabine",
+       "id": "sabine",
+       "erste_reaktion": "Mein nervigster Handgriff ist die Erinnerung. Fünf Minuten, aber jedes Mal.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 6,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 5,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Das ist ein Büro-Beispiel, bei mir ist es der Salon.",
+       "was_fehlt": "Den Salon-Handgriff.",
+       "verbesserung": "Frag nach dem Salon-Handgriff: Erinnerungen, No-Shows, Wartelisten."
+      },
+      {
+       "persona": "Handwerks-Harald",
+       "id": "harald",
+       "erste_reaktion": "Minuten mal Wochen mal Jahre: das ist meine Rechnung, nur fehlt der Euro-Betrag.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 7,
+       "relevanz": 8,
+       "vertrauen": 6,
+       "handlung": 6,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Wie viel Euro das bei mir macht, fehlt.",
+       "was_fehlt": "Die Umrechnung auf Euro mit einem Stundensatz.",
+       "verbesserung": "Frag nach dem Stundensatz im Betrieb, damit jeder seine Euro-Zahl selbst rechnet."
+      },
+      {
+       "persona": "Solo-Andrea",
+       "id": "andrea",
+       "erste_reaktion": "Mein nervigster Handgriff ist die Doku am Wochenende.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 6,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 5,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Ich rechne nicht gern, was kostet es?",
+       "was_fehlt": "Die Kosten im Monat.",
+       "verbesserung": "Sag, dass der Check die Kosten im Monat nennt, damit man vorher rechnet."
+      },
+      {
+       "persona": "Verwaltungs-Katrin",
+       "id": "katrin",
+       "erste_reaktion": "Den Handgriff aufs Jahr: ja, wie viele Stunden Abrechnung hab ich?",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 6,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 5,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Kosten fehlen, und ob das mit DATEV und Hausverwaltung passt.",
+       "was_fehlt": "Den Bezug zur Verwaltung.",
+       "verbesserung": "Nimm die Nebenkostenabrechnung als gekennzeichnetes Beispiel."
+      }
+     ]
+    },
+    {
+     "runde": 2,
+     "schnitt_handlung": 5.6,
+     "reaktionen": [
+      {
+       "persona": "Werkstatt-Wolfgang",
+       "id": "wolfgang",
+       "erste_reaktion": "Minuten mal Wochen mal Wochen, das rechne ich mir zwischen den Jahren aus.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 7,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 6,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Wenn die Kosten fehlen, bleibt die Rechnung halb.",
+       "was_fehlt": "Eine grobe Vorstellung der Kosten.",
+       "verbesserung": "Die Frage nach den Kosten als ersten Schritt vor jeder Lösung nennen."
+      },
+      {
+       "persona": "Salon-Sabine",
+       "id": "sabine",
+       "erste_reaktion": "Erinnerungen im Salon, das passt, aber zu viel Rechnen.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 6,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 5,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Ich hab keine Zeit zum Rechnen, ich will Termine.",
+       "was_fehlt": "Ein kurzer Einstieg in Salon-Sprache.",
+       "verbesserung": "Den Salon-Fall als eigenen Satz vorne setzen, dann kommt die Rechnung dazu."
+      },
+      {
+       "persona": "Handwerks-Harald",
+       "id": "harald",
+       "erste_reaktion": "Minuten mal Wochen mal Stundensatz, das rechne ich durch.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 8,
+       "relevanz": 8,
+       "vertrauen": 6,
+       "handlung": 6,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Die Story zeigt nur den Weg, nicht das Ergebnis.",
+       "was_fehlt": "Das Ergebnis aus der Beispielrechnung.",
+       "verbesserung": "Die Beispielrechnung aus dem Post in einem Satz nennen, damit klar ist, wie das Ergebnis aussieht."
+      },
+      {
+       "persona": "Solo-Andrea",
+       "id": "andrea",
+       "erste_reaktion": "Rechnen mag ich nicht, aber die Frage nach den Kosten ist richtig.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 7,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 5,
+       "ausstiegspunkt": "Im Salon sind das etwa Erinnerungen, in der Verwaltung die Belege für die Nebenkosten.",
+       "hauptbedenken": "Keine Beispiele aus Einzelpraxen, nur Salon und Verwaltung.",
+       "was_fehlt": "Ein Beispiel aus einer Einzelpraxis.",
+       "verbesserung": "Ein Beispiel aus einer Einzelpraxis nennen, etwa Dokumentation oder Abrechnung am Wochenende."
+      },
+      {
+       "persona": "Verwaltungs-Katrin",
+       "id": "katrin",
+       "erste_reaktion": "Belege für die Nebenkosten, genau das ist mein Jahresthema.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 7,
+       "relevanz": 8,
+       "vertrauen": 6,
+       "handlung": 6,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Ob sich eine Lösung lohnt, entscheiden die Kosten, und Datenschutz fehlt in dem Satz.",
+       "was_fehlt": "Datenschutz und Anbindung an DATEV.",
+       "verbesserung": "Den Entscheidungssatz um Datenschutz und die Frage nach DATEV ergänzen."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "content_ideen": [
+  "Eingangsrechnung von Hand bis BMD: ein Musterablauf mit gekennzeichneter Zeitangabe"
+ ]
+}

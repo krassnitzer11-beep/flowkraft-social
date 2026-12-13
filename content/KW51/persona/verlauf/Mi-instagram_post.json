@@ -1,0 +1,137 @@
+{
+ "tag": "Mi",
+ "art": "instagram_post",
+ "status": "manuell prüfen",
+ "grund": "Kunden Ø 5,4 → 5,6, keine Verbesserung um 0,5: bitte selbst ansehen",
+ "score_verlauf": [
+  5.4,
+  5.6
+ ],
+ "runden": [
+  {
+   "runde": 1,
+   "schnitt_handlung": 5.4,
+   "scores": {
+    "wolfgang": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 7,
+     "relevanz": 8,
+     "vertrauen": 6,
+     "handlung": 6
+    },
+    "sabine": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 6,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 5
+    },
+    "harald": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 7,
+     "relevanz": 8,
+     "vertrauen": 6,
+     "handlung": 6
+    },
+    "andrea": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 7,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 6
+    },
+    "katrin": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 6,
+     "relevanz": 7,
+     "vertrauen": 5,
+     "handlung": 4
+    }
+   },
+   "aenderungsgrund": []
+  },
+  {
+   "runde": 2,
+   "schnitt_handlung": 5.6,
+   "scores": {
+    "wolfgang": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 6,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 5
+    },
+    "sabine": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 7,
+     "relevanz": 8,
+     "vertrauen": 6,
+     "handlung": 6
+    },
+    "harald": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 8,
+     "relevanz": 8,
+     "vertrauen": 6,
+     "handlung": 6
+    },
+    "andrea": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 7,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 5
+    },
+    "katrin": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 7,
+     "relevanz": 8,
+     "vertrauen": 6,
+     "handlung": 6
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Mi",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "wolfgang",
+     "einwand": "Die Teilzeitkraft ist voll, Kosten und erster Schritt fehlen.",
+     "aenderung": "Caption sagt jetzt „Anfangen geht ohne Programm: eine Vorlage für den Schritt, der am öftesten kommt“ und dass das der Bürokraft Tipparbeit abnimmt; „der Check klärt die Kosten“ nicht umgesetzt: steht so nicht auf der Check-Seite."
+    },
+    {
+     "tag": "Mi",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "sabine",
+     "einwand": "Kaum Angebote und Rechnungen, bei ihr geht es um No-Shows.",
+     "aenderung": "Caption nennt jetzt den Salon-Ablauf „Termin, Erinnerung, Absage“."
+    },
+    {
+     "tag": "Mi",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "harald",
+     "einwand": "Welche Schritte genau, und passt es zu BMD.",
+     "aenderung": "Caption nennt jetzt Angebot schicken und Rechnung schreiben und sagt, dass das Andocken an Branchensoftware wie BMD oder DATEV vorher geprüft gehört."
+    },
+    {
+     "tag": "Mi",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "andrea",
+     "einwand": "Was bringt das, wenn sie ohnehin alles selbst macht.",
+     "aenderung": "Caption sagt jetzt „Wer allein arbeitet, tippt das alles selbst.“, die Vorlage als erster Schritt ohne Programm gilt genau dafür."
+    },
+    {
+     "tag": "Mi",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "katrin",
+     "einwand": "Das ist Handwerk, nicht Hausverwaltung.",
+     "aenderung": "Caption zeigt jetzt den Verwaltungs-Ablauf „Mieteranfrage, Auftrag an den Handwerker, Abrechnung“."
+    }
+   ]
+  }
+ ]
+}

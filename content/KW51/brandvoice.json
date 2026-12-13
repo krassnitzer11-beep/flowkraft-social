@@ -1,0 +1,170 @@
+{
+ "version": "2026-12-09",
+ "posts": [
+  {
+   "tag": "Mo",
+   "art": "instagram_post",
+   "urteil": "korrigieren",
+   "ok": false,
+   "ton": 6,
+   "runde": 1,
+   "hash": "ee45376d0243",
+   "harte": [],
+   "warnungen": []
+  },
+  {
+   "tag": "Mo",
+   "art": "story",
+   "urteil": "ok",
+   "ok": true,
+   "ton": 7,
+   "runde": 1,
+   "hash": "00de3fb48f8f",
+   "harte": [],
+   "warnungen": []
+  },
+  {
+   "tag": "Di",
+   "art": "instagram_post",
+   "urteil": "ok",
+   "ok": true,
+   "ton": 8,
+   "runde": 1,
+   "hash": "ceb5910f2abe",
+   "harte": [],
+   "warnungen": []
+  },
+  {
+   "tag": "Di",
+   "art": "linkedin",
+   "urteil": "ok",
+   "ok": true,
+   "ton": 8,
+   "runde": 1,
+   "hash": "48abef370fd7",
+   "harte": [],
+   "warnungen": []
+  },
+  {
+   "tag": "Di",
+   "art": "story",
+   "urteil": "ok",
+   "ok": true,
+   "ton": 7,
+   "runde": 1,
+   "hash": "6fd850ac598e",
+   "harte": [],
+   "warnungen": []
+  },
+  {
+   "tag": "Mi",
+   "art": "instagram_post",
+   "urteil": "ok",
+   "ok": true,
+   "ton": 8,
+   "runde": 1,
+   "hash": "0ba0c5280dae",
+   "harte": [],
+   "warnungen": []
+  },
+  {
+   "tag": "Mi",
+   "art": "linkedin_firma",
+   "urteil": "ok",
+   "ok": true,
+   "ton": 7,
+   "runde": 1,
+   "hash": "6ab31cf02975",
+   "harte": [],
+   "warnungen": []
+  },
+  {
+   "tag": "Mi",
+   "art": "story",
+   "urteil": "ok",
+   "ok": true,
+   "ton": 7,
+   "runde": 1,
+   "hash": "592507904361",
+   "harte": [],
+   "warnungen": []
+  },
+  {
+   "tag": "Do",
+   "art": "instagram_post",
+   "urteil": "ok",
+   "ok": true,
+   "ton": 8,
+   "runde": 1,
+   "hash": "6e02563021d8",
+   "harte": [],
+   "warnungen": []
+  },
+  {
+   "tag": "Do",
+   "art": "linkedin",
+   "urteil": "ok",
+   "ok": true,
+   "ton": 8,
+   "runde": 1,
+   "hash": "4fb93426f99f",
+   "harte": [],
+   "warnungen": []
+  },
+  {
+   "tag": "Do",
+   "art": "story",
+   "urteil": "ok",
+   "ok": true,
+   "ton": 7,
+   "runde": 1,
+   "hash": "7968a71ee22f",
+   "harte": [],
+   "warnungen": []
+  },
+  {
+   "tag": "Fr",
+   "art": "instagram_post",
+   "urteil": "ok",
+   "ok": true,
+   "ton": 8,
+   "runde": 2,
+   "hash": "3019c7633bfd",
+   "harte": [],
+   "warnungen": []
+  },
+  {
+   "tag": "Fr",
+   "art": "story",
+   "urteil": "ok",
+   "ok": true,
+   "ton": 7,
+   "runde": 1,
+   "hash": "316d0766d7c0",
+   "harte": [],
+   "warnungen": []
+  },
+  {
+   "tag": "Sa",
+   "art": "instagram_post",
+   "urteil": "ok",
+   "ok": true,
+   "ton": 8,
+   "runde": 1,
+   "hash": "9291e685246d",
+   "harte": [],
+   "warnungen": []
+  },
+  {
+   "tag": "Sa",
+   "art": "story",
+   "urteil": "korrigieren",
+   "ok": false,
+   "ton": 6,
+   "runde": 1,
+   "hash": "2c73b2592efd",
+   "harte": [],
+   "warnungen": []
+  }
+ ]
+}

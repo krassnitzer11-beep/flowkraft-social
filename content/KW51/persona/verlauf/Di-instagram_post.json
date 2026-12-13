@@ -1,0 +1,129 @@
+{
+ "tag": "Di",
+ "art": "instagram_post",
+ "status": "manuell prüfen",
+ "grund": "Kunden Ø 5,8 → 5,8, keine Verbesserung um 0,5: bitte selbst ansehen",
+ "score_verlauf": [
+  5.8,
+  5.8
+ ],
+ "runden": [
+  {
+   "runde": 1,
+   "schnitt_handlung": 5.8,
+   "scores": {
+    "wolfgang": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 7,
+     "relevanz": 7,
+     "vertrauen": 7,
+     "handlung": 6
+    },
+    "sabine": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 6,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 4
+    },
+    "harald": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 7,
+     "relevanz": 8,
+     "vertrauen": 7,
+     "handlung": 7
+    },
+    "andrea": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 7,
+     "relevanz": 8,
+     "vertrauen": 7,
+     "handlung": 6
+    },
+    "katrin": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 7,
+     "relevanz": 8,
+     "vertrauen": 6,
+     "handlung": 6
+    }
+   },
+   "aenderungsgrund": []
+  },
+  {
+   "runde": 2,
+   "schnitt_handlung": 5.8,
+   "scores": {
+    "wolfgang": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 7,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 6
+    },
+    "sabine": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 7,
+     "relevanz": 6,
+     "vertrauen": 6,
+     "handlung": 5
+    },
+    "harald": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 8,
+     "relevanz": 8,
+     "vertrauen": 6,
+     "handlung": 6
+    },
+    "andrea": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 7,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 6
+    },
+    "katrin": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 7,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 6
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Di",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "wolfgang",
+     "einwand": "Was kostet das, wer macht es, wenn die Teilzeitkraft krank ist, und wie viele Stunden gehen drauf.",
+     "aenderung": "Caption sagt jetzt „Der erste Schritt kostet nichts: ein fixer Ordner im Postfach, nur für Belege.“ und „auch wenn einmal wer anderer ablegt“; Stundenzahl nicht umgesetzt: keine belegte Zahl, Beispielrechnung der Woche ist am Samstag."
+    },
+    {
+     "tag": "Di",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "sabine",
+     "einwand": "Für sie zählen Terminanfragen, nicht Belege.",
+     "aenderung": "Thema Terminanfrage nicht umgesetzt: Dienstag bleibt bei Belegen, Terminanfragen kommen am Donnerstag; dafür steht jetzt „Farbe für den Salon“ als Salon-Beleg in der Caption."
+    },
+    {
+     "tag": "Di",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "andrea",
+     "einwand": "Unklar, ob bei den Belegen Patientendaten dabei sind.",
+     "aenderung": "Caption sagt jetzt: Gemeint sind Rechnungen und Quittungen, keine Patienten- oder Kundenakten."
+    },
+    {
+     "tag": "Di",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "katrin",
+     "einwand": "Welches Format, passt es zu DATEV und zum deutschen Markt.",
+     "aenderung": "Caption nennt jetzt DATEV und BMD und sagt, dass das Format vorab mit dem Steuerbüro geklärt wird."
+    }
+   ]
+  }
+ ]
+}

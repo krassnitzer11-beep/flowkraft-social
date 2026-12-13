@@ -905,6 +905,39 @@ Object.assign(HEROES, {
         LAB.forEach((_, i) => { const h = TM['h:t' + i]; e.push({k:'whoosh', t: h - .5, d: .5, x: 300 + i*240}, {k:'pop', t: h, x: 220 + i*317, f: 520 + i*70}); });
         e.push({k:'ding', t: TM['h:t' + (LAB.length - 1)] + .4, x: 220 + HOT*317}); return e; } };
   },
+  // ---- Neu KW 51: Pflichtliste. Feste Liste mit Pflichtangaben, Zeile für Zeile leuchtet auf, eine bleibt grau mit „Fehlt noch“ ----
+  pflichtliste(P) {
+    const g = stageG('540px 810px');
+    const IT = (P.items ?? [['file', 'Angabe 1'], ['file', 'Angabe 2'], ['file', 'Angabe 3']]).slice(0, 3), GAP = P.gap ?? IT.length - 1;
+    const card = pn(g, 250, 590, 580, 440, '34px', 24);   // schmal, damit der Flug die ganze Karte rahmt (Ball-Ziele = Zeilen in der Mitte)
+    card.face.style.display = 'block';
+    if (P.title) abs(card.face, 'left:40px;top:26px;font-size:28px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:var(--hsub)', P.title);
+    const Y0 = P.title ? 84 : 46, RH = 118;
+    const rows = IT.map(([ic, lab], i) => { const gap = i === GAP, y = Y0 + i*RH;
+      const row = abs(card.face, `left:30px;right:30px;top:${y}px;height:${RH - 18}px;border-radius:22px;background:rgba(var(--hrgb),.06);border:2px ${gap ? 'dashed' : 'solid'} rgba(var(--hrgb),${gap ? .35 : .12});box-sizing:border-box`);
+      const tile = abs(row, `left:12px;top:8px;width:80px;height:80px;border-radius:22px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;background:var(--htile);border:2px solid rgba(var(--hrgb),.18)`);
+      const on = icon(ic, 50, '#ffffff', 1.7), off = icon(ic, 50, gap ? 'var(--hsub)' : 'var(--hink)', 1.7); tile.innerHTML = off;
+      abs(row, `left:118px;top:0;bottom:0;display:flex;align-items:center;font-size:40px;font-weight:700;color:${gap ? 'var(--hsub)' : 'var(--hink)'};white-space:nowrap`, lab);
+      const st = gap
+        ? abs(row, `right:14px;top:17px;height:62px;padding:0 26px;border-radius:31px;box-sizing:border-box;display:flex;align-items:center;font-size:32px;font-weight:700;white-space:nowrap;color:var(--hink);background:rgba(140,157,176,.28);border:3px dashed rgba(var(--hrgb),.5)`, P.missing ?? 'Fehlt noch')
+        : abs(row, `right:16px;top:14px;width:68px;height:68px;border-radius:50%;background:${GRAD};display:flex;align-items:center;justify-content:center`, icon('check', 42, '#ffffff', 3));
+      const ring = gap ? abs(st, 'left:-7px;top:-7px;right:-7px;bottom:-7px;border-radius:38px;border:4px solid #4A9BD8;box-sizing:border-box;opacity:0') : null;   // Puls in Form der Pille
+      return {row, tile, on, off, st, ring, gap}; });
+    const an = {}; rows.forEach((o, i) => an['r' + i] = o.row);
+    return { anchors: an,
+      seek(t, TM, H0, L) { g.style.transform = tilt(TAU*L);
+        const s0 = TM['h:r0'];
+        popIn(t, [[card.root, Math.max(.3, s0 - .45), 1.4, .55]]);
+        rows.forEach((o, i) => { const k = TM['h:r' + i], appear = Math.max(.3, s0 - .3) + i*.1;
+          vis(o.row, t >= appear); o.row.style.opacity = prog(t, appear, .3).toFixed(3);
+          vis(o.st, t >= k); o.st.style.transform = `scale(${lift(t, k, .45, 2.4).toFixed(4)})`;
+          if (!o.gap) { const lit = t >= k; if (o.tile.dataset.l !== String(lit)) { o.tile.innerHTML = lit ? o.on : o.off; o.tile.dataset.l = String(lit); }
+            o.tile.style.background = lit ? GRAD : 'var(--htile)'; o.tile.style.borderColor = lit ? 'rgba(74,155,216,.6)' : 'rgba(var(--hrgb),.18)'; }
+          else if (o.ring) { const rx = t >= k ? ((t - k) % 1.4) / 1.4 : -1; o.ring.style.opacity = rx >= 0 && !CLEAN ? (.8*(1 - rx)).toFixed(3) : 0; o.ring.style.transform = `scale(${(1 + .25*Math.max(0, rx)).toFixed(3)})`; } }); },
+      events(TM) { const e = [];
+        rows.forEach((o, i) => e.push(o.gap ? {k:'thud', t: TM['h:r' + i], x: 820} : {k:'pop', t: TM['h:r' + i], x: 820, f: 560 + i*90}));
+        const last = rows.findLastIndex(o => !o.gap); if (last >= 0) e.push({k:'tick', t: TM['h:r' + last] + .2, x: 820, f: 1800, v: .1}); return e; } };
+  },
 });
 
 // ================= Setup =================
@@ -923,6 +956,7 @@ const ORDERS = {
   waechter: ['h:n0','h:eye','h:gap','num','g0','g1','script','p','arrow','cta'], zuerst: ['num','g0','g1','script','h:trk','h:a','h:b','p','arrow','cta'],
   datenweg: ['h:s0','h:s1','h:q','num','g0','g1','script','p','arrow','cta'], sterne: ['h:say','h:st0','h:st4','num','g0','g1','script','p','arrow','cta'],
   waage: ['h:pv','h:l','h:r','num','g0','g1','script','p','arrow','cta'], faecher: ['h:in','h:t0','h:t1','h:t2','num','g0','g1','script','p','arrow','cta'],
+  pflichtliste: ['num','g0','g1','script','h:r0','h:r1','h:r2','p','arrow','cta'],
 };
 const WAITS = {comment: {'h:send': .95}, retype: {'p': 1.1}};
 function buildSlide(sl, n) {
@@ -1162,12 +1196,12 @@ window.ready = (async () => {
         const cs = getComputedStyle(e); if (cs.visibility === 'hidden' || cs.display === 'none') return; const b = [r.left - sr.left, r.top - sr.top, r.right - sr.left, r.bottom - sr.top];
         a = a ? [Math.min(a[0], b[0]), Math.min(a[1], b[1]), Math.max(a[2], b[2]), Math.max(a[3], b[3])] : b; }); return a; };
     const hb0 = U([...document.querySelectorAll('#hero *')]), hp = +(SL.heroPad ?? 0);   // heroPad (KW 49): Szenenbereich fürs Flug-Framing seitlich erweitern, damit der Blick mittig auf breiten Szenen liegt
-    const heroBox = hb0 && hp ? [hb0[0] - hp, hb0[1], hb0[2] + hp, hb0[3]] : hb0, textBox = (() => { let a = U([...pws, num, ...document.querySelectorAll('[data-chip]')].filter(Boolean));
+    const heroBox = hb0 && hp ? [hb0[0] - hp, hb0[1], hb0[2] + hp, hb0[3]] : hb0, textBox = (() => { let a = U([...pws, num, cta, cta?.nextElementSibling, ...document.querySelectorAll('[data-chip]')].filter(Boolean));   // KW 51: Knopf und flowkraft.at gehören zur Schrift-Station, sonst schneidet der Flug sie rechts an
       W.forEach(w => { const b = [w.x, w.y, w.x + w.w, w.y + w.h]; a = a ? [Math.min(a[0], b[0]), Math.min(a[1], b[1]), Math.max(a[2], b[2]), Math.max(a[3], b[3])] : b; }); return a; })();
     seek(0);
     if (PARTF === 'h') document.getElementById('slide').style.opacity = '0';   // Deckkraft statt visibility: Kinder können sie nicht zurücksetzen
     if (PARTF === 't') document.getElementById('hero').style.opacity = '0';
-    window.LAYOUT = {heroBox, textBox, words: W, stops: STOPS.map(s => ({key: s.key, t: s.t, x: s.x, y: s.y + (TALL ? 285 : 0)})), H0, T, comp: TALL ? 285 : 0};
+    window.LAYOUT = {heroBox, heroPad: hp, textBox, words: W, stops: STOPS.map(s => ({key: s.key, t: s.t, x: s.x, y: s.y + (TALL ? 285 : 0)})), H0, T, comp: TALL ? 285 : 0};
   }
   seek(+(params.get('t') || 0));
   if (params.has('play')) { const t0 = performance.now(); const loop = n => { seek(((n - t0) / 1000) % T); requestAnimationFrame(loop); }; requestAnimationFrame(loop); }
