@@ -172,6 +172,11 @@
     "modell_empfehlung": "Ein Agent pro Runde spielt alle Personas nacheinander, mit schnellem Modell (haiku). Spätere Runden nur für Posts, die noch nicht frei sind.",
     "verwerfen_unter": 4,
     "min_verbesserung": 0.5,
-    "hinweis_schleife": "Daniel, 09.12.2026 (Agenten-Ausbau Punkt 1): Ø unter 4 = verworfen, sofort Schluss. Steigt Ø zwischen zwei Runden um weniger als 0,5 = manuell prüfen, Schluss. Beides wird nicht gerendert. Keine Einzel-Untergrenze (07.12.2026 bleibt)."
+    "hinweis_schleife": "Daniel, 09.12.2026 (Agenten-Ausbau Punkt 1): Ø unter 4 = verworfen, sofort Schluss. Steigt Ø zwischen zwei Runden um weniger als 0,5 = manuell prüfen, Schluss. Beides wird nicht gerendert. Keine Einzel-Untergrenze (07.12.2026 bleibt).",
+    "linkedin_personas": [
+      "katrin",
+      "harald"
+    ],
+    "hinweis_zielkunden": "Daniel, 14.12.2026: Für die Freigabe zählen nur die Zielkunden des Posts (persona_ziel im Plan). LinkedIn bewerten nur Personas, die LinkedIn nutzen (linkedin_personas). Verworfen (Ø unter 4) und Stillstand gelten erst, wenn alle 3 Überarbeitungen gelaufen sind bzw. nach zwei Überarbeitungen ohne Fortschritt; vorher wird immer überarbeitet."
   }
 }

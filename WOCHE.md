@@ -25,13 +25,13 @@ Arbeite im Repository-Wurzelordner. KW = die kommende Woche (Mo–Sa).
 **Teil B: Textfreigabe (höchstens 3 Überarbeitungen)**
 4. **Runde 1:**
    a. `pruefer` prüft die Texte nach Voice und Regeln → `content/KWnn/pruefung-text.json`.
-   b. **Ein** `persona-check`-Agent spielt alle fünf Personas → `content/KWnn/persona/runde-1.json`.
+   b. **Ein** `persona-check`-Agent spielt die zuständigen Personas (Zielkunden des Posts aus `persona_ziel`, LinkedIn nur Katrin und Harald) → `content/KWnn/persona/runde-1.json`.
    c. `python3 tools/woche/brandvoice.py pruefen content/KWnn` (Brand-Voice-Gate im Code: verbotene Wörter, Gedankenstriche, Hashtags, Emojis, Sie-Ansprache; Ton-Wert vom Prüfer), dann `python3 tools/woche/persona.py auswerten content/KWnn` rechnet aus, was freigegeben ist (Kunden Ø Handlung ≥ 7 **und** Prüfer ok), und listet, was in die nächste Runde muss. Hook-Sieger übernehmen.
 5. **Überarbeiten, Runde 2 bis 4:** Nur die offenen Posts.
    a. Der `copywriter` geht dabei konkret auf die Personas ein und trägt in `content/KWnn/persona/aenderungen.json` ein, welcher Einwand mit welcher Änderung beantwortet ist.
    b. `pruefer` prüft nur diese Texte neu.
    c. `persona-check` bewertet nur diese neu (`runde-N.json`), dann wieder `brandvoice.py pruefen` und auswerten.
-   Schluss für einen Post auch, wenn Kunden Ø unter 4 liegt („verworfen“) oder zwischen zwei Runden um weniger als 0,5 steigt („manuell prüfen“). Beides wird nicht gerendert, der Verlauf steht in `content/KWnn/persona/verlauf/`.
+   Bis zur letzten Runde wird immer überarbeitet (Daniel 14.12.2026). „Verworfen“ (Ø unter 4) gilt erst nach der letzten Runde, „manuell prüfen“ erst nach zwei Überarbeitungen ohne Fortschritt um 0,5. Beides wird nicht gerendert, der Verlauf steht in `content/KWnn/persona/verlauf/`.
    Meldet das Brand-Voice-Gate „korrigieren“, ändert der Copywriter **nur die markierten Stellen**: zusammen mit der nächsten Persona-Überarbeitung, oder sofort, wenn der Post sonst schon frei ist. Dann `brandvoice.py pruefen` noch einmal. Mehrfaches Prüfen ohne Textänderung schadet nicht; bleibt nach einer echten Änderung ein harter Fehler, ist der Post blockiert.
    Nach Runde 4 (= 3 Überarbeitungen) ist Schluss: Was dann unter 7 liegt, heißt „nicht freigegeben“ und wird **nicht** produziert.
 6. Einwände der Personas als Ideen in `content/ideen.md` anhängen.

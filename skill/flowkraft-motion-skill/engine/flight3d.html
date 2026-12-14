@@ -322,7 +322,8 @@ function buildSplit() {
       let box;
       if (r.kind === 'h') {   // Szene: eng um die getroffenen Elemente, ohne den Textbereich
         const xs = r.stops.map(q => q.x), ys = r.stops.map(q => q.y), hb = L.heroBox || [0, 0, 1080, 1920];
-        box = [Math.max(hb[0], Math.min(...xs) - 310), Math.max(hb[1], Math.min(...ys) - 310), Math.min(hb[2], Math.max(...xs) + 310), Math.min(hb[3], Math.max(...ys) + 310)];
+        const hp = L.heroPad || 0;   // KW 51: heroPad weitet auch den Rahmen um die Treffer, sonst bleibt eine schmale Szene (Treffer eng beieinander) seitlich angeschnitten
+        box = [Math.max(hb[0], Math.min(...xs) - 310 - hp), Math.max(hb[1], Math.min(...ys) - 310), Math.min(hb[2], Math.max(...xs) + 310 + hp), Math.min(hb[3], Math.max(...ys) + 310)];
         const cyH = (box[1] + box[3]) / 2, cyT = (tb[1] + tb[3]) / 2;
         if (cyH < cyT) box[3] = Math.min(box[3], tb[1] - 24); else box[1] = Math.max(box[1], tb[3] + 24);
       } else box = [tb[0] - pad, tb[1] - pad, tb[2] + pad, tb[3] + pad];
@@ -389,16 +390,22 @@ function pathSplit() {
     curve = new THREE.CatmullRomCurve3(out, false, 'centripetal', .5); }
   const n = 8000, lens = curve.getLengths(n); Lc = lens[n];
   SH = idx.map(k => { let bi = 0, bd = 1e18; for (let i = 0; i <= 2000; i++) { const d = curve.getPointAt(i / 2000).distanceToSquared(pts[k]); if (d < bd) { bd = d; bi = i; } } return Lc * bi / 2000; });
-  // Tempo als weiche Kurve (Hermite) von Station zu Station: an jeder Station langsam (VA), dazwischen sanft schneller, nie stehen
-  const VA = 330, keys = [];
-  const P0 = PARTS[0], need = P0.b + .45;
-  keys.push({t: 0, s: SH[0] - VA * need * 1.3, v: VA * 1.6}); keys.push({t: need, s: SH[0], v: VA});
-  for (let j = 1; j < PARTS.length; j++) { const ds = SH[j] - SH[j - 1], g = PARTS[j].group && PARTS[j].gk > 0;
-    const d = g ? clamp(ds / 420, .9, 1.6) : clamp(ds / 1000, 1.8, 2.5); keys.push({t: keys[keys.length - 1].t + d, s: SH[j], v: VA}); }
-  keys.push({t: keys[keys.length - 1].t + .9, s: SH[SH.length - 1] + VA * .9, v: VA});
-  // Daniel 16.11.2026: Flug 60 % langsamer, damit man die Texte lesen kann (POST.slow oder ?slow= überschreibt)
-  const SLOW = +(params.get('slow') || POST.slow || 1.6);
-  keys.forEach(k => { k.t *= SLOW; k.v /= SLOW; });
+  // Tempo (Daniel 14.12.2026): an jeder Station fast STEHEN, bis man lesen kann, dazwischen kurz und flüssig fliegen.
+  // Text-Station: 1,2 s + 0,38 s pro Wort, mindestens 3 s, höchstens 7,5 s. Szenen-Station: 2,4 s. Panel-Zwischenstopps: 1 s.
+  // Hook ab dem ersten Bild: der Flug beginnt direkt vor der ersten Station.
+  const woerter = P => { const sl = POST.slides[P.S.i] || {};
+    return ['outline', 'title', 'script', 'p', 'cta', 'cta_instagram'].map(k => sl[k] || '').join(' ').split(/\s+/).filter(Boolean).length; };
+  const halt = P => P.group ? (P.gk === P.G.n - 1 ? 2.4 : 1.0) : P.kind === 't' ? clamp(1.2 + .38 * woerter(P), 3, 7.5) : 2.4;
+  const VH = 28, VT = 520, keys = []; const HW = PARTS.map(P => VH * halt(P) / 2);
+  keys.push({t: 0, s: SH[0] - HW[0] - 140, v: 220}); keys.push({t: .6, s: SH[0] - HW[0], v: VH});
+  keys.push({t: keys[1].t + halt(PARTS[0]), s: SH[0] + HW[0], v: VH});
+  for (let j = 1; j < PARTS.length; j++) { const ds = (SH[j] - HW[j]) - (SH[j - 1] + HW[j - 1]), g = PARTS[j].group && PARTS[j].gk > 0;
+    const d = g ? clamp(ds / 520, .7, 1.2) : clamp(ds / 1300, 1.2, 1.9);
+    keys.push({t: keys[keys.length - 1].t + d, s: SH[j] - HW[j], v: VH});
+    keys.push({t: keys[keys.length - 1].t + halt(PARTS[j]), s: SH[j] + HW[j], v: VH}); }
+  keys.push({t: keys[keys.length - 1].t + .6, s: SH[SH.length - 1] + HW[HW.length - 1] + VT * .3, v: VT * .5});
+  const SLOW = +(params.get('slow') || POST.slow || 1);   // altes Feld, Standard jetzt 1 (der Stillstand macht das Lesen möglich)
+  if (SLOW !== 1) keys.forEach(k => { k.t *= SLOW; k.v /= SLOW; });
   TSs = []; SSs = [];
   for (let k = 0; k < keys.length - 1; k++) { const A = keys[k], B = keys[k + 1], d = B.t - A.t;
     for (let q = 0; q < 120 * d; q++) { const u = q / (120 * d), h00 = 2 * u ** 3 - 3 * u ** 2 + 1, h10 = u ** 3 - 2 * u ** 2 + u, h01 = -2 * u ** 3 + 3 * u ** 2, h11 = u ** 3 - u ** 2;
@@ -406,7 +413,8 @@ function pathSplit() {
   const KL = keys[keys.length - 1]; TSs.push(KL.t); SSs.push(KL.s); let t = KL.t;
   TS = TSs; SSv = SSs;   // sAt (Modus pass) nutzt diese Tabelle
   const tAt = x => { let lo = 0, hi = SSs.length - 1; while (hi - lo > 1) { const m = (lo + hi) >> 1; if (SSs[m] < x) lo = m; else hi = m; } return TSs[lo]; };
-  PARTS.forEach((P, j) => { P.tView = tAt(SH[j]); P.rs = P.tView - (P.b - P.a) - .45; });
+  // Ankunft = Beginn des Stillstands: die Animation der Station ist dann fertig aufgebaut
+  PARTS.forEach((P, j) => { P.tView = tAt(SH[j] - HW[j]); P.rs = P.tView - (P.b - P.a) - .45; });
   // Zeit der Szene (tau) pro Slide: läuft im Anflug, friert zwischen Szene und Schrift ein
   ST.forEach(S => { S.R = S.runs.flatMap(r => r.parts); });
   // Treffer-Zeiten für den 3D-Ball

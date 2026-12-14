@@ -137,6 +137,9 @@ def pruefen(woche):
     for p in posts:
         for k in ("thema", "quelle_typ", "persona_ziel", "hook_idee"):
             if not p.get(k): fehler.append(f'{p["tag"]}: Feld „{k}“ fehlt')
+        ka = p.get("kernaussage") or {}
+        for k in ("zielkunde", "problem", "folge", "loesung", "nutzen"):
+            if not ka.get(k): fehler.append(f'{p["tag"]}: Kernaussage ohne „{k}“ (wer, welches Problem, was es kostet, Lösung, konkreter Nutzen)')
         if p.get("quelle_typ") and p["quelle_typ"] not in QUELL_TYPEN: fehler.append(f'{p["tag"]}: quelle_typ „{p["quelle_typ"]}“ unbekannt ({", ".join(QUELL_TYPEN)})')
         if p.get("quelle_typ") in ("news", "mitbewerber") and not p.get("quellen"): fehler.append(f'{p["tag"]}: News/Mitbewerber-Post ohne Quellen-Link')
         for z in ([p["persona_ziel"]] if isinstance(p.get("persona_ziel"), str) else p.get("persona_ziel") or []):

@@ -19,6 +19,7 @@ Den Status setzt ausschließlich Daniel. Agenten lesen hier, welcher nächste Sc
 | LinkedIn privat (Di, Do) | Kein Link im Post: „Den KI-ROI-Check findest du über den Link in meinem Profil.“ |
 | LinkedIn-Firmenseite (Mi, seit 10.12.2026) | Link direkt im Post: https://www.flowkraft.at/ki-check/ |
 | Story | Als Text, ohne Sticker: „Schreib mir ROI, dann schick ich dir den Link zum KI-ROI-Check.“ |
+| Reel, letzte Station | **Kein Button** (Daniel, 14.12.2026): Die letzte Station zeigt groß den Nutzen. Der ROI-Schritt steht nur in der Caption. |
 | Karussell, letzte Slide | Button zweimal setzen: `cta_instagram: 'Kommentiere ROI'` (Instagram-Fassung) und `cta: 'KI-ROI-Check auf flowkraft.at'` (Facebook-Galerie, LinkedIn). `build.py` rendert Instagram mit `--kanal instagram`. |
 | Reel, letzte Station | wie Karussell. Das Drohnenflug-Reel ist die Instagram-Fassung und läuft auch auf Facebook (dort steht der Link in der Caption, ein „ROI“-Kommentar wird mit Link beantwortet). LinkedIn bekommt die neutrale 4:5-Fassung. |
 | Standbild-Post (`clean: true`) | im Bild kein CTA, nur in der Caption |

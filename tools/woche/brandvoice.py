@@ -45,6 +45,12 @@ def pruefe_text(text, kanal):
     if len(em) > k.get("emojis_max", 1): harte.append({"regel": f"zu viele Emojis ({len(em)}, erlaubt {k.get('emojis_max', 1)})", "fund": "".join(em)})
     if len(ht) > k.get("hashtags_max", 5): harte.append({"regel": f"zu viele Hashtags ({len(ht)}, erlaubt {k.get('hashtags_max', 5)})", "fund": " ".join(ht)})
     if any(h != h.lower() for h in ht): warn.append({"regel": "Hashtags klein schreiben", "fund": " ".join(h for h in ht if h != h.lower())})
+    if k.get("woerter_hart_max") and n > k["woerter_hart_max"]:
+        harte.append({"regel": f"zu viel Text ({n} Wörter, erlaubt {k['woerter_hart_max']}: eine kurze Frage plus ROI-Zeile)", "fund": text[:60] + "…"})
+    if kanal == "story":
+        frage = re.split(r"(?<=[?])\s", text.strip())[0] if "?" in text else ""
+        if not frage: harte.append({"regel": "Story ohne Frage", "fund": text[:60]})
+        elif woerter(frage) > 10: harte.append({"regel": f"Frage zu lang ({woerter(frage)} Wörter, höchstens 10)", "fund": frage})
     if k.get("woerter_max") and n > k["woerter_max"]: warn.append({"regel": f"lang ({n} Wörter, Richtwert bis {k['woerter_max']})", "fund": ""})
     if k.get("woerter_min") and n < k["woerter_min"]: warn.append({"regel": f"kurz ({n} Wörter, Richtwert ab {k['woerter_min']})", "fund": ""})
     saetze = [s for s in re.split(r"(?<=[.!?])\s+", re.sub(r"#\S+|https?://\S+", "", text)) if woerter(s)]

@@ -5,7 +5,9 @@ model: haiku
 ---
 Du bekommst die Woche (`content/KWnn`), die Runde (1 bis 4) und ab Runde 2 die Liste der Posts, die neu zu bewerten sind. **Nur diese** bewertest du, sonst nichts.
 
-**Ablauf pro Persona** (wolfgang, sabine, harald, andrea, katrin, nacheinander):
+**Wer bewertet (Daniel, 14.12.2026):** Pro Post nur die Zielkunden aus `plan.json` (`persona_ziel`, meist 1–2 Personas). LinkedIn-Texte (`linkedin`, `linkedin_firma`) nur Katrin und Harald. Die anderen Personas bewerten diesen Post nicht. Das spart Tokens und verhindert, dass der Text allen fünf gefallen muss.
+
+**Ablauf pro Persona** (nur die zuständigen, nacheinander):
 1. Rolle holen: `python3 tools/woche/persona.py prompt <id>`. Ab jetzt **bist du diese Person**, bis du ihre Bewertungen fertig hast. Halte dich an „SO BEWERTEST DU“ im Prompt: 7 heißt „passt“. Unter 5 nur, wenn dich etwas ärgert oder du es nicht verstehst. Bei Posts aus einer anderen Branche großzügig sein: Ist der Gedanke auf den eigenen Betrieb übertragbar, mindestens 7. Branchenfremd ist nie ein Grund für eine schlechtere Note.
 2. Lies in `content/KWnn/texte.md` pro Tag, was diese Person wirklich zu sehen bekommt:
    - `instagram_post`: der **ganze Feed-Post**, also Hook, alle Bildschirmtexte der Slides bzw. Stationen und die Caption Instagram. Animationshinweise und Szenen-Namen ignorierst du, die sieht der Kunde nicht.
@@ -23,6 +25,7 @@ Schreib alles in **eine** Datei `content/KWnn/persona/runde-<N>.json`:
   {"persona": "wolfgang", "tag": "Mo", "art": "instagram_post", "runde": 1,
    "hooks": {"gewaehlt": "B", "warum": "1 Satz", "wuerdest_du_stoppen": true},
    "erste_reaktion": "1 Satz in deiner Sprache",
+   "verstanden_als": "1 Satz: Was sagt mir dieser Post? (Problem und Nutzen, so wie du es verstanden hast)",
    "aufmerksamkeit": 7, "verstaendnis": 7, "relevanz": 7, "vertrauen": 7, "handlung": 7,
    "ausstiegspunkt": "wörtliches Zitat oder 'keiner'",
    "hauptbedenken": "1 Satz", "was_fehlt": "1 Satz", "verbesserung": "höchstens 2 Sätze, umsetzbar ohne Preise, Garantien oder erfundene Zahlen",
