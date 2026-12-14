@@ -18,7 +18,7 @@ Den Status setzt ausschließlich Daniel. Agenten lesen hier, welcher nächste Sc
 | Facebook (Caption) | Link direkt: „Mach den kostenlosen KI-ROI-Check: https://www.flowkraft.at/ki-check/“ |
 | LinkedIn privat (Di, Do) | Kein Link im Post: „Den KI-ROI-Check findest du über den Link in meinem Profil.“ |
 | LinkedIn-Firmenseite (Mi, seit 10.12.2026) | Link direkt im Post: https://www.flowkraft.at/ki-check/ |
-| Story | **Frage plus ein kurzer Satz, keine ROI-Zeile** (Daniel, 14.12.2026). Die Geschichte des Posts komprimiert: Etikett oben rechts, Problem groß, darunter Folge, Lösung, Nutzen je eine kurze Zeile. Selbsterklärend, ohne Sticker. Antworten kommen als Antwort auf die Story per DM. |
+| Story | **Frage plus ein kurzer Satz, keine ROI-Zeile** (Daniel, 14.12.2026). Die Geschichte des Posts komprimiert: Etikett über dem Problem, Problem groß, darunter Folge, Lösung, Nutzen je eine kurze Zeile, alles linksbündig. Selbsterklärend, ohne Sticker. Antworten kommen als Antwort auf die Story per DM. |
 | Reel, letzte Station | **Kein Button** (Daniel, 14.12.2026): Die letzte Station zeigt groß den Nutzen. Der ROI-Schritt steht nur in der Caption. |
 | Karussell, letzte Slide | Button zweimal setzen: `cta_instagram: 'Kommentiere ROI'` (Instagram-Fassung) und `cta: 'KI-ROI-Check auf flowkraft.at'` (Facebook-Galerie, LinkedIn). `build.py` rendert Instagram mit `--kanal instagram`. |
 | Reel, letzte Station | wie Karussell. Das Drohnenflug-Reel ist die Instagram-Fassung und läuft auch auf Facebook (dort steht der Link in der Caption, ein „ROI“-Kommentar wird mit Link beantwortet). LinkedIn bekommt die neutrale 4:5-Fassung. |
