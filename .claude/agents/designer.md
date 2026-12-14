@@ -20,4 +20,4 @@ Lies `skill/flowkraft-motion-skill/SKILL.md` und `references/scenes.md` vollstä
 - **Nie Weiß auf Weiß:** Reels dürfen `mist` sein, dann müssen Schrift, Icons und Kacheln dunkel bzw. sichtbar abgesetzt sein. Kontrollbilder an den Textstationen ansehen.
 - Reels laufen 60 % langsamer als früher (`flight3d.html`, Faktor 1,6): Texte pro Station kurz halten, das Reel wird dadurch länger.
 
-**Storys (Daniel, 14.12.2026):** Die Frage groß (`title` + letztes Wort als `script`), darunter der eine Satz klein als `p`. Sonst nichts, keine ROI-Zeile. Gut lesbar mittig, eine passende kleine Szene ist erlaubt, wenn sie die Frage zeigt.
+**Storys (Daniel, 14.12.2026):** Die Frage groß (`title` + letztes Wort als `script`), darunter Lösung und Nutzen klein als `p`. Sonst nichts, keine ROI-Zeile. Gut lesbar mittig, eine passende kleine Szene ist erlaubt, wenn sie die Frage zeigt.
