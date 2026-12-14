@@ -29,5 +29,5 @@
 - **Alle Posts um 18:00** Ortszeit Wien, auch LinkedIn (Entscheidung von Daniel, 12.11.2026).
 - `thema`, `quelle_typ` (news | einwand | saison | mitbewerber | eigen), `quellen` (Links, Pflicht bei news und mitbewerber), `persona_ziel` (wolfgang, sabine, harald, andrea, katrin), `hook_idee`: Pflicht seit dem Agenten-Ausbau (09.12.2026). `python3 tools/woche/themen.py pruefen content/KWnn` prüft: höchstens 1 News-Post, mindestens 1 Einwand-Post, kein Thema doppelt oder aus den letzten 4 Wochen.
 - `kernaussage` (Pflicht seit 14.12.2026, Daniel: „Der Kunde muss das Problem verstehen, sich angesprochen fühlen und einen klaren Nutzen sehen“):
-  `{"zielkunde": "Inhaber einer KFZ-Werkstatt mit 10 Leuten", "problem": "…in einem Satz, wie er es selbst sagen würde", "folge": "was es ihn kostet (Zeit, Geld, Ärger, Feierabend)", "loesung": "was sich ändert, konkret", "nutzen": "was er danach hat, greifbar"}`
+  `{"zielkunde": "Inhaber einer KFZ-Werkstatt mit 10 Leuten", "problem": "…in einem Satz, wie er es selbst sagen würde", "folge": "was es ihn kostet (Zeit, Geld, Ärger, Feierabend)", "loesung": "was die Automatisierung oder KI selbst erledigt, konkret (kein Formular, keine Website, keine Liste)", "nutzen": "was er danach hat, greifbar"}`
   Jeder Post erzählt genau diese Geschichte in dieser Reihenfolge. Reel: 4 Stationen = Problem, Folge, Lösung, Nutzen + ROI.
