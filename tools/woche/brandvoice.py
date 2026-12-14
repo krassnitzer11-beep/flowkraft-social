@@ -46,11 +46,15 @@ def pruefe_text(text, kanal):
     if len(ht) > k.get("hashtags_max", 5): harte.append({"regel": f"zu viele Hashtags ({len(ht)}, erlaubt {k.get('hashtags_max', 5)})", "fund": " ".join(ht)})
     if any(h != h.lower() for h in ht): warn.append({"regel": "Hashtags klein schreiben", "fund": " ".join(h for h in ht if h != h.lower())})
     if k.get("woerter_hart_max") and n > k["woerter_hart_max"]:
-        harte.append({"regel": f"zu viel Text ({n} Wörter, erlaubt {k['woerter_hart_max']}: Frage plus Lösung und Nutzen in Kurzform)", "fund": text[:60] + "…"})
+        harte.append({"regel": f"zu viel Text ({n} Wörter, erlaubt {k['woerter_hart_max']}: Etikett, Problem, Folge, Lösung, Nutzen kurz)", "fund": text[:60] + "…"})
     if kanal == "story":
-        frage = re.split(r"(?<=[?])\s", text.strip())[0] if "?" in text else ""
-        if not frage: harte.append({"regel": "Story ohne Frage", "fund": text[:60]})
-        elif woerter(frage) > 10: harte.append({"regel": f"Frage zu lang ({woerter(frage)} Wörter, höchstens 10)", "fund": frage})
+        # Story = Reel-Aufbau komprimiert (Daniel 14.12.2026): Etikett, Problem, Folge, Lösung, Nutzen, je eine kurze Zeile
+        teile = dict(re.findall(r"(?m)^(Etikett|Problem|Folge|Lösung|Nutzen):\s*(.+)$", text))
+        for f in ("Etikett", "Problem", "Folge", "Lösung", "Nutzen"):
+            if f not in teile: harte.append({"regel": f"Story ohne Zeile „{f}“", "fund": text[:60]})
+        for f, v in teile.items():
+            grenze = 4 if f == "Etikett" else 10
+            if woerter(v) > grenze: harte.append({"regel": f"{f} zu lang ({woerter(v)} Wörter, höchstens {grenze})", "fund": v})
     if k.get("woerter_max") and n > k["woerter_max"]: warn.append({"regel": f"lang ({n} Wörter, Richtwert bis {k['woerter_max']})", "fund": ""})
     if k.get("woerter_min") and n < k["woerter_min"]: warn.append({"regel": f"kurz ({n} Wörter, Richtwert ab {k['woerter_min']})", "fund": ""})
     saetze = [s for s in re.split(r"(?<=[.!?])\s+", re.sub(r"#\S+|https?://\S+", "", text)) if woerter(s)]
@@ -97,8 +101,10 @@ def kundentexte(sec):
     if li: teile.append(("linkedin", "linkedin", li))
     lf = block(sec, "Firmenseite LinkedIn")   # Firmenseite „flowkraft“, eigener Text, Link zum KI-ROI-Check erlaubt
     if lf: teile.append(("linkedin_firma", "linkedin", lf))
-    st = re.search(r"(?m)^\*\*Story:?\*\*:?\s*(.+)$", sec)
-    if st: teile.append(("story", "story", st.group(1).strip()))
+    st = re.search(r"(?m)^\*\*Story:?\*\*:?[^\n]*\n(.*?)(?=\n\n\*\*|\n---|\Z)", sec, re.S)
+    if st:
+        zeilen = [l.strip().lstrip("-* ").strip() for l in st.group(1).splitlines() if l.strip()]
+        teile.append(("story", "story", "\n".join(zeilen)))
     return teile
 
 

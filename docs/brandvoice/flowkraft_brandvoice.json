@@ -136,8 +136,8 @@
     "story": {
       "emojis_max": 0,
       "hashtags_max": 0,
-      "woerter_hart_max": 28,
-      "hinweis": "Daniel 14.12.2026: Story = Frage (höchstens 10 Wörter, Problem) plus höchstens zwei kurze Sätze (Lösung konkret, Nutzen), keine ROI-Zeile, selbsterklärend."
+      "woerter_hart_max": 46,
+      "hinweis": "Daniel 14.12.2026: Story = Reel-Aufbau komprimiert. Etikett (höchstens 4 Wörter, oben rechts), Problem groß, Folge, Lösung, Nutzen je höchstens 10 Wörter. Keine ROI-Zeile. Selbsterklärend."
     }
   },
   "satzlaenge_warnung_ab": 15,
