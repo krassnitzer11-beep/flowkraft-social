@@ -134,10 +134,10 @@
       "woerter_max": 260
     },
     "story": {
-      "emojis_max": 1,
+      "emojis_max": 0,
       "hashtags_max": 0,
-      "woerter_hart_max": 26,
-      "hinweis": "Daniel 14.12.2026: Story = eine Frage mit höchstens 10 Wörtern plus die ROI-Zeile. Mehr Text ist ein harter Fehler."
+      "woerter_hart_max": 22,
+      "hinweis": "Daniel 14.12.2026: Story = Frage (höchstens 10 Wörter) plus ein kurzer Satz (höchstens 12 Wörter), keine ROI-Zeile."
     }
   },
   "satzlaenge_warnung_ab": 15,
