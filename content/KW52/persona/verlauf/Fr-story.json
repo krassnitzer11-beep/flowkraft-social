@@ -1,0 +1,73 @@
+{
+ "tag": "Fr",
+ "art": "story",
+ "status": "manuell prüfen",
+ "grund": "Kunden Ø 6,0 → 6,0 in zwei Runden, keine Verbesserung um 0,5: bitte selbst ansehen",
+ "score_verlauf": [
+  6.0,
+  6.0,
+  6.0
+ ],
+ "runden": [
+  {
+   "runde": 1,
+   "schnitt_handlung": 6.0,
+   "scores": {
+    "andrea": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 9,
+     "relevanz": 9,
+     "vertrauen": 5,
+     "handlung": 6
+    }
+   },
+   "aenderungsgrund": []
+  },
+  {
+   "runde": 2,
+   "schnitt_handlung": 6.0,
+   "scores": {
+    "andrea": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 9,
+     "relevanz": 9,
+     "vertrauen": 5,
+     "handlung": 6
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Fr",
+     "art": "story",
+     "runde": 2,
+     "persona": "andrea",
+     "einwand": "KI schreibt meine Patienten an, das passt nicht zu meiner persönlichen Praxis.",
+     "aenderung": "Lösung: „KI trägt aus und schreibt deiner Warteliste, mit deinem Text.“ Termin selbst bestätigen nicht umgesetzt: widerspricht dem Nutzen, weiter zu behandeln."
+    }
+   ]
+  },
+  {
+   "runde": 3,
+   "schnitt_handlung": 6.0,
+   "scores": {
+    "andrea": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 9,
+     "relevanz": 9,
+     "vertrauen": 6,
+     "handlung": 6
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Fr",
+     "art": "story",
+     "runde": 3,
+     "persona": "andrea",
+     "einwand": "KI schreibt Patienten an, sie will festlegen, wer angeschrieben wird.",
+     "aenderung": "Lösung „KI trägt den Termin aus, schreibt nur Patienten mit Zustimmung.“, Nutzen „Du legst fest, wer angeschrieben wird, und behandelst weiter.“ (Prüfer-Hinweis „trägt den Termin aus“ übernommen)."
+    }
+   ]
+  }
+ ]
+}

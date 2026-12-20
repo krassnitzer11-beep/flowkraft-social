@@ -1,0 +1,165 @@
+{
+ "tag": "Mi",
+ "art": "linkedin_firma",
+ "status": "freigeben",
+ "grund": "",
+ "score_verlauf": [
+  5.5,
+  6.0,
+  7.0,
+  7.5
+ ],
+ "runden": [
+  {
+   "runde": 1,
+   "schnitt_handlung": 5.5,
+   "scores": {
+    "katrin": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 8,
+     "relevanz": 8,
+     "vertrauen": 7,
+     "handlung": 6
+    },
+    "harald": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 7,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 5
+    }
+   },
+   "aenderungsgrund": []
+  },
+  {
+   "runde": 2,
+   "schnitt_handlung": 6.0,
+   "scores": {
+    "katrin": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 8,
+     "relevanz": 8,
+     "vertrauen": 7,
+     "handlung": 6
+    },
+    "harald": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 7,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 6
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Mi",
+     "art": "linkedin_firma",
+     "runde": 2,
+     "persona": "pruefer",
+     "einwand": "Die Pflicht aus § 24 WEG gilt nur in Deutschland.",
+     "aenderung": "Erster Satz beginnt jetzt mit „In Deutschland muss der Verwalter …“."
+    },
+    {
+     "tag": "Mi",
+     "art": "linkedin_firma",
+     "runde": 2,
+     "persona": "katrin",
+     "einwand": "Musterprojekt beweist nicht, dass es mit meiner Software geht; Datenschutz fehlt.",
+     "aenderung": "„Vorher zu klären“ fragt nach digitalen Unterlagen, Anbindung der Software und Ort der Datenverarbeitung, ohne Zusage."
+    },
+    {
+     "tag": "Mi",
+     "art": "linkedin_firma",
+     "runde": 2,
+     "persona": "harald",
+     "einwand": "Verwalter-Beispiel ohne Bezug zum Betrieb, Ausstieg bei „Musterprojekt“.",
+     "aenderung": "Ein Satz überträgt das Prinzip auf jeden Termin, vor dem Unterlagen zusammengesucht werden; ROI-Satz spricht „dein Büro“ statt „deine Verwaltung“ an. Kennzeichnung als Musterprojekt bleibt (Daniels Regel)."
+    }
+   ]
+  },
+  {
+   "runde": 3,
+   "schnitt_handlung": 7.0,
+   "scores": {
+    "katrin": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 8,
+     "relevanz": 8,
+     "vertrauen": 8,
+     "handlung": 7
+    },
+    "harald": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 7,
+     "relevanz": 8,
+     "vertrauen": 7,
+     "handlung": 7
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Mi",
+     "art": "linkedin_firma",
+     "runde": 3,
+     "persona": "katrin",
+     "einwand": "Ein Musterprojekt zeigt nicht, dass es mit ihrer Software geht; Gegenprüfung fehlt.",
+     "aenderung": "Satz neu: Die Verwaltung gleicht den Entwurf mit den eigenen Unterlagen ab und entscheidet, was draufkommt. Offene Fragen ersetzt durch „Startbedingung“: digital, anbindbar, Datenverarbeitung vertraglich geregelt."
+    },
+    {
+     "tag": "Mi",
+     "art": "linkedin_firma",
+     "runde": 3,
+     "persona": "harald",
+     "einwand": "Verwalter-Beispiel betrifft ihn nicht, Transfer auf Angebote oder Regieberichte fehlt.",
+     "aenderung": "Transfersatz jetzt Regiebericht: KI sammelt Stundenzettel, Fotos und Material zur Baustelle und bereitet den Bericht zum Prüfen vor. Zahl nicht umgesetzt: nicht belegbar."
+    },
+    {
+     "tag": "Mi",
+     "art": "linkedin_firma",
+     "runde": 3,
+     "persona": "pruefer",
+     "einwand": "„Vorher zu klären: …?“ wiederholt die Formulierung vom Di LinkedIn.",
+     "aenderung": "Ersetzt durch „Startbedingung:“ als Aussage, Di nutzt „Zwei Bedingungen setzt du als Verwaltung selbst“."
+    }
+   ]
+  },
+  {
+   "runde": 4,
+   "schnitt_handlung": 7.5,
+   "scores": {
+    "katrin": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 9,
+     "relevanz": 9,
+     "vertrauen": 8,
+     "handlung": 8
+    },
+    "harald": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 8,
+     "relevanz": 8,
+     "vertrauen": 7,
+     "handlung": 7
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Mi",
+     "art": "linkedin_firma",
+     "runde": 4,
+     "persona": "brandvoice",
+     "einwand": "Ton 6: Der Regiebericht-Satz wirkt angehängt.",
+     "aenderung": "Eigener Absatz: Das Prinzip gilt überall, wo vor einem Termin oder Bericht Unterlagen zusammengesucht werden, mit dem Regiebericht als einzigem Beispiel; Startbedingung bleibt als eigene Zeile."
+    },
+    {
+     "tag": "Mi",
+     "art": "linkedin_firma",
+     "runde": 4,
+     "persona": "katrin",
+     "einwand": "Die Startbedingung soll klar für sich stehen.",
+     "aenderung": "Startbedingung steht als eigene Zeile direkt vor dem KI-ROI-Check, nicht mehr im Absatz mit dem Transfer."
+    }
+   ]
+  }
+ ]
+}

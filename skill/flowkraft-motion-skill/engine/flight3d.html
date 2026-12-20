@@ -366,6 +366,7 @@ function buildSplit() {
       const f = w.script ? FONT.script : FONT.bold, mats = w.script ? [M.sfront, M.sside] : w.ol ? [M.glass, M.gside] : [M.front, M.side];
       const dep = w.script ? (P.S.sl.scriptDepth ?? P.S.sl.depth ?? POST.depth ?? .04) : (P.S.sl.depth ?? POST.depth ?? .04), fs = w.fs * KS;
       const mesh = dep > 0 ? text3d(w.txt, fs, f, mats, Math.max(2, Math.round(fs * dep)), fs * Math.min(.012, dep * .4)) : textFlat(w.txt, fs, f, mats[0]);
+      if (w.ol && w.w) { mesh.geometry.computeBoundingBox(); const bb = mesh.geometry.boundingBox, bw = bb.max.x - bb.min.x, tw = w.w * KS - .12 * fs; if (bw > tw) mesh.scale.x = tw / bw; }   // KW 52: Outline-Wörter kommen in Bold, das ist breiter als die Outline-Schrift der Engine; sonst kleben sie am nächsten Wort („Hausverwaltungim“)
       mesh.castShadow = true; const piv = new THREE.Group(); piv.add(mesh); piv.position.copy(loc(w.x, w.base ?? (w.y + w.h * .785), 6)); root.add(piv);
       P.words.push({piv, t: w.t});
     });
@@ -453,7 +454,8 @@ function ballSplit(t) {
   for (let k = 0; k < STOPS3.length - 1; k++) { const A = STOPS3[k], B = STOPS3[k + 1];
     if (t >= A.t && t < B.t) { const d = A.p.distanceTo(B.p), dw = Math.min(.06, (B.t - A.t) * .2), u = prog(t, A.t + dw, B.t - A.t - dw);
       const e = A.P === B.P ? u : ss(u), p = A.p.clone().lerp(B.p, e); p.y += Math.min(650, (110 + .32 * d) * (A.P === B.P ? 1 : .6)) * 4 * e * (1 - e) / 1; return {p, s: KS, show: true}; } }
-  const Z = STOPS3[STOPS3.length - 1], h = t - Z.t, u = ss(clamp((h - .1) / .5)), q = Z.p.clone().add(new THREE.Vector3(150 * u, 200 * u + Math.sin(Math.PI * u) * 90, 30 * u));   // zum Schluss vom Wort weg
+  const Z = STOPS3[STOPS3.length - 1], h = t - Z.t, u = ss(clamp((h - .1) / .5)), dn = Z.P && Z.P.kind === 't' ? -1.6 : 1;   // KW 52: endet das Reel auf einer Schrift-Station, weicht der Ball nach unten aus statt in die Zeile darüber
+  const q = Z.p.clone().add(new THREE.Vector3((dn < 0 ? 260 : 150) * u, 200 * u * dn + Math.sin(Math.PI * u) * 90, 30 * u));   // zum Schluss vom Wort weg
   return {p: q, s: KS * lerp(1, .7, u), show: true};
 }
 async function seekSplit(t) {

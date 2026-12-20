@@ -1,0 +1,57 @@
+{
+ "tag": "Sa",
+ "art": "instagram_post",
+ "status": "freigeben",
+ "grund": "",
+ "score_verlauf": [
+  6.0,
+  7.0
+ ],
+ "runden": [
+  {
+   "runde": 1,
+   "schnitt_handlung": 6.0,
+   "scores": {
+    "katrin": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 8,
+     "relevanz": 9,
+     "vertrauen": 6,
+     "handlung": 6
+    }
+   },
+   "aenderungsgrund": []
+  },
+  {
+   "runde": 2,
+   "schnitt_handlung": 7.0,
+   "scores": {
+    "katrin": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 8,
+     "relevanz": 9,
+     "vertrauen": 7,
+     "handlung": 7
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Sa",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "pruefer",
+     "einwand": "§ 24 WEG gilt nur in Deutschland.",
+     "aenderung": "Beide Captions: „so steht es in Deutschland in § 24 WEG“. Bildschirmtexte nennen die Pflicht nicht."
+    },
+    {
+     "tag": "Sa",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "katrin",
+     "einwand": "Wo werden meine Dokumente verarbeitet, und wer entscheidet die Tagesordnung?",
+     "aenderung": "Hook C übernommen (Slide 1), Eigentümerversammlung auf Slide 2; Captions: „Du prüfst und entscheidest, was draufkommt“, Ort der Verarbeitung klärst du vorher. DSGVO-Zusage nicht umgesetzt: Garantie ohne Beleg."
+    }
+   ]
+  }
+ ]
+}

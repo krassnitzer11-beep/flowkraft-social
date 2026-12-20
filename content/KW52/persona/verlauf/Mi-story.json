@@ -1,0 +1,57 @@
+{
+ "tag": "Mi",
+ "art": "story",
+ "status": "freigeben",
+ "grund": "",
+ "score_verlauf": [
+  6.0,
+  7.0
+ ],
+ "runden": [
+  {
+   "runde": 1,
+   "schnitt_handlung": 6.0,
+   "scores": {
+    "wolfgang": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 8,
+     "relevanz": 9,
+     "vertrauen": 5,
+     "handlung": 6
+    }
+   },
+   "aenderungsgrund": []
+  },
+  {
+   "runde": 2,
+   "schnitt_handlung": 7.0,
+   "scores": {
+    "wolfgang": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 9,
+     "relevanz": 9,
+     "vertrauen": 6,
+     "handlung": 7
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Mi",
+     "art": "story",
+     "runde": 2,
+     "persona": "pruefer",
+     "einwand": "Lösung zeigt nur die Status-WhatsApp, keinen KI-Teil.",
+     "aenderung": "Lösung: „WhatsApp bei fertig, KI beantwortet Nachfragen aus der Werkstattsoftware.“"
+    },
+    {
+     "tag": "Mi",
+     "art": "story",
+     "runde": 2,
+     "persona": "wolfgang",
+     "einwand": "Kunden wollen anrufen, nicht nur angeschrieben werden.",
+     "aenderung": "Nutzen: „Du schraubst weiter. Anrufen dürfen deine Kunden trotzdem.“"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,346 @@
+[
+  {
+    "tag": "Mo",
+    "art": "instagram_post",
+    "runde": 2,
+    "persona": "sabine",
+    "einwand": "Wer kontrolliert, was die KI meiner Kundin antwortet, und klingt das nach meinem Salon?",
+    "aenderung": "Slide 3 und Captions: Die KI antwortet mit Sätzen, die du vorher festlegst; was nicht in der Preisliste steht, bleibt für dich. Jede Antwort vorher prüfen nicht umgesetzt: widerspricht dem Feierabend, den der Post verspricht."
+  },
+  {
+    "tag": "Mo",
+    "art": "instagram_post",
+    "runde": 2,
+    "persona": "pruefer",
+    "einwand": "Slide 6 behauptet einen Report per E-Mail, der nicht belegt ist.",
+    "aenderung": "Satz gestrichen, Slide 6 sagt nur noch „Der KI-ROI-Check fragt deine eigenen Zahlen ab.“"
+  },
+  {
+    "tag": "Mo",
+    "art": "story",
+    "runde": 2,
+    "persona": "sabine",
+    "einwand": "Unklar, wer antwortet und ob Kundinnen persönlich angesprochen bleiben.",
+    "aenderung": "Lösung: „KI antwortet mit deinen festgelegten Sätzen“, Nutzen: „Morgens bestätigst du jeden Termin selbst“."
+  },
+  {
+    "tag": "Di",
+    "art": "instagram_post",
+    "runde": 2,
+    "persona": "katrin",
+    "einwand": "Wer haftet bei falschem Entwurf, wo liegen die Mieterdaten, welche Software wird angebunden?",
+    "aenderung": "Hook C übernommen; Voraussetzung umgeschrieben zu drei Fragen, die vorher geklärt werden (Notdienst gepflegt, Software anbindbar, wo die Mieterdaten verarbeitet werden). Eine Datenschutz-Zusage nicht umgesetzt: wäre eine Garantie ohne Beleg."
+  },
+  {
+    "tag": "Di",
+    "art": "linkedin",
+    "runde": 2,
+    "persona": "katrin",
+    "einwand": "Anbindung und Datenschutz mit Auftragsverarbeitung bleiben offen.",
+    "aenderung": "Absatz „Vorher zu klären“ nennt Anbindung, Ort der Verarbeitung und den Auftragsverarbeitungsvertrag als offene Fragen, ohne etwas zuzusichern."
+  },
+  {
+    "tag": "Di",
+    "art": "linkedin",
+    "runde": 2,
+    "persona": "harald",
+    "einwand": "Kein Bezug zum Handwerk, keine Zahl zur Zeitersparnis.",
+    "aenderung": "Ein Satz überträgt das Prinzip auf jede Standardanfrage mit Antwort in der Software. Zahl nicht umgesetzt: keine belegte Zeitersparnis in recherche.md, der KI-ROI-Check rechnet mit eigenen Zahlen."
+  },
+  {
+    "tag": "Di",
+    "art": "story",
+    "runde": 2,
+    "persona": "katrin",
+    "einwand": "Welche Software, und was passiert mit den Mieterdaten?",
+    "aenderung": "Etikett nennt die Hausverwaltung, Lösung nennt „deine Verwaltungssoftware“, Nutzen „prüfen jeden Entwurf“. Daten bleiben in Deutschland nicht umgesetzt: Garantie ohne Beleg."
+  },
+  {
+    "tag": "Mi",
+    "art": "instagram_post",
+    "runde": 2,
+    "persona": "wolfgang",
+    "einwand": "Kann meine Werkstattsoftware das, und was passiert, wenn der Status nicht stimmt?",
+    "aenderung": "Captions: Stimmt der Status nicht, kommt eben der Anruf wie heute; Anbindung der Werkstattsoftware klärst du vorher. Liste von Programmen und Zeitzahl nicht umgesetzt: nicht belegt."
+  },
+  {
+    "tag": "Mi",
+    "art": "linkedin_firma",
+    "runde": 2,
+    "persona": "pruefer",
+    "einwand": "Die Pflicht aus § 24 WEG gilt nur in Deutschland.",
+    "aenderung": "Erster Satz beginnt jetzt mit „In Deutschland muss der Verwalter …“."
+  },
+  {
+    "tag": "Mi",
+    "art": "linkedin_firma",
+    "runde": 2,
+    "persona": "katrin",
+    "einwand": "Musterprojekt beweist nicht, dass es mit meiner Software geht; Datenschutz fehlt.",
+    "aenderung": "„Vorher zu klären“ fragt nach digitalen Unterlagen, Anbindung der Software und Ort der Datenverarbeitung, ohne Zusage."
+  },
+  {
+    "tag": "Mi",
+    "art": "linkedin_firma",
+    "runde": 2,
+    "persona": "harald",
+    "einwand": "Verwalter-Beispiel ohne Bezug zum Betrieb, Ausstieg bei „Musterprojekt“.",
+    "aenderung": "Ein Satz überträgt das Prinzip auf jeden Termin, vor dem Unterlagen zusammengesucht werden; ROI-Satz spricht „dein Büro“ statt „deine Verwaltung“ an. Kennzeichnung als Musterprojekt bleibt (Daniels Regel)."
+  },
+  {
+    "tag": "Mi",
+    "art": "story",
+    "runde": 2,
+    "persona": "pruefer",
+    "einwand": "Lösung zeigt nur die Status-WhatsApp, keinen KI-Teil.",
+    "aenderung": "Lösung: „WhatsApp bei fertig, KI beantwortet Nachfragen aus der Werkstattsoftware.“"
+  },
+  {
+    "tag": "Mi",
+    "art": "story",
+    "runde": 2,
+    "persona": "wolfgang",
+    "einwand": "Kunden wollen anrufen, nicht nur angeschrieben werden.",
+    "aenderung": "Nutzen: „Du schraubst weiter. Anrufen dürfen deine Kunden trotzdem.“"
+  },
+  {
+    "tag": "Do",
+    "art": "linkedin",
+    "runde": 2,
+    "persona": "pruefer",
+    "einwand": "Ton 6: doppeltes „angenommen, nicht gemessen“, pauschales „weil niemand nachprüft“, Einstieg mit 18 Wörtern.",
+    "aenderung": "Nur diese Stellen geändert: Einstieg „480 € im Jahr gehen unbemerkt an Lieferanten.“ (7 Wörter), dann „wenn im Büro niemand Preise und Rabatte nachprüft“, Annahmen-Zeile „Die Annahmen, nicht gemessen:“."
+  },
+  {
+    "tag": "Do",
+    "art": "linkedin",
+    "runde": 2,
+    "persona": "harald",
+    "einwand": "Die 2 % Abweichung habe ich nie gemessen.",
+    "aenderung": "Schlusszeile: Eine Stichprobe aus einem Monat zeigt deine eigene Quote, damit rechnet der KI-ROI-Check. „In wenigen Stunden“ nicht umgesetzt: nicht belegt."
+  },
+  {
+    "tag": "Do",
+    "art": "linkedin",
+    "runde": 2,
+    "persona": "katrin",
+    "einwand": "Kein Beispiel aus der Verwaltung, DATEV-Anbindung offen.",
+    "aenderung": "nicht umgesetzt: Brand-Voice-Korrektur erlaubt nur die markierten Stellen, ein Branchenbeispiel wäre Anhängen und eine DATEV-Anbindung ist nicht belegt."
+  },
+  {
+    "tag": "Do",
+    "art": "story",
+    "runde": 2,
+    "persona": "harald",
+    "einwand": "„Keiner prüft“ ist überspitzt.",
+    "aenderung": "Problem: „Elektrobetrieb: Im Büro fehlt die Zeit, Rabatte nachzuprüfen.“ Zeitgewinn als Zahl nicht umgesetzt: kein Platz in der Story und keine belegte Zahl."
+  },
+  {
+    "tag": "Fr",
+    "art": "instagram_post",
+    "runde": 2,
+    "persona": "pruefer",
+    "einwand": "Station 3 sagt Warteliste, die Szene zeigt nur Absage und Kalender.",
+    "aenderung": "Szene `retype` jetzt left „Absage“, right „Warteliste“ ohne Haken; Text „KI liest die Absage und schreibt deiner Warteliste.“"
+  },
+  {
+    "tag": "Fr",
+    "art": "instagram_post",
+    "runde": 2,
+    "persona": "andrea",
+    "einwand": "Ein Bot schreibt meine Patienten an, und was ist mit Gesundheitsdaten?",
+    "aenderung": "Station 3 und Captions: Nachricht geht in deinem Namen mit deinem Text raus, wer auf der Liste steht, legst du fest; welche Daten nötig sind, klärst du vorher. Jede Nachricht vorher freigeben nicht umgesetzt: während der Behandlung sind die Hände nicht frei, das ist das Problem des Posts."
+  },
+  {
+    "tag": "Fr",
+    "art": "story",
+    "runde": 2,
+    "persona": "andrea",
+    "einwand": "KI schreibt meine Patienten an, das passt nicht zu meiner persönlichen Praxis.",
+    "aenderung": "Lösung: „KI trägt aus und schreibt deiner Warteliste, mit deinem Text.“ Termin selbst bestätigen nicht umgesetzt: widerspricht dem Nutzen, weiter zu behandeln."
+  },
+  {
+    "tag": "Sa",
+    "art": "instagram_post",
+    "runde": 2,
+    "persona": "pruefer",
+    "einwand": "§ 24 WEG gilt nur in Deutschland.",
+    "aenderung": "Beide Captions: „so steht es in Deutschland in § 24 WEG“. Bildschirmtexte nennen die Pflicht nicht."
+  },
+  {
+    "tag": "Sa",
+    "art": "instagram_post",
+    "runde": 2,
+    "persona": "katrin",
+    "einwand": "Wo werden meine Dokumente verarbeitet, und wer entscheidet die Tagesordnung?",
+    "aenderung": "Hook C übernommen (Slide 1), Eigentümerversammlung auf Slide 2; Captions: „Du prüfst und entscheidest, was draufkommt“, Ort der Verarbeitung klärst du vorher. DSGVO-Zusage nicht umgesetzt: Garantie ohne Beleg."
+  },
+  {
+    "tag": "Sa",
+    "art": "story",
+    "runde": 2,
+    "persona": "katrin",
+    "einwand": "Wer prüft die Tagesordnung, bevor sie an die Eigentümer geht?",
+    "aenderung": "Lösung: „entwirft die Tagesordnung zum Prüfen“, Nutzen: „Du startest mit Übersicht und entscheidest, was draufkommt.“"
+  },
+  {
+    "tag": "Di",
+    "art": "instagram_post",
+    "runde": 3,
+    "persona": "katrin",
+    "einwand": "Wo die Mieterdaten verarbeitet werden, steht nur als Frage da, nicht als Antwort.",
+    "aenderung": "Statt drei offener Fragen zwei feste Regeln der Verwaltung in beiden Captions: ohne Klick der Sachbearbeiterin keine Antwort, Verantwortung bei ihr; ohne Auftragsverarbeitungsvertrag startet nichts. Station 4 zeigt zusätzlich „Ohne ihren Klick geht keine Antwort raus.“ Eine Zusage zum Speicherort nicht umgesetzt: wäre eine Datenschutz-Aussage ohne Beleg."
+  },
+  {
+    "tag": "Di",
+    "art": "story",
+    "runde": 3,
+    "persona": "katrin",
+    "einwand": "Die Datenfrage fehlt, der Hinweis aus dem Post soll in die Story.",
+    "aenderung": "Nutzen jetzt „Ohne Klick der Sachbearbeiterin geht nichts raus, Dringendes kommt dran.“ Die Datenfrage bleibt in Post und Caption, für die Story fehlt der Platz."
+  },
+  {
+    "tag": "Di",
+    "art": "linkedin",
+    "runde": 3,
+    "persona": "katrin",
+    "einwand": "Anbindung und Auftragsverarbeitungsvertrag offen, unklar, wer das mit ihr klärt.",
+    "aenderung": "Offene Fragen ersetzt durch zwei Bedingungen der Verwaltung (Klick der Sachbearbeiterin, ohne Auftragsverarbeitungsvertrag startet nichts) und „prüfe ich vor dem Start mit dir“ für Notdienst und Anbindung."
+  },
+  {
+    "tag": "Di",
+    "art": "linkedin",
+    "runde": 3,
+    "persona": "harald",
+    "einwand": "Beispiel ist Hausverwaltung, nicht Handwerk, und keine Zahl.",
+    "aenderung": "Transfersatz auf eine Handwerksanfrage umgeschrieben: Kunde fragt, wann der Monteur kommt, die KI entwirft aus dem Auftrag, das Büro sendet. Zahl nicht umgesetzt: keine belegte Zahl in recherche.md."
+  },
+  {
+    "tag": "Mi",
+    "art": "instagram_post",
+    "runde": 3,
+    "persona": "wolfgang",
+    "einwand": "„Anrufen darf jeder Kunde weiter“ soll im Bild stehen, und was passiert bei falschem Status.",
+    "aenderung": "Bildtext p jetzt „Deine Leute tippen nichts extra. Anrufen dürfen Kunden weiter.“, Szene `zuerst` mit `reach: true` ohne gestrichenes Telefon; Captions mit klarer Regel: fertig in der Software = WhatsApp, nicht fertig = nichts geht raus, Kunde ruft an wie bisher; Statusweitergabe wird vor dem Start geprüft."
+  },
+  {
+    "tag": "Mi",
+    "art": "linkedin_firma",
+    "runde": 3,
+    "persona": "katrin",
+    "einwand": "Ein Musterprojekt zeigt nicht, dass es mit ihrer Software geht; Gegenprüfung fehlt.",
+    "aenderung": "Satz neu: Die Verwaltung gleicht den Entwurf mit den eigenen Unterlagen ab und entscheidet, was draufkommt. Offene Fragen ersetzt durch „Startbedingung“: digital, anbindbar, Datenverarbeitung vertraglich geregelt."
+  },
+  {
+    "tag": "Mi",
+    "art": "linkedin_firma",
+    "runde": 3,
+    "persona": "harald",
+    "einwand": "Verwalter-Beispiel betrifft ihn nicht, Transfer auf Angebote oder Regieberichte fehlt.",
+    "aenderung": "Transfersatz jetzt Regiebericht: KI sammelt Stundenzettel, Fotos und Material zur Baustelle und bereitet den Bericht zum Prüfen vor. Zahl nicht umgesetzt: nicht belegbar."
+  },
+  {
+    "tag": "Mi",
+    "art": "linkedin_firma",
+    "runde": 3,
+    "persona": "pruefer",
+    "einwand": "„Vorher zu klären: …?“ wiederholt die Formulierung vom Di LinkedIn.",
+    "aenderung": "Ersetzt durch „Startbedingung:“ als Aussage, Di nutzt „Zwei Bedingungen setzt du als Verwaltung selbst“."
+  },
+  {
+    "tag": "Do",
+    "art": "linkedin",
+    "runde": 3,
+    "persona": "katrin",
+    "einwand": "Elektrobetrieb passt nicht zu Rechnungen zu Objekten.",
+    "aenderung": "Ein Satz ergänzt: Dasselbe gilt in der Hausverwaltung für Handwerkerrechnungen zu einem Objekt, die KI vergleicht jede Rechnung mit dem Auftrag."
+  },
+  {
+    "tag": "Do",
+    "art": "linkedin",
+    "runde": 3,
+    "persona": "pruefer",
+    "einwand": "Erste Zeile soll selbst als Beispielrechnung erkennbar sein.",
+    "aenderung": "Erste Zeile jetzt „Beispielrechnung: 480 € im Jahr unbemerkt an Lieferanten.“ (7 Wörter), zweite Zeile nennt die Annahme."
+  },
+  {
+    "tag": "Fr",
+    "art": "instagram_post",
+    "runde": 3,
+    "persona": "andrea",
+    "einwand": "Ohne Zustimmung der Patienten und ohne Blick auf jede Nachricht ist es ein Nein.",
+    "aenderung": "Station 3 p „Nur an Patienten, die zugestimmt haben.“; Captions: Auf der Liste steht nur, wer der WhatsApp-Anfrage zugestimmt hat, du legst fest, wer draufsteht, auf Wunsch gibst du jede Nachricht per Klick frei. Zusage weiter nicht garantiert."
+  },
+  {
+    "tag": "Fr",
+    "art": "story",
+    "runde": 3,
+    "persona": "andrea",
+    "einwand": "KI schreibt Patienten an, sie will festlegen, wer angeschrieben wird.",
+    "aenderung": "Lösung „KI trägt den Termin aus, schreibt nur Patienten mit Zustimmung.“, Nutzen „Du legst fest, wer angeschrieben wird, und behandelst weiter.“ (Prüfer-Hinweis „trägt den Termin aus“ übernommen)."
+  },
+  {
+    "tag": "Mi",
+    "art": "linkedin_firma",
+    "runde": 4,
+    "persona": "brandvoice",
+    "einwand": "Ton 6: Der Regiebericht-Satz wirkt angehängt.",
+    "aenderung": "Eigener Absatz: Das Prinzip gilt überall, wo vor einem Termin oder Bericht Unterlagen zusammengesucht werden, mit dem Regiebericht als einzigem Beispiel; Startbedingung bleibt als eigene Zeile."
+  },
+  {
+    "tag": "Mi",
+    "art": "linkedin_firma",
+    "runde": 4,
+    "persona": "katrin",
+    "einwand": "Die Startbedingung soll klar für sich stehen.",
+    "aenderung": "Startbedingung steht als eigene Zeile direkt vor dem KI-ROI-Check, nicht mehr im Absatz mit dem Transfer."
+  },
+  {
+    "tag": "Do",
+    "art": "linkedin",
+    "runde": 4,
+    "persona": "brandvoice",
+    "einwand": "Ton 6: Der Hausverwaltungs-Satz wirkt angehängt.",
+    "aenderung": "Eigener Absatz mit einem Objekt: Rechnung für die Heizungswartung einer Wohnanlage wird vor der Buchung auf die Betriebskosten mit dem beauftragten Angebot verglichen."
+  },
+  {
+    "tag": "Do",
+    "art": "linkedin",
+    "runde": 4,
+    "persona": "katrin",
+    "einwand": "Beispiel aus der Verwaltung fehlt konkret.",
+    "aenderung": "Hausverwaltung jetzt als ausgeführte Szene mit Wohnanlage, Heizungswartung und Betriebskosten statt Pauschalsatz."
+  },
+  {
+    "tag": "Di",
+    "art": "story",
+    "runde": 4,
+    "persona": "brandvoice",
+    "einwand": "Ton 6: Nutzenzeile beginnt mit einer Sicherheitsregel.",
+    "aenderung": "Nutzen positiv: „Sachbearbeiterinnen prüfen und senden, Dringendes kommt wieder dran.“"
+  },
+  {
+    "tag": "Di",
+    "art": "story",
+    "runde": 4,
+    "persona": "katrin",
+    "einwand": "Der Datenpunkt aus dem Post fehlt in der Story.",
+    "aenderung": "Lösung: „KI entwirft Notdienstantworten aus der Software, nur mit Auftragsverarbeitungsvertrag.“ als Bedingung der Verwaltung, keine Aussage über Anbieter."
+  },
+  {
+    "tag": "Di",
+    "art": "linkedin",
+    "runde": 4,
+    "persona": "katrin",
+    "einwand": "„steht längst in der Software“ widerspricht der offenen Prüfung.",
+    "aenderung": "Jetzt: „Ist der Notdienst pro Objekt in der Verwaltungssoftware gepflegt, steht die Antwort dort schon.“"
+  },
+  {
+    "tag": "Di",
+    "art": "linkedin",
+    "runde": 4,
+    "persona": "harald",
+    "einwand": "Handwerk nur als angehängter Satz, kein Bezug zum Betrieb.",
+    "aenderung": "Eigener kurzer Absatz als Szene: Kunde mailt, wann der Monteur kommt, KI liest den Auftrag und entwirft die Antwort mit dem geplanten Termin, das Büro prüft und sendet. Zahl nicht umgesetzt: keine belegte Zahl."
+  }
+]

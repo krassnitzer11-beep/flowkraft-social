@@ -1,0 +1,157 @@
+{
+ "tag": "Do",
+ "art": "linkedin",
+ "status": "freigeben",
+ "grund": "",
+ "score_verlauf": [
+  6.0,
+  6.5,
+  7.0,
+  7.5
+ ],
+ "runden": [
+  {
+   "runde": 1,
+   "schnitt_handlung": 6.0,
+   "scores": {
+    "katrin": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 8,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 5
+    },
+    "harald": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 9,
+     "relevanz": 9,
+     "vertrauen": 7,
+     "handlung": 7
+    }
+   },
+   "aenderungsgrund": []
+  },
+  {
+   "runde": 2,
+   "schnitt_handlung": 6.5,
+   "scores": {
+    "katrin": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 8,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 5
+    },
+    "harald": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 9,
+     "relevanz": 9,
+     "vertrauen": 8,
+     "handlung": 8
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Do",
+     "art": "linkedin",
+     "runde": 2,
+     "persona": "pruefer",
+     "einwand": "Ton 6: doppeltes „angenommen, nicht gemessen“, pauschales „weil niemand nachprüft“, Einstieg mit 18 Wörtern.",
+     "aenderung": "Nur diese Stellen geändert: Einstieg „480 € im Jahr gehen unbemerkt an Lieferanten.“ (7 Wörter), dann „wenn im Büro niemand Preise und Rabatte nachprüft“, Annahmen-Zeile „Die Annahmen, nicht gemessen:“."
+    },
+    {
+     "tag": "Do",
+     "art": "linkedin",
+     "runde": 2,
+     "persona": "harald",
+     "einwand": "Die 2 % Abweichung habe ich nie gemessen.",
+     "aenderung": "Schlusszeile: Eine Stichprobe aus einem Monat zeigt deine eigene Quote, damit rechnet der KI-ROI-Check. „In wenigen Stunden“ nicht umgesetzt: nicht belegt."
+    },
+    {
+     "tag": "Do",
+     "art": "linkedin",
+     "runde": 2,
+     "persona": "katrin",
+     "einwand": "Kein Beispiel aus der Verwaltung, DATEV-Anbindung offen.",
+     "aenderung": "nicht umgesetzt: Brand-Voice-Korrektur erlaubt nur die markierten Stellen, ein Branchenbeispiel wäre Anhängen und eine DATEV-Anbindung ist nicht belegt."
+    }
+   ]
+  },
+  {
+   "runde": 3,
+   "schnitt_handlung": 7.0,
+   "scores": {
+    "katrin": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 8,
+     "relevanz": 8,
+     "vertrauen": 7,
+     "handlung": 6
+    },
+    "harald": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 9,
+     "relevanz": 9,
+     "vertrauen": 8,
+     "handlung": 8
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Do",
+     "art": "linkedin",
+     "runde": 3,
+     "persona": "katrin",
+     "einwand": "Elektrobetrieb passt nicht zu Rechnungen zu Objekten.",
+     "aenderung": "Ein Satz ergänzt: Dasselbe gilt in der Hausverwaltung für Handwerkerrechnungen zu einem Objekt, die KI vergleicht jede Rechnung mit dem Auftrag."
+    },
+    {
+     "tag": "Do",
+     "art": "linkedin",
+     "runde": 3,
+     "persona": "pruefer",
+     "einwand": "Erste Zeile soll selbst als Beispielrechnung erkennbar sein.",
+     "aenderung": "Erste Zeile jetzt „Beispielrechnung: 480 € im Jahr unbemerkt an Lieferanten.“ (7 Wörter), zweite Zeile nennt die Annahme."
+    }
+   ]
+  },
+  {
+   "runde": 4,
+   "schnitt_handlung": 7.5,
+   "scores": {
+    "katrin": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 8,
+     "relevanz": 8,
+     "vertrauen": 7,
+     "handlung": 7
+    },
+    "harald": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 9,
+     "relevanz": 9,
+     "vertrauen": 8,
+     "handlung": 8
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Do",
+     "art": "linkedin",
+     "runde": 4,
+     "persona": "brandvoice",
+     "einwand": "Ton 6: Der Hausverwaltungs-Satz wirkt angehängt.",
+     "aenderung": "Eigener Absatz mit einem Objekt: Rechnung für die Heizungswartung einer Wohnanlage wird vor der Buchung auf die Betriebskosten mit dem beauftragten Angebot verglichen."
+    },
+    {
+     "tag": "Do",
+     "art": "linkedin",
+     "runde": 4,
+     "persona": "katrin",
+     "einwand": "Beispiel aus der Verwaltung fehlt konkret.",
+     "aenderung": "Hausverwaltung jetzt als ausgeführte Szene mit Wohnanlage, Heizungswartung und Betriebskosten statt Pauschalsatz."
+    }
+   ]
+  }
+ ]
+}
