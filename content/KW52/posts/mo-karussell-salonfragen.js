@@ -8,7 +8,7 @@ window.POST = {
   name: 'kw52-mo-salonfragen', theme: 'navy', label: 'ZEITFRESSER',
   slides: [
     { hook: true, first: 'text', layout: 'top', size: 140, outline: 'Salon zu, 22 Uhr:', title: 'Was kosten', script: 'Strähnen?',
-      scene: 'chaos', props: { a: 'WA', aLabel: 'WhatsApp', b: 'IG', bLabel: 'Instagram', count: false } },
+      scene: 'chaos', props: { a: 'WA', aLabel: 'WhatsApp', b: 'IG', bLabel: 'Instagram', count: false, badge: false } },
     { layout: 'center', title: 'Du sitzt bis 22 Uhr am Handy und tippst dieselben', script: 'Antworten.',
       p: 'Was kosten Strähnen? Vor Silvester noch was frei?', scene: 'none' },
     { layout: 'side', num: '01', size: 104, dy: -40, sceneScale: .85, title: 'Die KI liest jede Nachricht und antwortet aus deiner', script: 'Preisliste.',

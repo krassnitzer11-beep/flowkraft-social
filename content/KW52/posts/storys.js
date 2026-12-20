@@ -5,8 +5,8 @@
 window.POST = {
   name: 'kw52-story', theme: 'navy',
   slides: [
-    { layout: 'center', middle: true, size: 104, tag: 'Preisfragen nach Ladenschluss',
-      title: 'Salon zu. Kundinnen fragen per WhatsApp nach', script: 'Strähnen-Preisen.', scene: 'none',
+    { layout: 'center', middle: true, size: 104, tag: 'Preisfragen nach Ladenschluss',   // KW-52-Korrektur: Trennung nach „Strähnen-“, nur „Preisen.“ als Schmuckwort (scriptBreak: Zeilenumbruch statt Leerzeichen, Zeichenfolge unverändert)
+      title: 'Salon zu. Kundinnen fragen per WhatsApp nach Strähnen-', script: 'Preisen.', scriptBreak: true, scene: 'none',
       steps: [['Folge', 'Du tippst bis 22 Uhr dieselben Antworten.'], ['Lösung', 'KI antwortet mit deinen festgelegten Sätzen, sammelt Terminwünsche.'], ['Nutzen', 'Morgens bestätigst du jeden Termin selbst, in einem Durchgang.']] },
     { layout: 'center', middle: true, size: 104, tag: 'Hausverwaltung vor Weihnachten',
       title: 'Dutzende Mieter fragen: Wer hilft, wenn die Heizung', script: 'ausfällt?', scene: 'none',

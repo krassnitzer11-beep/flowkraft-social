@@ -1,0 +1,21 @@
+[
+  {"tag": "Mo", "thema": "Salon-Preisfragen am Abend", "ampel": "gelb", "grund": "Story: unschöner Zeilenumbruch beim Problem", "punkte": [
+    {"was": "In der Story steht „nach“ allein in einer Zeile, und der Bindestrich in „Strähnen-Preisen“ sieht in der Schmuckschrift wie ein Gedankenstrich aus.", "vorschlag": "Problemzeile kleiner setzen, damit „per WhatsApp nach“ zusammenbleibt, oder als Schmuckwort nur „Preisen.“ nehmen."},
+    {"was": "Slide 1 zeigt am Ende Haken auf WhatsApp und Instagram, das wirkt wie „erledigt“, obwohl hier das Problem steht.", "vorschlag": "Haken weglassen oder durch einen Zähler mit neuen Nachrichten ersetzen."}
+  ]},
+  {"tag": "Di", "thema": "Mieterfrage Notdienst", "ampel": "gelb", "grund": "Drei Stationen mit Zusatztext, Grafik klein", "punkte": [
+    {"was": "Station 1, 3 und 4 haben zu den höchstens 8 Wörtern noch einen kurzen Fließtext, das ist mehr Lesestoff als vorgesehen.", "vorschlag": "So freigeben oder den Fließtext auf Station 3 streichen, dort steht er im Flug weit unter der Überschrift."},
+    {"was": "Die Ablauf-Grafik auf Station 3 ist klein, die Beschriftungen sind hellgrau und am Handy schwer lesbar.", "vorschlag": "Grafik größer setzen und Beschriftungen dunkler."},
+    {"was": "In der Story steht „Auftragsverarbeitungsvertrag“, ein Fachwort, das im Etikett-Format schwer zu lesen ist.", "vorschlag": "Ersetzen durch „nur mit Datenschutzvertrag“ oder die Bedingung in die Caption verschieben."}
+  ]},
+  {"tag": "Mi", "thema": "Ist mein Auto fertig?", "ampel": "gruen", "grund": "", "punkte": []},
+  {"tag": "Do", "thema": "Lieferantenrechnung gegen Bestellung", "ampel": "gruen", "grund": "", "punkte": []},
+  {"tag": "Fr", "thema": "Absage in der Physiopraxis", "ampel": "rot", "grund": "Text nicht freigegeben, darum nicht produziert", "punkte": [
+    {"was": "Die Kunden blieben in zwei Runden bei 6,0 von 10, der Nutzen kommt in Caption und Story nicht an.", "vorschlag": "Selbst ansehen und entweder neu schreiben mit dem Nutzen „Du behandelst weiter und telefonierst niemandem hinterher“ oder den Tag ohne Post lassen."}
+  ]},
+  {"tag": "Sa", "thema": "Eigentümerversammlung vorbereiten", "ampel": "gelb", "grund": "Enge Abstände, zweiter Hausverwaltungs-Post der Woche", "punkte": [
+    {"was": "Slide 2: Das „g“ in „Eigentümerversammlung“ berührt das „ll“ von „alles“ in der Zeile darunter.", "vorschlag": "Schrift auf Slide 2 etwas kleiner oder Zeilenabstand größer."},
+    {"was": "Slide 5: Die durchgestrichenen Aufgaben unter „Vorher“ sind sehr blass und kaum lesbar.", "vorschlag": "Mehr Kontrast zwischen Schrift und Feld, die Aufgaben dürfen blass wirken, müssen aber lesbar bleiben."},
+    {"was": "Dienstag und Samstag sprechen beide Hausverwaltungen an, mit verschiedenen Problemen.", "vorschlag": "Diese Woche so lassen, in den nächsten Wochen Branchen breiter streuen."}
+  ]}
+]
