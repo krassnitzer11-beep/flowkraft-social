@@ -2341,17 +2341,17 @@
   {
    "tag": "Sa",
    "art": "instagram_post",
-   "urteil": "freigeben",
-   "freigegeben": true,
-   "grund": "",
-   "schnitt_handlung": 7.0,
-   "ueberarbeitungen": 4,
+   "urteil": "manuell prüfen",
+   "freigegeben": false,
+   "grund": "Kunden Ø 6,5 → 6,5 in zwei Runden, keine Verbesserung um 0,5: bitte selbst ansehen",
+   "schnitt_handlung": 6.5,
+   "ueberarbeitungen": 9,
    "pruefer": {
     "tag": "Sa",
     "art": "instagram_post",
     "ok": true,
     "grund": "",
-    "ton": 7,
+    "ton": 8,
     "ton_stellen": []
    },
    "hook": {
@@ -2402,7 +2402,7 @@
        "was_fehlt": "Datenschutz-Hinweis (DSGVO) und welche Dokumente hochgeladen werden.",
        "verbesserung": "Einen Satz ergänzen, welche Dokumente verarbeitet werden, wo, und dass die Verwaltung die Tagesordnung entscheidet.",
        "verstanden_als": "Vor der Eigentümerversammlung muss man Mails, Angebote und Beschlüsse zum Objekt zusammensuchen, eine KI ordnet das und bereitet den Entwurf der Tagesordnung vor, die Verwaltung prüft.",
-       "zielkunde": true
+       "zielkunde": false
       }
      ]
     },
@@ -2424,7 +2424,7 @@
        "was_fehlt": "Ein Hinweis, wo die Dokumente liegen. Das muss ich selbst klären, das ist fair.",
        "verbesserung": "Passt so. Ein Satz, dass die Verwaltung die Unterlagen selbst auswählt, würde den Post noch konkreter machen.",
        "verstanden_als": "Für die Eigentümerversammlung sucht eine KI Mails, Angebote und Protokoll zum Objekt zusammen und entwirft die Tagesordnung; die Verwaltung prüft und entscheidet, nach § 24 WEG in Deutschland.",
-       "zielkunde": true
+       "zielkunde": false
       }
      ]
     },
@@ -2446,6 +2446,120 @@
        "was_fehlt": "Ein Hinweis, wie die Entwürfe in meine Verwaltungssoftware kommen.",
        "verbesserung": "Voraussetzung ergänzen: Ort der Verarbeitung und Auftragsverarbeitung werden vor dem Start mit der Verwaltung geklärt.",
        "verstanden_als": "Vor der Eigentümerversammlung suchen Büros alle Unterlagen zusammen; eine KI ordnet sie nach offenen Punkten und bereitet einen Tagesordnungsentwurf vor, den die Verwaltung prüft.",
+       "zielkunde": false
+      }
+     ]
+    },
+    {
+     "runde": 8,
+     "schnitt_handlung": 6.5,
+     "reaktionen": [
+      {
+       "persona": "Handwerks-Harald",
+       "id": "harald",
+       "erste_reaktion": "Angebote abends von Hand abtippen, das kenne ich. Tischlerei ist nicht meins, aber der Gedanke passt auf meinen Betrieb.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 8,
+       "relevanz": 8,
+       "vertrauen": 6,
+       "handlung": 6,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Ich will wissen, in welche Software der Entwurf geht und was das rechnet, bevor ich investiere.",
+       "was_fehlt": "Der Hinweis, dass der Entwurf in meine Branchensoftware geht, und eine gekennzeichnete Beispielrechnung zur Zeit.",
+       "verbesserung": "Sag konkret, in welche Angebotssoftware der Entwurf geht. Dazu eine als Beispiel gekennzeichnete Rechnung, wie viele Abtipp-Stunden im Monat wegfallen.",
+       "verstanden_als": "Eine KI liest Anfragen, notiert Maße und Wünsche und baut aus meinem Katalog einen Angebotsentwurf, den ich prüfe und schicke.",
+       "zielkunde": true
+      },
+      {
+       "persona": "Werkstatt-Wolfgang",
+       "id": "wolfgang",
+       "erste_reaktion": "Tischlerei, Mail. Bei mir kommt es per Telefon und WhatsApp, aber Kostenvoranschläge abends am Schreibtisch kenn ich.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 8,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 7,
+       "ausstiegspunkt": "Maße, Fotos und Wünsche kommen per Mail",
+       "hauptbedenken": "Bei mir kommt die Anfrage per Telefon und WhatsApp, nicht per Mail, und die Zahl in Euro fehlt.",
+       "was_fehlt": "Dass es auch für Anfragen per Telefon und WhatsApp geht, und was es kostet.",
+       "verbesserung": "Schreib Anfragen aus Mail, WhatsApp oder Telefonnotiz, nicht nur Mail. Die KI macht daraus den Kostenvoranschlag, du prüfst.",
+       "verstanden_als": "Anfragen kommen per Mail, eine KI liest sie und schreibt den Angebotsentwurf aus meinem Katalog, ich prüfe und schicke ab.",
+       "zielkunde": true
+      }
+     ]
+    },
+    {
+     "runde": 9,
+     "schnitt_handlung": 6.0,
+     "reaktionen": [
+      {
+       "persona": "Handwerks-Harald",
+       "id": "harald",
+       "erste_reaktion": "Angebote abends abtippen, das kenn ich. Tischlerei nicht meine Branche, aber der Gedanke passt auf meinen Betrieb.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 8,
+       "relevanz": 8,
+       "vertrauen": 6,
+       "handlung": 6,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Ich sehe nicht, wie viel Abtipparbeit im Monat wegfällt, und ob das bei Elektro mit Regieberichten und Materiallisten auch geht.",
+       "was_fehlt": "Dass das Prinzip für Elektro-Angebote gilt, und eine gekennzeichnete Beispielrechnung zur Zeit.",
+       "verbesserung": "Ein Satz, dass dasselbe für Elektro-Angebote und Materiallisten gilt. Die Frage, wie viel Abtippen wegfällt, im KI-ROI-Check mit eigenen Zahlen klären.",
+       "verstanden_als": "Anfragen kommen per Mail und WhatsApp, eine KI liest sie, baut aus meinem Katalog einen Angebotsentwurf in der Handwerkersoftware, ich prüfe und schicke.",
+       "zielkunde": true
+      },
+      {
+       "persona": "Werkstatt-Wolfgang",
+       "id": "wolfgang",
+       "erste_reaktion": "Anfragen per WhatsApp und Mail, Angebot abends am Schreibtisch. Die Tischlerei ist nicht meine, der Gedanke aber schon.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 8,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 6,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Bei mir kommt viel per Telefon, das taucht im Post nicht auf, und ich brauche eine Aussage, was das kostet.",
+       "was_fehlt": "Ob auch Telefonnotizen reinlaufen, und was es im Monat kostet.",
+       "verbesserung": "Kanäle ergänzen um Telefonnotiz, falls das im Ablauf stimmt. Die Kosten gehören in den KI-ROI-Check, nicht in den Post.",
+       "verstanden_als": "Anfragen kommen per Mail und WhatsApp, eine KI liest sie und baut aus dem Katalog den Angebotsentwurf in der Handwerkersoftware, ich prüfe den Preis und schicke ab.",
+       "zielkunde": true
+      }
+     ]
+    },
+    {
+     "runde": 10,
+     "schnitt_handlung": 6.5,
+     "reaktionen": [
+      {
+       "persona": "Handwerks-Harald",
+       "id": "harald",
+       "erste_reaktion": "Angebote abends abtippen, das kenn ich. Tischlerei ist nicht meine Branche, der Gedanke passt aber.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 8,
+       "relevanz": 8,
+       "vertrauen": 6,
+       "handlung": 7,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Wie viel Abtippen im Monat tatsächlich wegfällt, bleibt offen, und bei Elektro mit Regieberichten und Materiallisten steht nichts.",
+       "was_fehlt": "Ein Satz, dass dasselbe für Elektro-Angebote und Materiallisten gilt, und der Hinweis, wo ich die Zeit im KI-ROI-Check selbst nachrechne.",
+       "verbesserung": "Ein Satz: Dasselbe gilt für Elektro-Angebote und Materiallisten. Die Frage, wie viel Abtippen wegfällt, klärt der KI-ROI-Check mit deinen eigenen Zahlen.",
+       "verstanden_als": "Anfragen kommen per Mail und WhatsApp, eine KI liest sie und baut aus meinem Katalog den Angebotsentwurf in der Handwerkersoftware, ich prüfe den Preis und schicke ab, das Abtippen am Abend fällt weg.",
+       "zielkunde": true
+      },
+      {
+       "persona": "Werkstatt-Wolfgang",
+       "id": "wolfgang",
+       "erste_reaktion": "Anfragen per Mail und WhatsApp, Angebot abends am Schreibtisch. Die Tischlerei ist nicht meine, der Gedanke mit den Kostenvoranschlägen schon.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 8,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 6,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Bei mir kommt viel per Telefon, das taucht im Post nicht auf, und ich sehe nicht, was das im Monat bringt.",
+       "was_fehlt": "Dass auch Kostenvoranschläge aus der Werkstatt gemeint sind, und eine Aussage, wo das in meiner Software hängt.",
+       "verbesserung": "Kanäle ergänzen: Mail, WhatsApp und Kostenvoranschläge aus der Werkstatt. Telefon nur nennen, wenn der Ablauf es wirklich abdeckt.",
+       "verstanden_als": "Anfragen kommen per Mail und WhatsApp, eine KI liest sie und baut aus dem Katalog einen Angebotsentwurf in der Handwerkersoftware, ich prüfe und schicke ab, das Abtippen am Abend fällt weg.",
        "zielkunde": true
       }
      ]
@@ -2455,17 +2569,17 @@
   {
    "tag": "Sa",
    "art": "story",
-   "urteil": "freigeben",
-   "freigegeben": true,
-   "grund": "",
-   "schnitt_handlung": 7.0,
-   "ueberarbeitungen": 4,
+   "urteil": "nicht freigegeben",
+   "freigegeben": false,
+   "grund": "Kunden Ø 6,0 (Ziel 7)",
+   "schnitt_handlung": 6.0,
+   "ueberarbeitungen": 9,
    "pruefer": {
     "tag": "Sa",
     "art": "story",
     "ok": true,
     "grund": "",
-    "ton": 7,
+    "ton": 8,
     "ton_stellen": []
    },
    "hook": null,
@@ -2498,7 +2612,7 @@
        "was_fehlt": "Der Hinweis, dass die Verwaltung entscheidet.",
        "verbesserung": "Die Lösung so formulieren: Die KI fasst zusammen, du prüfst den Entwurf der Tagesordnung.",
        "verstanden_als": "Die Vorbereitung der Eigentümerversammlung kostet Tage, eine KI liest alles zum Objekt und entwirft die Tagesordnung.",
-       "zielkunde": true
+       "zielkunde": false
       }
      ]
     },
@@ -2520,7 +2634,7 @@
        "was_fehlt": "Der Prüfschritt steht jetzt drin. Die Datenfrage bleibt außen vor, was für die Story vertretbar ist.",
        "verbesserung": "Passt so, die Story ist kurz und klar.",
        "verstanden_als": "Die Vorbereitung zur Eigentümerversammlung dauert Tage, eine KI entwirft die Tagesordnung zum Prüfen, die Verwaltung entscheidet.",
-       "zielkunde": true
+       "zielkunde": false
       }
      ]
     },
@@ -2542,6 +2656,120 @@
        "was_fehlt": "Der Hinweis, dass die Verwaltung entscheidet, was auf die Tagesordnung kommt.",
        "verbesserung": "Nutzen: „KI sucht alles zum Objekt, du entscheidest, was auf die Tagesordnung kommt.“",
        "verstanden_als": "Die KI sucht alles zum Objekt zusammen, ich prüfe den Tagesordnungsentwurf vor der Versammlung.",
+       "zielkunde": false
+      }
+     ]
+    },
+    {
+     "runde": 8,
+     "schnitt_handlung": 5.0,
+     "reaktionen": [
+      {
+       "persona": "Handwerks-Harald",
+       "id": "harald",
+       "erste_reaktion": "Zwei Zeilen, klar, aber ohne Zahl und ohne Software kein Grund zum Handeln.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 7,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 5,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Die Story sagt nicht, in welche Software der Entwurf geht.",
+       "was_fehlt": "Der Hinweis auf meine Angebotssoftware und was ich pro Woche spare.",
+       "verbesserung": "Nutzen so: Der Entwurf geht in deine Angebotssoftware, du prüfst nur noch. Ohne Zahl, aber mit Software.",
+       "verstanden_als": "Kunden mailen Anfragen, mein Angebot dauert Tage, eine KI baut den Entwurf und ich prüfe nur.",
+       "zielkunde": true
+      },
+      {
+       "persona": "Werkstatt-Wolfgang",
+       "id": "wolfgang",
+       "erste_reaktion": "Mail und ein Angebot, das Tage dauert. Bei mir ist das Telefon das Problem, nicht die Mail.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 7,
+       "relevanz": 6,
+       "vertrauen": 5,
+       "handlung": 5,
+       "ausstiegspunkt": "Kunden schicken Anfragen per Mail.",
+       "hauptbedenken": "Die Story spricht von Mail, bei mir ist es Telefon und WhatsApp.",
+       "was_fehlt": "Ein Satz, dass es auch mit Telefon und WhatsApp läuft.",
+       "verbesserung": "Kunden schreiben per Mail, WhatsApp oder rufen an. Die KI macht daraus deinen Kostenvoranschlag, du prüfst nur.",
+       "verstanden_als": "Kunden schicken Anfragen per Mail, das Angebot dauert, und eine KI macht den Entwurf.",
+       "zielkunde": true
+      }
+     ]
+    },
+    {
+     "runde": 9,
+     "schnitt_handlung": 5.0,
+     "reaktionen": [
+      {
+       "persona": "Handwerks-Harald",
+       "id": "harald",
+       "erste_reaktion": "Software ist jetzt genannt, das hilft. Aber in zwei Zeilen fehlt, was es mir bringt.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 7,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 5,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Der Nutzen ist nur 'du prüfst', ohne Hinweis, was ich dafür an Zeit zurückbekomme.",
+       "was_fehlt": "Ein Satz, was ich an Abende zurückbekomme, und dass der Entwurf in meine Angebotssoftware geht.",
+       "verbesserung": "Nutzen: Der Entwurf kommt in deine Angebotssoftware, du prüfst statt abzutippen. Ohne erfundene Zahl, aber mit dem Abend, den du zurückbekommst.",
+       "verstanden_als": "Anfragen kommen per Mail und WhatsApp, mein Angebot dauert Tage, eine KI baut den Entwurf in meiner Software, ich prüfe.",
+       "zielkunde": true
+      },
+      {
+       "persona": "Werkstatt-Wolfgang",
+       "id": "wolfgang",
+       "erste_reaktion": "Mail und WhatsApp sind jetzt drin, das passt. Aber was bringt mir das Angebot im Alltag?",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 7,
+       "relevanz": 6,
+       "vertrauen": 6,
+       "handlung": 5,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Die Story sagt nicht, was ich davon habe, außer dass jemand meine Angebote schreibt.",
+       "was_fehlt": "Ein Satz zum Nutzen für meinen Alltag, ohne Versprechen.",
+       "verbesserung": "Nutzen: Die KI schreibt den Entwurf in deiner Werkstattsoftware, du prüfst den Preis und schickst. Telefon nur nennen, wenn es im Ablauf stimmt.",
+       "verstanden_als": "Anfragen kommen per Mail und WhatsApp, das Angebot dauert Tage, eine KI baut den Entwurf in der Software, ich prüfe.",
+       "zielkunde": true
+      }
+     ]
+    },
+    {
+     "runde": 10,
+     "schnitt_handlung": 6.0,
+     "reaktionen": [
+      {
+       "persona": "Handwerks-Harald",
+       "id": "harald",
+       "erste_reaktion": "Der Abend am Schreibtisch ist konkret, das zieht. Aber in drei Zeilen fehlt, was das Büro davon hat.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 8,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 6,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Die Story sagt nicht, ob das Büro die Angebote schneller rausbekommt oder nur ich weniger tippe.",
+       "was_fehlt": "Ein Satz, dass die Angebote schneller rausgehen, und dass das in meiner Software passiert.",
+       "verbesserung": "Nutzen: Die KI baut den Angebotsentwurf in deiner Software, du prüfst und schickst am selben Tag. Dein Abend bleibt frei.",
+       "verstanden_als": "Anfragen kommen per Mail und WhatsApp, mein Angebot dauert Tage, eine KI baut den Entwurf, mein Abend am Schreibtisch fällt weg.",
+       "zielkunde": true
+      },
+      {
+       "persona": "Werkstatt-Wolfgang",
+       "id": "wolfgang",
+       "erste_reaktion": "Abend am Schreibtisch, das kenn ich. Aber die Story sagt nicht, was davon in meiner Werkstatt ankommt.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 7,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 6,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Ich weiß nicht, ob das in meiner Werkstattsoftware läuft, und ob ich dann schneller antworte.",
+       "was_fehlt": "Ein Satz, dass der Entwurf in meiner Werkstattsoftware entsteht und ich schneller antworte.",
+       "verbesserung": "Nutzen: Die KI schreibt den Entwurf in deiner Werkstattsoftware, du prüfst den Preis und schickst. Dein Abend am Schreibtisch fällt weg.",
+       "verstanden_als": "Anfragen kommen per Mail und WhatsApp, das Angebot dauert Tage, eine KI baut den Entwurf in der Software, mein Abend am Schreibtisch fällt weg.",
        "zielkunde": true
       }
      ]
@@ -2551,6 +2779,7 @@
  ],
  "content_ideen": [
   "Ein Post, der zeigt, welche Daten wohin gehen und wer im Büro jede Antwort freigibt.",
-  "Ein Post: Was passiert, wenn der Status falsch ist und der Kunde trotzdem anruft."
+  "Ein Post: Was passiert, wenn der Status falsch ist und der Kunde trotzdem anruft.",
+  "Werkstatt-Variante: Anfragen per Telefon und WhatsApp, Kostenvoranschlag abends"
  ]
 }

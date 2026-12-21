@@ -1,12 +1,15 @@
 {
  "tag": "Sa",
  "art": "story",
- "status": "freigeben",
- "grund": "",
+ "status": "nicht freigegeben",
+ "grund": "Kunden Ø 6,0 (Ziel 7)",
  "score_verlauf": [
   6.0,
   7.0,
-  7.0
+  7.0,
+  5.0,
+  5.0,
+  6.0
  ],
  "runden": [
   {
@@ -56,6 +59,69 @@
      "relevanz": 9,
      "vertrauen": 6,
      "handlung": 7
+    }
+   },
+   "aenderungsgrund": []
+  },
+  {
+   "runde": 8,
+   "schnitt_handlung": 5.0,
+   "scores": {
+    "harald": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 7,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 5
+    },
+    "wolfgang": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 7,
+     "relevanz": 6,
+     "vertrauen": 5,
+     "handlung": 5
+    }
+   },
+   "aenderungsgrund": []
+  },
+  {
+   "runde": 9,
+   "schnitt_handlung": 5.0,
+   "scores": {
+    "harald": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 7,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 5
+    },
+    "wolfgang": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 7,
+     "relevanz": 6,
+     "vertrauen": 6,
+     "handlung": 5
+    }
+   },
+   "aenderungsgrund": []
+  },
+  {
+   "runde": 10,
+   "schnitt_handlung": 6.0,
+   "scores": {
+    "harald": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 8,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 6
+    },
+    "wolfgang": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 7,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 6
     }
    },
    "aenderungsgrund": []

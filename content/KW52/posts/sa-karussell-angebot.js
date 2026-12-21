@@ -12,7 +12,7 @@ window.POST = {
       props: { fields: ['Maße', 'Holzart', 'Wunschtermin'], file: 'Anfrage' } },
     { layout: 'bottom', num: '02', size: 100, dy: 0, sceneScale: .8, title: 'Aus deinem Leistungskatalog baut sie einen', script: 'Angebotsentwurf.',
       p: 'Direkt in deiner Handwerkersoftware, mit deinen Preisen.', scene: 'folders', props: { out: 'Angebotsentwurf' } },
-    { layout: 'stack', title: 'Du prüfst, passt den Preis an und', script: 'schickst.',
+    { layout: 'stack', title: 'Das Abtippen am Abend fällt weg. Du prüfst und', script: 'schickst.',
       p: 'Den Preis bestimmst immer du.', scene: 'beforeafter',
       props: { before: ['Mails lesen', 'Maße abtippen', 'Positionen suchen'], leftTitle: 'Vorher', rightTitle: 'Nachher: prüfen', fade: .2 } },
     { layout: 'center', middle: true, title: 'Wie lange wartet bei dir ein', script: 'Angebot?',
