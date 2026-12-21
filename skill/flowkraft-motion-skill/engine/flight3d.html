@@ -393,13 +393,24 @@ function pathSplit() {
     curve = new THREE.CatmullRomCurve3(out, false, 'centripetal', .5); }
   const n = 8000, lens = curve.getLengths(n); Lc = lens[n];
   SH = idx.map(k => { let bi = 0, bd = 1e18; for (let i = 0; i <= 2000; i++) { const d = curve.getPointAt(i / 2000).distanceToSquared(pts[k]); if (d < bd) { bd = d; bi = i; } } return Lc * bi / 2000; });
+  // Daniel 21.12.2026: „Design wie vor 2 Wochen“ = Flug von KW 50 (POST.tempo = 'fluss'): weich durchfliegen, nie stehen, Faktor 1,6
+  const FLUSS = (params.get('tempo') || POST.tempo) === 'fluss';
+  let keys = [], HW = PARTS.map(() => 0);
+  if (FLUSS) {
+    const VA = 330; const P0 = PARTS[0], need = P0.b + .45;
+    keys.push({t: 0, s: SH[0] - VA * need * 1.3, v: VA * 1.6}); keys.push({t: need, s: SH[0], v: VA});
+    for (let j = 1; j < PARTS.length; j++) { const ds = SH[j] - SH[j - 1], g = PARTS[j].group && PARTS[j].gk > 0;
+      const d = g ? clamp(ds / 420, .9, 1.6) : clamp(ds / 1000, 1.8, 2.5); keys.push({t: keys[keys.length - 1].t + d, s: SH[j], v: VA}); }
+    keys.push({t: keys[keys.length - 1].t + .9, s: SH[SH.length - 1] + VA * .9, v: VA});
+    const SLOW = +(params.get('slow') || POST.slow || 1.6); keys.forEach(k => { k.t *= SLOW; k.v /= SLOW; });
+  } else {
   // Tempo (Daniel 14.12.2026): an jeder Station fast STEHEN, bis man lesen kann, dazwischen kurz und flüssig fliegen.
   // Text-Station: 1,2 s + 0,38 s pro Wort, mindestens 3 s, höchstens 7,5 s. Szenen-Station: 2,4 s. Panel-Zwischenstopps: 1 s.
   // Hook ab dem ersten Bild: der Flug beginnt direkt vor der ersten Station.
   const woerter = P => { const sl = POST.slides[P.S.i] || {};
     return ['outline', 'title', 'script', 'p', 'cta', 'cta_instagram'].map(k => sl[k] || '').join(' ').split(/\s+/).filter(Boolean).length; };
   const halt = P => P.group ? (P.gk === P.G.n - 1 ? 2.4 : 1.0) : P.kind === 't' ? clamp(1.2 + .38 * woerter(P), 3, 7.5) : 2.4;
-  const VH = 28, VT = 520, keys = []; const HW = PARTS.map(P => VH * halt(P) / 2);
+  const VH = 28, VT = 520; HW = PARTS.map(P => VH * halt(P) / 2);
   keys.push({t: 0, s: SH[0] - HW[0] - 140, v: 220}); keys.push({t: .6, s: SH[0] - HW[0], v: VH});
   keys.push({t: keys[1].t + halt(PARTS[0]), s: SH[0] + HW[0], v: VH});
   for (let j = 1; j < PARTS.length; j++) { const ds = (SH[j] - HW[j]) - (SH[j - 1] + HW[j - 1]), g = PARTS[j].group && PARTS[j].gk > 0;
@@ -409,6 +420,7 @@ function pathSplit() {
   keys.push({t: keys[keys.length - 1].t + .6, s: SH[SH.length - 1] + HW[HW.length - 1] + VT * .3, v: VT * .5});
   const SLOW = +(params.get('slow') || POST.slow || 1);   // altes Feld, Standard jetzt 1 (der Stillstand macht das Lesen möglich)
   if (SLOW !== 1) keys.forEach(k => { k.t *= SLOW; k.v /= SLOW; });
+  }
   TSs = []; SSs = [];
   for (let k = 0; k < keys.length - 1; k++) { const A = keys[k], B = keys[k + 1], d = B.t - A.t;
     for (let q = 0; q < 120 * d; q++) { const u = q / (120 * d), h00 = 2 * u ** 3 - 3 * u ** 2 + 1, h10 = u ** 3 - 2 * u ** 2 + u, h01 = -2 * u ** 3 + 3 * u ** 2, h11 = u ** 3 - u ** 2;
