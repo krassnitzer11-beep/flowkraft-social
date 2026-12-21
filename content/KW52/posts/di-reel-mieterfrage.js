@@ -1,14 +1,15 @@
 // Di 22.12. · Reel NEU (21.12.2026, Daniel: „Reels komplett überarbeiten“, Flug war schief, angeschnitten, Text und Grafik getrennt)
+// 4:5 (LinkedIn): layout top + dy oben, 9:16 in tall.
 // Jetzt: 4 gerade Slides 9:16 (render.py --format reel), Text UND Motion Graphic zusammen auf jeder Slide, F-Ball als Übergang.
 // Texte wörtlich aus texte.md „## Di 22.12.“. Mist: Schrift und Icons dunkel. Letzte Slide: Nutzen, kein Button.
 window.POST = {
   name: 'kw52-di-mieterfrage', theme: 'mist', label: 'VORHER/NACHHER',
   slides: [
-    { hook: true, first: 'text', layout: 'stack', tall: { layout: 'top', dy: 750 }, size: 120, outline: 'Hausverwaltung:', title: 'Alle Mieter fragen nach dem', script: 'Notdienst.',
+    { hook: true, first: 'text', layout: 'top', dy: 430, sceneScale: .8, tall: { layout: 'top', dy: 750 }, size: 120, outline: 'Hausverwaltung:', title: 'Alle Mieter fragen nach dem', script: 'Notdienst.',
       scene: 'dochub', props: { sources: ['Mieter-Mail', 'Mieter-Mail', 'Mieter-Mail'] } },
-    { layout: 'stack', tall: { layout: 'top', dy: 560, sceneScale: .8 }, size: 104, title: 'Dein Team tippt dieselbe Antwort. Dringendes bleibt', script: 'liegen.',
+    { layout: 'top', dy: 250, sceneScale: .7, tall: { layout: 'top', dy: 560, sceneScale: .8 }, size: 104, title: 'Dein Team tippt dieselbe Antwort. Dringendes bleibt', script: 'liegen.',
       scene: 'clock', props: { coins: false } },
-    { layout: 'stack', tall: { layout: 'top', dy: 230 }, size: 104, title: 'KI schreibt die Antwort, dein Team klickt', script: 'Senden.',
+    { layout: 'top', dy: 110, sceneScale: .8, tall: { layout: 'top', dy: 230 }, size: 104, title: 'KI schreibt die Antwort, dein Team klickt', script: 'Senden.',
       scene: 'flowpanel', props: { status: 'Wartet auf Prüfung', labInk: true, nodes: [
         ['<path d="M3.5 10.5 12 4l8.5 6.5V20h-17Z"/><path d="m3.5 10.5 8.5 6 8.5-6"/>', 'Mieter-Mail'],
         [null, 'KI'],

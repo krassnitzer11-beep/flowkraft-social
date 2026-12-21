@@ -3,11 +3,11 @@
 window.POST = {
   name: 'kw52-fr-absage', theme: 'dark', label: 'HALTUNG',
   slides: [
-    { hook: true, first: 'text', layout: 'stack', tall: { layout: 'top', dy: 760 }, size: 96, outline: 'Physiopraxis, 7:40 Uhr:', title: 'Absage per', script: 'WhatsApp.',
+    { hook: true, first: 'text', layout: 'top', dy: 430, sceneScale: .8, tall: { layout: 'top', dy: 760 }, size: 96, outline: 'Physiopraxis, 7:40 Uhr:', title: 'Absage per', script: 'WhatsApp.',
       scene: 'calendar', props: { items: ['Absage 9:00', 'Warteliste?', 'Behandlung läuft'] } },
-    { layout: 'stack', tall: { layout: 'top', dy: 800 }, size: 110, title: 'Du behandelst gerade. Die Stunde bleibt', script: 'leer.',
+    { layout: 'top', dy: 370, sceneScale: .8, tall: { layout: 'top', dy: 800 }, size: 110, title: 'Du behandelst gerade. Die Stunde bleibt', script: 'leer.',
       scene: 'hourglass', props: { text: 'Leere Stunde' } },
-    { layout: 'stack', tall: { layout: 'top', dy: 250 }, size: 120, title: 'KI fragt deine Warteliste, nur mit', script: 'Zustimmung.',
+    { layout: 'top', dy: 140, sceneScale: .8, tall: { layout: 'top', dy: 250 }, size: 120, title: 'KI fragt deine Warteliste, nur mit', script: 'Zustimmung.',
       scene: 'comment', props: { word: 'Termin 9:00 frei?', title: 'Warteliste', sub: 'per WhatsApp', icon: 'chat' } },
     { layout: 'center', middle: true, size: 124, title: 'Du behandelst weiter und telefonierst niemandem', script: 'hinterher.',
       scene: 'none' },
