@@ -10,7 +10,8 @@ window.POST = {
     { layout: 'stack', num: '01', size: 100, dy: 60, title: 'Die KI liest jede Anfrage und notiert Maße und', script: 'Wünsche.',
       p: 'Was fehlt, markiert sie für dich.', scene: 'extract',
       props: { fields: ['Maße', 'Holzart', 'Wunschtermin'], file: 'Anfrage' } },
-    { layout: 'bottom', num: '02', size: 100, dy: 0, sceneScale: .8, title: 'Aus deinem Leistungskatalog baut sie einen', script: 'Angebotsentwurf.',
+    { layout: 'bottom', num: '02', size: 100, dy: -90, sceneScale: .75,   // 21.12.: Abstand zur „02“
+      title: 'Aus deinem Leistungskatalog baut sie einen', script: 'Angebotsentwurf.',
       p: 'Direkt in deiner Handwerkersoftware, mit deinen Preisen.', scene: 'folders', props: { out: 'Angebotsentwurf' } },
     { layout: 'stack', title: 'Das Abtippen am Abend fällt weg. Du prüfst und', script: 'schickst.',
       p: 'Den Preis bestimmst immer du.', scene: 'beforeafter',

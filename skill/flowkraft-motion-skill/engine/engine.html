@@ -626,14 +626,16 @@ Object.assign(HEROES, {
     if (P.labels) F.forEach((f, i) => abs(f.face, `left:0;right:0;top:50%;transform:translateY(-50%);text-align:center;font-size:${P.labels[i].length > 11 ? 30 : 34}px;font-weight:700;line-height:1.05;color:${i === 1 ? '#fff' : 'var(--hink)'}`, P.labels[i]));   // KW 50: Beschriftung der Ordner
     const d = paper(g, 400, 150, 120, 158, 4, 3);
     const OUT = P.out ?? 'Buchhaltung', LONG = OUT.length > 14;   // KW 52: lange Ziele (z. B. „Tagesordnung-Entwurf“) bekommen eine breitere Pille, einzeilig
-    const out = LONG ? pill(g, 600, 186, 410, 80, `<span style="white-space:nowrap">${OUT}</span>`, true) : pill(g, 690, 190, 300, 84, OUT, true);
-    const wire = abs(g, `left:530px;top:228px;width:${LONG ? 70 : 160}px;height:6px;border-radius:3px;background:${GRAD};transform-origin:left`);
+    // Daniel 21.12.2026: Linie ohne Anfang. Jetzt: Ziel-Pille mittig über dem hellen Ordner, Linie senkrecht vom Ordner-Reiter nach oben zur Pille
+    const PW = LONG ? 410 : 300, PH = LONG ? 80 : 84;
+    const out = pill(g, 460 - PW / 2, 150, PW, PH, LONG ? `<span style="white-space:nowrap">${OUT}</span>` : OUT, true);
+    const wire = abs(g, `left:457px;top:${150 + PH}px;width:6px;height:${270 - 150 - PH}px;border-radius:3px;background:${GRAD};transform-origin:bottom`);
     return { anchors: {f0: F[0].face, f1: F[1].face, f2: F[2].face, out: out.face},
       seek(t, TM, H0, L) { g.style.transform = tilt(TAU*L);
         popIn(t, [[F[0].root, TM['h:f0'], 1.8], [F[2].root, TM['h:f2'], 1.8], [F[1].root, TM['h:f1'], 2], [out.root, TM['h:out'], 2]]);
         const l = TM['h:f1'], x = prog(t, l - .45, .45); vis(d.root, t >= l - .45 && t < l + .05);
         d.root.style.transform = `translateY(${(-300 + 460*x*x).toFixed(1)}px) rotate(${(12*(1 - x)).toFixed(1)}deg)`;
-        wire.style.transform = `scaleX(${inOut(prog(t, l + .1, TM['h:out'] - l - .1)).toFixed(4)})`; },
+        wire.style.transform = `scaleY(${inOut(prog(t, l + .1, TM['h:out'] - l - .1)).toFixed(4)})`; },
       events(TM) { return [...hitEvents(TM, ['f0','f2'], 520), {k:'thud', t: TM['h:f1'], x: 460}, {k:'ding', t: TM['h:out'], x: 840}]; } };
   },
   // ---- Mist 6: ROI-Rechner ----
