@@ -33,13 +33,10 @@ A nennt Salon, Uhrzeit und die Frage, die Sabine jeden Abend liest, und endet au
 
 22 Uhr: Salonkundinnen fragen per WhatsApp Preise.
 
-Vor den Feiertagen kommen die Fragen am Abend. Per WhatsApp, per Instagram. Was kosten Strähnen? Ist vor Silvester noch was frei? Du sitzt auf dem Sofa und tippst dieselben Antworten wie gestern.
+Was kosten Strähnen? Vor Silvester noch was frei? Du tippst abends dieselben Antworten wie gestern.
 
-So kann es laufen: Eine KI liest jede Nachricht. Preise und Öffnungszeiten beantwortet sie aus deiner Preisliste, mit Sätzen, die du vorher festlegst. Terminwünsche sammelt sie mit Leistung und Wunschzeit. Vergeben wird nichts, du bestätigst morgens alle in einem Durchgang. Was nicht in der Liste steht, bleibt für dich.
+So kann es laufen: Eine KI beantwortet Preisfragen aus deiner Preisliste, mit deinen Sätzen. Terminwünsche sammelt sie, bestätigen tust du am Morgen. Was nicht in der Liste steht, bleibt für dich.
 
-Voraussetzung: Preisliste und Öffnungszeiten liegen schriftlich vor.
-
-Ob sich das für deinen Salon rechnet, gehst du im KI-ROI-Check mit deinen eigenen Angaben durch.
 Kommentiere ROI und du bekommst den Link zum kostenlosen KI-ROI-Check.
 
 #friseur #friseursalon #kmu #feierabend
@@ -48,21 +45,18 @@ Kommentiere ROI und du bekommst den Link zum kostenlosen KI-ROI-Check.
 
 22 Uhr: Salonkundinnen fragen per WhatsApp Preise.
 
-Vor den Feiertagen kommen die Fragen am Abend. Per WhatsApp, per Instagram. Was kosten Strähnen? Ist vor Silvester noch was frei? Du sitzt auf dem Sofa und tippst dieselben Antworten wie gestern.
+Was kosten Strähnen? Vor Silvester noch was frei? Du tippst abends dieselben Antworten wie gestern.
 
-So kann es laufen: Eine KI liest jede Nachricht. Preise und Öffnungszeiten beantwortet sie aus deiner Preisliste, mit Sätzen, die du vorher festlegst. Terminwünsche sammelt sie mit Leistung und Wunschzeit. Vergeben wird nichts, du bestätigst morgens alle in einem Durchgang. Was nicht in der Liste steht, bleibt für dich.
+So kann es laufen: Eine KI beantwortet Preisfragen aus deiner Preisliste, mit deinen Sätzen. Terminwünsche sammelt sie, bestätigen tust du am Morgen. Was nicht in der Liste steht, bleibt für dich.
 
-Voraussetzung: Preisliste und Öffnungszeiten liegen schriftlich vor.
-
-Ob sich das für deinen Salon rechnet, gehst du im KI-ROI-Check mit deinen eigenen Angaben durch.
 Mach den kostenlosen KI-ROI-Check: https://www.flowkraft.at/ki-check/
 
 #friseur #friseursalon #kmu #feierabend
 
 **Story:**
 - Etikett: Friseursalon
-- Problem: 22 Uhr, und du tippst noch Preise.
-- Nutzen: KI antwortet mit deinen Sätzen. Du hast Feierabend.
+- Problem: Deine Kundinnen schreiben um 22 Uhr. Du tippst Preise.
+- Nutzen: KI antwortet mit deinen Preisen. Du hast Feierabend.
 
 ---
 
@@ -82,13 +76,10 @@ Daniel: „Man versteht eigentlich gar nichts.“ Deshalb jetzt jede Station ein
 
 Hausverwaltung: Alle Mieter fragen nach dem Notdienst.
 
-Vor Weihnachten kommt dieselbe Mail dutzendfach: Wen rufe ich an, wenn über die Feiertage die Heizung ausfällt? Dein Team tippt an den letzten Arbeitstagen immer dieselbe Antwort. Die wirklich dringenden Mails bleiben liegen.
+Vor den Feiertagen kommt dieselbe Mail dutzendfach. Dein Team tippt immer dieselbe Antwort, Dringendes bleibt liegen.
 
-So kann das laufen: Eine KI liest jede Mieter-Mail und erkennt Objekt und Frage. Notdienst und Ansprechpartner holt sie aus deiner Verwaltungssoftware und legt einen Antwortentwurf an. Dein Team prüft und klickt Senden. Unklare Fragen landen direkt bei der Sachbearbeiterin.
+So kann das laufen: Eine KI liest die Mail, holt den Notdienst aus deiner Verwaltungssoftware und legt einen Antwortentwurf an. Dein Team prüft und klickt Senden. Wo die Mieterdaten verarbeitet werden, wird vorher schriftlich festgelegt.
 
-Ohne Klick geht keine Antwort raus. Ohne Auftragsverarbeitungsvertrag startet nichts. Wo die Mieterdaten verarbeitet werden, wird vorher schriftlich festgelegt. Ob der Notdienst pro Objekt gepflegt ist und deine Software sich anbinden lässt, wird vorher geprüft.
-
-Wie viel Tipparbeit in solchen Standardantworten steckt, zeigt dir der KI-ROI-Check mit deinen Zahlen.
 Kommentiere ROI und du bekommst den Link zum kostenlosen KI-ROI-Check.
 
 #hausverwaltung #immobilienverwaltung #kmu #büroalltag
@@ -97,13 +88,10 @@ Kommentiere ROI und du bekommst den Link zum kostenlosen KI-ROI-Check.
 
 Hausverwaltung: Alle Mieter fragen nach dem Notdienst.
 
-Vor Weihnachten kommt dieselbe Mail dutzendfach: Wen rufe ich an, wenn über die Feiertage die Heizung ausfällt? Dein Team tippt an den letzten Arbeitstagen immer dieselbe Antwort. Die wirklich dringenden Mails bleiben liegen.
+Vor den Feiertagen kommt dieselbe Mail dutzendfach. Dein Team tippt immer dieselbe Antwort, Dringendes bleibt liegen.
 
-So kann das laufen: Eine KI liest jede Mieter-Mail und erkennt Objekt und Frage. Notdienst und Ansprechpartner holt sie aus deiner Verwaltungssoftware und legt einen Antwortentwurf an. Dein Team prüft und klickt Senden. Unklare Fragen landen direkt bei der Sachbearbeiterin.
+So kann das laufen: Eine KI liest die Mail, holt den Notdienst aus deiner Verwaltungssoftware und legt einen Antwortentwurf an. Dein Team prüft und klickt Senden. Wo die Mieterdaten verarbeitet werden, wird vorher schriftlich festgelegt.
 
-Ohne Klick geht keine Antwort raus. Ohne Auftragsverarbeitungsvertrag startet nichts. Wo die Mieterdaten verarbeitet werden, wird vorher schriftlich festgelegt. Ob der Notdienst pro Objekt gepflegt ist und deine Software sich anbinden lässt, wird vorher geprüft.
-
-Wie viel Tipparbeit in solchen Standardantworten steckt, zeigt dir der KI-ROI-Check mit deinen Zahlen.
 Mach den kostenlosen KI-ROI-Check: https://www.flowkraft.at/ki-check/
 
 #hausverwaltung #immobilienverwaltung #kmu #büroalltag
@@ -111,18 +99,17 @@ Mach den kostenlosen KI-ROI-Check: https://www.flowkraft.at/ki-check/
 **LinkedIn: Video am Di 22.12. um 18:00** (dieses Reel, die 4 Slides als 4:5-Videos hintereinander)
 
 Eine Frage, im Dezember dutzendfach: Wen ruft der Mieter an, wenn über Weihnachten die Heizung ausfällt?
-Ist der Notdienst pro Objekt in der Verwaltungssoftware gepflegt, steht die Antwort dort schon. Getippt wird sie trotzdem jedes Mal neu.
 
-Das passiert kurz vor dem Urlaub, wenn auch dringende Fälle kommen und liegen bleiben.
+Die Antwort steht in der Verwaltungssoftware. Getippt wird sie trotzdem jedes Mal neu, und Dringendes bleibt liegen.
 
 Der Ablauf im Video:
 1. Eine KI liest die Mieter-Mail und erkennt Objekt und Frage.
-2. Sie holt Notdienst und Ansprechpartner aus der Verwaltungssoftware und legt einen Antwortentwurf an.
-3. Dein Team prüft und klickt Senden. Unklare Fragen landen direkt bei der Sachbearbeiterin.
+2. Sie holt den Notdienst aus der Software und legt einen Antwortentwurf an.
+3. Dein Team prüft und klickt Senden.
 
-Drei Bedingungen setzt du als Verwaltung selbst: Ohne Klick geht keine Antwort raus. Ohne Auftragsverarbeitungsvertrag startet nichts. Wo die Mieterdaten verarbeitet werden, ist vor dem Start schriftlich festgelegt. Ob der Notdienst pro Objekt gepflegt ist und die Software sich anbinden lässt, prüfe ich vor dem Start mit dir.
+Ohne Klick geht keine Antwort raus. Wo die Mieterdaten verarbeitet werden, ist vorher schriftlich festgelegt.
 
-Wie viel Zeit in solchen Standardanfragen steckt, schätzt du im KI-ROI-Check ein. Den KI-ROI-Check findest du über den Link in meinem Profil.
+Den KI-ROI-Check findest du über den Link in meinem Profil.
 
 #hausverwaltung #immobilienverwaltung #automatisierung
 
@@ -152,13 +139,10 @@ outline „Auto ist fertig.“, title „Kunde bekommt automatisch“, script �
 
 Auto ist fertig. Kunde bekommt automatisch WhatsApp.
 
-Vor Weihnachten klingelt in der Werkstatt dauernd das Telefon: Ist mein Auto schon fertig? Du wirst unter dem Auto hervorgeholt. Die Teilzeitkraft telefoniert, statt Rechnungen zu schreiben.
+Vor Weihnachten klingelt in der Werkstatt dauernd das Telefon: Ist mein Auto schon fertig?
 
-„Meine Leute tippen sicher nicht noch Nachrichten.“ Müssen sie auch nicht. Deine Mechaniker setzen den Auftrag in der Werkstattsoftware wie immer auf fertig. Dann schickt die Automatisierung dem Kunden selbst eine WhatsApp mit der Abholzeit. Schreibt trotzdem einer nach, liest die KI das Kennzeichen und antwortet mit dem Stand aus der Software.
+So kann es laufen: Deine Mechaniker setzen den Auftrag in der Werkstattsoftware wie immer auf fertig. Dann geht automatisch eine WhatsApp mit der Abholzeit raus. Deine Leute tippen nichts extra, anrufen dürfen Kunden weiter.
 
-Die Regel: Steht der Auftrag in der Werkstattsoftware auf fertig, geht die WhatsApp raus. Steht er nicht drauf, geht nichts raus, und der Kunde ruft an wie bisher. Ob deine Software den Status weitergeben kann, wird vor dem Start geprüft.
-
-Was dich diese Anrufe an Zeit kosten, schätzt du im KI-ROI-Check ab.
 Kommentiere ROI und du bekommst den Link zum kostenlosen KI-ROI-Check.
 
 #kfzwerkstatt #werkstatt #kmu #handwerk
@@ -167,33 +151,24 @@ Kommentiere ROI und du bekommst den Link zum kostenlosen KI-ROI-Check.
 
 Auto ist fertig. Kunde bekommt automatisch WhatsApp.
 
-Vor Weihnachten klingelt in der Werkstatt dauernd das Telefon: Ist mein Auto schon fertig? Du wirst unter dem Auto hervorgeholt. Die Teilzeitkraft telefoniert, statt Rechnungen zu schreiben.
+Vor Weihnachten klingelt in der Werkstatt dauernd das Telefon: Ist mein Auto schon fertig?
 
-„Meine Leute tippen sicher nicht noch Nachrichten.“ Müssen sie auch nicht. Deine Mechaniker setzen den Auftrag in der Werkstattsoftware wie immer auf fertig. Dann schickt die Automatisierung dem Kunden selbst eine WhatsApp mit der Abholzeit. Schreibt trotzdem einer nach, liest die KI das Kennzeichen und antwortet mit dem Stand aus der Software.
+So kann es laufen: Deine Mechaniker setzen den Auftrag in der Werkstattsoftware wie immer auf fertig. Dann geht automatisch eine WhatsApp mit der Abholzeit raus. Deine Leute tippen nichts extra, anrufen dürfen Kunden weiter.
 
-Die Regel: Steht der Auftrag in der Werkstattsoftware auf fertig, geht die WhatsApp raus. Steht er nicht drauf, geht nichts raus, und der Kunde ruft an wie bisher. Ob deine Software den Status weitergeben kann, wird vor dem Start geprüft.
-
-Was dich diese Anrufe an Zeit kosten, schätzt du im KI-ROI-Check ab.
 Mach den kostenlosen KI-ROI-Check: https://www.flowkraft.at/ki-check/
 
 #kfzwerkstatt #werkstatt #kmu #handwerk
 
 **Firmenseite LinkedIn** (Mi 23.12. um 18:00, Bilder: Karussell vom Sa „Hausverwaltung: Wo war nochmal der alte Beschluss?“ als 4:5)
 
-In Deutschland muss der Verwalter die Eigentümerversammlung mindestens einmal im Jahr einberufen (§ 24 WEG). Die Vorbereitung beginnt mit Suchen.
-
-Mails der Eigentümer, Angebote, Beschlüsse aus dem letzten Protokoll liegen zu jedem Objekt verteilt in Postfach und Ordnern und werden von Hand zusammengetragen. Trotzdem fehlt manchmal ein Punkt.
+Vor der Eigentümerversammlung beginnt in der Hausverwaltung das Suchen: Mails, Angebote und Beschlüsse zum Objekt liegen verteilt in Postfach und Ordnern. Trotzdem fehlt manchmal ein Punkt.
 
 Das Karussell zeigt, wie das laufen kann:
 1. Eine KI liest Mails, Angebote und das letzte Protokoll zum Objekt.
 2. Sie ordnet alles nach offenen Punkten.
 3. Daraus entsteht ein Entwurf der Tagesordnung mit den Unterlagen.
 
-Die Verwaltung gleicht den Entwurf mit den eigenen Unterlagen ab und entscheidet, was draufkommt. Rechtlich bewertet die KI nichts.
-
-Das Prinzip gilt überall, wo vor einem Termin oder Bericht Unterlagen zusammengesucht werden. Im Handwerk ist das der Regiebericht: Die KI liest Stundenzettel, Fotos und Materialscheine zur Baustelle und legt den Bericht zum Prüfen an.
-
-Startbedingung: Die Unterlagen liegen digital vor, die Software lässt sich anbinden, und wo die Daten verarbeitet werden, ist vertraglich geregelt.
+Die Verwaltung prüft und entscheidet, was draufkommt. Rechtlich bewertet die KI nichts.
 
 Wie viel Zeit dein Büro mit Zusammensuchen verbringt, zeigt der kostenlose KI-ROI-Check: https://www.flowkraft.at/ki-check/
 
@@ -222,13 +197,14 @@ outline „Elektrobetrieb:“, title „Stundenzettel abtippen kostet dein Büro
 
 Elektrobetrieb: Stundenzettel abtippen kostet dein Büro Stunden.
 
-Deine Monteure schreiben Stunden und Material auf den Zettel. Freitags liegt der Stapel im Büro, und jemand tippt alles für die Rechnung ab. Bis das erledigt ist, geht keine Rechnung raus.
+Freitags liegt der Stapel im Büro. Bis alles abgetippt ist, geht keine Rechnung raus.
 
-Beispielrechnung mit Annahmen, nicht gemessen: 12 Monteure, je 5 Zettel pro Woche, 3 Minuten Abtippen pro Zettel. Das sind 180 Minuten, also 3 Stunden jede Woche. Setz deine eigenen Zahlen ein.
+Beispielrechnung mit Annahmen, nicht gemessen: 12 Monteure × 5 Zettel × 3 Minuten = 3 Stunden pro Woche.
 
-So kann es laufen: Der Monteur fotografiert den Zettel. Eine KI liest Stunden, Material und Baustelle und trägt alles in den Rechnungsentwurf deiner Handwerkersoftware ein. Unleserliches markiert sie. Dein Büro prüft und schickt die Rechnung raus. Voraussetzung: Deine Software lässt sich anbinden.
+So kann es laufen: Der Monteur fotografiert den Zettel, eine KI trägt Stunden und Material in den Rechnungsentwurf ein. Dein Büro prüft und schickt die Rechnung raus.
 
-Frohe Weihnachten. Wer zwischen den Jahren mit eigenen Zahlen rechnen will, findet dafür den KI-ROI-Check.
+Frohe Weihnachten.
+
 Kommentiere ROI und du bekommst den Link zum kostenlosen KI-ROI-Check.
 
 #elektriker #elektrobetrieb #handwerk #beispielrechnung
@@ -237,13 +213,14 @@ Kommentiere ROI und du bekommst den Link zum kostenlosen KI-ROI-Check.
 
 Elektrobetrieb: Stundenzettel abtippen kostet dein Büro Stunden.
 
-Deine Monteure schreiben Stunden und Material auf den Zettel. Freitags liegt der Stapel im Büro, und jemand tippt alles für die Rechnung ab. Bis das erledigt ist, geht keine Rechnung raus.
+Freitags liegt der Stapel im Büro. Bis alles abgetippt ist, geht keine Rechnung raus.
 
-Beispielrechnung mit Annahmen, nicht gemessen: 12 Monteure, je 5 Zettel pro Woche, 3 Minuten Abtippen pro Zettel. Das sind 180 Minuten, also 3 Stunden jede Woche. Setz deine eigenen Zahlen ein.
+Beispielrechnung mit Annahmen, nicht gemessen: 12 Monteure × 5 Zettel × 3 Minuten = 3 Stunden pro Woche.
 
-So kann es laufen: Der Monteur fotografiert den Zettel. Eine KI liest Stunden, Material und Baustelle und trägt alles in den Rechnungsentwurf deiner Handwerkersoftware ein. Unleserliches markiert sie. Dein Büro prüft und schickt die Rechnung raus. Voraussetzung: Deine Software lässt sich anbinden.
+So kann es laufen: Der Monteur fotografiert den Zettel, eine KI trägt Stunden und Material in den Rechnungsentwurf ein. Dein Büro prüft und schickt die Rechnung raus.
 
-Frohe Weihnachten. Wer zwischen den Jahren mit eigenen Zahlen rechnen will, findet dafür den KI-ROI-Check.
+Frohe Weihnachten.
+
 Mach den kostenlosen KI-ROI-Check: https://www.flowkraft.at/ki-check/
 
 #elektriker #elektrobetrieb #handwerk #beispielrechnung
@@ -251,19 +228,10 @@ Mach den kostenlosen KI-ROI-Check: https://www.flowkraft.at/ki-check/
 **LinkedIn: Standbild am Do 24.12. um 18:00** (Bild dieses Posts, 4:5)
 
 Beispielrechnung: 3 Stunden pro Woche nur für Stundenzettel.
-Gerechnet für einen Elektrobetrieb, in dem das Büro die Zettel der Monteure abtippt.
 
-Die Annahmen, nicht gemessen:
-12 Monteure.
-Je 5 Stundenzettel pro Woche.
-3 Minuten Abtippen pro Zettel.
-12 × 5 × 3 Minuten = 180 Minuten, also 3 Stunden pro Woche.
+Annahmen für einen Elektrobetrieb, nicht gemessen: 12 Monteure × 5 Zettel × 3 Minuten Abtippen = 180 Minuten pro Woche. Und solange der Zettel nicht im System ist, geht keine Rechnung raus.
 
-Dazu kommt die Wartezeit: Solange der Zettel nicht im System ist, geht keine Rechnung raus.
-
-Der Ablauf im Bild: Der Monteur fotografiert den Zettel. Eine KI liest Stunden, Material und Baustelle und trägt sie in den Rechnungsentwurf der Handwerkersoftware ein. Unleserliches markiert sie. Das Büro prüft und schickt die Rechnung raus.
-
-Zwei Grenzen gehören dazu. Die Software muss sich anbinden lassen. Und was die KI überträgt, prüft das Büro, bevor eine Rechnung rausgeht.
+Der Ablauf im Bild: Der Monteur fotografiert den Zettel. Eine KI trägt Stunden und Material in den Rechnungsentwurf der Handwerkersoftware ein. Das Büro prüft und schickt die Rechnung raus.
 
 Mit deinen eigenen Zahlen rechnet der KI-ROI-Check. Den KI-ROI-Check findest du über den Link in meinem Profil.
 
@@ -292,13 +260,12 @@ Neu nach den Reel-Regeln: 4 Stationen, je ein kurzer, vollständiger Satz, Text 
 
 Physiopraxis, 7:40 Uhr: Absage per WhatsApp.
 
-Du stehst schon beim nächsten Patienten. Die Warteliste müsstest du jetzt anrufen, aber die Hände sind nicht frei. Also bleibt die Stunde leer, oder du telefonierst in der Mittagspause.
+Du behandelst schon, die Hände sind nicht frei. Die Stunde bleibt leer.
 
-„Sowas ist was für Praxen mit Empfang.“ Gerade allein fehlt dir die zweite Hand am Telefon. Eine KI liest die Absage, gibt den Termin im Online-Kalender wieder frei und fragt deine Warteliste per WhatsApp an, mit deinem Text. Angefragt wird nur, wer dem zugestimmt hat. In der Nachricht steht nur der freie Termin, keine Gesundheitsdaten. Wer zuerst zusagt, wird eingetragen. Du behandelst weiter und telefonierst in der Pause niemandem hinterher.
+So kann es laufen: Eine KI gibt den Termin im Online-Kalender frei und fragt deine Warteliste per WhatsApp an. Angefragt wird nur, wer zugestimmt hat, und in der Nachricht steht nur der freie Termin, keine Gesundheitsdaten. Wer zuerst zusagt, wird eingetragen.
 
-Voraussetzung: ein Online-Kalender. Welche Daten dafür nötig sind, klärst du vorher.
+Schöne Feiertage.
 
-Schöne Feiertage. Ob sich das für deine Einzelpraxis lohnt, prüfst du im KI-ROI-Check.
 Kommentiere ROI und du bekommst den Link zum kostenlosen KI-ROI-Check.
 
 #physiotherapie #einzelpraxis #selbstständig #kmu
@@ -307,13 +274,12 @@ Kommentiere ROI und du bekommst den Link zum kostenlosen KI-ROI-Check.
 
 Physiopraxis, 7:40 Uhr: Absage per WhatsApp.
 
-Du stehst schon beim nächsten Patienten. Die Warteliste müsstest du jetzt anrufen, aber die Hände sind nicht frei. Also bleibt die Stunde leer, oder du telefonierst in der Mittagspause.
+Du behandelst schon, die Hände sind nicht frei. Die Stunde bleibt leer.
 
-„Sowas ist was für Praxen mit Empfang.“ Gerade allein fehlt dir die zweite Hand am Telefon. Eine KI liest die Absage, gibt den Termin im Online-Kalender wieder frei und fragt deine Warteliste per WhatsApp an, mit deinem Text. Angefragt wird nur, wer dem zugestimmt hat. In der Nachricht steht nur der freie Termin, keine Gesundheitsdaten. Wer zuerst zusagt, wird eingetragen. Du behandelst weiter und telefonierst in der Pause niemandem hinterher.
+So kann es laufen: Eine KI gibt den Termin im Online-Kalender frei und fragt deine Warteliste per WhatsApp an. Angefragt wird nur, wer zugestimmt hat, und in der Nachricht steht nur der freie Termin, keine Gesundheitsdaten. Wer zuerst zusagt, wird eingetragen.
 
-Voraussetzung: ein Online-Kalender. Welche Daten dafür nötig sind, klärst du vorher.
+Schöne Feiertage.
 
-Schöne Feiertage. Ob sich das für deine Einzelpraxis lohnt, prüfst du im KI-ROI-Check.
 Mach den kostenlosen KI-ROI-Check: https://www.flowkraft.at/ki-check/
 
 #physiotherapie #einzelpraxis #selbstständig #kmu
@@ -347,13 +313,12 @@ Sieger der Personas: C (Katrin: „kenn ich aus jeder Versammlung“), übernomm
 
 Hausverwaltung: Wo war nochmal der alte Beschluss?
 
-Mindestens einmal im Jahr muss der Verwalter die Eigentümerversammlung einberufen, so steht es in Deutschland in § 24 WEG. Davor beginnt die Sucherei: Mails der Eigentümer, Angebote, Beschlüsse aus dem letzten Protokoll. Alles zum Objekt, alles verstreut. In der Versammlung fehlt trotzdem manchmal ein Punkt.
+Vor der Eigentümerversammlung suchst du Mails, Angebote und Beschlüsse zum Objekt zusammen. Trotzdem fehlt manchmal ein Punkt.
 
-So kann es anders laufen: Eine KI liest Mails, Angebote und das letzte Protokoll zum Objekt, ordnet alles nach offenen Punkten und bereitet einen Entwurf der Tagesordnung mit den Unterlagen vor. Du prüfst und entscheidest, was draufkommt. Rechtlich bewertet die KI nichts.
+So kann es laufen: Eine KI liest alles zum Objekt und baut einen Entwurf der Tagesordnung mit den Unterlagen. Du prüfst und entscheidest. Rechtlich bewertet die KI nichts.
 
-Voraussetzung: Die Unterlagen liegen digital vor. Wo sie verarbeitet werden, klärst du vorher.
+Ruhige Feiertage.
 
-Ruhige Feiertage. Wo in deiner Verwaltung am meisten Zeit steckt, fragt der KI-ROI-Check ab.
 Kommentiere ROI und du bekommst den Link zum kostenlosen KI-ROI-Check.
 
 #hausverwaltung #eigentümerversammlung #weg #kmu
@@ -362,13 +327,12 @@ Kommentiere ROI und du bekommst den Link zum kostenlosen KI-ROI-Check.
 
 Hausverwaltung: Wo war nochmal der alte Beschluss?
 
-Mindestens einmal im Jahr muss der Verwalter die Eigentümerversammlung einberufen, so steht es in Deutschland in § 24 WEG. Davor beginnt die Sucherei: Mails der Eigentümer, Angebote, Beschlüsse aus dem letzten Protokoll. Alles zum Objekt, alles verstreut. In der Versammlung fehlt trotzdem manchmal ein Punkt.
+Vor der Eigentümerversammlung suchst du Mails, Angebote und Beschlüsse zum Objekt zusammen. Trotzdem fehlt manchmal ein Punkt.
 
-So kann es anders laufen: Eine KI liest Mails, Angebote und das letzte Protokoll zum Objekt, ordnet alles nach offenen Punkten und bereitet einen Entwurf der Tagesordnung mit den Unterlagen vor. Du prüfst und entscheidest, was draufkommt. Rechtlich bewertet die KI nichts.
+So kann es laufen: Eine KI liest alles zum Objekt und baut einen Entwurf der Tagesordnung mit den Unterlagen. Du prüfst und entscheidest. Rechtlich bewertet die KI nichts.
 
-Voraussetzung: Die Unterlagen liegen digital vor. Wo sie verarbeitet werden, klärst du vorher.
+Ruhige Feiertage.
 
-Ruhige Feiertage. Wo in deiner Verwaltung am meisten Zeit steckt, fragt der KI-ROI-Check ab.
 Mach den kostenlosen KI-ROI-Check: https://www.flowkraft.at/ki-check/
 
 #hausverwaltung #eigentümerversammlung #weg #kmu

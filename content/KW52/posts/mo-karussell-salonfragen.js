@@ -10,7 +10,7 @@ window.POST = {
   slides: [
     { hook: true, first: 'text', layout: 'top', size: 140, outline: '22 Uhr:', title: 'Salonkundinnen fragen per WhatsApp', script: 'Preise.',
       scene: 'chaos', props: { a: 'WA', aLabel: 'WhatsApp', b: 'IG', bLabel: 'Instagram', count: false, badge: false } },
-    { layout: 'center', title: 'Du sitzt bis 22 Uhr am Handy und tippst dieselben', script: 'Antworten.',
+    { layout: 'center', middle: true, title: 'Du sitzt bis 22 Uhr am Handy und tippst dieselben', script: 'Antworten.',
       p: 'Was kosten Strähnen? Vor Silvester noch was frei?', scene: 'none' },
     { layout: 'side', num: '01', size: 104, dy: -40, sceneScale: .85, title: 'Die KI liest jede Nachricht und antwortet aus deiner', script: 'Preisliste.',
       p: 'Was sie antworten darf, legst du fest.', scene: 'mailscan', props: { tag: 'Preisfrage', scans: 1 } },

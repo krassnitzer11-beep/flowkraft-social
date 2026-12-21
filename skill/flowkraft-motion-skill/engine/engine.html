@@ -1023,13 +1023,16 @@ function buildSlide(sl, n) {
     : hook ? `<div style="position:relative;display:flex;justify-content:flex-end;align-items:center;${st}"><span aria-hidden="true" class="arrow" data-arrow style="font-size:72px;line-height:1;color:var(--ink);opacity:.7">→</span></div>`
     : pager(n, st, n >= total).replace(/ \/ 6(?=[ <])/, ` / ${total}`); };
   const num = (st='') => sl.num ? NUM(sl.num, st) : '';
-  let html;
-  if (layout === 'top') html = head + BOX(hh + chips, hook ? '' : 'margin-top:36px') + para('margin-top:30px') + foot('margin-top:auto');
-  else if (layout === 'bottom') html = head + BOX(num() + hh + chips, 'margin-top:auto') + para('margin-top:30px') + foot(sl.p ? 'margin-top:48px' : 'margin-top:16px');
-  else if (layout === 'side') html = head + num('margin-top:60px') + BOX(hh + chips, 'margin-top:auto') + para('margin-top:30px') + foot('margin-top:48px');
-  else if (layout === 'center') html = head + BOX(num('align-self:center') + hh + chips, 'margin-top:auto;gap:18px') + para('margin-top:26px;text-align:center;align-self:center;text-wrap:balance') + foot('margin-top:46px');
-  else html = head + BOX(num() + hh + chips, 'margin-top:32px') + para('margin-top:auto') + foot(sl.cta ? 'margin-top:40px' : 'margin-top:46px');
-  if (sl.middle) html = html.replace(/margin-top:auto;?/g, '');   // Textblock senkrecht mittig (reine Textstory)
+  let body, ft;
+  if (layout === 'top') { body = BOX(hh + chips, hook ? '' : 'margin-top:36px') + para('margin-top:30px'); ft = foot('margin-top:auto'); }
+  else if (layout === 'bottom') { body = BOX(num() + hh + chips, 'margin-top:auto') + para('margin-top:30px'); ft = foot(sl.p ? 'margin-top:48px' : 'margin-top:16px'); }
+  else if (layout === 'side') { body = num('margin-top:60px') + BOX(hh + chips, 'margin-top:auto') + para('margin-top:30px'); ft = foot('margin-top:48px'); }
+  else if (layout === 'center') { body = BOX(num('align-self:center') + hh + chips, 'margin-top:auto;gap:18px') + para('margin-top:26px;text-align:center;align-self:center;text-wrap:balance'); ft = foot('margin-top:46px'); }
+  else { body = BOX(num() + hh + chips, 'margin-top:32px') + para('margin-top:auto'); ft = foot(sl.cta ? 'margin-top:40px' : 'margin-top:46px'); }
+  // Daniel 22.12.2026: mittige Slide = nur der Textblock mittig; Logo und Etikett bleiben oben, Seitenzahl/Knopf unten, wie auf den anderen Slides
+  // Knopf (cta) bleibt direkt unter dem Text im mittigen Block, Seitenzahl unten
+  let html = sl.middle ? head + `<div data-mid style="position:relative;margin:auto 0;display:flex;flex-direction:column">${body.replace(/margin-top:auto;?/g, '')}${sl.cta ? ft.replace(/margin-top:auto;?/g, '') : ''}</div>` + (sl.cta ? '' : ft.replace(/margin-top:auto;?/g, ''))
+    : head + body + ft;
   html = tagH + html;
   const has = k => k === 'num' ? !!sl.num : k === 'g1' ? !!sl.outline : k === 'script' ? !!sl.script : k === 'p' ? !!(sl.p || sl.steps) : k === 'cta' ? !!sl.cta : k === 'arrow' ? hook && !sl.cta && !story : true;
   let order = (ORDERS[sc] ?? ORDERS.none).flatMap(k => k === 'h:n*' ? (sl.props?.nodes ?? [0,0,0,0]).map((_, i) => 'h:n' + i) : [k]).filter(has);
@@ -1045,7 +1048,6 @@ const SL = POST.slides[SID - 1];
 if (TALL && SL.tall) Object.assign(SL, SL.tall);   // KW 52: tall = Layout-Felder nur für 9:16 (Story, Reel, Drohnenflug), 4:5 bleibt wie gesetzt
 const S = buildSlide(SL, SID);
 slide.innerHTML = S.html;
-if (SL.middle) slide.style.justifyContent = 'center';
 if (SL.pack) { slide.style.justifyContent = 'flex-start'; slide.style.paddingTop = SL.pack + 'px'; }   // Daniel 21.12.2026: Story/Reel kompakt: Etikett, Problem, Nutzen direkt untereinander, Grafik darunter
 const stage = comp;
 const mark = document.getElementById('mark');
