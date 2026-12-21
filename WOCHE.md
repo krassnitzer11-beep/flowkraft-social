@@ -4,8 +4,9 @@ Läuft automatisch in der Cloud. Daniel gibt nur frei. **Nichts geht live ohne s
 
 | Wann | Routine | Was passiert |
 |---|---|---|
-| Sa 06:00 | Analyse | `analyse.py` holt Kennzahlen und Follower → `content/analysen/KWnn-zahlen.json`; `analyst` wertet aus → `content/analysen/KWnn.md` und ergänzt den Lernpunkt |
-| So 05:00 | Produktion | Plan, Texte, Post-Dateien, Prüfung, Rendern, Zernio-Entwürfe, Freigabeseite |
+| Sa 01:00 | Analyse | `analyse.py` holt Kennzahlen und Follower → `content/analysen/KWnn-zahlen.json`; `analyst` wertet aus → `content/analysen/KWnn.md` und ergänzt den Lernpunkt |
+| So 01:00 | Produktion | Plan, Texte, Post-Dateien, Prüfung, Rendern, Zernio-Entwürfe, Freigabeseite |
+| So 06:15, 11:15, 16:15, 21:15 | Produktion Fortsetzung | macht weiter, wenn die Produktion am 5-Stunden-Limit hängen geblieben ist; ist die Woche fertig oder läuft der erste Lauf noch, beendet sie sich sofort |
 | Mo 08:00 | Benachrichtigung | E-Mail an Daniel mit Link zur Freigabeseite |
 | täglich 12:00 und 20:00 | Kommentare | offene Kommentare holen, einordnen, Antwortvorschläge auf eine Seite, Mail bei Fragen, Kritik, Kaufsignalen. Antwortet nie selbst. |
 | Mo–Sa | Posten | Zernio postet nur, was freigegeben ist |
@@ -13,6 +14,24 @@ Läuft automatisch in der Cloud. Daniel gibt nur frei. **Nichts geht live ohne s
 ## Produktion (Sonntag), Schritt für Schritt
 
 Arbeite im Repository-Wurzelordner. KW = die kommende Woche (Mo–Sa).
+
+### Zwischenstände und Fortsetzung (Daniel, 21.12.2026)
+
+Die Produktion braucht mehr als ein 5-Stunden-Limit (KW 52 blieb am 20.12. nach dem Rendern stehen, ohne Entwürfe und ohne Freigabeseite). Deshalb:
+
+- **Gleich zu Beginn** `git checkout -b claude/woche-KWnn` (ab `main`). Gibt es `origin/claude/woche-KWnn` schon, nicht neu anfangen, sondern wie die Fortsetzung arbeiten.
+- **Nach jedem fertigen Schritt** (Themen, Plan, Recherche, Texte, jede Textfreigabe-Runde, Design, Kontrollbilder, jeder fertig gerenderte Tag) `content/KWnn/fortschritt.md` aktualisieren: letzter fertiger Schritt, gerenderte Tage, nächster Schritt. Dann alles Erlaubte aus Schritt 13 committen und `git push -u origin claude/woche-KWnn`. Rendern **pro Tag** (`build.py content/KWnn --nur <Tag>`), damit zwischen den Tagen gesichert werden kann.
+- **Nach `drafts.py` sofort** `content/KWnn/drafts.json` committen und pushen, damit eine Fortsetzung keine Entwürfe doppelt anlegt.
+- **Fortsetzung** (eigene Routine, So 06:15, 11:15, 16:15, 21:15):
+  1. KW wie die Produktion (`date -d tomorrow`, am Sonntag also die kommende Woche). Branch holen. Fehlt er: nichts tun (die Produktion ist nicht gestartet), kurz melden.
+  2. Existiert `content/KWnn/freigabe-link.txt` oder steht in `fortschritt.md` „fertig“: sofort beenden.
+  3. Ist der letzte Commit auf dem Branch jünger als 2 Stunden: der erste Lauf arbeitet vermutlich noch, sofort beenden.
+  4. Sonst ab dem nächsten offenen Schritt weitermachen. Videos und Bilder (`out/`) sind in einer neuen Sitzung weg:
+     - Liegt `content/KWnn/drafts.json` schon vor: **nicht** neu rendern und **kein** `drafts.py`. `mkdir -p out/KWnn && cp content/KWnn/drafts.json out/KWnn/`, dann `freigabe.py`, `freigabe-link.txt` nach `content/KWnn/`, sichern.
+     - Sonst: Render-Umgebung einrichten, `gate.py`, alles Freigegebene neu rendern (pro Tag, dazwischen sichern), dann `drafts.py`, `freigabe.py`, sichern.
+     - Ist Teil A oder B noch offen, dort weitermachen; fertige Runden nicht wiederholen.
+  5. Nie Entwürfe anlegen, die laut `drafts.json` schon existieren. Nichts löschen, was ein früherer Lauf angelegt hat.
+- Das Limit gilt für Daniels ganzes Konto: Was er selbst am Sonntag mit Claude macht, zählt mit.
 
 **Reihenfolge (Daniel, 07.12.2026): erst Planung, dann Texte, dann die Freigabe der Texte durch Prüfer und Personas, und erst wenn ein Post Ø 7 erreicht hat, wird er gestaltet und gerendert.** Was nicht freigegeben ist, wird nicht gerendert. Das prüft `tools/woche/gate.py` im Code.
 
@@ -47,7 +66,7 @@ Arbeite im Repository-Wurzelordner. KW = die kommende Woche (Mo–Sa).
 
 **Sparsam mit Tokens:** keine langen Entscheidungs- oder Statusberichte. Spätere Runden nur für offene Posts. Keine zusätzlichen Agenten-Aufrufe, die dieser Ablauf nicht nennt.
 
-## Analyse (Samstag 06:00), zusätzlich am ersten Samstag im Monat
+## Analyse (Samstag 01:00), zusätzlich am ersten Samstag im Monat
 
 `python3 tools/woche/lernschleife.py auswerten --nur-monatsanfang`: Persona-Wert gegen echten Erfolgswert (Spearman), Ausreißer; der `analyst` schreibt daraus höchstens 5 belegte Änderungsvorschläge für die Personas. Übernommen wird nur auf Daniels Ja (`lernschleife.py uebernehmen`). Die Freigabeseite zeigt die Trefferquote.
 
