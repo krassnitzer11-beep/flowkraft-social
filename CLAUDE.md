@@ -71,11 +71,13 @@ Ablauf im Detail: `WOCHE.md`. Kurz:
 
 | Wann (Wien) | Cloud-Routine | Ergebnis |
 |---|---|---|
-| Sa 06:00 | flowkraft Analyse | `content/analysen/KWnn.md` auf Branch `claude/analyse-KWnn` |
-| So 05:00 | flowkraft Produktion | Woche rendern, Zernio-Entwürfe, Freigabeseite; Branch `claude/woche-KWnn` |
+| Sa 01:00 | flowkraft Analyse | `content/analysen/KWnn.md` auf Branch `claude/analyse-KWnn` |
+| So 01:00 | flowkraft Produktion | Woche rendern, Zernio-Entwürfe, Freigabeseite; Branch `claude/woche-KWnn` |
+| So 06:15, 11:15, 16:15, 21:15 | flowkraft Produktion Fortsetzung | macht nach dem 5-Stunden-Limit weiter, beendet sich sofort, wenn fertig oder der erste Lauf noch arbeitet |
 | Mo 08:00 | flowkraft Benachrichtigung | Mail an Daniel mit Link zur Freigabeseite |
 
-- Die Routinen laufen in der Cloud-Umgebung „Default“, verwaltet auf claude.ai/code/routines. Die Cron-Zeiten stehen in UTC, deshalb ab Ende März um eine Stunde anpassen.
+- Die Routinen laufen in der Cloud-Umgebung „Default“, verwaltet auf claude.ai/code/routines. Die Cron-Zeiten stehen in UTC, deshalb ab Ende März um eine Stunde anpassen (Routinen mit `CRON_TZ=Europe/Vienna` nicht).
+- **Nachtlauf mit Fortsetzung** (21.12.2026): Analyse und Produktion starten um 01:00 Wien. Die Produktion sichert nach jedem Schritt auf ihren Branch; bleibt sie am 5-Stunden-Limit hängen, macht die Fortsetzung ab dem letzten Stand weiter (`WOCHE.md`, „Zwischenstände und Fortsetzung“). Anlass: KW 52 blieb am 20.12. nach dem Rendern stehen, die Montags-Mail hatte keinen Link.
 - **Zernio** plant und postet. **Netlify** hostet die Freigabeseite (`tools/woche/freigabe.py`). **Make** hat zwei Szenarien: „flowkraft Freigabe“ setzt Entwürfe auf eingeplant oder löscht sie, „flowkraft Woche bereit“ schickt die Mail per Gmail. Einrichtung: `docs/make-einrichtung.md`, Vorlagen in `docs/make/`.
 - Umgebungsvariablen (Cloud-Umgebung, lokal in `~/.flowkraft-motion/*.env`): `ZERNIO_API_KEY`, `MAKE_NOTIFY_URL`, `MAKE_APPROVE_URL`, `NETLIFY_TOKEN`, `NETLIFY_SITE_ID`.
 - Agenten: `.claude/agents/` (social-media-manager, recherche, copywriter, persona-check, designer, pruefer, analyst, community). Werkzeuge: `tools/woche/` (themen, brandvoice, persona, gate, build, drafts, freigabe, notify, analyse, lernschleife, kommentare).
