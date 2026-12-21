@@ -1,0 +1,201 @@
+{
+ "tag": "Di",
+ "art": "linkedin",
+ "status": "freigeben",
+ "grund": "",
+ "score_verlauf": [
+  6.0,
+  6.0,
+  6.5,
+  7.0,
+  6.5,
+  7.0
+ ],
+ "runden": [
+  {
+   "runde": 1,
+   "schnitt_handlung": 6.0,
+   "scores": {
+    "katrin": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 8,
+     "relevanz": 8,
+     "vertrauen": 7,
+     "handlung": 6
+    },
+    "harald": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 8,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 6
+    }
+   },
+   "aenderungsgrund": []
+  },
+  {
+   "runde": 2,
+   "schnitt_handlung": 6.0,
+   "scores": {
+    "katrin": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 8,
+     "relevanz": 8,
+     "vertrauen": 7,
+     "handlung": 6
+    },
+    "harald": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 8,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 6
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Di",
+     "art": "linkedin",
+     "runde": 2,
+     "persona": "katrin",
+     "einwand": "Anbindung und Datenschutz mit Auftragsverarbeitung bleiben offen.",
+     "aenderung": "Absatz „Vorher zu klären“ nennt Anbindung, Ort der Verarbeitung und den Auftragsverarbeitungsvertrag als offene Fragen, ohne etwas zuzusichern."
+    },
+    {
+     "tag": "Di",
+     "art": "linkedin",
+     "runde": 2,
+     "persona": "harald",
+     "einwand": "Kein Bezug zum Handwerk, keine Zahl zur Zeitersparnis.",
+     "aenderung": "Ein Satz überträgt das Prinzip auf jede Standardanfrage mit Antwort in der Software. Zahl nicht umgesetzt: keine belegte Zeitersparnis in recherche.md, der KI-ROI-Check rechnet mit eigenen Zahlen."
+    }
+   ]
+  },
+  {
+   "runde": 3,
+   "schnitt_handlung": 6.5,
+   "scores": {
+    "katrin": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 8,
+     "relevanz": 8,
+     "vertrauen": 7,
+     "handlung": 7
+    },
+    "harald": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 8,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 6
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Di",
+     "art": "linkedin",
+     "runde": 3,
+     "persona": "katrin",
+     "einwand": "Anbindung und Auftragsverarbeitungsvertrag offen, unklar, wer das mit ihr klärt.",
+     "aenderung": "Offene Fragen ersetzt durch zwei Bedingungen der Verwaltung (Klick der Sachbearbeiterin, ohne Auftragsverarbeitungsvertrag startet nichts) und „prüfe ich vor dem Start mit dir“ für Notdienst und Anbindung."
+    },
+    {
+     "tag": "Di",
+     "art": "linkedin",
+     "runde": 3,
+     "persona": "harald",
+     "einwand": "Beispiel ist Hausverwaltung, nicht Handwerk, und keine Zahl.",
+     "aenderung": "Transfersatz auf eine Handwerksanfrage umgeschrieben: Kunde fragt, wann der Monteur kommt, die KI entwirft aus dem Auftrag, das Büro sendet. Zahl nicht umgesetzt: keine belegte Zahl in recherche.md."
+    }
+   ]
+  },
+  {
+   "runde": 4,
+   "schnitt_handlung": 7.0,
+   "scores": {
+    "katrin": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 9,
+     "relevanz": 9,
+     "vertrauen": 7,
+     "handlung": 7
+    },
+    "harald": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 8,
+     "relevanz": 8,
+     "vertrauen": 7,
+     "handlung": 7
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Di",
+     "art": "linkedin",
+     "runde": 4,
+     "persona": "katrin",
+     "einwand": "„steht längst in der Software“ widerspricht der offenen Prüfung.",
+     "aenderung": "Jetzt: „Ist der Notdienst pro Objekt in der Verwaltungssoftware gepflegt, steht die Antwort dort schon.“"
+    },
+    {
+     "tag": "Di",
+     "art": "linkedin",
+     "runde": 4,
+     "persona": "harald",
+     "einwand": "Handwerk nur als angehängter Satz, kein Bezug zum Betrieb.",
+     "aenderung": "Eigener kurzer Absatz als Szene: Kunde mailt, wann der Monteur kommt, KI liest den Auftrag und entwirft die Antwort mit dem geplanten Termin, das Büro prüft und sendet. Zahl nicht umgesetzt: keine belegte Zahl."
+    }
+   ]
+  },
+  {
+   "runde": 5,
+   "schnitt_handlung": 6.5,
+   "scores": {
+    "katrin": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 8,
+     "relevanz": 9,
+     "vertrauen": 6,
+     "handlung": 6
+    },
+    "harald": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 7,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 7
+    }
+   },
+   "aenderungsgrund": []
+  },
+  {
+   "runde": 6,
+   "schnitt_handlung": 7.0,
+   "scores": {
+    "katrin": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 8,
+     "relevanz": 9,
+     "vertrauen": 7,
+     "handlung": 7
+    },
+    "harald": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 7,
+     "relevanz": 8,
+     "vertrauen": 6,
+     "handlung": 7
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Di",
+     "art": "linkedin",
+     "runde": 6,
+     "persona": "katrin",
+     "aenderung": "Dritte Bedingung: Ort der Datenverarbeitung schriftlich festgelegt."
+    }
+   ]
+  }
+ ]
+}

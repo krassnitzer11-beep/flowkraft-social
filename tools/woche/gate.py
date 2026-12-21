@@ -66,6 +66,8 @@ def pruefen(w, plan):
     storys = w / plan["storys"] if plan.get("storys") else None
     for p in plan["posts"]:
         ok, grund = frei(p["tag"], "instagram_post")
+        if ok and not (w / p["post"]).exists():
+            ok, grund = False, "Post-Datei fehlt (noch nicht gestaltet)"
         if ok:
             ab = abweichungen(texte_der_datei(w / p["post"]), abschnitt(w, p["texte"]))
             if ab: ok, grund = False, "Bildschirmtext weicht vom freigegebenen Text ab: " + "; ".join(f"„{a}“" for a in ab[:3])

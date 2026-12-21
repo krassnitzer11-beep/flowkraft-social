@@ -1,0 +1,132 @@
+{
+ "trends": [
+  {
+   "thema": "Gefälschte Bankbriefe mit QR-Code",
+   "kernaussage": "Betrüger setzen auf Papierpost mit QR-Code, die wie ein echtes Bankschreiben aussieht.",
+   "praxisbezug": "Wer Briefe im Büro automatisch einliest, kann Absender und Zahlungsaufforderungen prüfen lassen, bevor jemand den Code scannt oder überweist.",
+   "quelle": "https://www.heise.de/news/Einschreiben-Quishing-Ausgekluegelte-Betrugsmaschen-zielen-auf-apoBank-Kunden-11563567.html"
+  },
+  {
+   "thema": "KI lokal ohne Cloud",
+   "kernaussage": "KI-Modelle und Agenten laufen inzwischen auch auf eigener Hardware ohne Abo.",
+   "praxisbezug": "Greift den Datenschutz-Einwand kleiner Betriebe auf: Rechnungen oder Kundendaten lassen sich auch verarbeiten, ohne dass sie das Haus verlassen.",
+   "quelle": "https://www.heise.de/bestenlisten/ratgeber/ki-ohne-cloud-agenten-fotobearbeitung-und-grosse-llms-jetzt-lokal-und-ohne-abo/dc486xv"
+  },
+  {
+   "thema": "Angst, dass KI Jobs ersetzt",
+   "kernaussage": "Die Debatte, wen KI überflüssig macht, erreicht jetzt auch die Entwickler selbst.",
+   "praxisbezug": "Passt zum Einwand „Meine Leute machen nicht mit“: Automatisierung nimmt im Kleinbetrieb Abtipp- und Sortierarbeit ab, nicht die Stelle.",
+   "quelle": "https://www.heise.de/meinung/Kommentar-Die-KI-Revolution-frisst-ihre-Kinder-11566522.html"
+  },
+  {
+   "thema": "KI liest selbst beschädigte Dokumente",
+   "kernaussage": "Ein Student hat mit einem KI-Modell zerschnittene Papiere zum großen Teil wieder lesbar gemacht.",
+   "praxisbezug": "Zeigt, wie gut KI heute schlecht lesbare Belege, Fotos von Lieferscheinen oder handschriftliche Zettel versteht, und dass Papier im Müll kein Datenschutz ist.",
+   "quelle": "https://www.heise.de/news/Student-rekonstruiert-mit-GPT-6-3-geschredderte-Dokumente-zu-90-Prozent-11567040.html"
+  },
+  {
+   "thema": "Zugangsdaten nach Cloud-Vorfall zurücksetzen",
+   "kernaussage": "Ein Anbieter vernetzter Geräte setzt nach einem Angriff die Zugänge seiner Nutzer zurück.",
+   "praxisbezug": "Wer Programme miteinander verbindet, braucht eine Übersicht, welche Zugänge wo hinterlegt sind, damit ein Wechsel nicht den Ablauf lahmlegt.",
+   "quelle": "https://www.heise.de/news/Shelly-Cloud-Ruecksetzen-der-Zugangsdaten-nach-Cybervorfall-11566942.html"
+  }
+ ],
+ "luecken": [],
+ "saison": [
+  {
+   "anlass": "Letzte Arbeitstage vor Weihnachten (21.–23.12.)",
+   "aufhaenger": "Anfragen kommen noch rein, das Team ist schon halb weg: KI liest Mails und sortiert vor, was vor dem Urlaub noch dringend ist."
+  },
+  {
+   "anlass": "Heiligabend (24.12.)",
+   "aufhaenger": "Ruhig: Der Schreibtisch bleibt leer, weil die Post von heute schon sortiert und abgelegt ist."
+  },
+  {
+   "anlass": "Christtag (25.12.)",
+   "aufhaenger": "Ruhig, kein Verkauf: Welche Büroarbeit hat dir heuer am meisten Abende gekostet?"
+  },
+  {
+   "anlass": "Stefanitag / 2. Weihnachtsfeiertag (26.12.)",
+   "aufhaenger": "Ruhig: Anfragen über die Feiertage bekommen automatisch eine Antwort mit Rückkehrdatum, nichts geht verloren."
+  },
+  {
+   "anlass": "Betriebsurlaub zwischen den Jahren (27.–31.12.)",
+   "aufhaenger": "Während zu ist, landen Rechnungen und Anfragen trotzdem im Postfach: Automatisierung liest, ordnet zu und legt sie fertig für den ersten Arbeitstag."
+  },
+  {
+   "anlass": "Silvester / Jahresabschluss (31.12.)",
+   "aufhaenger": "Belege fürs ganze Jahr: KI liest Rechnungen aus und überträgt sie in die Buchhaltung, statt dass du im Jänner Schachteln sortierst."
+  },
+  {
+   "anlass": "Neujahr (1.1.)",
+   "aufhaenger": "Ein Vorsatz fürs Büro: eine Aufgabe, die du 2027 nicht mehr abtippst."
+  },
+  {
+   "anlass": "Erster Arbeitstag nach dem Urlaub (ab 4.1.)",
+   "aufhaenger": "Volles Postfach nach dem Urlaub: KI fasst zusammen und sortiert nach Dringlichkeit, statt dass der erste Tag fürs Durchklicken draufgeht."
+  },
+  {
+   "anlass": "Heilige Drei Könige (6.1., Feiertag in AT und Teilen von DE/CH, außerhalb der 14 Tage)",
+   "aufhaenger": "Kurze Woche zum Jahresstart: Angebote und Rückfragen laufen automatisch nach, auch wenn ein Tag fehlt."
+  }
+ ],
+ "einwaende": [
+  {
+   "einwand": "Schreib mir ROI klingt nach Kaufabsicht.",
+   "anzahl": 2,
+   "quellen": [
+    "KW51"
+   ]
+  },
+  {
+   "einwand": "Ein Anbieter aus Österreich: kennt der DATEV und den deutschen Markt?",
+   "anzahl": 2,
+   "quellen": [
+    "KW51"
+   ]
+  },
+  {
+   "einwand": "Auf LinkedIn bin ich nicht, und das Video klingt nach Büro.",
+   "anzahl": 2,
+   "quellen": [
+    "KW51"
+   ]
+  },
+  {
+   "einwand": "Wie schnell rechnet sich das, das sagt der Text nicht.",
+   "anzahl": 2,
+   "quellen": [
+    "KW51"
+   ]
+  },
+  {
+   "einwand": "Jugendherberge ist weit weg von meinem Betrieb.",
+   "anzahl": 2,
+   "quellen": [
+    "KW50",
+    "KW51"
+   ]
+  },
+  {
+   "einwand": "Die Beispiele sind Salon, für die Verwaltung fehlt der Bezug.",
+   "anzahl": 2,
+   "quellen": [
+    "KW51"
+   ]
+  },
+  {
+   "einwand": "Nachtrag an den Bauherrn: Wie sagst du, dass es teurer wird, ohne den Kunden zu verlieren?",
+   "anzahl": 2,
+   "quellen": [
+    "KW50"
+   ]
+  },
+  {
+   "einwand": "Was passiert mit den Terminanfragen, wenn die Chefin eine Woche krank ist?",
+   "anzahl": 2,
+   "quellen": [
+    "KW50"
+   ]
+  }
+ ]
+}

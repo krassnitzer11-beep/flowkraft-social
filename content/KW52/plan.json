@@ -1,0 +1,185 @@
+{
+ "kw": 52,
+ "jahr": 2026,
+ "theme_default": "dark",
+ "posts": [
+  {
+   "tag": "Mo",
+   "datum": "2026-12-21",
+   "zeit": "18:00",
+   "format": "karussell",
+   "saeule": "1 Zeitfresser",
+   "post": "posts/mo-karussell-salonfragen.js",
+   "texte": "Mo 21.12.",
+   "story": 1,
+   "thema": "Friseursalon: Preisfragen und Terminwünsche per WhatsApp und Instagram, abends vom Sofa beantwortet",
+   "quelle_typ": "saison",
+   "quellen": [],
+   "persona_ziel": [
+    "sabine"
+   ],
+   "hook_idee": "22 Uhr, Sofa: „Was kosten Strähnen, und habt ihr vor Silvester noch was frei?“",
+   "kernaussage": {
+    "zielkunde": "Inhaberin eines Friseursalons mit 6 Mitarbeiterinnen.",
+    "problem": "Vor den Feiertagen fragen mich jeden Abend Kundinnen per WhatsApp und Instagram, was Strähnen kosten und ob vor Silvester noch was frei ist.",
+    "folge": "Ich sitze bis 22 Uhr am Sofa und tippe immer dieselben Antworten, statt Feierabend zu haben.",
+    "loesung": "Die KI liest jede Nachricht, beantwortet Fragen zu Preisen und Öffnungszeiten selbst aus deiner Preisliste und sammelt Terminwünsche mit Leistung und Wunschzeit, damit du sie morgens nur noch bestätigst.",
+    "nutzen": "Am Abend bleibt das Handy liegen, und morgens bestätigst du alle Terminwünsche in einem Durchgang."
+   },
+   "szene_vorschlag": "navy: chaos (Hook, a WhatsApp, b Instagram, count false), none, mailscan (tag 'Preisfrage ✓'), faecher (trays 'Beantwortet' / 'Terminwunsch' / 'Für dich', hot 1), feierabend (Nutzen), none (CTA)",
+   "linkedin": null
+  },
+  {
+   "tag": "Di",
+   "datum": "2026-12-22",
+   "zeit": "18:00",
+   "format": "reel",
+   "saeule": "2 Vorher/Nachher",
+   "post": "posts/di-reel-mieterfrage.js",
+   "texte": "Di 22.12.",
+   "story": 2,
+   "thema": "Hausverwaltung: dieselbe Mieterfrage vor den Feiertagen (Notdienst bei Heizungsausfall) dutzendfach per Mail",
+   "quelle_typ": "saison",
+   "quellen": [],
+   "persona_ziel": [
+    "katrin"
+   ],
+   "hook_idee": "„Wen rufe ich an, wenn an Weihnachten die Heizung ausfällt?“ Von jedem Mieter.",
+   "kernaussage": {
+    "zielkunde": "Inhaberin einer Hausverwaltung mit 9 Mitarbeitern in Deutschland.",
+    "problem": "Vor Weihnachten schreiben uns Dutzende Mieter dieselbe Frage: Wen rufe ich an, wenn über die Feiertage die Heizung ausfällt?",
+    "folge": "Meine Sachbearbeiterinnen tippen an den letzten Arbeitstagen immer dieselbe Antwort, und die wirklich dringenden Mails bleiben liegen.",
+    "loesung": "Die KI liest jede Mieter-Mail, erkennt Objekt und Frage, holt Notdienst und Ansprechpartner dieses Objekts aus der Verwaltungssoftware und legt einen fertigen Antwortentwurf an; neue Fragen landen bei der Sachbearbeiterin.",
+    "nutzen": "Deine Sachbearbeiterinnen prüfen und klicken auf Senden, statt jede Antwort neu zu schreiben, und haben vor dem Urlaub Zeit für das Dringende."
+   },
+   "szene_vorschlag": "mist: clock (Problem), dochub (chips Objekt / Frage / Notdienst), flowpanel (Mail → F → Verwaltungssoftware → Entwurf), Nutzen als Textstation ohne Szene; kein comment, LinkedIn-Fassung 4:5",
+   "linkedin": {
+    "datum": "2026-12-22",
+    "zeit": "18:00",
+    "typ": "video",
+    "quelle": "Di",
+    "texte": "Di 22.12."
+   }
+  },
+  {
+   "tag": "Mi",
+   "datum": "2026-12-23",
+   "zeit": "18:00",
+   "format": "post",
+   "saeule": "3 Haltung",
+   "post": "posts/mi-post-auto-fertig.js",
+   "texte": "Mi 23.12.",
+   "story": 3,
+   "thema": "KFZ-Werkstatt: Anrufe „Ist mein Auto fertig?“ ohne Mehrarbeit für die Mechaniker (Einwand Mitarbeiter ziehen nicht mit)",
+   "quelle_typ": "einwand",
+   "quellen": [],
+   "persona_ziel": [
+    "wolfgang"
+   ],
+   "hook_idee": "Meine Burschen tippen nix extra. Müssen sie auch nicht.",
+   "kernaussage": {
+    "zielkunde": "Inhaber einer KFZ-Werkstatt mit Reifenhandel und 12 Mitarbeitern.",
+    "problem": "Vor Weihnachten ruft dauernd wer an, ob sein Auto schon fertig ist, und meine Leute tippen sicher nicht noch zusätzlich Nachrichten.",
+    "folge": "Ich werde ständig unter dem Auto hervorgeholt, und die Teilzeitkraft telefoniert, statt Rechnungen zu schreiben.",
+    "loesung": "Sobald ein Auftrag wie immer in der Werkstattsoftware auf fertig steht, schickt die Automatisierung dem Kunden selbst eine WhatsApp mit Abholzeit; fragt trotzdem einer nach, liest die KI das Kennzeichen und antwortet mit dem Stand aus der Software.",
+    "nutzen": "Deine Mechaniker arbeiten genau wie bisher, und du schraubst weiter, statt dieselbe Auskunft am Telefon zu geben."
+   },
+   "szene_vorschlag": "dark: zuerst (a 'Kunde', b 'Telefon' gestrichen, Glocke = WhatsApp „Dein Auto ist fertig“)",
+   "linkedin": null,
+   "linkedin_firma": {
+    "datum": "2026-12-23",
+    "zeit": "18:00",
+    "quelle": "Sa",
+    "texte": "Mi 23.12."
+   }
+  },
+  {
+   "tag": "Do",
+   "datum": "2026-12-24",
+   "zeit": "18:00",
+   "format": "post",
+   "saeule": "4 Rechnet sich das?",
+   "post": "posts/do-post-stundenzettel.js",
+   "texte": "Do 24.12.",
+   "story": 4,
+   "thema": "Elektrobetrieb: Stundenzettel der Monteure werden im Büro abgetippt, bevor die Rechnung rausgehen kann (Beispielrechnung)",
+   "quelle_typ": "eigen",
+   "quellen": [],
+   "persona_ziel": [
+    "harald"
+   ],
+   "hook_idee": "Elektrobetrieb: Stundenzettel abtippen kostet dein Büro Stunden.",
+   "kernaussage": {
+    "zielkunde": "Geschäftsführer eines Elektrobetriebs mit 25 Mitarbeitern.",
+    "problem": "Die Monteure schreiben Stunden und Material auf Papierzettel, das Büro tippt sie für die Rechnung ab.",
+    "folge": "Jede Woche Stunden Abtipparbeit, und die Rechnung geht später raus.",
+    "loesung": "Eine KI liest das Foto des Stundenzettels und überträgt Stunden und Material in den Rechnungsentwurf der Handwerkersoftware.",
+    "nutzen": "Das Büro prüft nur noch, statt abzutippen."
+   },
+   "szene_vorschlag": "navy: pflichtliste (items Menge / Rabatt / Preis, gap Preis, missing 'Weicht ab', title 'Rechnung gegen Bestellung'); Beispielrechnung im Text gekennzeichnet; ruhiger Heiligabend-Ton",
+   "linkedin": {
+    "datum": "2026-12-24",
+    "zeit": "18:00",
+    "typ": "bild",
+    "quelle": "Do",
+    "texte": "Do 24.12."
+   },
+   "geaendert": "21.12.2026 Daniel: altes Thema Lieferantenrechnung verworfen (prüft jedes Programm schon)"
+  },
+  {
+   "tag": "Fr",
+   "datum": "2026-12-25",
+   "zeit": "18:00",
+   "format": "reel",
+   "saeule": "3 Haltung",
+   "post": "posts/fr-reel-absage.js",
+   "texte": "Fr 25.12.",
+   "story": 5,
+   "thema": "Physio-Einzelpraxis: kurzfristige Absage, Warteliste in der Behandlungspause abtelefonieren (Einwand zu klein, nur für Große)",
+   "quelle_typ": "einwand",
+   "quellen": [],
+   "persona_ziel": [
+    "andrea"
+   ],
+   "hook_idee": "Absage um 7:40. Du stehst schon beim nächsten Patienten.",
+   "kernaussage": {
+    "zielkunde": "Physiotherapeutin mit Einzelpraxis, ohne Angestellte.",
+    "problem": "Wenn morgens jemand absagt, müsste ich die Warteliste anrufen, aber ich stehe ja schon beim nächsten Patienten.",
+    "folge": "Die Stunde bleibt leer oder ich telefoniere in der Mittagspause, und eine leere Stunde holt allein niemand für mich nach.",
+    "loesung": "Die KI liest die Absage per WhatsApp oder Mail, trägt den Termin im Online-Kalender aus und schreibt die Patienten auf der Warteliste selbst an; wer zuerst zusagt, wird eingetragen.",
+    "nutzen": "Du behandelst weiter und telefonierst in der Pause niemandem mehr hinterher, gerade wenn du allein bist."
+   },
+   "szene_vorschlag": "dark: calendar (Problem, hot = freie Lücke), hourglass (Folge, text 'Rückruf'), retype (Lösung, left 'Absage', right 'Kalender', checks), Nutzen als Textstation ohne Szene; ruhiger Christtag-Ton",
+   "linkedin": null
+  },
+  {
+   "tag": "Sa",
+   "datum": "2026-12-26",
+   "zeit": "18:00",
+   "format": "karussell",
+   "saeule": "5 Praxisbeispiel",
+   "post": "posts/sa-karussell-angebot.js",
+   "texte": "Sa 26.12.",
+   "story": 6,
+   "thema": "Tischlerei/Schreinerei: Angebotsanfragen per Mail, das Angebot wird abends von Hand aus Maßen, Fotos und Wünschen abgetippt",
+   "quelle_typ": "eigen",
+   "quellen": [],
+   "persona_ziel": [
+    "harald",
+    "wolfgang"
+   ],
+   "hook_idee": "Tischlerei: Jede Anfrage wartet tagelang auf dein Angebot.",
+   "kernaussage": {
+    "zielkunde": "Inhaber einer Tischlerei/Schreinerei mit 8 Mitarbeitern.",
+    "problem": "Anfragen kommen per Mail mit Maßen, Fotos und Wünschen, jede anders; das Angebot tippt der Chef abends von Hand.",
+    "folge": "Angebote bleiben tagelang liegen, und der Kunde wartet.",
+    "loesung": "Eine KI liest jede Anfrage, notiert Maße und Wünsche, markiert Fehlendes und baut aus dem Leistungskatalog einen Angebotsentwurf.",
+    "nutzen": "Du prüfst nur noch, passt den Preis an und schickst das Angebot."
+   },
+   "szene_vorschlag": "navy: pile (Anfragen), none, extract (Maße/Holzart/Wunschtermin), folders (Angebotsentwurf), beforeafter, none (CTA)",
+   "linkedin": null,
+   "geaendert": "21.12.2026: Daniel „Samstag ist das gleiche Thema wie Dienstag?“ (beides Hausverwaltung), neues Thema Tischlerei. LinkedIn Firma Mi bleibt beim alten Sa-Karussell (schon eingeplant)."
+  }
+ ],
+ "storys": "posts/storys.js"
+}

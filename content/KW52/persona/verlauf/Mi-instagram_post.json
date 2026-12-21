@@ -1,0 +1,88 @@
+{
+ "tag": "Mi",
+ "art": "instagram_post",
+ "status": "freigeben",
+ "grund": "",
+ "score_verlauf": [
+  6.0,
+  6.0,
+  7.0,
+  7.0
+ ],
+ "runden": [
+  {
+   "runde": 1,
+   "schnitt_handlung": 6.0,
+   "scores": {
+    "wolfgang": {
+     "aufmerksamkeit": 9,
+     "verstaendnis": 8,
+     "relevanz": 9,
+     "vertrauen": 5,
+     "handlung": 6
+    }
+   },
+   "aenderungsgrund": []
+  },
+  {
+   "runde": 2,
+   "schnitt_handlung": 6.0,
+   "scores": {
+    "wolfgang": {
+     "aufmerksamkeit": 9,
+     "verstaendnis": 8,
+     "relevanz": 9,
+     "vertrauen": 6,
+     "handlung": 6
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Mi",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "wolfgang",
+     "einwand": "Kann meine Werkstattsoftware das, und was passiert, wenn der Status nicht stimmt?",
+     "aenderung": "Captions: Stimmt der Status nicht, kommt eben der Anruf wie heute; Anbindung der Werkstattsoftware klärst du vorher. Liste von Programmen und Zeitzahl nicht umgesetzt: nicht belegt."
+    }
+   ]
+  },
+  {
+   "runde": 3,
+   "schnitt_handlung": 7.0,
+   "scores": {
+    "wolfgang": {
+     "aufmerksamkeit": 9,
+     "verstaendnis": 9,
+     "relevanz": 9,
+     "vertrauen": 7,
+     "handlung": 7
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Mi",
+     "art": "instagram_post",
+     "runde": 3,
+     "persona": "wolfgang",
+     "einwand": "„Anrufen darf jeder Kunde weiter“ soll im Bild stehen, und was passiert bei falschem Status.",
+     "aenderung": "Bildtext p jetzt „Deine Leute tippen nichts extra. Anrufen dürfen Kunden weiter.“, Szene `zuerst` mit `reach: true` ohne gestrichenes Telefon; Captions mit klarer Regel: fertig in der Software = WhatsApp, nicht fertig = nichts geht raus, Kunde ruft an wie bisher; Statusweitergabe wird vor dem Start geprüft."
+    }
+   ]
+  },
+  {
+   "runde": 5,
+   "schnitt_handlung": 7.0,
+   "scores": {
+    "wolfgang": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 8,
+     "relevanz": 9,
+     "vertrauen": 6,
+     "handlung": 7
+    }
+   },
+   "aenderungsgrund": []
+  }
+ ]
+}

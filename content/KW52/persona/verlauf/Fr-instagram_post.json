@@ -1,0 +1,142 @@
+{
+ "tag": "Fr",
+ "art": "instagram_post",
+ "status": "freigeben",
+ "grund": "",
+ "score_verlauf": [
+  6.0,
+  6.0,
+  6.0,
+  6.0,
+  6.0,
+  7.0
+ ],
+ "runden": [
+  {
+   "runde": 1,
+   "schnitt_handlung": 6.0,
+   "scores": {
+    "andrea": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 7,
+     "relevanz": 8,
+     "vertrauen": 5,
+     "handlung": 6
+    }
+   },
+   "aenderungsgrund": []
+  },
+  {
+   "runde": 2,
+   "schnitt_handlung": 6.0,
+   "scores": {
+    "andrea": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 7,
+     "relevanz": 8,
+     "vertrauen": 6,
+     "handlung": 6
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Fr",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "pruefer",
+     "einwand": "Station 3 sagt Warteliste, die Szene zeigt nur Absage und Kalender.",
+     "aenderung": "Szene `retype` jetzt left „Absage“, right „Warteliste“ ohne Haken; Text „KI liest die Absage und schreibt deiner Warteliste.“"
+    },
+    {
+     "tag": "Fr",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "andrea",
+     "einwand": "Ein Bot schreibt meine Patienten an, und was ist mit Gesundheitsdaten?",
+     "aenderung": "Station 3 und Captions: Nachricht geht in deinem Namen mit deinem Text raus, wer auf der Liste steht, legst du fest; welche Daten nötig sind, klärst du vorher. Jede Nachricht vorher freigeben nicht umgesetzt: während der Behandlung sind die Hände nicht frei, das ist das Problem des Posts."
+    }
+   ]
+  },
+  {
+   "runde": 3,
+   "schnitt_handlung": 6.0,
+   "scores": {
+    "andrea": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 8,
+     "relevanz": 8,
+     "vertrauen": 7,
+     "handlung": 6
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Fr",
+     "art": "instagram_post",
+     "runde": 3,
+     "persona": "andrea",
+     "einwand": "Ohne Zustimmung der Patienten und ohne Blick auf jede Nachricht ist es ein Nein.",
+     "aenderung": "Station 3 p „Nur an Patienten, die zugestimmt haben.“; Captions: Auf der Liste steht nur, wer der WhatsApp-Anfrage zugestimmt hat, du legst fest, wer draufsteht, auf Wunsch gibst du jede Nachricht per Klick frei. Zusage weiter nicht garantiert."
+    }
+   ]
+  },
+  {
+   "runde": 5,
+   "schnitt_handlung": 6.0,
+   "scores": {
+    "andrea": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 6,
+     "relevanz": 9,
+     "vertrauen": 5,
+     "handlung": 6
+    }
+   },
+   "aenderungsgrund": []
+  },
+  {
+   "runde": 6,
+   "schnitt_handlung": 6.0,
+   "scores": {
+    "andrea": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 8,
+     "relevanz": 9,
+     "vertrauen": 5,
+     "handlung": 6
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Fr",
+     "art": "instagram_post",
+     "runde": 6,
+     "persona": "andrea",
+     "aenderung": "Station 3 nennt die Zustimmung im Bild; Caption „gibt den Termin wieder frei“ statt „trägt aus“."
+    }
+   ]
+  },
+  {
+   "runde": 7,
+   "schnitt_handlung": 7.0,
+   "scores": {
+    "andrea": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 8,
+     "relevanz": 9,
+     "vertrauen": 6,
+     "handlung": 7
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Fr",
+     "art": "instagram_post",
+     "runde": 7,
+     "persona": "andrea",
+     "aenderung": "Caption: In der Nachricht steht nur der freie Termin, keine Gesundheitsdaten. Station 3 nennt die Zustimmung im Titel."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+[
+ {
+  "tag": "Mo",
+  "art": "instagram_post",
+  "ok": true,
+  "grund": "",
+  "ton": 7,
+  "ton_stellen": []
+ },
+ {
+  "tag": "Mo",
+  "art": "story",
+  "ok": true,
+  "grund": "",
+  "ton": 7,
+  "ton_stellen": []
+ },
+ {
+  "tag": "Di",
+  "art": "instagram_post",
+  "ok": true,
+  "grund": "",
+  "ton": 7,
+  "ton_stellen": []
+ },
+ {
+  "tag": "Di",
+  "art": "story",
+  "ok": true,
+  "grund": "",
+  "ton": 7,
+  "ton_stellen": []
+ },
+ {
+  "tag": "Di",
+  "art": "linkedin",
+  "ok": true,
+  "grund": "",
+  "ton": 7,
+  "ton_stellen": []
+ },
+ {
+  "tag": "Mi",
+  "art": "instagram_post",
+  "ok": true,
+  "grund": "",
+  "ton": 8,
+  "ton_stellen": []
+ },
+ {
+  "tag": "Mi",
+  "art": "story",
+  "ok": true,
+  "grund": "",
+  "ton": 7,
+  "ton_stellen": []
+ },
+ {
+  "tag": "Mi",
+  "art": "linkedin_firma",
+  "ok": true,
+  "grund": "",
+  "ton": 7,
+  "ton_stellen": []
+ },
+ {
+  "tag": "Do",
+  "art": "instagram_post",
+  "ok": true,
+  "grund": "",
+  "ton": 7,
+  "ton_stellen": []
+ },
+ {
+  "tag": "Do",
+  "art": "story",
+  "ok": true,
+  "grund": "",
+  "ton": 7,
+  "ton_stellen": []
+ },
+ {
+  "tag": "Do",
+  "art": "linkedin",
+  "ok": true,
+  "grund": "",
+  "ton": 7,
+  "ton_stellen": []
+ },
+ {
+  "tag": "Fr",
+  "art": "instagram_post",
+  "ok": true,
+  "grund": "",
+  "ton": 7,
+  "ton_stellen": []
+ },
+ {
+  "tag": "Fr",
+  "art": "story",
+  "ok": true,
+  "grund": "",
+  "ton": 7,
+  "ton_stellen": []
+ },
+ {
+  "tag": "Sa",
+  "art": "instagram_post",
+  "ok": true,
+  "grund": "",
+  "ton": 8,
+  "ton_stellen": []
+ },
+ {
+  "tag": "Sa",
+  "art": "story",
+  "ok": true,
+  "grund": "",
+  "ton": 8,
+  "ton_stellen": []
+ }
+]

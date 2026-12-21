@@ -1,0 +1,16 @@
+# Gegenposition KW 52 (21.–26.12.2026): Warum diese Woche scheitern könnte
+
+**Erste echte Woche.** Was Daniel freigibt, geht live. Jeder Fehler (erfundene Zahl, falscher Kanal, Firmenpost aufs Privatprofil) ist öffentlich.
+
+## Risiken
+1. **Feiertage, wenig Publikum.** Do–Sa (24.–26.12.) scrollt kaum jemand beruflich. Bei 0 bis 25 Followern ist mit sehr wenig Reichweite zu rechnen; die Woche taugt kaum als Messwoche. Gegenmittel: ruhiger Ton, kein Verkaufsdruck, Posts so gebaut, dass sie auch im Jänner noch stimmen.
+2. **Persona-Werte bleiben unter 7** (KW 51: 1 von 6 frei). Ursache damals: branchenfremd oder abstrakt. Deshalb diesmal pro Post genau eine Persona, Zielkunde = ihre Branche, Problem aus ihrem eigenen Alltag (`alltag_und_schmerz`). Risiko bleibt: Katrin und Harald bewerten LinkedIn; darum kommen Di-Video (Katrin) und Do-Bild (Harald) aus ihren eigenen Posts, die Firmenseite aus dem Hausverwaltungs-Karussell vom Samstag statt aus dem Salon-Karussell (Einwand KW 51: „Beispiele sind Salon, für die Verwaltung fehlt der Bezug“). Nachteil: Die Firmenseite zeigt am Mi Material, das auf Instagram erst am Sa kommt, und fällt weg, wenn der Sa-Post die Textfreigabe nicht schafft.
+3. **„Das kann ein Webdesigner auch.“** Mi (Statusnachricht bei „fertig“) und Fr (Absage, Warteliste) können nach Standardfunktion von Werkstatt- oder Kalendersoftware klingen. Die Texte müssen zeigen, was die KI liest und entscheidet (Kennzeichen erkennen, Status nachschlagen; Absage verstehen, austragen, Warteliste anschreiben).
+4. **Versprechen über Dritte.** Fr darf nicht versprechen, dass die Lücke sich füllt (hängt an Patienten), Mi nicht, dass niemand mehr anruft. Nutzen nur, was der Betrieb in der Hand hat.
+5. **Erfundene Zahlen.** Do (Säule 4) braucht eine Beispielrechnung, klar gekennzeichnet; keine echten Prozente oder Beträge als Fakt. „Dutzende Mieter“ (Di) ist eine Alltagsbeschreibung, keine Statistik.
+6. **Gesundheitsdaten (Fr) und Mieterdaten (Di, Sa).** Ohne Quelle keine Datenschutz-Aussagen; die Texte bleiben beim Ablauf.
+7. **Einwand-Posts zu weich.** Mi („meine Leute machen nicht mit“) und Fr („zu klein, nur für Große“) greifen den Einwand nur über das Beispiel auf. Wenn der Einwand im Text nicht ausdrücklich vorkommt, zählt er für die Persona nicht.
+
+## Warum kein Thema doppelt ist
+- **In der Woche:** sechs verschiedene Branchenprobleme: Salon-Preisfragen am Abend (Mo), Notdienst-Frage der Mieter (Di), Statusanrufe in der Werkstatt (Mi), Preisabgleich Lieferantenrechnung (Do), Absage und Warteliste in der Einzelpraxis (Fr), Vorbereitung der Eigentümerversammlung (Sa). Di und Sa sind beide Hausverwaltung, aber verschiedene Probleme (Antworten auf Mieter gegen Versammlungsunterlagen).
+- **Gegen KW 47–51:** KW 47 Terminbestätigungen (Mo ist Preisfragen, keine Bestätigungen); KW 49 Bewertungen (Mi ist Statusauskunft, keine Bitte um Bewertung); KW 51 Belege fürs Steuerbüro sammeln (Do ist Preisprüfung, keine Ablage); KW 51 Rückfrage-Pingpong bei Schadensmeldungen (Di ist eine Standardfrage, keine unvollständige Meldung); KW 50 Wissenssystem (Sa ist Meetingvorbereitung, ein anderer Use Case); KW 48 „Team entscheidet mit“ (Mi: neuer Winkel, das Team muss nichts Neues tun, laut `ideen.md` frei ab KW 52). `themen.py pruefen`: Plan ok.

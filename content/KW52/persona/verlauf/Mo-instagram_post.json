@@ -1,0 +1,87 @@
+{
+ "tag": "Mo",
+ "art": "instagram_post",
+ "status": "freigeben",
+ "grund": "",
+ "score_verlauf": [
+  7.0,
+  8.0,
+  7.0,
+  7.0
+ ],
+ "runden": [
+  {
+   "runde": 1,
+   "schnitt_handlung": 7.0,
+   "scores": {
+    "sabine": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 7,
+     "relevanz": 9,
+     "vertrauen": 6,
+     "handlung": 7
+    }
+   },
+   "aenderungsgrund": []
+  },
+  {
+   "runde": 2,
+   "schnitt_handlung": 8.0,
+   "scores": {
+    "sabine": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 8,
+     "relevanz": 9,
+     "vertrauen": 7,
+     "handlung": 8
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Mo",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "sabine",
+     "einwand": "Wer kontrolliert, was die KI meiner Kundin antwortet, und klingt das nach meinem Salon?",
+     "aenderung": "Slide 3 und Captions: Die KI antwortet mit Sätzen, die du vorher festlegst; was nicht in der Preisliste steht, bleibt für dich. Jede Antwort vorher prüfen nicht umgesetzt: widerspricht dem Feierabend, den der Post verspricht."
+    },
+    {
+     "tag": "Mo",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "pruefer",
+     "einwand": "Slide 6 behauptet einen Report per E-Mail, der nicht belegt ist.",
+     "aenderung": "Satz gestrichen, Slide 6 sagt nur noch „Der KI-ROI-Check fragt deine eigenen Zahlen ab.“"
+    }
+   ]
+  },
+  {
+   "runde": 5,
+   "schnitt_handlung": 7.0,
+   "scores": {
+    "sabine": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 8,
+     "relevanz": 9,
+     "vertrauen": 6,
+     "handlung": 7
+    }
+   },
+   "aenderungsgrund": []
+  },
+  {
+   "runde": 6,
+   "schnitt_handlung": 7.0,
+   "scores": {
+    "sabine": {
+     "aufmerksamkeit": 9,
+     "verstaendnis": 8,
+     "relevanz": 9,
+     "vertrauen": 6,
+     "handlung": 7
+    }
+   },
+   "aenderungsgrund": []
+  }
+ ]
+}
