@@ -1,10 +1,10 @@
 # KW 52 · 21. bis 26.12.2026 · Texte
 
-Grundlage: `content/KW52/plan.json` (kernaussage pro Post), `content/KW52/gegenposition.md`, `content/KW52/recherche.md` (geht bei Widerspruch vor), `docs/flowkraft-voice.md`, `docs/lead-magnete.md`, `docs/brandvoice/flowkraft_brandvoice.json`. Erste echte Woche. Überarbeitet am 21.12.2026 nach Daniels Durchsicht: Mo Slide 1, Storys kurz mit Motion Graphic, Reels (Di, Fr) neu als gerade Slides mit Text und Grafik zusammen, Mi Hook von Daniel, Do neues Thema, Sa ohne „Musterprojekt aus der Weiterbildung“.
+Grundlage: `content/KW52/plan.json` (kernaussage pro Post), `content/KW52/gegenposition.md`, `content/KW52/recherche.md` (geht bei Widerspruch vor), `docs/flowkraft-voice.md`, `docs/lead-magnete.md`, `docs/brandvoice/flowkraft_brandvoice.json`. Erste echte Woche. Überarbeitet am 21.12.2026 nach Daniels Durchsicht: Mo Slide 1, Storys kurz mit Motion Graphic, Reels (Di, Fr) neu als gerade Slides mit Text und Grafik zusammen, Mi Hook von Daniel, Do neues Thema, Sa ohne „Musterprojekt aus der Weiterbildung“; Sa am 21.12. neues Thema (Tischlerei statt Hausverwaltung).
 
 Alle Posts Mo bis Sa um 18:00 Wien. Jeder Feed-Post endet mit dem KI-ROI-Check: Instagram mit dem festen ROI-Satz ohne Link, Facebook mit Link, LinkedIn privat (Di Video, Do Standbild) über den Profil-Link, LinkedIn-Firmenseite (Mi) mit Link. Storys ohne ROI-Zeile. Reels: genau 4 Stationen (Problem, Folge, Lösung, Nutzen), letzte Station ohne Button. Karussells: letzte Slide mit cta_instagram und cta. Standbilder ohne CTA im Bild. Was in „…“ steht, ist Bildschirmtext und wird wörtlich übernommen; Szene und Animation stehen in Klammern.
 
-Zahlen: nur die Beispielrechnung am Do (Annahmen, gekennzeichnet: 12 Monteure × 5 Zettel × 3 Minuten) und am Sa die Pflicht aus § 24 WEG (mindestens einmal im Jahr, nur in Deutschland). „Dutzende“, „jeden Abend“, „tagelang“ sind Alltagsbilder, keine Messwerte. Keine Preise, keine Kundenstimmen, keine Datenschutz-Aussagen. Di und Sa ohne Austriazismen.
+Zahlen: nur die Beispielrechnung am Do (Annahmen, gekennzeichnet: 12 Monteure × 5 Zettel × 3 Minuten). „Dutzende“, „jeden Abend“, „tagelang“ sind Alltagsbilder, keine Messwerte. Keine Preise, keine Kundenstimmen, keine Datenschutz-Aussagen. Di und Sa ohne Austriazismen.
 
 ---
 
@@ -293,51 +293,48 @@ Mach den kostenlosen KI-ROI-Check: https://www.flowkraft.at/ki-check/
 
 ## Sa 26.12. · Karussell · Säule 5 Praxisbeispiel · Navy
 
-**Hook:**
-- A: Eigentümerversammlung: Die Sucherei beginnt vorher.
-- B (besser): Eigentümerversammlung vorbereiten? Erst mal tagelang suchen.
-- C: Hausverwaltung: Wo war nochmal der alte Beschluss?
+**Neues Thema (21.12., Daniel: „Samstag ist das gleiche Thema wie Dienstag?“, beides Hausverwaltung):** Tischlerei/Schreinerei: Angebotsanfragen per Mail, das Angebot wird abends von Hand abgetippt.
 
-Sieger der Personas: C (Katrin: „kenn ich aus jeder Versammlung“), übernommen, weil C Betrieb und Problem nennt. Die Eigentümerversammlung steht dafür auf Slide 2.
+**Hook:** Tischlerei: Jede Anfrage wartet tagelang auf dein Angebot.
 
 **Slides (6)**
 
-1. Hook. outline „Hausverwaltung:“, title „Wo war nochmal der alte“, script „Beschluss?“ (Szene `pile` mit folder „Objekt“. Animation: Papiere fallen auf den Stapel, die Lupe sucht, die Schrift steht ab dem ersten Bild.)
-2. Problem und Folge. title „Vor der Eigentümerversammlung alles zum Objekt einzeln“, script „zusammensuchen.“, p „Mails, Angebote, Beschlüsse. Trotzdem fehlt manchmal ein Punkt.“ (Szene `none`. Animation: Mails, Angebote, Beschlüsse fliegen von verschiedenen Seiten herein, dann baut sich der Satz auf.)
-3. num „01“, title „Die KI liest alles zum“, script „Objekt.“, p „Mails, Angebote und das letzte Protokoll.“ (Szene `extract` mit fields „Beschluss“, „Angebot“, „Offene Frage“, file „Offene Punkte“. Animation: Das Blatt wird gescannt, die drei Felder füllen sich nacheinander mit Strichen, keine Werte.)
-4. num „02“, title „Die KI ordnet nach offenen Punkten und baut einen“, script „Entwurf.“, p „Tagesordnung mit den passenden Unterlagen, bereit zum Prüfen.“ (Szene `folders` mit out „Tagesordnung-Entwurf“. Animation: Die Unterlagen fallen in den Ordner „Tagesordnung-Entwurf“.)
-5. Ergebnis. title „Du startest mit einer Übersicht statt mit leerem Blatt und“, script „prüfst.“, p „Rechtlich bewertet die KI nichts.“ (Szene `beforeafter` mit before „Mails suchen“, „Angebote suchen“, „Beschlüsse suchen“, leftTitle „Vorher“, rightTitle „Nachher: prüfen“. Animation: Die drei Suchaufgaben werden nacheinander gestrichen.)
-6. Nächster Schritt. title „Wo sucht dein Büro am“, script „längsten?“, p „Im KI-ROI-Check gehst du das für deine Verwaltung durch.“, cta_instagram „Kommentiere ROI“, cta „KI-ROI-Check auf flowkraft.at“ (Szene `none`. Animation: Die Frage baut sich auf, dann kommt der Button.)
+1. Hook. outline „Tischlerei:“, title „Jede Anfrage wartet tagelang auf dein“, script „Angebot.“ (Szene `pile` mit folder „Anfragen“: Mails fallen auf den Stapel.)
+2. Problem und Folge. title „Maße, Fotos und Wünsche stecken verstreut in jeder“, script „Mail.“, p „Abends tippst du alles ab. Der Kunde wartet.“ (Szene `none`, Text mittig.)
+3. num „01“, title „Die KI liest jede Anfrage und notiert Maße und“, script „Wünsche.“, p „Was fehlt, markiert sie für dich.“ (Szene `extract` mit fields „Maße“, „Holzart“, „Wunschtermin“, file „Anfrage“.)
+4. num „02“, title „Aus deinem Leistungskatalog baut sie einen“, script „Angebotsentwurf.“, p „Mit deinen Positionen und deinen Preisen.“ (Szene `folders` mit out „Angebotsentwurf“.)
+5. Ergebnis. title „Du prüfst, passt den Preis an und“, script „schickst.“, p „Den Preis bestimmst immer du.“ (Szene `beforeafter` mit before „Mails lesen“, „Maße abtippen“, „Positionen suchen“, rightTitle „Nachher: prüfen“.)
+6. Nächster Schritt. title „Wie lange wartet bei dir ein“, script „Angebot?“, p „Im KI-ROI-Check gehst du das mit deinen Zahlen durch.“, cta_instagram „Kommentiere ROI“, cta „KI-ROI-Check auf flowkraft.at“ (Szene `none`, Text mittig.)
 
 **Caption Instagram**
 
-Hausverwaltung: Wo war nochmal der alte Beschluss?
+Tischlerei: Jede Anfrage wartet tagelang auf dein Angebot.
 
-Vor der Eigentümerversammlung suchst du Mails, Angebote und Beschlüsse zum Objekt zusammen. Trotzdem fehlt manchmal ein Punkt.
+Maße, Fotos und Wünsche kommen per Mail, jede Anfrage anders. Abends tippst du alles ins Angebot ab, und der Kunde wartet.
 
-So kann es laufen: Eine KI liest alles zum Objekt und baut einen Entwurf der Tagesordnung mit den Unterlagen. Du prüfst und entscheidest. Rechtlich bewertet die KI nichts.
+So kann es laufen: Eine KI liest jede Anfrage und baut aus deinem Leistungskatalog einen Angebotsentwurf. Was fehlt, markiert sie. Du prüfst, passt den Preis an und schickst. Voraussetzung: Dein Leistungskatalog liegt digital vor.
 
 Ruhige Feiertage.
 
 Kommentiere ROI und du bekommst den Link zum kostenlosen KI-ROI-Check.
 
-#hausverwaltung #eigentümerversammlung #weg #kmu
+#tischlerei #schreinerei #handwerk #kmu
 
 **Caption Facebook**
 
-Hausverwaltung: Wo war nochmal der alte Beschluss?
+Tischlerei: Jede Anfrage wartet tagelang auf dein Angebot.
 
-Vor der Eigentümerversammlung suchst du Mails, Angebote und Beschlüsse zum Objekt zusammen. Trotzdem fehlt manchmal ein Punkt.
+Maße, Fotos und Wünsche kommen per Mail, jede Anfrage anders. Abends tippst du alles ins Angebot ab, und der Kunde wartet.
 
-So kann es laufen: Eine KI liest alles zum Objekt und baut einen Entwurf der Tagesordnung mit den Unterlagen. Du prüfst und entscheidest. Rechtlich bewertet die KI nichts.
+So kann es laufen: Eine KI liest jede Anfrage und baut aus deinem Leistungskatalog einen Angebotsentwurf. Was fehlt, markiert sie. Du prüfst, passt den Preis an und schickst. Voraussetzung: Dein Leistungskatalog liegt digital vor.
 
 Ruhige Feiertage.
 
 Mach den kostenlosen KI-ROI-Check: https://www.flowkraft.at/ki-check/
 
-#hausverwaltung #eigentümerversammlung #weg #kmu
+#tischlerei #schreinerei #handwerk #kmu
 
 **Story:**
-- Etikett: Eigentümerversammlung
-- Problem: Wo war nochmal der alte Beschluss?
-- Nutzen: KI sucht alles zum Objekt, du prüfst die Tagesordnung.
+- Etikett: Tischlerei
+- Problem: Kunden schicken Anfragen per Mail. Dein Angebot dauert Tage.
+- Nutzen: KI baut den Angebotsentwurf aus deinem Katalog. Du prüfst.

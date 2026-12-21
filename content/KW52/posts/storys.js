@@ -19,7 +19,7 @@ window.POST = {
       p: 'KI überträgt die Zettel, dein Büro prüft vor dem Versand.', scene: 'retype', props: { left: 'Stundenzettel', right: 'Rechnung', messy: true, checks: true } },
     { layout: 'top', pack: 300, dy: 760, size: 104, tag: 'Physiopraxis', title: '7:40 Uhr, Absage per', script: 'WhatsApp.',
       p: 'KI bietet den Termin der Warteliste an, du behandelst weiter.', scene: 'calendar', props: { items: ['Absage 9:00', 'Warteliste?', 'Behandlung läuft'] } },
-    { layout: 'top', pack: 300, dy: 560, size: 104, tag: 'Eigentümerversammlung', title: 'Wo war nochmal der alte', script: 'Beschluss?',
-      p: 'KI sucht alles zum Objekt, du prüfst die Tagesordnung.', scene: 'pile', props: { folder: 'Objekt' } },
+    { layout: 'top', pack: 300, dy: 330, size: 104, tag: 'Tischlerei', title: 'Kunden schicken Anfragen per Mail. Dein Angebot dauert', script: 'Tage.',
+      p: 'KI baut den Angebotsentwurf aus deinem Katalog. Du prüfst.', scene: 'folders', props: { out: 'Angebotsentwurf' } },   // 21.12.: neues Sa-Thema
   ],
 };

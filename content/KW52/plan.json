@@ -158,25 +158,27 @@
    "zeit": "18:00",
    "format": "karussell",
    "saeule": "5 Praxisbeispiel",
-   "post": "posts/sa-karussell-versammlung.js",
+   "post": "posts/sa-karussell-angebot.js",
    "texte": "Sa 26.12.",
    "story": 6,
-   "thema": "Musterprojekt Meetingvorbereitung: Eigentümerversammlung vorbereiten, ohne Mails, Angebote und alte Beschlüsse händisch zusammenzutragen",
+   "thema": "Tischlerei/Schreinerei: Angebotsanfragen per Mail, das Angebot wird abends von Hand aus Maßen, Fotos und Wünschen abgetippt",
    "quelle_typ": "eigen",
    "quellen": [],
    "persona_ziel": [
-    "katrin"
+    "harald",
+    "wolfgang"
    ],
-   "hook_idee": "Eigentümerversammlung im Frühjahr. Die Sucherei beginnt schon vorher.",
+   "hook_idee": "Tischlerei: Jede Anfrage wartet tagelang auf dein Angebot.",
    "kernaussage": {
-    "zielkunde": "Inhaberin einer Hausverwaltung mit 9 Mitarbeitern in Deutschland.",
-    "problem": "Vor jeder Eigentümerversammlung suchen wir tagelang Mails, Angebote und alte Beschlüsse zum Objekt zusammen.",
-    "folge": "Die Vorbereitung frisst im Frühjahr ganze Arbeitstage, und trotzdem fehlt in der Versammlung oft ein Punkt.",
-    "loesung": "Im Musterprojekt aus der Weiterbildung liest die KI alle Mails, Angebote und das letzte Protokoll zum Objekt, ordnet sie nach offenen Punkten und bereitet daraus einen Entwurf der Tagesordnung mit Unterlagen vor.",
-    "nutzen": "Du startest die Vorbereitung mit einer fertigen Übersicht statt mit einem leeren Blatt und prüfst nur noch."
+    "zielkunde": "Inhaber einer Tischlerei/Schreinerei mit 8 Mitarbeitern.",
+    "problem": "Anfragen kommen per Mail mit Maßen, Fotos und Wünschen, jede anders; das Angebot tippt der Chef abends von Hand.",
+    "folge": "Angebote bleiben tagelang liegen, und der Kunde wartet.",
+    "loesung": "Eine KI liest jede Anfrage, notiert Maße und Wünsche, markiert Fehlendes und baut aus dem Leistungskatalog einen Angebotsentwurf.",
+    "nutzen": "Du prüfst nur noch, passt den Preis an und schickst das Angebot."
    },
-   "szene_vorschlag": "navy: pile (Hook, folder 'Objekt'), none, extract (fields Beschluss / Angebot / offene Frage, file 'Tagesordnung-Entwurf'), folders (out 'Versammlung'), beforeafter (vorher suchen, nachher prüfen), none (CTA); als Musterprojekt gekennzeichnet, ruhiger Stefanitag-Ton",
-   "linkedin": null
+   "szene_vorschlag": "navy: pile (Anfragen), none, extract (Maße/Holzart/Wunschtermin), folders (Angebotsentwurf), beforeafter, none (CTA)",
+   "linkedin": null,
+   "geaendert": "21.12.2026: Daniel „Samstag ist das gleiche Thema wie Dienstag?“ (beides Hausverwaltung), neues Thema Tischlerei. LinkedIn Firma Mi bleibt beim alten Sa-Karussell (schon eingeplant)."
   }
  ],
  "storys": "posts/storys.js"
