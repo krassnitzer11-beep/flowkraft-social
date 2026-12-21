@@ -233,7 +233,7 @@ Annahmen für einen Elektrobetrieb, nicht gemessen: 12 Monteure × 5 Zettel × 3
 
 Der Ablauf im Bild: Der Monteur fotografiert den Zettel. Eine KI trägt Stunden und Material in den Rechnungsentwurf der Handwerkersoftware ein. Das Büro prüft und schickt die Rechnung raus.
 
-Mit deinen eigenen Zahlen rechnet der KI-ROI-Check. Den KI-ROI-Check findest du über den Link in meinem Profil.
+Mit deinen eigenen Zahlen rechnet der KI-ROI-Check, den Link findest du in meinem Profil.
 
 #elektrobetrieb #handwerk #automatisierung
 
