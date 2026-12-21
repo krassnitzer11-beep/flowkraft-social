@@ -412,5 +412,14 @@
   "runde": 7,
   "persona": "andrea",
   "aenderung": "Nutzen: KI bietet den Termin der Warteliste an (Prüfer)."
+ },
+ {
+  "runde": 9,
+  "post": "Sa",
+  "aenderungen": [
+   "Kanäle: Mail und WhatsApp statt nur Mail (Wolfgang, Story und Slide 2)",
+   "Ziel des Entwurfs genannt: Handwerkersoftware (Harald, Slide 4, Caption, Story)",
+   "Keine Euro-Zahl ergänzt: keine erfundenen Zahlen (CLAUDE.md); Beispielrechnung steht schon am Do"
+  ]
  }
 ]

@@ -300,9 +300,9 @@ Mach den kostenlosen KI-ROI-Check: https://www.flowkraft.at/ki-check/
 **Slides (6)**
 
 1. Hook. outline „Tischlerei:“, title „Jede Anfrage wartet tagelang auf dein“, script „Angebot.“ (Szene `pile` mit folder „Anfragen“: Mails fallen auf den Stapel.)
-2. Problem und Folge. title „Maße, Fotos und Wünsche stecken verstreut in jeder“, script „Mail.“, p „Abends tippst du alles ab. Der Kunde wartet.“ (Szene `none`, Text mittig.)
+2. Problem und Folge. title „Maße, Fotos und Wünsche stecken verstreut in Mails und“, script „WhatsApps.“, p „Abends tippst du alles ab. Der Kunde wartet.“ (Szene `none`, Text mittig.)
 3. num „01“, title „Die KI liest jede Anfrage und notiert Maße und“, script „Wünsche.“, p „Was fehlt, markiert sie für dich.“ (Szene `extract` mit fields „Maße“, „Holzart“, „Wunschtermin“, file „Anfrage“.)
-4. num „02“, title „Aus deinem Leistungskatalog baut sie einen“, script „Angebotsentwurf.“, p „Mit deinen Positionen und deinen Preisen.“ (Szene `folders` mit out „Angebotsentwurf“.)
+4. num „02“, title „Aus deinem Leistungskatalog baut sie einen“, script „Angebotsentwurf.“, p „Direkt in deiner Handwerkersoftware, mit deinen Preisen.“ (Szene `folders` mit out „Angebotsentwurf“.)
 5. Ergebnis. title „Du prüfst, passt den Preis an und“, script „schickst.“, p „Den Preis bestimmst immer du.“ (Szene `beforeafter` mit before „Mails lesen“, „Maße abtippen“, „Positionen suchen“, rightTitle „Nachher: prüfen“.)
 6. Nächster Schritt. title „Wie lange wartet bei dir ein“, script „Angebot?“, p „Im KI-ROI-Check gehst du das mit deinen Zahlen durch.“, cta_instagram „Kommentiere ROI“, cta „KI-ROI-Check auf flowkraft.at“ (Szene `none`, Text mittig.)
 
@@ -310,9 +310,9 @@ Mach den kostenlosen KI-ROI-Check: https://www.flowkraft.at/ki-check/
 
 Tischlerei: Jede Anfrage wartet tagelang auf dein Angebot.
 
-Maße, Fotos und Wünsche kommen per Mail, jede Anfrage anders. Abends tippst du alles ins Angebot ab, und der Kunde wartet.
+Maße, Fotos und Wünsche kommen per Mail und WhatsApp, jede Anfrage anders. Abends tippst du alles ins Angebot ab, und der Kunde wartet.
 
-So kann es laufen: Eine KI liest jede Anfrage und baut aus deinem Leistungskatalog einen Angebotsentwurf. Was fehlt, markiert sie. Du prüfst, passt den Preis an und schickst. Voraussetzung: Dein Leistungskatalog liegt digital vor.
+So kann es laufen: Eine KI liest jede Anfrage und baut aus deinem Leistungskatalog einen Angebotsentwurf in deiner Handwerkersoftware. Was fehlt, markiert sie. Du prüfst, passt den Preis an und schickst. Voraussetzung: Dein Leistungskatalog liegt digital vor.
 
 Ruhige Feiertage.
 
@@ -324,9 +324,9 @@ Kommentiere ROI und du bekommst den Link zum kostenlosen KI-ROI-Check.
 
 Tischlerei: Jede Anfrage wartet tagelang auf dein Angebot.
 
-Maße, Fotos und Wünsche kommen per Mail, jede Anfrage anders. Abends tippst du alles ins Angebot ab, und der Kunde wartet.
+Maße, Fotos und Wünsche kommen per Mail und WhatsApp, jede Anfrage anders. Abends tippst du alles ins Angebot ab, und der Kunde wartet.
 
-So kann es laufen: Eine KI liest jede Anfrage und baut aus deinem Leistungskatalog einen Angebotsentwurf. Was fehlt, markiert sie. Du prüfst, passt den Preis an und schickst. Voraussetzung: Dein Leistungskatalog liegt digital vor.
+So kann es laufen: Eine KI liest jede Anfrage und baut aus deinem Leistungskatalog einen Angebotsentwurf in deiner Handwerkersoftware. Was fehlt, markiert sie. Du prüfst, passt den Preis an und schickst. Voraussetzung: Dein Leistungskatalog liegt digital vor.
 
 Ruhige Feiertage.
 
@@ -336,5 +336,5 @@ Mach den kostenlosen KI-ROI-Check: https://www.flowkraft.at/ki-check/
 
 **Story:**
 - Etikett: Tischlerei
-- Problem: Kunden schicken Anfragen per Mail. Dein Angebot dauert Tage.
-- Nutzen: KI baut den Angebotsentwurf aus deinem Katalog. Du prüfst.
+- Problem: Anfragen kommen per Mail und WhatsApp. Dein Angebot dauert Tage.
+- Nutzen: KI baut den Angebotsentwurf in deiner Software. Du prüfst.
