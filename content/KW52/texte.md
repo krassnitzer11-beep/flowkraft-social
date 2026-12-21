@@ -56,7 +56,7 @@ Mach den kostenlosen KI-ROI-Check: https://www.flowkraft.at/ki-check/
 **Story:**
 - Etikett: Friseursalon
 - Problem: Deine Kundinnen schreiben um 22 Uhr. Du tippst Preise.
-- Nutzen: KI antwortet mit deinen Preisen. Du hast Feierabend.
+- Nutzen: Mit einer Automatisierung antwortet die KI automatisch mit deinen Vorgaben.
 
 ---
 

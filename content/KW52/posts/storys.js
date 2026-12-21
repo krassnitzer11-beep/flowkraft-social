@@ -6,7 +6,7 @@ window.POST = {
   name: 'kw52-story', theme: 'navy',
   slides: [
     { layout: 'top', pack: 300, dy: 300, size: 104, tag: 'Friseursalon', title: 'Deine Kundinnen schreiben um 22 Uhr. Du tippst', script: 'Preise.',
-      p: 'KI antwortet mit deinen Preisen. Du hast Feierabend.', scene: 'chaos',   // Daniel 22.12.: sichtbar, dass Kundinnen schreiben und du als Chefin tippst
+      p: 'Mit einer Automatisierung antwortet die KI automatisch mit deinen Vorgaben.', scene: 'chaos',   // Daniel 22.12.: sichtbar, dass Kundinnen schreiben und du als Chefin tippst
       props: { a: 'WA', aLabel: 'WhatsApp', b: 'IG', bLabel: 'Instagram', count: true, badge: false } },
     { layout: 'top', pack: 300, dy: 750, size: 104, tag: 'Hausverwaltung', title: 'Alle Mieter fragen nach dem', script: 'Notdienst.',
       p: 'KI entwirft die Antwort, dein Team prüft und sendet.', scene: 'dochub', props: { sources: ['Mieter-Mail', 'Mieter-Mail', 'Mieter-Mail'] } },
