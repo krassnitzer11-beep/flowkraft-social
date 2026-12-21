@@ -5,6 +5,8 @@
  "grund": "",
  "score_verlauf": [
   6.0,
+  7.0,
+  6.0,
   7.0
  ],
  "runden": [
@@ -50,6 +52,42 @@
      "persona": "wolfgang",
      "einwand": "Kunden wollen anrufen, nicht nur angeschrieben werden.",
      "aenderung": "Nutzen: „Du schraubst weiter. Anrufen dürfen deine Kunden trotzdem.“"
+    }
+   ]
+  },
+  {
+   "runde": 5,
+   "schnitt_handlung": 6.0,
+   "scores": {
+    "wolfgang": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 8,
+     "relevanz": 8,
+     "vertrauen": 6,
+     "handlung": 6
+    }
+   },
+   "aenderungsgrund": []
+  },
+  {
+   "runde": 6,
+   "schnitt_handlung": 7.0,
+   "scores": {
+    "wolfgang": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 8,
+     "relevanz": 9,
+     "vertrauen": 6,
+     "handlung": 7
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Mi",
+     "art": "story",
+     "runde": 6,
+     "persona": "wolfgang",
+     "aenderung": "Problem ist jetzt der Ärger (Telefon klingelt dauernd), WhatsApp steht im Nutzen."
     }
    ]
   }

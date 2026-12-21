@@ -1,27 +1,24 @@
-// Storys Mo–Sa (Slide-Nummer = story aus plan.json) · Format Daniel 14.12.2026: Etikett (tag), Problem groß (title + letztes Wort als script),
-// darunter Folge, Lösung, Nutzen als steps. Alles wörtlich aus der **Story:**-Zeile des Tages in texte.md, linksbündig, mittig, keine ROI-Zeile, kein cta.
-// Ohne Szene: Alle passenden Szenen sind in den Posts der Woche schon vergeben, eine zweite Verwendung verbietet die Abwechslungsregel.
-// Story 5 (Fr): NICHT freigegeben (persona-check „manuell prüfen“), steht nur als Platzhalter mit dem Text aus texte.md drin, damit die Nummern stimmen. Wird nicht gerendert.
+// Storys Mo–Sa (Slide-Nummer = story aus plan.json). NEUES Format (Daniel, 21.12.2026: „zu viel Text oben, komprimieren und immer eine schöne Motion Graphic“):
+// Etikett (tag), Problem groß (title + script), eine Zeile Nutzen (p), darunter die Motion Graphic des Tagesposts. Keine ROI-Zeile, kein cta.
+// Abwechslung: die Story darf die Szene ihres eigenen Tagesposts wiederverwenden (gleiche Geschichte), sonst keine Wiederholung.
+// Texte wörtlich aus der **Story:**-Zeile des Tages in texte.md.
 window.POST = {
   name: 'kw52-story', theme: 'navy',
   slides: [
-    { layout: 'center', middle: true, size: 104, tag: 'Preisfragen nach Ladenschluss',   // KW-52-Korrektur: Trennung nach „Strähnen-“, nur „Preisen.“ als Schmuckwort (scriptBreak: Zeilenumbruch statt Leerzeichen, Zeichenfolge unverändert)
-      title: 'Salon zu. Kundinnen fragen per WhatsApp nach Strähnen-', script: 'Preisen.', scriptBreak: true, scene: 'none',
-      steps: [['Folge', 'Du tippst bis 22 Uhr dieselben Antworten.'], ['Lösung', 'KI antwortet mit deinen festgelegten Sätzen, sammelt Terminwünsche.'], ['Nutzen', 'Morgens bestätigst du jeden Termin selbst, in einem Durchgang.']] },
-    { layout: 'center', middle: true, size: 104, tag: 'Hausverwaltung vor Weihnachten',
-      title: 'Dutzende Mieter fragen: Wer hilft, wenn die Heizung', script: 'ausfällt?', scene: 'none',
-      steps: [['Folge', 'Sachbearbeiterinnen tippen dieselbe Antwort, Dringendes bleibt liegen.'], ['Lösung', 'KI entwirft Notdienstantworten aus der Software, nur mit Auftragsverarbeitungsvertrag.'], ['Nutzen', 'Sachbearbeiterinnen prüfen und senden, Dringendes kommt wieder dran.']] },
-    { layout: 'center', middle: true, size: 104, tag: 'Statusanrufe in der Werkstatt',
-      title: 'Kunden rufen dauernd an: Ist mein Auto', script: 'fertig?', scene: 'none',
-      steps: [['Folge', 'Du wirst ständig unter dem Auto hervorgeholt.'], ['Lösung', 'WhatsApp bei fertig, KI beantwortet Nachfragen aus der Werkstattsoftware.'], ['Nutzen', 'Du schraubst weiter. Anrufen dürfen deine Kunden trotzdem.']] },
-    { layout: 'center', middle: true, size: 104, tag: 'Lieferantenrechnung ungeprüft',
-      title: 'Elektrobetrieb: Im Büro fehlt die Zeit, Rabatte', script: 'nachzuprüfen.', scene: 'none',
-      steps: [['Folge', 'Falsche Preise zahlst du einfach mit.'], ['Lösung', 'KI vergleicht jede Rechnung mit der Bestellung, markiert Abweichungen.'], ['Nutzen', 'Deine Bürokraft schaut nur markierte Rechnungen an.']] },
-    { layout: 'center', middle: true, size: 104, tag: 'Absage in der Physiopraxis',   // Story 5 (Fr): nicht freigegeben, Platzhalter
-      title: 'Patient sagt um 7:40 per WhatsApp', script: 'ab.', scene: 'none',
-      steps: [['Folge', 'Du behandelst, die Stunde bleibt leer.'], ['Lösung', 'KI trägt den Termin aus, schreibt nur Patienten mit Zustimmung.'], ['Nutzen', 'Du legst fest, wer angeschrieben wird, und behandelst weiter.']] },
-    { layout: 'center', middle: true, size: 104, tag: 'Musterprojekt Eigentümerversammlung',
-      title: 'Hausverwaltung sucht Mails, Angebote und Beschlüsse zum Objekt', script: 'zusammen.', scene: 'none',
-      steps: [['Folge', 'Tagelange Vorbereitung, trotzdem fehlt manchmal ein Punkt.'], ['Lösung', 'KI liest alles zum Objekt, entwirft die Tagesordnung zum Prüfen.'], ['Nutzen', 'Du startest mit Übersicht und entscheidest, was draufkommt.']] },
+    { layout: 'top', pack: 300, dy: 700, size: 104, tag: 'Friseursalon', title: '22 Uhr, und du tippst noch', script: 'Preise.',
+      p: 'KI antwortet mit deinen Sätzen. Du hast Feierabend.', scene: 'feierabend' },
+    { layout: 'top', pack: 300, dy: 750, size: 104, tag: 'Hausverwaltung', title: 'Alle Mieter fragen nach dem', script: 'Notdienst.',
+      p: 'KI entwirft die Antwort, dein Team prüft und sendet.', scene: 'dochub', props: { sources: ['Mieter-Mail', 'Mieter-Mail', 'Mieter-Mail'] } },
+    { layout: 'top', pack: 300, dy: 330, size: 104, tag: 'KFZ-Werkstatt', title: 'Ist mein Auto fertig? Das Telefon klingelt', script: 'dauernd.',
+      p: 'Kunde bekommt automatisch WhatsApp, du schraubst weiter.', scene: 'zuerst',
+      props: { a: 'Auftrag fertig', b: 'Kunde', reach: true, msg: 'Dein Auto ist fertig',
+        icon: '<path d="M15 3.5a4.5 4.5 0 0 0-4.6 5.9L3.8 16a2.1 2.1 0 0 0 3 3l6.6-6.6A4.5 4.5 0 0 0 19.3 7l-2.8 2.8-2.6-.7-.7-2.6Z"/>',
+        iconB: '<rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M9.5 8.5h5M9.5 12h3.5"/><path d="M11 18.5h2"/>' } },
+    { layout: 'top', pack: 300, dy: 250, size: 104, tag: 'Elektrobetrieb', title: 'Dein Büro tippt jeden Freitag Stundenzettel', script: 'ab.',
+      p: 'KI überträgt die Zettel, dein Büro prüft vor dem Versand.', scene: 'retype', props: { left: 'Stundenzettel', right: 'Rechnung', messy: true, checks: true } },
+    { layout: 'top', pack: 300, dy: 760, size: 104, tag: 'Physiopraxis', title: '7:40 Uhr, Absage per', script: 'WhatsApp.',
+      p: 'KI bietet den Termin der Warteliste an, du behandelst weiter.', scene: 'calendar', props: { items: ['Absage 9:00', 'Warteliste?', 'Behandlung läuft'] } },
+    { layout: 'top', pack: 300, dy: 560, size: 104, tag: 'Eigentümerversammlung', title: 'Wo war nochmal der alte', script: 'Beschluss?',
+      p: 'KI sucht alles zum Objekt, du prüfst die Tagesordnung.', scene: 'pile', props: { folder: 'Objekt' } },
   ],
 };

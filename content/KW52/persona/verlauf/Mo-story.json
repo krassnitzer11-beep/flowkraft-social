@@ -5,6 +5,8 @@
  "grund": "",
  "score_verlauf": [
   6.0,
+  7.0,
+  6.0,
   7.0
  ],
  "runden": [
@@ -42,6 +44,42 @@
      "persona": "sabine",
      "einwand": "Unklar, wer antwortet und ob Kundinnen persönlich angesprochen bleiben.",
      "aenderung": "Lösung: „KI antwortet mit deinen festgelegten Sätzen“, Nutzen: „Morgens bestätigst du jeden Termin selbst“."
+    }
+   ]
+  },
+  {
+   "runde": 5,
+   "schnitt_handlung": 6.0,
+   "scores": {
+    "sabine": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 8,
+     "relevanz": 8,
+     "vertrauen": 6,
+     "handlung": 6
+    }
+   },
+   "aenderungsgrund": []
+  },
+  {
+   "runde": 6,
+   "schnitt_handlung": 7.0,
+   "scores": {
+    "sabine": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 9,
+     "relevanz": 8,
+     "vertrauen": 6,
+     "handlung": 7
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Mo",
+     "art": "story",
+     "runde": 6,
+     "persona": "sabine",
+     "aenderung": "Nutzen sagt jetzt, dass die KI mit deinen Sätzen antwortet."
     }
    ]
   }

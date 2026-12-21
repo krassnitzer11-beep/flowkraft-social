@@ -1,3 +1,4 @@
+// 21.12.2026 (Daniel: Slide 1 nicht aussagekräftig): Hook nennt jetzt Betrieb, Uhrzeit, Kanal und Problem.
 // Mo 21.12. · Karussell · Säule 1 Zeitfresser · Navy · Texte wörtlich aus texte.md „## Mo 21.12.“
 // Szenen wie in texte.md: chaos, none, mailscan, faecher, feierabend, none.
 // Hinweis: chaos, mailscan, faecher und feierabend liefen auch in KW 51; für Nachrichten-Flut, Erkennen, Vorsortieren und Feierabend
@@ -7,7 +8,7 @@
 window.POST = {
   name: 'kw52-mo-salonfragen', theme: 'navy', label: 'ZEITFRESSER',
   slides: [
-    { hook: true, first: 'text', layout: 'top', size: 140, outline: 'Salon zu, 22 Uhr:', title: 'Was kosten', script: 'Strähnen?',
+    { hook: true, first: 'text', layout: 'top', size: 140, outline: '22 Uhr:', title: 'Salonkundinnen fragen per WhatsApp', script: 'Preise.',
       scene: 'chaos', props: { a: 'WA', aLabel: 'WhatsApp', b: 'IG', bLabel: 'Instagram', count: false, badge: false } },
     { layout: 'center', title: 'Du sitzt bis 22 Uhr am Handy und tippst dieselben', script: 'Antworten.',
       p: 'Was kosten Strähnen? Vor Silvester noch was frei?', scene: 'none' },
@@ -18,7 +19,7 @@ window.POST = {
       props: { trays: ['Beantwortet', 'Terminwunsch', 'Für dich'], hot: 1, inbox: 'Eingang' } },
     { layout: 'side', title: 'Am Abend bleibt das Handy liegen. Du hast', script: 'Feierabend.',
       p: 'Morgens bestätigst du alle Terminwünsche in einem Durchgang.', scene: 'feierabend' },
-    { layout: 'bottom', title: 'Lohnt sich das für deinen', script: 'Salon?',
+    { layout: 'center', middle: true, title: 'Lohnt sich das für deinen', script: 'Salon?',
       p: 'Der KI-ROI-Check fragt deine eigenen Zahlen ab.',
       cta_instagram: 'Kommentiere ROI', cta: 'KI-ROI-Check auf flowkraft.at', scene: 'none' },
   ],

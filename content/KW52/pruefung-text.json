@@ -1,17 +1,122 @@
 [
-  {"tag": "Mo", "art": "instagram_post", "ok": true, "grund": "", "ton": 7},
-  {"tag": "Mo", "art": "story", "ok": true, "grund": "", "ton": 7},
-  {"tag": "Di", "art": "instagram_post", "ok": true, "grund": "", "ton": 7},
-  {"tag": "Di", "art": "story", "ok": true, "grund": "", "ton": 7},
-  {"tag": "Di", "art": "linkedin", "ok": true, "grund": "", "ton": 7},
-  {"tag": "Mi", "art": "instagram_post", "ok": true, "grund": "", "ton": 8},
-  {"tag": "Mi", "art": "story", "ok": true, "grund": "", "ton": 7},
-  {"tag": "Mi", "art": "linkedin_firma", "ok": true, "grund": "", "ton": 7},
-  {"tag": "Do", "art": "instagram_post", "ok": true, "grund": "", "ton": 7},
-  {"tag": "Do", "art": "story", "ok": true, "grund": "", "ton": 7},
-  {"tag": "Do", "art": "linkedin", "ok": true, "grund": "", "ton": 7},
-  {"tag": "Fr", "art": "instagram_post", "ok": false, "grund": "Aussage kommt nicht an: Die Caption nennt den Nutzen nirgends, Andrea versteht nur Zustimmung und Kontrolle; nach „Wer zuerst zusagt, wird eingetragen.“ den Satz „Du behandelst weiter und telefonierst in der Pause niemandem hinterher.“ einfügen und zum Ausgleich „mit deinem Text“, „in Ruhe“ streichen sowie „Auf der Liste steht nur, wer der WhatsApp zugestimmt hat.“ kürzen, damit es bei höchstens 150 Wörtern bleibt.", "ton": 6, "ton_stellen": ["„Auf der Liste steht nur, wer zugestimmt hat, per WhatsApp angefragt zu werden. Wen du draufsetzt, legst du fest, und auf Wunsch gibst du jede Nachricht per Klick frei.“: Absicherungsblock verdrängt den Nutzen"]},
-  {"tag": "Fr", "art": "story", "ok": false, "grund": "Aussage kommt nicht an: Die Warteliste fehlt, ohne Post bleibt unklar, wen die KI wozu anschreibt, und der Nutzen ist Kontrolle statt Entlastung; Lösung ändern in „KI trägt den Termin aus, schreibt deiner Warteliste mit Zustimmung.“ und Nutzen in „Du behandelst weiter und telefonierst niemandem hinterher.“", "ton": 6, "ton_stellen": ["„schreibt nur Patienten mit Zustimmung“: Warteliste und Zweck fehlen", "„Du legst fest, wer angeschrieben wird“: Absicherung statt Nutzen"]},
-  {"tag": "Sa", "art": "instagram_post", "ok": true, "grund": "", "ton": 7},
-  {"tag": "Sa", "art": "story", "ok": true, "grund": "", "ton": 7}
+ {
+  "tag": "Mo",
+  "art": "instagram_post",
+  "ok": true,
+  "grund": "",
+  "ton": 7,
+  "ton_stellen": []
+ },
+ {
+  "tag": "Mo",
+  "art": "story",
+  "ok": true,
+  "grund": "",
+  "ton": 7,
+  "ton_stellen": []
+ },
+ {
+  "tag": "Di",
+  "art": "instagram_post",
+  "ok": true,
+  "grund": "",
+  "ton": 7,
+  "ton_stellen": []
+ },
+ {
+  "tag": "Di",
+  "art": "story",
+  "ok": true,
+  "grund": "",
+  "ton": 7,
+  "ton_stellen": []
+ },
+ {
+  "tag": "Di",
+  "art": "linkedin",
+  "ok": true,
+  "grund": "",
+  "ton": 7,
+  "ton_stellen": []
+ },
+ {
+  "tag": "Mi",
+  "art": "instagram_post",
+  "ok": true,
+  "grund": "",
+  "ton": 8,
+  "ton_stellen": []
+ },
+ {
+  "tag": "Mi",
+  "art": "story",
+  "ok": true,
+  "grund": "",
+  "ton": 7,
+  "ton_stellen": []
+ },
+ {
+  "tag": "Mi",
+  "art": "linkedin_firma",
+  "ok": true,
+  "grund": "",
+  "ton": 7,
+  "ton_stellen": []
+ },
+ {
+  "tag": "Do",
+  "art": "instagram_post",
+  "ok": true,
+  "grund": "",
+  "ton": 7,
+  "ton_stellen": []
+ },
+ {
+  "tag": "Do",
+  "art": "story",
+  "ok": true,
+  "grund": "",
+  "ton": 7,
+  "ton_stellen": []
+ },
+ {
+  "tag": "Do",
+  "art": "linkedin",
+  "ok": true,
+  "grund": "",
+  "ton": 7,
+  "ton_stellen": []
+ },
+ {
+  "tag": "Fr",
+  "art": "instagram_post",
+  "ok": true,
+  "grund": "",
+  "ton": 7,
+  "ton_stellen": []
+ },
+ {
+  "tag": "Fr",
+  "art": "story",
+  "ok": true,
+  "grund": "",
+  "ton": 7,
+  "ton_stellen": []
+ },
+ {
+  "tag": "Sa",
+  "art": "instagram_post",
+  "ok": true,
+  "grund": "",
+  "ton": 7,
+  "ton_stellen": []
+ },
+ {
+  "tag": "Sa",
+  "art": "story",
+  "ok": true,
+  "grund": "",
+  "ton": 7,
+  "ton_stellen": []
+ }
 ]

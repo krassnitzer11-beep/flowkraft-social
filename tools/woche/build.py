@@ -3,7 +3,7 @@
 
   python3 tools/woche/build.py content/KW48 [--nur Mo Di]
 
-Reel      -> Drohnenflug 9:16 (Instagram, Facebook) + Titelbild; für LinkedIn zusätzlich 4:5 aus den Karussell-Slides
+Reel      -> gerade 9:16-Slides mit F-Ball-Übergang (Instagram, Facebook) + Titelbild (seit 21.12.2026, vorher Drohnenflug); für LinkedIn zusätzlich 4:5 aus den Karussell-Slides
 Karussell -> Video-Slides (Instagram) + Endbilder als Galerie (Facebook)
 Post      -> Standbild (Instagram, Facebook 1080) + HD-Standbild 2160 (LinkedIn)
 Storys    -> je ein Video pro Slide
@@ -46,8 +46,11 @@ for p in plan["posts"]:
     if p.get("linkedin"): m["linkedin_text_ok"], m["linkedin_grund"] = GATE["linkedin"][p["tag"]]
     if p.get("linkedin_firma"): m["linkedin_firma_text_ok"], m["linkedin_firma_grund"] = GATE["linkedin_firma"][p["tag"]]
     if p["format"] == "reel":
-        run(SKILL / "flight.py", src, "--out", d, "--keep", d / "_ebenen", "--kanal", "instagram")
-        v = next(d.glob("*-flug.mp4")); cover = d / "cover.jpg"
+        # Daniel 21.12.2026: kein Drohnenflug mehr (schief, angeschnitten, Text und Grafik getrennt). Reel = gerade 9:16-Slides,
+        # Text und Motion Graphic zusammen, F-Ball als Übergang (render.py --format reel). flight.py bleibt im Skill, wird aber nicht mehr benutzt.
+        for alt in d.glob("*-flug.mp4"): alt.unlink()
+        run(SKILL / "render.py", src, "--out", d, "--format", "reel", "--kanal", "instagram")
+        v = next(d.glob("*-reel.mp4")); cover = d / "cover.jpg"
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-sseof", "-0.1", "-i", str(v), "-frames:v", "1", "-q:v", "2", str(cover)], check=True)
         # LinkedIn-Fassung 4:5: Slides als Karussell-Videos, aneinandergehängt
         li = d / "linkedin"; li.mkdir(exist_ok=True)

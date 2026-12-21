@@ -46,11 +46,11 @@ def pruefe_text(text, kanal):
     if len(ht) > k.get("hashtags_max", 5): harte.append({"regel": f"zu viele Hashtags ({len(ht)}, erlaubt {k.get('hashtags_max', 5)})", "fund": " ".join(ht)})
     if any(h != h.lower() for h in ht): warn.append({"regel": "Hashtags klein schreiben", "fund": " ".join(h for h in ht if h != h.lower())})
     if k.get("woerter_hart_max") and n > k["woerter_hart_max"]:
-        harte.append({"regel": f"zu viel Text ({n} Wörter, erlaubt {k['woerter_hart_max']}: Etikett, Problem, Folge, Lösung, Nutzen kurz)", "fund": text[:60] + "…"})
+        harte.append({"regel": f"zu viel Text ({n} Wörter, erlaubt {k['woerter_hart_max']}: Etikett, Problem, Nutzen kurz)", "fund": text[:60] + "…"})
     if kanal == "story":
-        # Story = Reel-Aufbau komprimiert (Daniel 14.12.2026): Etikett, Problem, Folge, Lösung, Nutzen, je eine kurze Zeile
-        teile = dict(re.findall(r"(?m)^(Etikett|Problem|Folge|Lösung|Nutzen):\s*(.+)$", text))
-        for f in ("Etikett", "Problem", "Folge", "Lösung", "Nutzen"):
+        # Story komprimiert (Daniel 21.12.2026, ersetzt 14.12.): Etikett, Problem, Nutzen, je eine kurze Zeile, dazu eine Motion Graphic
+        teile = dict(re.findall(r"(?m)^(Etikett|Problem|Nutzen):\s*(.+)$", text))
+        for f in ("Etikett", "Problem", "Nutzen"):
             if f not in teile: harte.append({"regel": f"Story ohne Zeile „{f}“", "fund": text[:60]})
         for f, v in teile.items():
             grenze = 4 if f == "Etikett" else 10

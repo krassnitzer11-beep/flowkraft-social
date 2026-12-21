@@ -21,14 +21,15 @@
    "urteil": "freigeben",
    "freigegeben": true,
    "grund": "",
-   "schnitt_handlung": 8.0,
-   "ueberarbeitungen": 1,
+   "schnitt_handlung": 7.0,
+   "ueberarbeitungen": 5,
    "pruefer": {
     "tag": "Mo",
     "art": "instagram_post",
     "ok": true,
     "grund": "",
-    "ton": 7
+    "ton": 7,
+    "ton_stellen": []
    },
    "hook": {
     "sieger": "A",
@@ -103,6 +104,50 @@
        "zielkunde": true
       }
      ]
+    },
+    {
+     "runde": 5,
+     "schnitt_handlung": 7.0,
+     "reaktionen": [
+      {
+       "persona": "Salon-Sabine",
+       "id": "sabine",
+       "erste_reaktion": "Genau mein Abend: Kundinnen schreiben um 22 Uhr, und ich tippe Preise vom Sofa.",
+       "aufmerksamkeit": 8,
+       "verstaendnis": 8,
+       "relevanz": 9,
+       "vertrauen": 6,
+       "handlung": 7,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Die Kundin merkt, dass eine KI schreibt, und dann klingt es nicht mehr nach meinem Salon.",
+       "was_fehlt": "Ein Satz, dass die Antworten mit meinen Sätzen und in meinem Ton kommen.",
+       "verbesserung": "Auf Slide 3 sagen: Die KI schreibt mit deinen festgelegten Sätzen, du bestimmst, was sie darf.",
+       "verstanden_als": "Salon-Anfragen per WhatsApp am Abend: Eine KI antwortet aus meiner Preisliste, Termine bestätige ich morgens, und ich habe Feierabend.",
+       "zielkunde": true
+      }
+     ]
+    },
+    {
+     "runde": 6,
+     "schnitt_handlung": 7.0,
+     "reaktionen": [
+      {
+       "persona": "Salon-Sabine",
+       "id": "sabine",
+       "erste_reaktion": "22 Uhr, Salon, Preisfragen: genau mein Abend.",
+       "aufmerksamkeit": 9,
+       "verstaendnis": 8,
+       "relevanz": 9,
+       "vertrauen": 6,
+       "handlung": 7,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Meine älteren Kundinnen wollen vielleicht keine KI-Antwort, und ob es noch nach meinem Salon klingt, sehe ich nicht.",
+       "was_fehlt": "Dass ich bestimme, was die KI sagt, und dass Fragen außerhalb meiner Liste bei mir landen.",
+       "verbesserung": "Ein Satz: Du entscheidest, was die KI schreibt, und alles, was nicht in deiner Liste steht, landet bei dir.",
+       "verstanden_als": "Kundinnen fragen abends Preise per WhatsApp, eine KI antwortet aus meiner Liste mit meinen Sätzen, und morgens bestätige ich die Termine.",
+       "zielkunde": true
+      }
+     ]
     }
    ]
   },
@@ -113,13 +158,14 @@
    "freigegeben": true,
    "grund": "",
    "schnitt_handlung": 7.0,
-   "ueberarbeitungen": 1,
+   "ueberarbeitungen": 5,
    "pruefer": {
     "tag": "Mo",
     "art": "story",
     "ok": true,
     "grund": "",
-    "ton": 7
+    "ton": 7,
+    "ton_stellen": []
    },
    "hook": null,
    "aenderungen": [
@@ -130,6 +176,13 @@
      "persona": "sabine",
      "einwand": "Unklar, wer antwortet und ob Kundinnen persönlich angesprochen bleiben.",
      "aenderung": "Lösung: „KI antwortet mit deinen festgelegten Sätzen“, Nutzen: „Morgens bestätigst du jeden Termin selbst“."
+    },
+    {
+     "tag": "Mo",
+     "art": "story",
+     "runde": 6,
+     "persona": "sabine",
+     "aenderung": "Nutzen sagt jetzt, dass die KI mit deinen Sätzen antwortet."
     }
    ],
    "runden": [
@@ -176,6 +229,50 @@
        "zielkunde": true
       }
      ]
+    },
+    {
+     "runde": 5,
+     "schnitt_handlung": 6.0,
+     "reaktionen": [
+      {
+       "persona": "Salon-Sabine",
+       "id": "sabine",
+       "erste_reaktion": "Kurz und klar: Salon, 22 Uhr, Preise tippen, das erkenne ich sofort.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 8,
+       "relevanz": 8,
+       "vertrauen": 6,
+       "handlung": 6,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Die Story sagt nicht, ob ich oder die KI antworte.",
+       "was_fehlt": "Dass es meine Preisliste und meine Sätze sind.",
+       "verbesserung": "Nutzen: „KI antwortet mit deinen Sätzen aus deiner Preisliste. Du hast Feierabend.“",
+       "verstanden_als": "Um 22 Uhr tippe ich noch Preise, eine KI antwortet aus meiner Preisliste, und ich habe Feierabend.",
+       "zielkunde": true
+      }
+     ]
+    },
+    {
+     "runde": 6,
+     "schnitt_handlung": 7.0,
+     "reaktionen": [
+      {
+       "persona": "Salon-Sabine",
+       "id": "sabine",
+       "erste_reaktion": "Kurz und klar. Die Antwort kommt mit meinen Sätzen, das beruhigt mich.",
+       "aufmerksamkeit": 8,
+       "verstaendnis": 9,
+       "relevanz": 8,
+       "vertrauen": 6,
+       "handlung": 7,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Ob die Kundin merkt, dass eine KI antwortet, bleibt offen.",
+       "was_fehlt": "Für die Story nichts Wesentliches, das Detail steht im Post.",
+       "verbesserung": "Passt so.",
+       "verstanden_als": "Um 22 Uhr tippe ich Preise, die KI antwortet mit meinen Sätzen, und ich habe Feierabend.",
+       "zielkunde": true
+      }
+     ]
     }
    ]
   },
@@ -186,13 +283,14 @@
    "freigegeben": true,
    "grund": "",
    "schnitt_handlung": 7.0,
-   "ueberarbeitungen": 2,
+   "ueberarbeitungen": 5,
    "pruefer": {
     "tag": "Di",
     "art": "instagram_post",
     "ok": true,
     "grund": "",
-    "ton": 7
+    "ton": 7,
+    "ton_stellen": []
    },
    "hook": {
     "sieger": "C",
@@ -221,6 +319,13 @@
      "persona": "katrin",
      "einwand": "Wo die Mieterdaten verarbeitet werden, steht nur als Frage da, nicht als Antwort.",
      "aenderung": "Statt drei offener Fragen zwei feste Regeln der Verwaltung in beiden Captions: ohne Klick der Sachbearbeiterin keine Antwort, Verantwortung bei ihr; ohne Auftragsverarbeitungsvertrag startet nichts. Station 4 zeigt zusätzlich „Ohne ihren Klick geht keine Antwort raus.“ Eine Zusage zum Speicherort nicht umgesetzt: wäre eine Datenschutz-Aussage ohne Beleg."
+    },
+    {
+     "tag": "Di",
+     "art": "instagram_post",
+     "runde": 6,
+     "persona": "katrin",
+     "aenderung": "Captions: Wo die Mieterdaten verarbeitet werden, wird vorher schriftlich festgelegt."
     }
    ],
    "runden": [
@@ -289,6 +394,50 @@
        "zielkunde": true
       }
      ]
+    },
+    {
+     "runde": 5,
+     "schnitt_handlung": 6.0,
+     "reaktionen": [
+      {
+       "persona": "Verwaltungs-Katrin",
+       "id": "katrin",
+       "erste_reaktion": "Mieteranfragen und Notdienst, genau mein Büro. Aber wo liegen die Daten?",
+       "aufmerksamkeit": 8,
+       "verstaendnis": 8,
+       "relevanz": 9,
+       "vertrauen": 5,
+       "handlung": 6,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Wo die Mieterdaten verarbeitet werden und welche Software angebunden wird, steht nirgends, und wer bei einem falschen Entwurf haftet, auch nicht.",
+       "was_fehlt": "Ein Satz zum Ort der Datenverarbeitung, der vor dem Start mit der Verwaltung festgelegt wird.",
+       "verbesserung": "Voraussetzung ergänzen: Wo die Mieterdaten verarbeitet werden, wird vor dem Start schriftlich festgelegt.",
+       "verstanden_als": "Eine KI entwirft Notdienstantworten aus der Verwaltungssoftware, die Sachbearbeiterin prüft und sendet, und ohne Auftragsverarbeitungsvertrag startet nichts.",
+       "zielkunde": true
+      }
+     ]
+    },
+    {
+     "runde": 6,
+     "schnitt_handlung": 7.0,
+     "reaktionen": [
+      {
+       "persona": "Verwaltungs-Katrin",
+       "id": "katrin",
+       "erste_reaktion": "Der Ort der Mieterdaten steht jetzt in der Caption, das war mein Punkt.",
+       "aufmerksamkeit": 8,
+       "verstaendnis": 8,
+       "relevanz": 9,
+       "vertrauen": 6,
+       "handlung": 7,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Dass der Anbieter den deutschen Markt und DATEV kennt, steht nirgends.",
+       "was_fehlt": "Ein Satz, dass die Anbindung für den deutschen Markt geprüft ist.",
+       "verbesserung": "Vor dem Start wird geklärt, welche Software angebunden wird, wo die Daten liegen und ob der Anbieter DATEV kennt.",
+       "verstanden_als": "Eine KI entwirft die Notdienstantwort aus meiner Verwaltungssoftware, mein Team prüft und sendet, und vorab wird schriftlich festgelegt, wo die Mieterdaten liegen.",
+       "zielkunde": true
+      }
+     ]
     }
    ]
   },
@@ -299,13 +448,14 @@
    "freigegeben": true,
    "grund": "",
    "schnitt_handlung": 7.0,
-   "ueberarbeitungen": 3,
+   "ueberarbeitungen": 5,
    "pruefer": {
     "tag": "Di",
     "art": "linkedin",
     "ok": true,
     "grund": "",
-    "ton": 7
+    "ton": 7,
+    "ton_stellen": []
    },
    "hook": null,
    "aenderungen": [
@@ -356,6 +506,13 @@
      "persona": "harald",
      "einwand": "Handwerk nur als angehängter Satz, kein Bezug zum Betrieb.",
      "aenderung": "Eigener kurzer Absatz als Szene: Kunde mailt, wann der Monteur kommt, KI liest den Auftrag und entwirft die Antwort mit dem geplanten Termin, das Büro prüft und sendet. Zahl nicht umgesetzt: keine belegte Zahl."
+    },
+    {
+     "tag": "Di",
+     "art": "linkedin",
+     "runde": 6,
+     "persona": "katrin",
+     "aenderung": "Dritte Bedingung: Ort der Datenverarbeitung schriftlich festgelegt."
     }
    ],
    "runden": [
@@ -510,6 +667,82 @@
        "zielkunde": true
       }
      ]
+    },
+    {
+     "runde": 5,
+     "schnitt_handlung": 6.5,
+     "reaktionen": [
+      {
+       "persona": "Verwaltungs-Katrin",
+       "id": "katrin",
+       "erste_reaktion": "Die zwei Bedingungen helfen, aber der Ort der Datenverarbeitung fehlt weiter.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 8,
+       "relevanz": 9,
+       "vertrauen": 6,
+       "handlung": 6,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Der Ort der Mieterdaten fehlt, der Auftragsverarbeitungsvertrag allein beantwortet das nicht.",
+       "was_fehlt": "Eine dritte Bedingung zum Ort der Datenverarbeitung.",
+       "verbesserung": "Dritte Bedingung ergänzen: Wo die Mieterdaten verarbeitet werden, ist vor dem Start schriftlich festgelegt.",
+       "verstanden_als": "Eine KI bereitet Mieteranfragen mit dem Notdienst aus der Software vor, die Sachbearbeiterin sendet, und Anbindung und Auftragsverarbeitung werden vorab geklärt.",
+       "zielkunde": true
+      },
+      {
+       "persona": "Handwerks-Harald",
+       "id": "harald",
+       "erste_reaktion": "Hausverwaltung ist nicht meine Branche, aber Kundenanfragen aus der Software kenne ich.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 7,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 7,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Es gibt kein Beispiel aus dem Handwerk und keine Zahl, ich weiß nicht, was das bei mir bringt.",
+       "was_fehlt": "Ein Satz für Handwerksanfragen, etwa der Termin des Monteurs, und ob das mit meiner Branchensoftware und BMD läuft.",
+       "verbesserung": "Einen Satz für Handwerk ergänzen: Kunde fragt nach dem Monteur, die KI entwirft aus dem Auftrag, das Büro prüft und sendet.",
+       "verstanden_als": "Standardanfragen bekommen einen Entwurf aus der Software, das Büro prüft und sendet, und die Anbindung wird vorher geprüft.",
+       "zielkunde": true
+      }
+     ]
+    },
+    {
+     "runde": 6,
+     "schnitt_handlung": 7.0,
+     "reaktionen": [
+      {
+       "persona": "Verwaltungs-Katrin",
+       "id": "katrin",
+       "erste_reaktion": "Die dritte Bedingung ist drin, der Ort der Daten ist festgelegt. Das will ich lesen.",
+       "aufmerksamkeit": 8,
+       "verstaendnis": 8,
+       "relevanz": 9,
+       "vertrauen": 7,
+       "handlung": 7,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Dass der Anbieter DATEV und den deutschen Markt kennt, steht nicht im Text.",
+       "was_fehlt": "Ein Satz, wer bei einem falschen Entwurf verantwortlich bleibt.",
+       "verbesserung": "Einen Satz ergänzen: Jede Antwort geht erst nach Prüfung durch deine Sachbearbeiterin raus, die Verantwortung bleibt bei der Verwaltung.",
+       "verstanden_als": "Anfragen mit Notdienst bereitet eine KI vor, die Sachbearbeiterin sendet; ohne Klick kein Versand, ohne Vertrag kein Start, und der Datenort ist vorab schriftlich festgelegt.",
+       "zielkunde": true
+      },
+      {
+       "persona": "Handwerks-Harald",
+       "id": "harald",
+       "erste_reaktion": "Hausverwaltung, aber ein Heizungsausfall im Winter kenne ich von meinen Installateuren.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 7,
+       "relevanz": 8,
+       "vertrauen": 6,
+       "handlung": 7,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Der Text ist für die Hausverwaltung geschrieben, mein Bezug als Installateur fehlt.",
+       "was_fehlt": "Ein Satz für Störungsanfragen im Handwerk, mit Ablauf und Prüfung.",
+       "verbesserung": "Einen Satz für Handwerk ergänzen: Ein Kunde meldet einen Heizungsausfall, die KI entwirft den Einsatz aus dem Auftrag, das Büro prüft und sendet.",
+       "verstanden_als": "Mieteranfragen mit Notdienst entwirft eine KI aus der Software, das Büro prüft und sendet, und vorher wird die Anbindung geprüft.",
+       "zielkunde": true
+      }
+     ]
     }
    ]
   },
@@ -520,13 +753,14 @@
    "freigegeben": true,
    "grund": "",
    "schnitt_handlung": 7.0,
-   "ueberarbeitungen": 3,
+   "ueberarbeitungen": 5,
    "pruefer": {
     "tag": "Di",
     "art": "story",
     "ok": true,
     "grund": "",
-    "ton": 7
+    "ton": 7,
+    "ton_stellen": []
    },
    "hook": null,
    "aenderungen": [
@@ -561,6 +795,13 @@
      "persona": "katrin",
      "einwand": "Der Datenpunkt aus dem Post fehlt in der Story.",
      "aenderung": "Lösung: „KI entwirft Notdienstantworten aus der Software, nur mit Auftragsverarbeitungsvertrag.“ als Bedingung der Verwaltung, keine Aussage über Anbieter."
+    },
+    {
+     "tag": "Di",
+     "art": "story",
+     "runde": 6,
+     "persona": "katrin",
+     "aenderung": "Nutzen: dein Team prüft und sendet (Kontrolle bleibt beim Team)."
     }
    ],
    "runden": [
@@ -651,6 +892,50 @@
        "zielkunde": true
       }
      ]
+    },
+    {
+     "runde": 5,
+     "schnitt_handlung": 6.0,
+     "reaktionen": [
+      {
+       "persona": "Verwaltungs-Katrin",
+       "id": "katrin",
+       "erste_reaktion": "Kurz und klar, aber die Datenfrage fehlt komplett.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 7,
+       "relevanz": 8,
+       "vertrauen": 5,
+       "handlung": 6,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Die Story sagt nicht, welche Software angebunden wird und wo die Mieterdaten liegen.",
+       "was_fehlt": "Der Hinweis, dass vorab geklärt wird, was angebunden wird.",
+       "verbesserung": "Nutzen: „KI schreibt die Antwort, dein Team prüft und klickt Senden. Datenfragen klärst du vorher.“",
+       "verstanden_als": "Mieter fragen immer dasselbe, die KI schreibt die Antwort, und mein Team klickt Senden.",
+       "zielkunde": true
+      }
+     ]
+    },
+    {
+     "runde": 6,
+     "schnitt_handlung": 7.0,
+     "reaktionen": [
+      {
+       "persona": "Verwaltungs-Katrin",
+       "id": "katrin",
+       "erste_reaktion": "Kurz, Hausverwaltung, Mieter: das passt. Wer prüft, steht da.",
+       "aufmerksamkeit": 8,
+       "verstaendnis": 8,
+       "relevanz": 8,
+       "vertrauen": 6,
+       "handlung": 7,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Daten und Haftung stehen nicht in der Story, das ist dort aber verständlich genug.",
+       "was_fehlt": "Nichts, was die Story leisten muss.",
+       "verbesserung": "Passt so.",
+       "verstanden_als": "Mieter fragen dasselbe, die KI schreibt die Antwort, mein Team prüft und sendet.",
+       "zielkunde": true
+      }
+     ]
     }
    ]
   },
@@ -661,13 +946,14 @@
    "freigegeben": true,
    "grund": "",
    "schnitt_handlung": 7.0,
-   "ueberarbeitungen": 2,
+   "ueberarbeitungen": 4,
    "pruefer": {
     "tag": "Mi",
     "art": "instagram_post",
     "ok": true,
     "grund": "",
-    "ton": 8
+    "ton": 8,
+    "ton_stellen": []
    },
    "hook": {
     "sieger": "A",
@@ -764,6 +1050,28 @@
        "zielkunde": true
       }
      ]
+    },
+    {
+     "runde": 5,
+     "schnitt_handlung": 7.0,
+     "reaktionen": [
+      {
+       "persona": "Werkstatt-Wolfgang",
+       "id": "wolfgang",
+       "erste_reaktion": "Das Telefon in der Werkstatt, genau das. Ob meine Software das kann, steht da nicht.",
+       "aufmerksamkeit": 8,
+       "verstaendnis": 8,
+       "relevanz": 9,
+       "vertrauen": 6,
+       "handlung": 7,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Was passiert, wenn der Status falsch steht, und wer kümmert sich, wenn es am Samstag nicht läuft?",
+       "was_fehlt": "Eine Zahl in Euro oder Stunden, die ich nachrechnen kann. Die Regel mit dem falschen Status steht nur in der Caption.",
+       "verbesserung": "Die Regel zum Status auch in den Post nehmen: Stimmt der Status nicht, kommt der Anruf wie heute.",
+       "verstanden_als": "Ist der Auftrag in der Werkstattsoftware fertig, bekommt der Kunde automatisch eine WhatsApp, und anrufen darf er trotzdem.",
+       "zielkunde": true
+      }
+     ]
     }
    ]
   },
@@ -773,14 +1081,15 @@
    "urteil": "freigeben",
    "freigegeben": true,
    "grund": "",
-   "schnitt_handlung": 7.5,
-   "ueberarbeitungen": 3,
+   "schnitt_handlung": 7.0,
+   "ueberarbeitungen": 4,
    "pruefer": {
     "tag": "Mi",
     "art": "linkedin_firma",
     "ok": true,
     "grund": "",
-    "ton": 7
+    "ton": 7,
+    "ton_stellen": []
    },
    "hook": null,
    "aenderungen": [
@@ -1001,6 +1310,44 @@
        "zielkunde": true
       }
      ]
+    },
+    {
+     "runde": 5,
+     "schnitt_handlung": 7.0,
+     "reaktionen": [
+      {
+       "persona": "Verwaltungs-Katrin",
+       "id": "katrin",
+       "erste_reaktion": "Die Startbedingung steht sauber da, und das Prinzip mit den Unterlagen passt zur Verwaltung.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 8,
+       "relevanz": 8,
+       "vertrauen": 7,
+       "handlung": 7,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Ob meine Software angebunden werden kann, steht als Bedingung und nicht als Antwort.",
+       "was_fehlt": "Nichts Wesentliches, die Software kläre ich selbst.",
+       "verbesserung": "Passt so.",
+       "verstanden_als": "Vor der Eigentümerversammlung sucht eine KI Mails, Angebote und das Protokoll zusammen, die Verwaltung gleicht ab; Startbedingung: digital, anbindbar, Datenverarbeitung vertraglich geregelt.",
+       "zielkunde": true
+      },
+      {
+       "persona": "Handwerks-Harald",
+       "id": "harald",
+       "erste_reaktion": "Der Regiebericht kommt vor, aber erst nach der Verwaltung, das ist zu weit hinten.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 7,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 7,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Der Regiebericht ist nur ein Satz, ohne Schritte und ohne Beispiel aus meinem Betrieb.",
+       "was_fehlt": "Der Regiebericht als eigenes Thema mit drei Schritten.",
+       "verbesserung": "Den Regiebericht als dreizeiligen Absatz mit Prüfschritt an den Anfang setzen.",
+       "verstanden_als": "Vor Terminen sucht eine KI Unterlagen zusammen, der Mensch prüft; im Handwerk bereitet sie aus Stundenzetteln und Fotos den Regiebericht zum Prüfen vor.",
+       "zielkunde": true
+      }
+     ]
     }
    ]
   },
@@ -1011,13 +1358,14 @@
    "freigegeben": true,
    "grund": "",
    "schnitt_handlung": 7.0,
-   "ueberarbeitungen": 1,
+   "ueberarbeitungen": 5,
    "pruefer": {
     "tag": "Mi",
     "art": "story",
     "ok": true,
     "grund": "",
-    "ton": 7
+    "ton": 7,
+    "ton_stellen": []
    },
    "hook": null,
    "aenderungen": [
@@ -1036,6 +1384,13 @@
      "persona": "wolfgang",
      "einwand": "Kunden wollen anrufen, nicht nur angeschrieben werden.",
      "aenderung": "Nutzen: „Du schraubst weiter. Anrufen dürfen deine Kunden trotzdem.“"
+    },
+    {
+     "tag": "Mi",
+     "art": "story",
+     "runde": 6,
+     "persona": "wolfgang",
+     "aenderung": "Problem ist jetzt der Ärger (Telefon klingelt dauernd), WhatsApp steht im Nutzen."
     }
    ],
    "runden": [
@@ -1082,6 +1437,50 @@
        "zielkunde": true
       }
      ]
+    },
+    {
+     "runde": 5,
+     "schnitt_handlung": 6.0,
+     "reaktionen": [
+      {
+       "persona": "Werkstatt-Wolfgang",
+       "id": "wolfgang",
+       "erste_reaktion": "Auto ist fertig, WhatsApp, das will ich. Aber das Problem ist mir zu wenig gesagt.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 8,
+       "relevanz": 8,
+       "vertrauen": 6,
+       "handlung": 6,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Das Problem steht als Lösung da, nicht als Ärger, den ich jeden Tag habe.",
+       "was_fehlt": "Der Anruf-Ärger als Problem: Ist mein Auto fertig? Ständig das Telefon.",
+       "verbesserung": "Problem: „Ist mein Auto fertig? Ständig das Telefon.“ Nutzen: „Du schraubst weiter, die Antwort kommt per WhatsApp.“",
+       "verstanden_als": "Kunden fragen ständig nach dem Auto, mit dem Status fertig geht eine WhatsApp raus, und ich schraube weiter.",
+       "zielkunde": true
+      }
+     ]
+    },
+    {
+     "runde": 6,
+     "schnitt_handlung": 7.0,
+     "reaktionen": [
+      {
+       "persona": "Werkstatt-Wolfgang",
+       "id": "wolfgang",
+       "erste_reaktion": "Das Telefon, das kenne ich. Der Kunde bekommt automatisch seine WhatsApp, das klingt gut.",
+       "aufmerksamkeit": 8,
+       "verstaendnis": 8,
+       "relevanz": 9,
+       "vertrauen": 6,
+       "handlung": 7,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Ob meine Werkstattsoftware den Status wirklich weitergibt, sehe ich in der Story nicht.",
+       "was_fehlt": "Für die Story nichts Wesentliches, die Details kommen im Post.",
+       "verbesserung": "Passt so.",
+       "verstanden_als": "Der Kunde fragt dauernd, ob das Auto fertig ist; setze ich den Status auf fertig, bekommt er automatisch eine WhatsApp, und ich schraube weiter.",
+       "zielkunde": true
+      }
+     ]
     }
    ]
   },
@@ -1092,13 +1491,14 @@
    "freigegeben": true,
    "grund": "",
    "schnitt_handlung": 7.0,
-   "ueberarbeitungen": 0,
+   "ueberarbeitungen": 4,
    "pruefer": {
     "tag": "Do",
     "art": "instagram_post",
     "ok": true,
     "grund": "",
-    "ton": 7
+    "ton": 7,
+    "ton_stellen": []
    },
    "hook": {
     "sieger": "B",
@@ -1134,6 +1534,28 @@
        "zielkunde": true
       }
      ]
+    },
+    {
+     "runde": 5,
+     "schnitt_handlung": 7.0,
+     "reaktionen": [
+      {
+       "persona": "Handwerks-Harald",
+       "id": "harald",
+       "erste_reaktion": "Das ist mein Thema: Stundenzettel und Rechnung, und mit 25 Leuten kenne ich das Abtippen.",
+       "aufmerksamkeit": 8,
+       "verstaendnis": 9,
+       "relevanz": 9,
+       "vertrauen": 7,
+       "handlung": 7,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Ob das mit meiner Branchensoftware und BMD läuft, steht nur als Voraussetzung da.",
+       "was_fehlt": "Welche Software gemeint ist, und ein Beispiel, das ich nachrechnen kann; die 3 Stunden sind eine Annahme.",
+       "verbesserung": "Den Satz zur Anbindung konkret machen: Welche Software vorab geprüft wird, bevor es losgeht.",
+       "verstanden_als": "Stundenzettel der Monteure werden abgetippt, bevor die Rechnung rausgeht; eine KI liest das Foto und überträgt, das Büro prüft.",
+       "zielkunde": true
+      }
+     ]
     }
    ]
   },
@@ -1144,13 +1566,14 @@
    "freigegeben": true,
    "grund": "",
    "schnitt_handlung": 7.5,
-   "ueberarbeitungen": 3,
+   "ueberarbeitungen": 4,
    "pruefer": {
     "tag": "Do",
     "art": "linkedin",
     "ok": true,
     "grund": "",
-    "ton": 7
+    "ton": 7,
+    "ton_stellen": []
    },
    "hook": null,
    "aenderungen": [
@@ -1363,6 +1786,44 @@
        "zielkunde": true
       }
      ]
+    },
+    {
+     "runde": 5,
+     "schnitt_handlung": 7.5,
+     "reaktionen": [
+      {
+       "persona": "Verwaltungs-Katrin",
+       "id": "katrin",
+       "erste_reaktion": "Elektrobetrieb ist nicht meine Branche, aber Abtippen von Belegen kenne ich aus der Abrechnung.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 8,
+       "relevanz": 7,
+       "vertrauen": 7,
+       "handlung": 7,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Die Zahlen gelten für einen Elektrobetrieb, nicht für meine Verwaltung.",
+       "was_fehlt": "Der Gedanke auf Belege und Abrechnung übertragen, etwa Belege zur Nebenkostenabrechnung.",
+       "verbesserung": "Einen Satz ergänzen: Dasselbe gilt für Belege zur Nebenkostenabrechnung, die die KI vorsortiert und die Sachbearbeiterin prüft.",
+       "verstanden_als": "Stundenzettel werden von einer KI gelesen und in den Rechnungsentwurf übertragen, das Büro prüft; die 3 Stunden pro Woche sind eine Beispielrechnung mit Annahmen.",
+       "zielkunde": true
+      },
+      {
+       "persona": "Handwerks-Harald",
+       "id": "harald",
+       "erste_reaktion": "Die Rechnung ist klar gerechnet und als Beispiel gekennzeichnet, so will ich das sehen.",
+       "aufmerksamkeit": 8,
+       "verstaendnis": 9,
+       "relevanz": 9,
+       "vertrauen": 7,
+       "handlung": 8,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Die 3 Minuten pro Zettel sind geschätzt, ich würde zuerst meine eigene Zeit messen.",
+       "was_fehlt": "Ein Hinweis, wie ich meine Zeit pro Zettel messe.",
+       "verbesserung": "Einen Satz ergänzen: Eine Stichprobe von einer Woche zeigt deine eigene Zeit pro Zettel.",
+       "verstanden_als": "Eine KI liest Stundenzettel und trägt sie in den Rechnungsentwurf ein; mein Büro prüft vor dem Versand, und die 3 Stunden pro Woche sind eine Annahme.",
+       "zielkunde": true
+      }
+     ]
     }
    ]
   },
@@ -1373,13 +1834,14 @@
    "freigegeben": true,
    "grund": "",
    "schnitt_handlung": 7.0,
-   "ueberarbeitungen": 1,
+   "ueberarbeitungen": 5,
    "pruefer": {
     "tag": "Do",
     "art": "story",
     "ok": true,
     "grund": "",
-    "ton": 7
+    "ton": 7,
+    "ton_stellen": []
    },
    "hook": null,
    "aenderungen": [
@@ -1390,6 +1852,13 @@
      "persona": "harald",
      "einwand": "„Keiner prüft“ ist überspitzt.",
      "aenderung": "Problem: „Elektrobetrieb: Im Büro fehlt die Zeit, Rabatte nachzuprüfen.“ Zeitgewinn als Zahl nicht umgesetzt: kein Platz in der Story und keine belegte Zahl."
+    },
+    {
+     "tag": "Do",
+     "art": "story",
+     "runde": 6,
+     "persona": "harald",
+     "aenderung": "Nutzen: dein Büro prüft vor dem Versand der Rechnung."
     }
    ],
    "runden": [
@@ -1436,26 +1905,68 @@
        "zielkunde": true
       }
      ]
+    },
+    {
+     "runde": 5,
+     "schnitt_handlung": 6.0,
+     "reaktionen": [
+      {
+       "persona": "Handwerks-Harald",
+       "id": "harald",
+       "erste_reaktion": "Stundenzettel abtippen kenne ich, aber die Story sagt zu wenig.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 8,
+       "relevanz": 8,
+       "vertrauen": 6,
+       "handlung": 6,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Keine Zahl und keine Aussage, was das bringt.",
+       "was_fehlt": "Den Zeitgewinn als Zahl, als Beispiel gekennzeichnet, etwa aus der Beispielrechnung.",
+       "verbesserung": "Nutzen: „KI überträgt die Zettel, dein Büro prüft vor dem Rechnungsversand.“",
+       "verstanden_als": "Mein Büro tippt Stundenzettel ab, eine KI übernimmt das, und das Büro prüft nur noch.",
+       "zielkunde": true
+      }
+     ]
+    },
+    {
+     "runde": 6,
+     "schnitt_handlung": 7.0,
+     "reaktionen": [
+      {
+       "persona": "Handwerks-Harald",
+       "id": "harald",
+       "erste_reaktion": "Stundenzettel abtippen kenne ich, die Story sagt es in einem Satz.",
+       "aufmerksamkeit": 8,
+       "verstaendnis": 8,
+       "relevanz": 9,
+       "vertrauen": 6,
+       "handlung": 7,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Was es bringt, Zeit oder schnellere Rechnung, steht nur angedeutet.",
+       "was_fehlt": "Eine als Beispiel gekennzeichnete Zeitangabe, die steht aber in der Caption.",
+       "verbesserung": "Passt so.",
+       "verstanden_als": "Mein Büro tippt Zettel ab, eine KI überträgt sie, und das Büro prüft nur noch vor dem Versand.",
+       "zielkunde": true
+      }
+     ]
     }
    ]
   },
   {
    "tag": "Fr",
    "art": "instagram_post",
-   "urteil": "manuell prüfen",
-   "freigegeben": false,
-   "grund": "Kunden Ø 6,0 → 6,0 in zwei Runden, keine Verbesserung um 0,5: bitte selbst ansehen",
-   "schnitt_handlung": 6.0,
-   "ueberarbeitungen": 2,
+   "urteil": "freigeben",
+   "freigegeben": true,
+   "grund": "",
+   "schnitt_handlung": 7.0,
+   "ueberarbeitungen": 6,
    "pruefer": {
     "tag": "Fr",
     "art": "instagram_post",
-    "ok": false,
-    "grund": "Aussage kommt nicht an: Die Caption nennt den Nutzen nirgends, Andrea versteht nur Zustimmung und Kontrolle; nach „Wer zuerst zusagt, wird eingetragen.“ den Satz „Du behandelst weiter und telefonierst in der Pause niemandem hinterher.“ einfügen und zum Ausgleich „mit deinem Text“, „in Ruhe“ streichen sowie „Auf der Liste steht nur, wer der WhatsApp zugestimmt hat.“ kürzen, damit es bei höchstens 150 Wörtern bleibt.",
-    "ton": 6,
-    "ton_stellen": [
-     "„Auf der Liste steht nur, wer zugestimmt hat, per WhatsApp angefragt zu werden. Wen du draufsetzt, legst du fest, und auf Wunsch gibst du jede Nachricht per Klick frei.“: Absicherungsblock verdrängt den Nutzen"
-    ]
+    "ok": true,
+    "grund": "",
+    "ton": 7,
+    "ton_stellen": []
    },
    "hook": {
     "sieger": "A",
@@ -1492,6 +2003,20 @@
      "persona": "andrea",
      "einwand": "Ohne Zustimmung der Patienten und ohne Blick auf jede Nachricht ist es ein Nein.",
      "aenderung": "Station 3 p „Nur an Patienten, die zugestimmt haben.“; Captions: Auf der Liste steht nur, wer der WhatsApp-Anfrage zugestimmt hat, du legst fest, wer draufsteht, auf Wunsch gibst du jede Nachricht per Klick frei. Zusage weiter nicht garantiert."
+    },
+    {
+     "tag": "Fr",
+     "art": "instagram_post",
+     "runde": 6,
+     "persona": "andrea",
+     "aenderung": "Station 3 nennt die Zustimmung im Bild; Caption „gibt den Termin wieder frei“ statt „trägt aus“."
+    },
+    {
+     "tag": "Fr",
+     "art": "instagram_post",
+     "runde": 7,
+     "persona": "andrea",
+     "aenderung": "Caption: In der Nachricht steht nur der freie Termin, keine Gesundheitsdaten. Station 3 nennt die Zustimmung im Titel."
     }
    ],
    "runden": [
@@ -1560,27 +2085,90 @@
        "zielkunde": true
       }
      ]
+    },
+    {
+     "runde": 5,
+     "schnitt_handlung": 6.0,
+     "reaktionen": [
+      {
+       "persona": "Solo-Andrea",
+       "id": "andrea",
+       "erste_reaktion": "Das Handy klingelt in der Behandlung, genau das. Aber eine KI schreibt meinen Patienten?",
+       "aufmerksamkeit": 8,
+       "verstaendnis": 6,
+       "relevanz": 9,
+       "vertrauen": 5,
+       "handlung": 6,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Eine Maschine schreibt meine Patienten an, und Gesundheitsdaten im Kalender sind heikel. „Trägt den Termin aus“ verstehe ich als Streichen.",
+       "was_fehlt": "Dass nur Patienten angeschrieben werden, die zugestimmt haben, und welche Daten im Kalender stehen.",
+       "verbesserung": "Auf Station 3 klarer: Die KI fragt nur Patienten, die zugestimmt haben. Welche Daten nötig sind, sagst du im Post, nicht nur in der Caption.",
+       "verstanden_als": "Patient sagt ab, eine KI trägt die Absage in den Kalender ein und fragt die Warteliste per WhatsApp, mit meinem Text und nur bei Zustimmung.",
+       "zielkunde": true
+      }
+     ]
+    },
+    {
+     "runde": 6,
+     "schnitt_handlung": 6.0,
+     "reaktionen": [
+      {
+       "persona": "Solo-Andrea",
+       "id": "andrea",
+       "erste_reaktion": "Das Handy in der Behandlung, genau das. Aber die KI schreibt meinen Patienten, und das macht mich nervös.",
+       "aufmerksamkeit": 8,
+       "verstaendnis": 8,
+       "relevanz": 9,
+       "vertrauen": 5,
+       "handlung": 6,
+       "ausstiegspunkt": "Welche Daten dafür nötig sind, klärst du vorher.",
+       "hauptbedenken": "Gesundheitsdaten an eine KI, und der Satz mit den Daten lässt mich allein damit.",
+       "was_fehlt": "Welche Daten die KI sieht, in einem Satz.",
+       "verbesserung": "Einen Satz ergänzen, welche Daten die KI für den Kalender braucht und welche nicht.",
+       "verstanden_als": "Bei einer kurzfristigen Absage trägt eine KI den Termin im Kalender frei und fragt die Warteliste per WhatsApp, mit meinem Text und nur bei Zustimmung.",
+       "zielkunde": true
+      }
+     ]
+    },
+    {
+     "runde": 7,
+     "schnitt_handlung": 7.0,
+     "reaktionen": [
+      {
+       "persona": "Solo-Andrea",
+       "id": "andrea",
+       "erste_reaktion": "Das Handy in der Behandlung, das bin ich. Und jetzt steht da, dass in der Nachricht keine Gesundheitsdaten stehen, das war meine Sorge.",
+       "aufmerksamkeit": 8,
+       "verstaendnis": 8,
+       "relevanz": 9,
+       "vertrauen": 6,
+       "handlung": 7,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Was das im Monat kostet und ob ich das an einem Abend eingerichtet habe, steht nirgends; der Satz zu den Daten klingt noch nach Arbeit für mich.",
+       "was_fehlt": "Ein Hinweis, dass es für eine Einzelpraxis ohne neues teures Abo geht.",
+       "verbesserung": "Passt so für den Post; Kosten und Einrichtungszeit kann der KI-ROI-Check beantworten.",
+       "verstanden_als": "Bei einer kurzfristigen Absage gibt eine KI den Termin im Online-Kalender frei und bietet ihn per WhatsApp mit meinem Text nur den Patienten auf der Warteliste an, die zugestimmt haben; in der Nachricht steht nur der freie Termin, und ich behandle weiter.",
+       "zielkunde": true
+      }
+     ]
     }
    ]
   },
   {
    "tag": "Fr",
    "art": "story",
-   "urteil": "manuell prüfen",
-   "freigegeben": false,
-   "grund": "Kunden Ø 6,0 → 6,0 in zwei Runden, keine Verbesserung um 0,5: bitte selbst ansehen",
-   "schnitt_handlung": 6.0,
-   "ueberarbeitungen": 2,
+   "urteil": "freigeben",
+   "freigegeben": true,
+   "grund": "",
+   "schnitt_handlung": 7.0,
+   "ueberarbeitungen": 6,
    "pruefer": {
     "tag": "Fr",
     "art": "story",
-    "ok": false,
-    "grund": "Aussage kommt nicht an: Die Warteliste fehlt, ohne Post bleibt unklar, wen die KI wozu anschreibt, und der Nutzen ist Kontrolle statt Entlastung; Lösung ändern in „KI trägt den Termin aus, schreibt deiner Warteliste mit Zustimmung.“ und Nutzen in „Du behandelst weiter und telefonierst niemandem hinterher.“",
-    "ton": 6,
-    "ton_stellen": [
-     "„schreibt nur Patienten mit Zustimmung“: Warteliste und Zweck fehlen",
-     "„Du legst fest, wer angeschrieben wird“: Absicherung statt Nutzen"
-    ]
+    "ok": true,
+    "grund": "",
+    "ton": 7,
+    "ton_stellen": []
    },
    "hook": null,
    "aenderungen": [
@@ -1599,6 +2187,20 @@
      "persona": "andrea",
      "einwand": "KI schreibt Patienten an, sie will festlegen, wer angeschrieben wird.",
      "aenderung": "Lösung „KI trägt den Termin aus, schreibt nur Patienten mit Zustimmung.“, Nutzen „Du legst fest, wer angeschrieben wird, und behandelst weiter.“ (Prüfer-Hinweis „trägt den Termin aus“ übernommen)."
+    },
+    {
+     "tag": "Fr",
+     "art": "story",
+     "runde": 6,
+     "persona": "andrea",
+     "aenderung": "Nutzen nennt: nur Patienten mit Zustimmung."
+    },
+    {
+     "tag": "Fr",
+     "art": "story",
+     "runde": 7,
+     "persona": "andrea",
+     "aenderung": "Nutzen: KI bietet den Termin der Warteliste an (Prüfer)."
     }
    ],
    "runden": [
@@ -1667,6 +2269,72 @@
        "zielkunde": true
       }
      ]
+    },
+    {
+     "runde": 5,
+     "schnitt_handlung": 6.0,
+     "reaktionen": [
+      {
+       "persona": "Solo-Andrea",
+       "id": "andrea",
+       "erste_reaktion": "Kurz, aber wer schreibt da meine Patienten an?",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 7,
+       "relevanz": 8,
+       "vertrauen": 5,
+       "handlung": 6,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Die Story sagt nicht, dass nur Patienten mit Zustimmung angeschrieben werden.",
+       "was_fehlt": "Ein Satz, dass nur Zustimmende angeschrieben werden.",
+       "verbesserung": "Nutzen: „KI fragt nur Patienten mit Zustimmung nach, du behandelst weiter.“",
+       "verstanden_als": "Absage um 7:40, die KI fragt die Warteliste, und ich behandle weiter.",
+       "zielkunde": true
+      }
+     ]
+    },
+    {
+     "runde": 6,
+     "schnitt_handlung": 7.0,
+     "reaktionen": [
+      {
+       "persona": "Solo-Andrea",
+       "id": "andrea",
+       "erste_reaktion": "Kurz: 7:40 Uhr, Absage, nur Patienten mit Zustimmung. Das lese ich in der Pause.",
+       "aufmerksamkeit": 8,
+       "verstaendnis": 9,
+       "relevanz": 8,
+       "vertrauen": 6,
+       "handlung": 7,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Die Story sagt nicht, welche Daten die KI sieht.",
+       "was_fehlt": "Für die Story nichts Wesentliches, das Detail gehört in den Post.",
+       "verbesserung": "Passt so.",
+       "verstanden_als": "Eine Absage kommt, und die KI fragt nur Patienten mit Zustimmung nach, ich behandle weiter.",
+       "zielkunde": true
+      }
+     ]
+    },
+    {
+     "runde": 7,
+     "schnitt_handlung": 7.0,
+     "reaktionen": [
+      {
+       "persona": "Solo-Andrea",
+       "id": "andrea",
+       "erste_reaktion": "Physiopraxis, 7:40 Uhr, Absage: kenne ich. Die KI bietet den Termin an und ich behandle weiter, klar.",
+       "aufmerksamkeit": 8,
+       "verstaendnis": 9,
+       "relevanz": 9,
+       "vertrauen": 6,
+       "handlung": 7,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Zustimmung und Daten stehen nicht in der Story, im Post aber schon; für die Story reicht das.",
+       "was_fehlt": "Nichts, was die Story leisten muss.",
+       "verbesserung": "Passt so.",
+       "verstanden_als": "Bei einer Absage am Morgen bietet eine KI den freien Termin der Warteliste an, und ich muss die Behandlung nicht unterbrechen.",
+       "zielkunde": true
+      }
+     ]
     }
    ]
   },
@@ -1677,13 +2345,14 @@
    "freigegeben": true,
    "grund": "",
    "schnitt_handlung": 7.0,
-   "ueberarbeitungen": 1,
+   "ueberarbeitungen": 4,
    "pruefer": {
     "tag": "Sa",
     "art": "instagram_post",
     "ok": true,
     "grund": "",
-    "ton": 7
+    "ton": 7,
+    "ton_stellen": []
    },
    "hook": {
     "sieger": "C",
@@ -1758,6 +2427,28 @@
        "zielkunde": true
       }
      ]
+    },
+    {
+     "runde": 5,
+     "schnitt_handlung": 7.0,
+     "reaktionen": [
+      {
+       "persona": "Verwaltungs-Katrin",
+       "id": "katrin",
+       "erste_reaktion": "Der Hook trifft meine Versammlungen, und § 24 WEG stimmt für Deutschland.",
+       "aufmerksamkeit": 8,
+       "verstaendnis": 8,
+       "relevanz": 9,
+       "vertrauen": 6,
+       "handlung": 7,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Wo die Dokumente verarbeitet werden, steht nur als Voraussetzung, ein Satz zur DSGVO fehlt.",
+       "was_fehlt": "Ein Hinweis, wie die Entwürfe in meine Verwaltungssoftware kommen.",
+       "verbesserung": "Voraussetzung ergänzen: Ort der Verarbeitung und Auftragsverarbeitung werden vor dem Start mit der Verwaltung geklärt.",
+       "verstanden_als": "Vor der Eigentümerversammlung suchen Büros alle Unterlagen zusammen; eine KI ordnet sie nach offenen Punkten und bereitet einen Tagesordnungsentwurf vor, den die Verwaltung prüft.",
+       "zielkunde": true
+      }
+     ]
     }
    ]
   },
@@ -1768,13 +2459,14 @@
    "freigegeben": true,
    "grund": "",
    "schnitt_handlung": 7.0,
-   "ueberarbeitungen": 1,
+   "ueberarbeitungen": 4,
    "pruefer": {
     "tag": "Sa",
     "art": "story",
     "ok": true,
     "grund": "",
-    "ton": 7
+    "ton": 7,
+    "ton_stellen": []
    },
    "hook": null,
    "aenderungen": [
@@ -1828,6 +2520,28 @@
        "was_fehlt": "Der Prüfschritt steht jetzt drin. Die Datenfrage bleibt außen vor, was für die Story vertretbar ist.",
        "verbesserung": "Passt so, die Story ist kurz und klar.",
        "verstanden_als": "Die Vorbereitung zur Eigentümerversammlung dauert Tage, eine KI entwirft die Tagesordnung zum Prüfen, die Verwaltung entscheidet.",
+       "zielkunde": true
+      }
+     ]
+    },
+    {
+     "runde": 5,
+     "schnitt_handlung": 7.0,
+     "reaktionen": [
+      {
+       "persona": "Verwaltungs-Katrin",
+       "id": "katrin",
+       "erste_reaktion": "Hausverwaltung, Beschluss, Tagesordnung, das trifft meinen Alltag.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 8,
+       "relevanz": 9,
+       "vertrauen": 6,
+       "handlung": 7,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Wo die Dokumente verarbeitet werden, sagt die Story nicht.",
+       "was_fehlt": "Der Hinweis, dass die Verwaltung entscheidet, was auf die Tagesordnung kommt.",
+       "verbesserung": "Nutzen: „KI sucht alles zum Objekt, du entscheidest, was auf die Tagesordnung kommt.“",
+       "verstanden_als": "Die KI sucht alles zum Objekt zusammen, ich prüfe den Tagesordnungsentwurf vor der Versammlung.",
        "zielkunde": true
       }
      ]

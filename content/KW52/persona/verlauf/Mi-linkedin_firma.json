@@ -7,7 +7,8 @@
   5.5,
   6.0,
   7.0,
-  7.5
+  7.5,
+  7.0
  ],
  "runden": [
   {
@@ -160,6 +161,27 @@
      "aenderung": "Startbedingung steht als eigene Zeile direkt vor dem KI-ROI-Check, nicht mehr im Absatz mit dem Transfer."
     }
    ]
+  },
+  {
+   "runde": 5,
+   "schnitt_handlung": 7.0,
+   "scores": {
+    "katrin": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 8,
+     "relevanz": 8,
+     "vertrauen": 7,
+     "handlung": 7
+    },
+    "harald": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 7,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 7
+    }
+   },
+   "aenderungsgrund": []
   }
  ]
 }

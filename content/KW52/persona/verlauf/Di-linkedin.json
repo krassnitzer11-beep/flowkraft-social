@@ -7,6 +7,8 @@
   6.0,
   6.0,
   6.5,
+  7.0,
+  6.5,
   7.0
  ],
  "runden": [
@@ -142,6 +144,56 @@
      "persona": "harald",
      "einwand": "Handwerk nur als angehängter Satz, kein Bezug zum Betrieb.",
      "aenderung": "Eigener kurzer Absatz als Szene: Kunde mailt, wann der Monteur kommt, KI liest den Auftrag und entwirft die Antwort mit dem geplanten Termin, das Büro prüft und sendet. Zahl nicht umgesetzt: keine belegte Zahl."
+    }
+   ]
+  },
+  {
+   "runde": 5,
+   "schnitt_handlung": 6.5,
+   "scores": {
+    "katrin": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 8,
+     "relevanz": 9,
+     "vertrauen": 6,
+     "handlung": 6
+    },
+    "harald": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 7,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 7
+    }
+   },
+   "aenderungsgrund": []
+  },
+  {
+   "runde": 6,
+   "schnitt_handlung": 7.0,
+   "scores": {
+    "katrin": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 8,
+     "relevanz": 9,
+     "vertrauen": 7,
+     "handlung": 7
+    },
+    "harald": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 7,
+     "relevanz": 8,
+     "vertrauen": 6,
+     "handlung": 7
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Di",
+     "art": "linkedin",
+     "runde": 6,
+     "persona": "katrin",
+     "aenderung": "Dritte Bedingung: Ort der Datenverarbeitung schriftlich festgelegt."
     }
    ]
   }

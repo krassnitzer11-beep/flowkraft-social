@@ -5,6 +5,8 @@
  "grund": "",
  "score_verlauf": [
   6.0,
+  7.0,
+  6.0,
   7.0
  ],
  "runden": [
@@ -42,6 +44,42 @@
      "persona": "harald",
      "einwand": "„Keiner prüft“ ist überspitzt.",
      "aenderung": "Problem: „Elektrobetrieb: Im Büro fehlt die Zeit, Rabatte nachzuprüfen.“ Zeitgewinn als Zahl nicht umgesetzt: kein Platz in der Story und keine belegte Zahl."
+    }
+   ]
+  },
+  {
+   "runde": 5,
+   "schnitt_handlung": 6.0,
+   "scores": {
+    "harald": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 8,
+     "relevanz": 8,
+     "vertrauen": 6,
+     "handlung": 6
+    }
+   },
+   "aenderungsgrund": []
+  },
+  {
+   "runde": 6,
+   "schnitt_handlung": 7.0,
+   "scores": {
+    "harald": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 8,
+     "relevanz": 9,
+     "vertrauen": 6,
+     "handlung": 7
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Do",
+     "art": "story",
+     "runde": 6,
+     "persona": "harald",
+     "aenderung": "Nutzen: dein Büro prüft vor dem Versand der Rechnung."
     }
    ]
   }

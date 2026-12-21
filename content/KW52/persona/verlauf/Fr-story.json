@@ -1,12 +1,15 @@
 {
  "tag": "Fr",
  "art": "story",
- "status": "manuell prüfen",
- "grund": "Kunden Ø 6,0 → 6,0 in zwei Runden, keine Verbesserung um 0,5: bitte selbst ansehen",
+ "status": "freigeben",
+ "grund": "",
  "score_verlauf": [
   6.0,
   6.0,
-  6.0
+  6.0,
+  6.0,
+  7.0,
+  7.0
  ],
  "runden": [
   {
@@ -66,6 +69,64 @@
      "persona": "andrea",
      "einwand": "KI schreibt Patienten an, sie will festlegen, wer angeschrieben wird.",
      "aenderung": "Lösung „KI trägt den Termin aus, schreibt nur Patienten mit Zustimmung.“, Nutzen „Du legst fest, wer angeschrieben wird, und behandelst weiter.“ (Prüfer-Hinweis „trägt den Termin aus“ übernommen)."
+    }
+   ]
+  },
+  {
+   "runde": 5,
+   "schnitt_handlung": 6.0,
+   "scores": {
+    "andrea": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 7,
+     "relevanz": 8,
+     "vertrauen": 5,
+     "handlung": 6
+    }
+   },
+   "aenderungsgrund": []
+  },
+  {
+   "runde": 6,
+   "schnitt_handlung": 7.0,
+   "scores": {
+    "andrea": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 9,
+     "relevanz": 8,
+     "vertrauen": 6,
+     "handlung": 7
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Fr",
+     "art": "story",
+     "runde": 6,
+     "persona": "andrea",
+     "aenderung": "Nutzen nennt: nur Patienten mit Zustimmung."
+    }
+   ]
+  },
+  {
+   "runde": 7,
+   "schnitt_handlung": 7.0,
+   "scores": {
+    "andrea": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 9,
+     "relevanz": 9,
+     "vertrauen": 6,
+     "handlung": 7
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Fr",
+     "art": "story",
+     "runde": 7,
+     "persona": "andrea",
+     "aenderung": "Nutzen: KI bietet den Termin der Warteliste an (Prüfer)."
     }
    ]
   }

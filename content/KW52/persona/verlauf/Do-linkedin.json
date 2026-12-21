@@ -7,6 +7,7 @@
   6.0,
   6.5,
   7.0,
+  7.5,
   7.5
  ],
  "runden": [
@@ -152,6 +153,27 @@
      "aenderung": "Hausverwaltung jetzt als ausgeführte Szene mit Wohnanlage, Heizungswartung und Betriebskosten statt Pauschalsatz."
     }
    ]
+  },
+  {
+   "runde": 5,
+   "schnitt_handlung": 7.5,
+   "scores": {
+    "katrin": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 8,
+     "relevanz": 7,
+     "vertrauen": 7,
+     "handlung": 7
+    },
+    "harald": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 9,
+     "relevanz": 9,
+     "vertrauen": 7,
+     "handlung": 8
+    }
+   },
+   "aenderungsgrund": []
   }
  ]
 }

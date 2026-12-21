@@ -136,8 +136,8 @@
     "story": {
       "emojis_max": 0,
       "hashtags_max": 0,
-      "woerter_hart_max": 46,
-      "hinweis": "Daniel 14.12.2026: Story = Reel-Aufbau komprimiert. Etikett (höchstens 4 Wörter, oben rechts), Problem groß, Folge, Lösung, Nutzen je höchstens 10 Wörter. Keine ROI-Zeile. Selbsterklärend."
+      "woerter_hart_max": 26,
+      "hinweis": "Daniel 21.12.2026 (ersetzt 14.12.): weniger Text. Etikett (höchstens 4 Wörter), Problem groß (höchstens 10 Wörter), eine Zeile Nutzen (höchstens 10 Wörter), immer mit Motion Graphic. Keine ROI-Zeile. Selbsterklärend."
     }
   },
   "satzlaenge_warnung_ab": 15,

@@ -1,12 +1,15 @@
 {
  "tag": "Fr",
  "art": "instagram_post",
- "status": "manuell prüfen",
- "grund": "Kunden Ø 6,0 → 6,0 in zwei Runden, keine Verbesserung um 0,5: bitte selbst ansehen",
+ "status": "freigeben",
+ "grund": "",
  "score_verlauf": [
   6.0,
   6.0,
-  6.0
+  6.0,
+  6.0,
+  6.0,
+  7.0
  ],
  "runden": [
   {
@@ -74,6 +77,64 @@
      "persona": "andrea",
      "einwand": "Ohne Zustimmung der Patienten und ohne Blick auf jede Nachricht ist es ein Nein.",
      "aenderung": "Station 3 p „Nur an Patienten, die zugestimmt haben.“; Captions: Auf der Liste steht nur, wer der WhatsApp-Anfrage zugestimmt hat, du legst fest, wer draufsteht, auf Wunsch gibst du jede Nachricht per Klick frei. Zusage weiter nicht garantiert."
+    }
+   ]
+  },
+  {
+   "runde": 5,
+   "schnitt_handlung": 6.0,
+   "scores": {
+    "andrea": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 6,
+     "relevanz": 9,
+     "vertrauen": 5,
+     "handlung": 6
+    }
+   },
+   "aenderungsgrund": []
+  },
+  {
+   "runde": 6,
+   "schnitt_handlung": 6.0,
+   "scores": {
+    "andrea": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 8,
+     "relevanz": 9,
+     "vertrauen": 5,
+     "handlung": 6
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Fr",
+     "art": "instagram_post",
+     "runde": 6,
+     "persona": "andrea",
+     "aenderung": "Station 3 nennt die Zustimmung im Bild; Caption „gibt den Termin wieder frei“ statt „trägt aus“."
+    }
+   ]
+  },
+  {
+   "runde": 7,
+   "schnitt_handlung": 7.0,
+   "scores": {
+    "andrea": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 8,
+     "relevanz": 9,
+     "vertrauen": 6,
+     "handlung": 7
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Fr",
+     "art": "instagram_post",
+     "runde": 7,
+     "persona": "andrea",
+     "aenderung": "Caption: In der Nachricht steht nur der freie Termin, keine Gesundheitsdaten. Station 3 nennt die Zustimmung im Titel."
     }
    ]
   }

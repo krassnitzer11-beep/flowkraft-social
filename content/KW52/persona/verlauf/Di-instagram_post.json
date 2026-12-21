@@ -6,6 +6,8 @@
  "score_verlauf": [
   6.0,
   6.0,
+  7.0,
+  6.0,
   7.0
  ],
  "runden": [
@@ -66,6 +68,42 @@
      "persona": "katrin",
      "einwand": "Wo die Mieterdaten verarbeitet werden, steht nur als Frage da, nicht als Antwort.",
      "aenderung": "Statt drei offener Fragen zwei feste Regeln der Verwaltung in beiden Captions: ohne Klick der Sachbearbeiterin keine Antwort, Verantwortung bei ihr; ohne Auftragsverarbeitungsvertrag startet nichts. Station 4 zeigt zusätzlich „Ohne ihren Klick geht keine Antwort raus.“ Eine Zusage zum Speicherort nicht umgesetzt: wäre eine Datenschutz-Aussage ohne Beleg."
+    }
+   ]
+  },
+  {
+   "runde": 5,
+   "schnitt_handlung": 6.0,
+   "scores": {
+    "katrin": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 8,
+     "relevanz": 9,
+     "vertrauen": 5,
+     "handlung": 6
+    }
+   },
+   "aenderungsgrund": []
+  },
+  {
+   "runde": 6,
+   "schnitt_handlung": 7.0,
+   "scores": {
+    "katrin": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 8,
+     "relevanz": 9,
+     "vertrauen": 6,
+     "handlung": 7
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Di",
+     "art": "instagram_post",
+     "runde": 6,
+     "persona": "katrin",
+     "aenderung": "Captions: Wo die Mieterdaten verarbeitet werden, wird vorher schriftlich festgelegt."
     }
    ]
   }

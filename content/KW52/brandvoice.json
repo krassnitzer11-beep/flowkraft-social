@@ -8,7 +8,7 @@
    "ok": true,
    "ton": 7,
    "runde": 1,
-   "hash": "aba78c795ed1",
+   "hash": "053f5c08e9cb",
    "harte": [],
    "warnungen": []
   },
@@ -19,7 +19,7 @@
    "ok": true,
    "ton": 7,
    "runde": 1,
-   "hash": "58d2123fcd92",
+   "hash": "55161c009f00",
    "harte": [],
    "warnungen": []
   },
@@ -30,7 +30,7 @@
    "ok": true,
    "ton": 7,
    "runde": 1,
-   "hash": "bb1374bee707",
+   "hash": "cfa9d16da665",
    "harte": [],
    "warnungen": []
   },
@@ -41,7 +41,7 @@
    "ok": true,
    "ton": 7,
    "runde": 1,
-   "hash": "2979dde4c7a3",
+   "hash": "98fe7e684dbe",
    "harte": [],
    "warnungen": []
   },
@@ -51,8 +51,8 @@
    "urteil": "ok",
    "ok": true,
    "ton": 7,
-   "runde": 2,
-   "hash": "300d2cdce678",
+   "runde": 1,
+   "hash": "3fc759e62e80",
    "harte": [],
    "warnungen": []
   },
@@ -63,7 +63,7 @@
    "ok": true,
    "ton": 8,
    "runde": 1,
-   "hash": "76d17ef6b822",
+   "hash": "cb395f856605",
    "harte": [],
    "warnungen": []
   },
@@ -73,8 +73,8 @@
    "urteil": "ok",
    "ok": true,
    "ton": 7,
-   "runde": 2,
-   "hash": "dc0fe083bcbf",
+   "runde": 1,
+   "hash": "5a3efe6e513c",
    "harte": [],
    "warnungen": []
   },
@@ -85,7 +85,7 @@
    "ok": true,
    "ton": 7,
    "runde": 1,
-   "hash": "2b69cd545608",
+   "hash": "0264debc35e2",
    "harte": [],
    "warnungen": []
   },
@@ -96,7 +96,7 @@
    "ok": true,
    "ton": 7,
    "runde": 1,
-   "hash": "6f9f88cc54cf",
+   "hash": "c56b0120d94b",
    "harte": [],
    "warnungen": []
   },
@@ -106,8 +106,8 @@
    "urteil": "ok",
    "ok": true,
    "ton": 7,
-   "runde": 2,
-   "hash": "e1ae49b8ab64",
+   "runde": 1,
+   "hash": "577efe416071",
    "harte": [],
    "warnungen": []
   },
@@ -118,29 +118,29 @@
    "ok": true,
    "ton": 7,
    "runde": 1,
-   "hash": "c3e31cff1fc1",
+   "hash": "1ca8232f548c",
    "harte": [],
    "warnungen": []
   },
   {
    "tag": "Fr",
    "art": "instagram_post",
-   "urteil": "korrigieren",
-   "ok": false,
-   "ton": 6,
+   "urteil": "ok",
+   "ok": true,
+   "ton": 7,
    "runde": 1,
-   "hash": "01d08cc9b305",
+   "hash": "e305955fb2ee",
    "harte": [],
    "warnungen": []
   },
   {
    "tag": "Fr",
    "art": "story",
-   "urteil": "korrigieren",
-   "ok": false,
-   "ton": 6,
+   "urteil": "ok",
+   "ok": true,
+   "ton": 7,
    "runde": 1,
-   "hash": "888a7ab94b71",
+   "hash": "e0f812f6c63e",
    "harte": [],
    "warnungen": []
   },
@@ -151,7 +151,7 @@
    "ok": true,
    "ton": 7,
    "runde": 1,
-   "hash": "7e610cd21b75",
+   "hash": "df238d42aa71",
    "harte": [],
    "warnungen": []
   },
@@ -162,7 +162,7 @@
    "ok": true,
    "ton": 7,
    "runde": 1,
-   "hash": "a778288839ff",
+   "hash": "6be9146e1665",
    "harte": [],
    "warnungen": []
   }

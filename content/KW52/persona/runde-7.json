@@ -1,0 +1,41 @@
+{
+ "runde": 7,
+ "bewertungen": [
+  {
+   "persona": "andrea",
+   "tag": "Fr",
+   "art": "instagram_post",
+   "runde": 7,
+   "erste_reaktion": "Das Handy in der Behandlung, das bin ich. Und jetzt steht da, dass in der Nachricht keine Gesundheitsdaten stehen, das war meine Sorge.",
+   "verstanden_als": "Bei einer kurzfristigen Absage gibt eine KI den Termin im Online-Kalender frei und bietet ihn per WhatsApp mit meinem Text nur den Patienten auf der Warteliste an, die zugestimmt haben; in der Nachricht steht nur der freie Termin, und ich behandle weiter.",
+   "aufmerksamkeit": 8,
+   "verstaendnis": 8,
+   "relevanz": 9,
+   "vertrauen": 6,
+   "handlung": 7,
+   "ausstiegspunkt": "keiner",
+   "hauptbedenken": "Was das im Monat kostet und ob ich das an einem Abend eingerichtet habe, steht nirgends; der Satz zu den Daten klingt noch nach Arbeit für mich.",
+   "was_fehlt": "Ein Hinweis, dass es für eine Einzelpraxis ohne neues teures Abo geht.",
+   "verbesserung": "Passt so für den Post; Kosten und Einrichtungszeit kann der KI-ROI-Check beantworten.",
+   "content_ideen": []
+  },
+  {
+   "persona": "andrea",
+   "tag": "Fr",
+   "art": "story",
+   "runde": 7,
+   "erste_reaktion": "Physiopraxis, 7:40 Uhr, Absage: kenne ich. Die KI bietet den Termin an und ich behandle weiter, klar.",
+   "verstanden_als": "Bei einer Absage am Morgen bietet eine KI den freien Termin der Warteliste an, und ich muss die Behandlung nicht unterbrechen.",
+   "aufmerksamkeit": 8,
+   "verstaendnis": 9,
+   "relevanz": 9,
+   "vertrauen": 6,
+   "handlung": 7,
+   "ausstiegspunkt": "keiner",
+   "hauptbedenken": "Zustimmung und Daten stehen nicht in der Story, im Post aber schon; für die Story reicht das.",
+   "was_fehlt": "Nichts, was die Story leisten muss.",
+   "verbesserung": "Passt so.",
+   "content_ideen": []
+  }
+ ]
+}

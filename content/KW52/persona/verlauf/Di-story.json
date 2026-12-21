@@ -7,6 +7,8 @@
   5.0,
   6.0,
   6.0,
+  7.0,
+  6.0,
   7.0
  ],
  "runden": [
@@ -98,6 +100,42 @@
      "persona": "katrin",
      "einwand": "Der Datenpunkt aus dem Post fehlt in der Story.",
      "aenderung": "Lösung: „KI entwirft Notdienstantworten aus der Software, nur mit Auftragsverarbeitungsvertrag.“ als Bedingung der Verwaltung, keine Aussage über Anbieter."
+    }
+   ]
+  },
+  {
+   "runde": 5,
+   "schnitt_handlung": 6.0,
+   "scores": {
+    "katrin": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 7,
+     "relevanz": 8,
+     "vertrauen": 5,
+     "handlung": 6
+    }
+   },
+   "aenderungsgrund": []
+  },
+  {
+   "runde": 6,
+   "schnitt_handlung": 7.0,
+   "scores": {
+    "katrin": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 8,
+     "relevanz": 8,
+     "vertrauen": 6,
+     "handlung": 7
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Di",
+     "art": "story",
+     "runde": 6,
+     "persona": "katrin",
+     "aenderung": "Nutzen: dein Team prüft und sendet (Kontrolle bleibt beim Team)."
     }
    ]
   }

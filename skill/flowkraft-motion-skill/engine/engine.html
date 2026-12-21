@@ -1018,7 +1018,7 @@ function buildSlide(sl, n) {
   const para = (st) => (sl.p ? P(sl.p, st + (RO && layout !== 'top' ? `;transform:translateY(${RO}px)` : '')) : '') + stepsHtml('');
   // Etikett oben rechts: worum es geht (Story), z. B. „Schadensmeldung ohne Foto“
   const tagH = sl.tag ? `<div data-tag style="position:relative;align-self:flex-start;margin:0 0 34px;font-size:26px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--ink);opacity:.8">${sl.tag}</div>` : '';   // Daniel 14.12.2026: linksbündig über dem Problem, 80 % Deckkraft, ohne Rahmen, kleine Großbuchstaben
-  const foot = (st0) => { const st = st0 + (RO ? `;transform:translateY(${RO}px)` : ''); return CLEAN && !sl.cta ? `<div style="position:relative;${st}"></div>` : sl.cta ? `<div style="position:relative;display:flex;justify-content:space-between;align-items:center;${st}"><span class="btn" data-a="cta">${sl.cta}<span class="shine" id="shine"></span></span>${URL_}</div>`
+  const foot = (st0) => { const st = st0 + (RO ? `;transform:translateY(${RO}px)` : ''); return CLEAN && !sl.cta ? `<div style="position:relative;${st}"></div>` : sl.cta ? `<div style="position:relative;display:flex;justify-content:${center ? 'center' : 'space-between'};align-items:center;${st}"><span class="btn" data-a="cta">${sl.cta}<span class="shine" id="shine"></span></span>${center ? '' : URL_}</div>`   // Daniel 21.12.2026: zentrierte Slide = Knopf mittig
     : story ? (hook || STORY || REEL ? '' : `<div style="position:relative;display:flex;justify-content:flex-end;align-items:center;${st}">${URL_}</div>`)   // Reel: keine Seitenzahl, kein Pfeil; Story: auch ohne flowkraft.at
     : hook ? `<div style="position:relative;display:flex;justify-content:flex-end;align-items:center;${st}"><span aria-hidden="true" class="arrow" data-arrow style="font-size:72px;line-height:1;color:var(--ink);opacity:.7">→</span></div>`
     : pager(n, st, n >= total).replace(/ \/ 6(?=[ <])/, ` / ${total}`); };
@@ -1046,6 +1046,7 @@ if (TALL && SL.tall) Object.assign(SL, SL.tall);   // KW 52: tall = Layout-Felde
 const S = buildSlide(SL, SID);
 slide.innerHTML = S.html;
 if (SL.middle) slide.style.justifyContent = 'center';
+if (SL.pack) { slide.style.justifyContent = 'flex-start'; slide.style.paddingTop = SL.pack + 'px'; }   // Daniel 21.12.2026: Story/Reel kompakt: Etikett, Problem, Nutzen direkt untereinander, Grafik darunter
 const stage = comp;
 const mark = document.getElementById('mark');
 const accent = document.getElementById('accent');

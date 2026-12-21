@@ -6,6 +6,7 @@
  "score_verlauf": [
   6.0,
   6.0,
+  7.0,
   7.0
  ],
  "runden": [
@@ -68,6 +69,20 @@
      "aenderung": "Bildtext p jetzt „Deine Leute tippen nichts extra. Anrufen dürfen Kunden weiter.“, Szene `zuerst` mit `reach: true` ohne gestrichenes Telefon; Captions mit klarer Regel: fertig in der Software = WhatsApp, nicht fertig = nichts geht raus, Kunde ruft an wie bisher; Statusweitergabe wird vor dem Start geprüft."
     }
    ]
+  },
+  {
+   "runde": 5,
+   "schnitt_handlung": 7.0,
+   "scores": {
+    "wolfgang": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 8,
+     "relevanz": 9,
+     "vertrauen": 6,
+     "handlung": 7
+    }
+   },
+   "aenderungsgrund": []
   }
  ]
 }
