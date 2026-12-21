@@ -54,6 +54,8 @@ def auswerten(woche):
     if not files: sys.exit(f"keine Persona-Bewertungen in {d}")
     namen = {p["id"]: p["spitzname"] for p in CONFIG["personas"]}
     pruef = {(x["tag"], x.get("art", "instagram_post")): x for x in lesen(w / "pruefung-text.json", [])}
+    global DANIEL
+    DANIEL = {(x["tag"], x.get("art", "instagram_post")): x for x in lesen(w / "daniel-freigabe.json", [])}
     aend = lesen(d / "aenderungen.json", [])
     bv = {(x["tag"], x["art"]): x for x in lesen(w / "brandvoice.json", {"posts": []})["posts"]}
     posts, ideen = {}, []
@@ -94,7 +96,9 @@ def auswerten(woche):
         vorvor = runden[-3]["schnitt_handlung"] if len(runden) > 2 else None
         stillstand = vorvor is not None and sch < R["freigabe_schwelle"] and sch - vorvor < R.get("min_verbesserung", 0)
         letzte_runde = ueberarbeitungen >= R["max_ueberarbeitungen"]
+        dan = DANIEL.get((tag, art))   # Daniels ausdrückliche Entscheidung (content/KWnn/daniel-freigabe.json): Personas sind Filter, keine Entscheidung
         if sch >= R["freigabe_schwelle"] and pr_ok and bv_ok: u = "freigeben"
+        elif dan and pr_ok and bv_ok: u = "freigeben"
         elif letzte_runde and sch < R.get("verwerfen_unter", 0): u = "verworfen"
         elif bvx and bvx.get("urteil") == "blockiert": u = "nicht freigegeben"
         elif stillstand: u = "manuell prüfen"
@@ -102,7 +106,7 @@ def auswerten(woche):
             u = "überarbeiten"; naechste.append((tag, art))
         else: u = "nicht freigegeben"
         k = lambda v: str(v).replace(".", ",")
-        grund = "" if u == "freigeben" else (
+        grund = (f"Daniel hat entschieden ({dan.get('datum', '')}): „{dan.get('zitat', '')}“, Kunden Ø {str(sch).replace('.', ',')}" if dan and sch < R["freigabe_schwelle"] else "") if u == "freigeben" else (
             f"Kunden Ø {k(sch)}, unter {R['verwerfen_unter']}: verworfen" if u == "verworfen"
             else f"Kunden Ø {k(vorvor)} → {k(sch)} in zwei Runden, keine Verbesserung um {k(R['min_verbesserung'])}: bitte selbst ansehen" if u == "manuell prüfen"
             else f"Kunden Ø {k(sch)} (Ziel {R['freigabe_schwelle']})" if sch < R["freigabe_schwelle"]

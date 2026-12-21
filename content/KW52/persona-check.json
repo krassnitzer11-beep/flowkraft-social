@@ -2341,9 +2341,9 @@
   {
    "tag": "Sa",
    "art": "instagram_post",
-   "urteil": "manuell prüfen",
-   "freigegeben": false,
-   "grund": "Kunden Ø 6,5 → 6,5 in zwei Runden, keine Verbesserung um 0,5: bitte selbst ansehen",
+   "urteil": "freigeben",
+   "freigegeben": true,
+   "grund": "Daniel hat entschieden (2026-12-21): „Tischlerei produzieren“, Kunden Ø 6,5",
    "schnitt_handlung": 6.5,
    "ueberarbeitungen": 9,
    "pruefer": {
@@ -2569,9 +2569,9 @@
   {
    "tag": "Sa",
    "art": "story",
-   "urteil": "nicht freigegeben",
-   "freigegeben": false,
-   "grund": "Kunden Ø 6,0 (Ziel 7)",
+   "urteil": "freigeben",
+   "freigegeben": true,
+   "grund": "Daniel hat entschieden (2026-12-21): „Tischlerei produzieren“, Kunden Ø 6,0",
    "schnitt_handlung": 6.0,
    "ueberarbeitungen": 9,
    "pruefer": {
