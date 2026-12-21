@@ -7,3 +7,4 @@
 - Produziert: Mo bis Sa; Storys 1 bis 6; LinkedIn privat Di und Do; LinkedIn Firma Mi.
 - Alle Texte freigegeben (Kunden Ø ≥ 7, Prüfer ok, Brand Voice ok, gate.py).
 - 2. Durchsicht 21.12.: kurze Captions, Logo oben auf mittigen Slides, Mo Slide 2 mittig, Mo-Story neu, Mi-Standbild ohne Überlagerung. Mo, Mi, Sa, Story 1 und LinkedIn-Schluss Di/Fr neu gerendert. 13 offene Entwürfe ersetzt, 14 schon eingeplante (Reels Di/Fr, Storys Di–Sa) unverändert gelassen.
+- 21.12.: Captions der eingeplanten Reels Di und Fr (Instagram, Facebook) auf Daniels Wunsch auf die kurze Fassung geändert, bleiben eingeplant (18:00).
