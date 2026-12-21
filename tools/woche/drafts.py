@@ -2,6 +2,8 @@
 """Lädt die gerenderte Woche zu Zernio hoch und legt jeden Post als ENTWURF an (nichts wird eingeplant).
 
   python3 tools/woche/drafts.py content/KW48
+  python3 tools/woche/drafts.py content/KW48 --behalten   nach einer Überarbeitung: schon eingeplante Posts (Daniel hat sie
+      freigegeben) bleiben unverändert stehen, nur die übrigen werden neu angelegt. Die alten Entwürfe löscht man vorher selbst.
 
 Schreibt out/KWnn/drafts.json: pro Eintrag Tag, Kanal, geplante Zeit, Zernio-ID, Medien-URLs, Text.
 Eingeplant wird erst über die Freigabeseite (Make-Webhook setzt isDraft=false + scheduledFor).
@@ -14,6 +16,15 @@ from common import LINKEDIN_FIRMA, accounts, call, fehler, text, upload, week
 w, plan, out = week(sys.argv[1])
 man = json.loads((out / "manifest.json").read_text()); acc = accounts(); res = []
 URL = {}
+# --behalten (21.12.2026): eingeplante Posts aus dem letzten drafts.json nicht doppelt anlegen
+KEEP = {}
+if "--behalten" in sys.argv and (out / "drafts.json").exists():
+    for x in json.loads((out / "drafts.json").read_text()):
+        if not x.get("id"): continue
+        st, r = call("GET", f"/posts/{x['id']}")
+        if st == 200 and (r.get("post", r)).get("status") == "scheduled":
+            KEEP[(x["tag"], x["kanal"], x.get("typ", ""))] = {**x, "eingeplant": True}
+    print(len(KEEP), "schon eingeplante Posts bleiben stehen")
 def up(p):
     if p not in URL: URL[p] = upload(p); print("  hochgeladen", Path(p).name)
     return URL[p]
@@ -35,6 +46,8 @@ def draft(tag, kanal, when, content, media, extra=None, typ=''):
         print(f"  {tag} LinkedIn Firma: Ziel ist nicht die Firmenseite ({org}), kein Entwurf"); return
     if kanal == "linkedin" and org:
         print(f"  {tag} LinkedIn privat: würde auf {org} gehen statt aufs private Profil, kein Entwurf"); return
+    if (tag, kanal, typ) in KEEP:
+        res.append(KEEP[(tag, kanal, typ)]); print(f"{tag} {kanal} {typ}: schon eingeplant, bleibt"); return
     kanal, kanal_name = api_kanal, kanal
     if kanal not in acc:
         # Instagram ist (bis zum Firmen-Bankkonto) nicht verbunden: Medien trotzdem hochladen und als Vorschau auf die Freigabeseite

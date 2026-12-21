@@ -51,7 +51,7 @@ for d in drafts:
 <p class="typ">{html.escape(d.get('typ', ''))}</p>
 <div class="media">{media(d['medien'])}</div>
 <details><summary>Text</summary><pre>{html.escape(d['text'])}</pre></details>
-{'<p class="st vorschau">Nur Vorschau: Instagram ist in Zernio noch nicht verbunden, dieser Post wird nicht gepostet.</p>' if d.get('vorschau') else '<p class="st">Kein Knopf: Story mit Sticker postest du selbst in der App.</p>' if d.get('manuell') else '<div class="btns"><button class="ok">Freigeben</button><button class="stop">Nicht posten</button><span class="st"></span></div>'}</article>''')
+{'<p class="st">Schon eingeplant (von dir freigegeben). Mit „Nicht posten“ nimmst du ihn wieder raus.</p>' if d.get('eingeplant') else ''}{'<p class="st vorschau">Nur Vorschau: Instagram ist in Zernio noch nicht verbunden, dieser Post wird nicht gepostet.</p>' if d.get('vorschau') else '<p class="st">Kein Knopf: Story mit Sticker postest du selbst in der App.</p>' if d.get('manuell') else '<div class="btns"><button class="ok">Freigeben</button><button class="stop">Nicht posten</button><span class="st"></span></div>'}</article>''')
 
 vf = w / 'vergleich.json'
 VERGL = json.loads(vf.read_text(encoding='utf-8')) if vf.exists() else {}
