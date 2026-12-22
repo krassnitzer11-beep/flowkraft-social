@@ -402,7 +402,7 @@ function pathSplit() {
     for (let j = 1; j < PARTS.length; j++) { const ds = SH[j] - SH[j - 1], g = PARTS[j].group && PARTS[j].gk > 0;
       const d = g ? clamp(ds / 420, .9, 1.6) : clamp(ds / 1000, 1.8, 2.5); keys.push({t: keys[keys.length - 1].t + d, s: SH[j], v: VA}); }
     keys.push({t: keys[keys.length - 1].t + .9, s: SH[SH.length - 1] + VA * .9, v: VA});
-    const SLOW = +(params.get('slow') || POST.slow || 1.6); keys.forEach(k => { k.t *= SLOW; k.v /= SLOW; });
+    const SLOW = +(params.get('slow') || POST.slow || 2);   // 1,6 × 1,25 (Daniel, 22.12.2026: 25 % langsamer) keys.forEach(k => { k.t *= SLOW; k.v /= SLOW; });
   } else {
   // Tempo (Daniel 14.12.2026): an jeder Station fast STEHEN, bis man lesen kann, dazwischen kurz und flüssig fliegen.
   // Text-Station: 1,2 s + 0,38 s pro Wort, mindestens 3 s, höchstens 7,5 s. Szenen-Station: 2,4 s. Panel-Zwischenstopps: 1 s.
@@ -418,7 +418,7 @@ function pathSplit() {
     keys.push({t: keys[keys.length - 1].t + d, s: SH[j] - HW[j], v: VH});
     keys.push({t: keys[keys.length - 1].t + halt(PARTS[j]), s: SH[j] + HW[j], v: VH}); }
   keys.push({t: keys[keys.length - 1].t + .6, s: SH[SH.length - 1] + HW[HW.length - 1] + VT * .3, v: VT * .5});
-  const SLOW = +(params.get('slow') || POST.slow || 1);   // altes Feld, Standard jetzt 1 (der Stillstand macht das Lesen möglich)
+  const SLOW = +(params.get('slow') || POST.slow || 1.25);   // Daniel, 22.12.2026: 25 % langsamer
   if (SLOW !== 1) keys.forEach(k => { k.t *= SLOW; k.v /= SLOW; });
   }
   TSs = []; SSs = [];

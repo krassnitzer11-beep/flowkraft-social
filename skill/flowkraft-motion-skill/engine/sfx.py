@@ -104,8 +104,10 @@ def render(tl, path):
     L = np.zeros(n); R = np.zeros(n)
     BL = np.zeros(n); BR = np.zeros(n)   # eigene Spur für den Ball
 
+    SLOW = tl.get('slow', 1)   # Reel gestreckt: Töne setzen später ein, klingen aber gleich
+
     def add(sig, at, pan=0.0, ball=False):
-        i = int(at * SR)
+        i = int(at * SLOW * SR)
         if i >= n or i + len(sig) <= 0: return
         if i < 0: sig = sig[-i:]; i = 0
         sig = sig[:n - i]

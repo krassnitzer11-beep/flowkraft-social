@@ -71,6 +71,7 @@ body{width:1080px;height:1350px;overflow:hidden}
 // ================= CONFIG: Texte 1:1 aus der Vorlage, Aufbau pro Slide verschieden =================
 let T = 9; const FPS = 30;
 const params = new URLSearchParams(location.search);
+const RSLOW = +(params.get('slow') || (params.get('f') === 'reel' ? (window.POST && window.POST.reelSlow) || 1.25 : 1));   // Daniel, 22.12.2026: Reels 25 % langsamer, sonst nicht lesbar
 const POST = window.POST;
 // Kanal-Fassung (?k=instagram): Slides mit cta_instagram zeigen diesen Button-Text statt cta (z. B. „Kommentiere ROI“)
 const KANAL = params.get('k');
@@ -1103,8 +1104,8 @@ function measure() {
   MERGE = RM ? {...RM, t0: last.t, t1: last.t + 0.75} : V === 'mist' ? (S.hook || mx ? {x: 1230, y: 1240, t0: last.t, t1: last.t + 0.7} : {x: 118, y: 118 - RO, t0: last.t, t1: last.t + 0.75}) : {x: 948, y: 1060 + my, t0: last.t, t1: last.t + 0.75};
   H0 = MERGE.t1 + 0.25;
   T = REEL ? Math.ceil((H0 + 2.4) * 2) / 2 : Math.max(8.5, Math.ceil((H0 + 3.2) * 2) / 2); }
-  window.T = T;
-  window.TL = {sid: SID, T, H0, merge: MERGE, intro: INTRO, outro: OUTRO, flight: FLIGHT, stops: STOPS.map(s => ({key: s.key, t: s.t, x: s.x})),
+  window.T = T * RSLOW;
+  window.TL = {sid: SID, T: T * RSLOW, slow: RSLOW, H0, merge: MERGE, intro: INTRO, outro: OUTRO, flight: FLIGHT, stops: STOPS.map(s => ({key: s.key, t: s.t, x: s.x})),
     groups: groups.map(g => g.ws.length), digits: strips.length, cta: !!cta, events: HERO.events(TM, H0, T)};
 }
 
@@ -1233,7 +1234,7 @@ function seek(t) {
   sw.style.transform = `translateX(${(-700 + 2300 * inOut(sx)).toFixed(1)}px) rotate(14deg)`;
 }
 
-window.FPS = FPS; window.seek = seek;
+window.FPS = FPS; { const seek0 = seek; window.seek = RSLOW === 1 ? seek0 : (t => seek0(t / RSLOW)); }   // Reel: ganze Zeitachse gestreckt
 window.ready = (async () => {
   await document.fonts.ready;
   await Promise.all([...document.images].map(i => i.decode().catch(() => {})));
