@@ -1,0 +1,21 @@
+{
+ "datum": "2026-12-22",
+ "offen": 1,
+ "nach_absicht": {
+  "frage": 1
+ },
+ "nach_stimmung": {
+  "positiv": 1
+ },
+ "nach_post": {
+  "urn:li:ugcPost:7541186507043323904": {
+   "kanal": "linkedin",
+   "fragen": 1,
+   "kaufsignale": 0,
+   "kommentare": 1
+  }
+ },
+ "fragen_themen": [
+  "Ob Verwaltungen mit fest eingebauter menschlicher Freigabe schneller auf KI-Automatisierung umsteigen"
+ ]
+}
