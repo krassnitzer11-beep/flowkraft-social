@@ -54,7 +54,7 @@ for p in plan["posts"]:
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-sseof", "-0.1", "-i", str(v), "-frames:v", "1", "-q:v", "2", str(cover)], check=True)
         # LinkedIn-Fassung 4:5: Slides als Karussell-Videos, aneinandergehängt
         li = d / "linkedin"; li.mkdir(exist_ok=True)
-        run(SKILL / "render.py", src, "--out", li, "--format", "carousel")
+        run(SKILL / "render.py", src, "--out", li, "--format", "carousel", "--slow", "1.25")   # gleich langsam wie das Reel
         parts = sorted(x for x in li.glob("*.mp4") if not x.name.endswith("-4x5.mp4"))
         lst = li / "_l.txt"; lst.write_text("".join(f"file '{x}'\n" for x in parts))
         v45 = li / "reel-4x5.mp4"
