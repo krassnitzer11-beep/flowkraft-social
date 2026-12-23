@@ -1,0 +1,22 @@
+{
+ "datum": "2026-12-23",
+ "offen": 2,
+ "nach_absicht": {
+  "frage": 2
+ },
+ "nach_stimmung": {
+  "positiv": 2
+ },
+ "nach_post": {
+  "urn:li:ugcPost:7541186507043323904": {
+   "kanal": "linkedin",
+   "fragen": 2,
+   "kaufsignale": 0,
+   "kommentare": 2
+  }
+ },
+ "fragen_themen": [
+  "Zeitersparnis pro Woche bei Notdienst-Anfragen in der Hausverwaltung",
+  "Menschliche Freigabestufe bei KI in der Hausverwaltung und Akzeptanz"
+ ]
+}
