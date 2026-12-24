@@ -1,0 +1,22 @@
+{
+ "datum": "2026-12-24",
+ "offen": 2,
+ "nach_absicht": {
+  "frage": 2
+ },
+ "nach_stimmung": {
+  "positiv": 2
+ },
+ "nach_post": {
+  "urn:li:ugcPost:7541186507043323904": {
+   "kanal": "linkedin",
+   "fragen": 2,
+   "kaufsignale": 0,
+   "kommentare": 2
+  }
+ },
+ "fragen_themen": [
+  "Wie viel Zeit pro Woche spart die Automatisierung der Notdienst-Anfragen",
+  "Ob feste Freigabestufe die Akzeptanz in Verwaltungen beschleunigt"
+ ]
+}
