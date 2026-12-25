@@ -1,0 +1,30 @@
+{
+ "datum": "2026-12-25",
+ "offen": 3,
+ "nach_absicht": {
+  "frage": 3
+ },
+ "nach_stimmung": {
+  "positiv": 2,
+  "neutral": 1
+ },
+ "nach_post": {
+  "urn:li:ugcPost:7541186507043323904": {
+   "kanal": "linkedin",
+   "fragen": 2,
+   "kaufsignale": 0,
+   "kommentare": 2
+  },
+  "urn:li:share:7541911017828720640": {
+   "kanal": "linkedin",
+   "fragen": 1,
+   "kaufsignale": 0,
+   "kommentare": 1
+  }
+ },
+ "fragen_themen": [
+  "Wo im Ablauf ein Mensch prüft",
+  "Zeitersparnis pro Woche",
+  "Freigabestufe und Akzeptanz"
+ ]
+}
