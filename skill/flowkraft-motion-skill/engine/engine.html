@@ -454,7 +454,8 @@ Object.assign(HEROES, {
     return { anchors: {grid: gr, res},
       seek(t, TM, H0, L) { g.style.transform = tilt(TAU*L); const s = TM['h:grid'], x = prog(t, s + .1, 2.1), n = Math.floor(NC*inOut(x));
         popIn(t, [[p.root, s, 1.4, .55]]); cells.forEach((c, i) => c.style.background = i < n ? (i === n-1 && SPLIT === 1 && (NC === 240 || n < NC) ? '#eaf0f5' : i < NC*SPLIT ? '#2878B5' : C2) : 'rgba(var(--hrgb),.1)');
-        res.textContent = Math.round((P.value ?? 40) * n/NC) + ' ' + (P.unit ?? 'Stunden'); },
+        const VS = typeof P.value === 'string', VN = VS ? Number(P.value.replace(/\./g, '').replace(',', '.')) : (P.value ?? 40), rv = Math.round(VN * n/NC);   // KW 53: value als Text ('1.440') = Tausenderpunkt
+        res.textContent = (VS && P.value.includes('.') ? String(rv).replace(/\B(?=(\d{3})+(?!\d))/g, '.') : rv) + ' ' + (P.unit ?? 'Stunden'); },
       events(TM) { const s = TM['h:grid'], e = [{k:'pop', t: s, x: 540, f: 500}]; for (let i = 0; i < 26; i++) e.push({k:'tick', t: s + .15 + i*.08, x: 200 + i*26, f: 1500 + i*40, v: .05}); return e; } };
   },
   // ---- Dunkel 3: dieselben Daten werden noch einmal getippt ----

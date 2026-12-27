@@ -390,5 +390,181 @@
   "persona": "wolfgang",
   "einwand": "Etikett auf Werkstatt oder Handwerk ändern.",
   "aenderung": "nicht umgesetzt: Zielkunde des Posts ist der Installationsbetrieb, Etikett bleibt."
+ },
+ {
+  "tag": "Mo",
+  "art": "instagram_post",
+  "runde": 4,
+  "persona": "wolfgang",
+  "einwand": "Unklar, wer das einrichtet und ob etwas ohne ihn rausgeht.",
+  "aenderung": "Slide 3 und Caption sagen jetzt gleich beim Lösungsschritt: einmal für dein Postfach eingerichtet, raus geht nichts ohne dich; Slide 5 ohne doppelten Fließtext."
+ },
+ {
+  "tag": "Mo",
+  "art": "instagram_post",
+  "runde": 4,
+  "persona": "wolfgang",
+  "einwand": "Was kostet das laufend?",
+  "aenderung": "nicht umgesetzt: kein Preis im Post (Daniels Regel); die eigene Rechnung macht der KI-ROI-Check."
+ },
+ {
+  "tag": "Mo",
+  "art": "story",
+  "runde": 4,
+  "persona": "wolfgang",
+  "einwand": "Eine Zeile zur Einrichtung fehlt.",
+  "aenderung": "nicht umgesetzt: Story hat nur Etikett, Problem, Nutzen; Etikett jetzt „Postfach nach dem Urlaub“, Nutzen greifbar „Kein Sortier-Vormittag“."
+ },
+ {
+  "tag": "Di",
+  "art": "instagram_post",
+  "runde": 4,
+  "persona": "harald",
+  "einwand": "Welcher Einsatzplan wird gelesen, was spart es?",
+  "aenderung": "„an deinen digitalen Einsatzplan angebunden“ gestrichen, stattdessen einfacher Ablauf: SMS aufs Firmenhandy, KI sieht im Einsatzplan nach, statt der Telefonrunde entscheidest du; keine Euro-Zahl (unbelegt)."
+ },
+ {
+  "tag": "Di",
+  "art": "instagram_post",
+  "runde": 4,
+  "persona": "katrin",
+  "einwand": "Welche Daten liest die KI, wo liegen sie?",
+  "aenderung": "Caption nennt nur, was sie liest (offene Objekte, wer frei und in der Nähe ist) und dass sie den Grund nicht sieht; keine unbelegte Aussage zum Speicherort."
+ },
+ {
+  "tag": "Di",
+  "art": "linkedin",
+  "runde": 4,
+  "persona": "harald",
+  "einwand": "Nutzen steht erst weit unten.",
+  "aenderung": "Erster Satz ist jetzt Lage und Nutzen: Mitarbeiterin fällt um 6 Uhr aus, statt herumzutelefonieren prüfst du beim ersten Kaffee einen Vorschlag."
+ },
+ {
+  "tag": "Di",
+  "art": "linkedin",
+  "runde": 4,
+  "persona": "katrin",
+  "einwand": "Voraussetzung „Mail oder SMS“ passt nicht zum Betrieb.",
+  "aenderung": "Voraussetzungs-Satz gestrichen, ein Kanal im Ablauf: Ausfallmeldung per SMS aufs Firmenhandy."
+ },
+ {
+  "tag": "Di",
+  "art": "story",
+  "runde": 4,
+  "persona": "harald",
+  "einwand": "Nutzen ist nur „du entscheidest“.",
+  "aenderung": "Nutzen jetzt „Keine Telefonrunde um 6 Uhr. Du entscheidest per Klick.“"
+ },
+ {
+  "tag": "Di",
+  "art": "story",
+  "runde": 4,
+  "persona": "katrin",
+  "einwand": "Etikett Reinigungsfirma spricht andere nicht an.",
+  "aenderung": "Etikett „Ausfall um 6 Uhr“, die Problem-Zeile nennt weiter die Reinigungsfirma."
+ },
+ {
+  "tag": "Mi",
+  "art": "linkedin_firma",
+  "runde": 4,
+  "persona": "harald",
+  "einwand": "Beispiel nur für Solo-Betriebe.",
+  "aenderung": "Ein kurzer Satz: gilt für jeden Betrieb, in dem Anrufe auf der Mailbox landen, während gearbeitet wird; Kosmetikstudio bleibt das Beispiel."
+ },
+ {
+  "tag": "Mi",
+  "art": "linkedin_firma",
+  "runde": 4,
+  "persona": "katrin",
+  "einwand": "Wo liegen die Aufnahmen, Ausstieg bei „auch ganz ohne Angestellte“.",
+  "aenderung": "Satz „auch ganz ohne Angestellte“ und Voraussetzungs-Satz gestrichen; zum Speicherort nichts versprochen (nicht belegt); keine Verwaltungs-Aufzählung, der allgemeine Satz deckt Mieteranrufe mit ab."
+ },
+ {
+  "tag": "Mi",
+  "art": "story",
+  "runde": 4,
+  "persona": "andrea",
+  "einwand": "Etikett sagt Kosmetik, nicht Praxis.",
+  "aenderung": "Etikett „Mailbox während der Behandlung“ (Problem statt Branche), Problem-Zeile nennt die Kosmetikerin, Nutzen „Du rufst abends nur zurück, wer ein Gespräch braucht.“"
+ },
+ {
+  "tag": "Do",
+  "art": "instagram_post",
+  "runde": 4,
+  "persona": "harald",
+  "einwand": "Umstellung für die Mitarbeiter, Ausstieg bei WhatsApp-Business-Plattform.",
+  "aenderung": "Voraussetzungs-Satz gestrichen; Mitarbeiter-Schritt in einem Satz: Foto an die Firmennummer statt in die Gruppe, ein Satz zum Haus dazu, fertig; Nachweis-Moment steht jetzt am Anfang."
+ },
+ {
+  "tag": "Do",
+  "art": "instagram_post",
+  "runde": 4,
+  "persona": "katrin",
+  "einwand": "Ausstieg bei „Zugriff wie bisher“, wer sieht den Ordner?",
+  "aenderung": "„Zugriff wie bisher“ gestrichen; jetzt konkret: Will die Hausverwaltung einen Nachweis, öffnet dein Büro den Ordner; nichts Weiteres zu Datenschutz versprochen."
+ },
+ {
+  "tag": "Do",
+  "art": "linkedin",
+  "runde": 4,
+  "persona": "harald",
+  "einwand": "Firmennummer zu viel Technik, Nachweis-Moment nach vorne.",
+  "aenderung": "Erster Satz ist der Nachweis-Moment mit Nutzen (Büro öffnet den Ordner statt Gruppe durchsuchen), Voraussetzungs-Satz gestrichen."
+ },
+ {
+  "tag": "Do",
+  "art": "linkedin",
+  "runde": 4,
+  "persona": "katrin",
+  "einwand": "Zugriff und Datenweg vage.",
+  "aenderung": "Ablauf nennt das Büro als den, der den Ordner öffnet; „Zugriff wie bisher“ gestrichen, keine unbelegte Datenaussage."
+ },
+ {
+  "tag": "Do",
+  "art": "story",
+  "runde": 4,
+  "persona": "harald",
+  "einwand": "Etikett Hausmeisterdienst passt nicht für Elektro.",
+  "aenderung": "Etikett „Nachweis fürs Büro“, Problem bleibt konkret."
+ },
+ {
+  "tag": "Do",
+  "art": "story",
+  "runde": 4,
+  "persona": "katrin",
+  "einwand": "Zugriff nur nennen, wenn belegt.",
+  "aenderung": "Nutzen „Dein Büro findet das Foto mit Datum im Objektordner.“, kein Zugriffsversprechen."
+ },
+ {
+  "tag": "Fr",
+  "art": "instagram_post",
+  "runde": 4,
+  "persona": "sabine",
+  "einwand": "Ohne Kassensystem geht das bei mir nicht (Salon-Gutschein).",
+  "aenderung": "Thema nach Prüfer ersetzt: Bäckerei-Konditorei, Bestellungen aus Mail und WhatsApp, KI liest und trägt in die Backstuben-Liste ein, Unklares an die Inhaberin; keine Kassensystem-Voraussetzung mehr."
+ },
+ {
+  "tag": "Fr",
+  "art": "story",
+  "runde": 4,
+  "persona": "sabine",
+  "einwand": "Salons ohne Kassensystem sehen keinen Nutzen.",
+  "aenderung": "Story zum neuen Thema: Etikett „Bestellung im WhatsApp“, Nutzen „Statt abends abzuschreiben, prüfst du nur, was unklar ist.“"
+ },
+ {
+  "tag": "Sa",
+  "art": "story",
+  "runde": 4,
+  "persona": "wolfgang",
+  "einwand": "Etikett Installateur passt nicht für Werkstatt.",
+  "aenderung": "Etikett „Lieferschein im Auto“, Problem-Zeile nennt weiter den Installateur."
+ },
+ {
+  "tag": "Sa",
+  "art": "story",
+  "runde": 4,
+  "persona": "harald",
+  "einwand": "Weg vom Lieferschein ins Büro fehlt.",
+  "aenderung": "Nutzen jetzt „Foto vom Lieferschein, Material steht vor der Rechnung beim Auftrag.“"
  }
 ]
