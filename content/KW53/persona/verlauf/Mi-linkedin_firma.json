@@ -1,10 +1,11 @@
 {
  "tag": "Mi",
  "art": "linkedin_firma",
- "status": "überarbeiten",
- "grund": "Kunden Ø 5,5 (Ziel 7)",
+ "status": "manuell prüfen",
+ "grund": "Kunden Ø 6,5 → 5,5 in zwei Runden, keine Verbesserung um 0,5: bitte selbst ansehen",
  "score_verlauf": [
   6.5,
+  5.5,
   5.5
  ],
  "runden": [
@@ -64,6 +65,44 @@
      "persona": "katrin",
      "einwand": "Die Österreich-Statistik gilt nicht für sie, Einzelunternehmen sind nicht ihre Zielgruppe.",
      "aenderung": "WKO-Zahl aus dem Firmentext gestrichen, Abschluss „Ob sich das für deinen Betrieb rechnet, auch ganz ohne Angestellte“, Hashtag #kmu statt #selbstständig; Mieteranrufe als Beispiel nicht umgesetzt, weil das Karussell das Kosmetikstudio zeigt."
+    }
+   ]
+  },
+  {
+   "runde": 3,
+   "schnitt_handlung": 5.5,
+   "scores": {
+    "harald": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 8,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 6
+    },
+    "katrin": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 8,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 5
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Mi",
+     "art": "linkedin_firma",
+     "runde": 3,
+     "persona": "harald",
+     "einwand": "Satz zu Monteuren auf der Baustelle.",
+     "aenderung": "nicht umgesetzt: Text gehört zum Karussell der Kosmetikerin, Branchen-Zusatz wäre eine Aufzählung; der Einstieg „Wer mit den Händen beim Kunden ist“ gilt bereits allgemein."
+    },
+    {
+     "tag": "Mi",
+     "art": "linkedin_firma",
+     "runde": 3,
+     "persona": "katrin",
+     "einwand": "Satz zu Mieter- und Eigentümeranrufen in Verwaltungen.",
+     "aenderung": "nicht umgesetzt: passt nicht zur Kosmetikerin ohne Angestellte, Text bleibt beim Thema des Karussells."
     }
    ]
   }

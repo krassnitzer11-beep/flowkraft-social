@@ -2,10 +2,11 @@
  "tag": "Fr",
  "art": "story",
  "status": "überarbeiten",
- "grund": "Kunden Ø 5,0 (Ziel 7)",
+ "grund": "Kunden Ø 6,0 (Ziel 7)",
  "score_verlauf": [
   5.0,
-  5.0
+  5.0,
+  6.0
  ],
  "runden": [
   {
@@ -56,6 +57,29 @@
      "persona": "pruefer",
      "einwand": "Thema wiederholte die letzten 4 Wochen (Prüfer)",
      "aenderung": "Neu geschrieben: Gasthaus, Allergen-Fragen per Mail, KI bereitet Antworten aus der Allergenliste der Küche vor, Unklares geht an Wirtin oder Küche."
+    }
+   ]
+  },
+  {
+   "runde": 3,
+   "schnitt_handlung": 6.0,
+   "scores": {
+    "sabine": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 9,
+     "relevanz": 8,
+     "vertrauen": 5,
+     "handlung": 6
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Fr",
+     "art": "story",
+     "runde": 3,
+     "persona": "pruefer",
+     "einwand": "Story folgt dem neuen Salon-Thema.",
+     "aenderung": "Neu: Etikett „Salon nach Weihnachten“, Problem „Deine Kundinnen fragen: Gilt mein Gutschein noch?“, Nutzen „KI sucht die Nummer im Kassensystem, du schickst ab.“"
     }
    ]
   }

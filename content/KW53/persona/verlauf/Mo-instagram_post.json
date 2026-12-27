@@ -1,11 +1,12 @@
 {
  "tag": "Mo",
  "art": "instagram_post",
- "status": "überarbeiten",
- "grund": "Kunden Ø 5,0 (Ziel 7)",
+ "status": "manuell prüfen",
+ "grund": "Kunden Ø 6,0 → 6,0 in zwei Runden, keine Verbesserung um 0,5: bitte selbst ansehen",
  "score_verlauf": [
   6.0,
-  5.0
+  5.0,
+  6.0
  ],
  "runden": [
   {
@@ -58,6 +59,37 @@
      "persona": "wolfgang",
      "einwand": "Es fehlt, wer das einrichtet und dass nichts ohne ihn rausgeht.",
      "aenderung": "Slide 5 und Captions sagen jetzt „Antworten schreibst und schickst du selbst“, die Caption nennt das bestehende Postfach; Hook auf seinen Sieger B „KFZ-Werkstatt: Reklamation erst am Nachmittag gefunden.“ umgestellt, Slide 2 holt den Betriebsurlaub nach."
+    }
+   ]
+  },
+  {
+   "runde": 3,
+   "schnitt_handlung": 6.0,
+   "scores": {
+    "wolfgang": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 8,
+     "relevanz": 8,
+     "vertrauen": 6,
+     "handlung": 6
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Mo",
+     "art": "instagram_post",
+     "runde": 3,
+     "persona": "wolfgang",
+     "einwand": "Unklar, welches Postfach die KI liest und ob etwas ohne ihn rausgeht.",
+     "aenderung": "Caption sagt jetzt: Sie liest dein bestehendes Werkstatt-Postfach, ohne dich geht keine Antwort raus."
+    },
+    {
+     "tag": "Mo",
+     "art": "instagram_post",
+     "runde": 3,
+     "persona": "wolfgang",
+     "einwand": "Wünscht ein Stunden-Beispiel.",
+     "aenderung": "nicht umgesetzt: keine belegte Zahl in recherche.md, Stunden wären erfunden; der ROI-Check rechnet mit seinen eigenen Zahlen."
     }
    ]
   }

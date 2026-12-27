@@ -1,11 +1,12 @@
 {
  "tag": "Di",
  "art": "instagram_post",
- "status": "überarbeiten",
- "grund": "Kunden Ø 5,0 (Ziel 7)",
+ "status": "manuell prüfen",
+ "grund": "Kunden Ø 6,5 → 5,5 in zwei Runden, keine Verbesserung um 0,5: bitte selbst ansehen",
  "score_verlauf": [
   6.5,
-  5.0
+  5.0,
+  5.5
  ],
  "runden": [
   {
@@ -56,6 +57,52 @@
      "persona": "pruefer",
      "einwand": "Thema wiederholte die letzten 4 Wochen (Prüfer)",
      "aenderung": "Neu geschrieben: Reinigungsfirma, Krankmeldung um 6 Uhr, KI schlägt Ersatz aus dem Einsatzplan vor, du entscheidest und schickst ab; durchgehend du statt ihr."
+    }
+   ]
+  },
+  {
+   "runde": 3,
+   "schnitt_handlung": 5.5,
+   "scores": {
+    "harald": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 8,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 6
+    },
+    "katrin": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 8,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 5
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Di",
+     "art": "instagram_post",
+     "runde": 3,
+     "persona": "pruefer",
+     "einwand": "Krankmeldung = Gesundheitsdaten, unnötiges Risiko; Floskel „Wo prüft ein Mensch? Bei dir:“.",
+     "aenderung": "Überall Ausfall statt Krankmeldung (Hook, Kalender „Fällt heute aus“, „Büro Huber offen“, Flowpanel „Ausfall“), Satz „Die KI sieht nur, wer heute fehlt, nicht warum.“ ergänzt, Floskel gestrichen."
+    },
+    {
+     "tag": "Di",
+     "art": "instagram_post",
+     "runde": 3,
+     "persona": "katrin",
+     "einwand": "Gesundheitsdatum muss vom Vorschlag getrennt sein.",
+     "aenderung": "Die KI bekommt keinen Grund mehr zu sehen: „Die KI sieht nur, wer heute fehlt, nicht warum.“; das Wort krank kommt nicht mehr vor."
+    },
+    {
+     "tag": "Di",
+     "art": "instagram_post",
+     "runde": 3,
+     "persona": "harald",
+     "einwand": "Welche Pläne die KI liest, und dass sie nur vorschlägt.",
+     "aenderung": "Caption: „Eine KI wird an deinen bestehenden digitalen Einsatzplan angebunden und schlägt nur vor.“; Monteur-Baustelle nicht ergänzt, Zielkunde ist die Reinigungsfirma, keine Branchen-Aufzählung."
     }
    ]
   }

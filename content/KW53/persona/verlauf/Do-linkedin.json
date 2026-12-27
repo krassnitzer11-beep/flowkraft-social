@@ -1,11 +1,12 @@
 {
  "tag": "Do",
  "art": "linkedin",
- "status": "überarbeiten",
- "grund": "Kunden Ø 5,0 (Ziel 7)",
+ "status": "manuell prüfen",
+ "grund": "Kunden Ø 6,0 → 6,0 in zwei Runden, keine Verbesserung um 0,5: bitte selbst ansehen",
  "score_verlauf": [
   6.0,
-  5.0
+  5.0,
+  6.0
  ],
  "runden": [
   {
@@ -72,6 +73,44 @@
      "persona": "katrin",
      "einwand": "WhatsApp als Datenweg ohne Aussage, wo die Daten bleiben.",
      "aenderung": "Der Text nennt den Weg (eigene Firmennummer) und den Ablageort (Objektordner im Büro); Rechts- oder Datenschutzaussage nicht umgesetzt, weil unbelegt."
+    }
+   ]
+  },
+  {
+   "runde": 3,
+   "schnitt_handlung": 6.0,
+   "scores": {
+    "harald": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 8,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 6
+    },
+    "katrin": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 8,
+     "relevanz": 8,
+     "vertrauen": 5,
+     "handlung": 6
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Do",
+     "art": "linkedin",
+     "runde": 3,
+     "persona": "katrin",
+     "einwand": "Ablageort und Zugriff, „nur die Nummer“ streichen.",
+     "aenderung": "„Für das Team ändert sich nur die Nummer.“ gestrichen, stattdessen konkret: im selben WhatsApp eine eigene Firmennummer anschreiben; Ablage im Objektordner im Büro, Zugriff wie bisher."
+    },
+    {
+     "tag": "Do",
+     "art": "linkedin",
+     "runde": 3,
+     "persona": "harald",
+     "einwand": "Satz „nur die Nummer“ streichen oder sagen, was der Mitarbeiter anders macht.",
+     "aenderung": "Satz gestrichen, der Ablauf sagt jetzt, was der Mitarbeiter tut; der werbliche Einstieg „sollte mit einem Griff zu finden sein“ ersetzt durch Betrieb und Lage."
     }
    ]
   }

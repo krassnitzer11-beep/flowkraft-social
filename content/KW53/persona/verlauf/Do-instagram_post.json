@@ -1,11 +1,12 @@
 {
  "tag": "Do",
  "art": "instagram_post",
- "status": "überarbeiten",
- "grund": "Kunden Ø 5,5 (Ziel 7)",
+ "status": "manuell prüfen",
+ "grund": "Kunden Ø 7,0 → 6,0 in zwei Runden, keine Verbesserung um 0,5: bitte selbst ansehen",
  "score_verlauf": [
   7.0,
-  5.5
+  5.5,
+  6.0
  ],
  "runden": [
   {
@@ -72,6 +73,44 @@
      "persona": "katrin",
      "einwand": "Unklar, wo die Fotos liegen und wer Zugriff hat.",
      "aenderung": "Caption sagt jetzt „im Objektordner im Büro“ statt im Handy; Zugriffs- und Datenschutzaussage nicht umgesetzt, weil unbelegt."
+    }
+   ]
+  },
+  {
+   "runde": 3,
+   "schnitt_handlung": 6.0,
+   "scores": {
+    "harald": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 8,
+     "relevanz": 8,
+     "vertrauen": 6,
+     "handlung": 6
+    },
+    "katrin": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 8,
+     "relevanz": 9,
+     "vertrauen": 5,
+     "handlung": 6
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Do",
+     "art": "instagram_post",
+     "runde": 3,
+     "persona": "katrin",
+     "einwand": "Wo die Fotos liegen und wer Zugriff hat.",
+     "aenderung": "Caption: Foto liegt im Objektordner im Büro, Zugriff wie bisher; keine weitergehende Rechte- oder Datenschutzaussage (unbelegt)."
+    },
+    {
+     "tag": "Do",
+     "art": "instagram_post",
+     "runde": 3,
+     "persona": "harald",
+     "einwand": "Wie der Mitarbeiter das Foto schickt und der Nachweis-Moment.",
+     "aenderung": "Caption: Deine Leute schreiben im selben WhatsApp nur eine andere Nummer an; neu: „Will die Hausverwaltung einen Nachweis, öffnest du den Ordner.“"
     }
    ]
   }

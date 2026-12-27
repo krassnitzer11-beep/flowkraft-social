@@ -1,17 +1,17 @@
 [
  {"tag": "Mo", "art": "instagram_post", "ok": true, "grund": "", "ton": 7},
  {"tag": "Mo", "art": "story", "ok": true, "grund": "", "ton": 7},
- {"tag": "Di", "art": "instagram_post", "ok": false, "grund": "Unnötiges Datenschutzrisiko: Der Post lässt eine KI Krankmeldungen lesen (Gesundheitsdaten), das schreckt Katrin ab (Handlung 4) und ist für den Ablauf nicht nötig; schreib „Mitarbeiterin fällt heute aus“ statt „meldet sich krank“, ergänze in der Caption „Die KI sieht nur, wer heute fehlt, nicht warum“ und ersetze im Kalender „Bin heute krank“ durch „Fällt heute aus“ und „Arztpraxis offen“ durch ein Objekt ohne Krankheitsbezug, etwa „Büro Huber offen“.", "ton": 6, "ton_stellen": ["„Wo prüft ein Mensch? Bei dir:“: Frage-Antwort-Floskel klingt nach Werbetext, besser direkt „Du entscheidest und schickst ab.“"]},
- {"tag": "Di", "art": "linkedin", "ok": false, "grund": "Gleiches Datenschutzrisiko wie im Reel und hier sogar ausdrücklich („Krankmeldungen kommen per Mail oder SMS an“), Katrin Handlung 4; auf „Ausfallmeldung“ umstellen, „die KI sieht nur, wer fehlt, nicht warum“ ergänzen und den Einstieg mit dem Betrieb beginnen: „Reinigungsfirma, 6 Uhr: Eine Mitarbeiterin fällt aus.“", "ton": 6, "ton_stellen": ["„Die KI teilt niemanden ein. Sie schlägt vor, du entscheidest.“: Einstieg ohne Betrieb und Problem, Gegensatz-Muster statt konkreter Lage"]},
- {"tag": "Di", "art": "story", "ok": false, "grund": "Folgt dem Reel: „meldet sich krank“ durch „fällt heute aus“ ersetzen, sonst passt die Story nicht mehr zum geänderten Post.", "ton": 7},
+ {"tag": "Di", "art": "instagram_post", "ok": true, "grund": "", "ton": 7},
+ {"tag": "Di", "art": "linkedin", "ok": true, "grund": "", "ton": 7},
+ {"tag": "Di", "art": "story", "ok": true, "grund": "", "ton": 7},
  {"tag": "Mi", "art": "instagram_post", "ok": true, "grund": "", "ton": 7},
  {"tag": "Mi", "art": "linkedin_firma", "ok": true, "grund": "", "ton": 7},
  {"tag": "Mi", "art": "story", "ok": true, "grund": "", "ton": 8},
  {"tag": "Do", "art": "instagram_post", "ok": true, "grund": "", "ton": 7},
  {"tag": "Do", "art": "linkedin", "ok": true, "grund": "", "ton": 7},
  {"tag": "Do", "art": "story", "ok": true, "grund": "", "ton": 7},
- {"tag": "Fr", "art": "instagram_post", "ok": false, "grund": "Aussage kommt nicht an und Lösung trägt nicht: Die Zielkunden des Posts sind Salon-Sabine und Werkstatt-Wolfgang, beide sagen „nicht mein Geschäft“ (Ø Handlung 5), Allergene stehen in Österreich ohnehin als Kennbuchstaben auf der Karte (das löst eine Website ohne KI), und KI-Antworten zu Allergien sind ein Gesundheitsrisiko; Thema für Sabines Salon wählen, etwa Gutschein-Anfragen nach Weihnachten: KI liest die Mail, prüft die Gutscheinnummer in deiner Liste und legt Antwort und Terminvorschlag zum Abschicken hin.", "ton": 7},
- {"tag": "Fr", "art": "story", "ok": false, "grund": "Folgt dem Post: mit dem neuen Salon-Thema neu schreiben, Etikett und Problem für Sabines Kundinnen statt Gäste.", "ton": 7},
- {"tag": "Sa", "art": "instagram_post", "ok": true, "grund": "", "ton": 6, "ton_stellen": ["„Wer heute schon jeden Lieferschein sauber zuordnet, spart damit nichts.“: verwirrt Harald, klarer „Ordnest du heute schon jeden Lieferschein zu, bringt dir das nichts.“", "Caption mit 123 Wörtern über dem kurzen Aufbau; den Satz „Setz deine eigenen Zahlen ein.“ streichen, das sagt die ROI-Zeile schon"]},
+ {"tag": "Fr", "art": "instagram_post", "ok": false, "grund": "Wiederholung aus der Vorwoche: KW 52 Mo zeigte schon den Friseursalon, in dem Kundinnen per Nachricht fragen und die Inhaberin abends jede Antwort tippt, bis die KI die Antwort vorbereitet; Gutschein statt Preisliste ist für Sabine kein neues Thema, darum für Fr einen anderen Betrieb mit anderem Ablauf wählen, etwa eine Bäckerei, deren Bestellungen für Feiern aus Mail und WhatsApp die KI liest und in die Bestellliste für die Backstube überträgt.", "ton": 7},
+ {"tag": "Fr", "art": "story", "ok": false, "grund": "Folgt dem Post: Gleiches Salon-Thema wie KW 52 Mo, mit dem neuen Thema des Freitags neu schreiben.", "ton": 7},
+ {"tag": "Sa", "art": "instagram_post", "ok": true, "grund": "", "ton": 7},
  {"tag": "Sa", "art": "story", "ok": true, "grund": "", "ton": 7}
 ]

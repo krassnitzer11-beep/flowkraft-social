@@ -1,11 +1,12 @@
 {
  "tag": "Di",
  "art": "linkedin",
- "status": "überarbeiten",
- "grund": "Kunden Ø 4,5 (Ziel 7)",
+ "status": "manuell prüfen",
+ "grund": "Kunden Ø 6,0 → 5,0 in zwei Runden, keine Verbesserung um 0,5: bitte selbst ansehen",
  "score_verlauf": [
   6.0,
-  4.5
+  4.5,
+  5.0
  ],
  "runden": [
   {
@@ -56,6 +57,52 @@
      "persona": "pruefer",
      "einwand": "Thema wiederholte die letzten 4 Wochen (Prüfer)",
      "aenderung": "Neu geschrieben: Reinigungsfirma, Krankmeldung um 6 Uhr, KI schlägt Ersatz aus dem Einsatzplan vor, du entscheidest und schickst ab; durchgehend du statt ihr."
+    }
+   ]
+  },
+  {
+   "runde": 3,
+   "schnitt_handlung": 5.0,
+   "scores": {
+    "harald": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 8,
+     "relevanz": 7,
+     "vertrauen": 7,
+     "handlung": 5
+    },
+    "katrin": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 8,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 5
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Di",
+     "art": "linkedin",
+     "runde": 3,
+     "persona": "pruefer",
+     "einwand": "Einstieg ohne Betrieb, Gegensatz-Muster, Krankmeldungen ausdrücklich genannt.",
+     "aenderung": "Einstieg jetzt „Reinigungsfirma, 6 Uhr: Eine Mitarbeiterin fällt heute aus.“, Gegensatz-Satz gestrichen, „Ausfälle kommen per Mail oder SMS an“ statt Krankmeldungen, Satz zum fehlenden Grund ergänzt."
+    },
+    {
+     "tag": "Di",
+     "art": "linkedin",
+     "runde": 3,
+     "persona": "katrin",
+     "einwand": "Wo die Krankmeldung bleibt und wer sie sieht.",
+     "aenderung": "nicht umgesetzt: Ablage- und Zugriffsaussage ist unbelegt; gelöst, indem keine Krankmeldung mehr verarbeitet wird („sieht nur, wer heute fehlt, nicht warum“)."
+    },
+    {
+     "tag": "Di",
+     "art": "linkedin",
+     "runde": 3,
+     "persona": "harald",
+     "einwand": "Anbindung an welche Pläne und eine Zeitangabe für die Telefonrunde.",
+     "aenderung": "Anbindung an den bestehenden digitalen Einsatzplan steht in Punkt 1; Zeitangabe nicht umgesetzt: unbelegt, wäre erfunden."
     }
    ]
   }

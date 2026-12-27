@@ -1,10 +1,11 @@
 {
  "tag": "Mi",
  "art": "story",
- "status": "überarbeiten",
- "grund": "Kunden Ø 5,0 (Ziel 7)",
+ "status": "manuell prüfen",
+ "grund": "Kunden Ø 6,0 → 5,0 in zwei Runden, keine Verbesserung um 0,5: bitte selbst ansehen",
  "score_verlauf": [
   6.0,
+  5.0,
   5.0
  ],
  "runden": [
@@ -42,6 +43,29 @@
      "persona": "andrea",
      "einwand": "Kosmetikstudio passt nicht, sie ist Physio in einer Einzelpraxis.",
      "aenderung": "nicht umgesetzt: Etikett „Einzelpraxis“ und Patientinnen würden von der Geschichte des Posts abweichen; stattdessen Etikett „Allein im Studio“ und Problem „Du behandelst, deine Kundinnen landen auf der Mailbox.“, das Alleinsein steht vorne."
+    }
+   ]
+  },
+  {
+   "runde": 3,
+   "schnitt_handlung": 5.0,
+   "scores": {
+    "andrea": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 8,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 5
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Mi",
+     "art": "story",
+     "runde": 3,
+     "persona": "andrea",
+     "einwand": "Etikett „Allein im Studio“ als Ausstiegspunkt, Wunsch nach Praxis/Patientinnen.",
+     "aenderung": "Etikett jetzt „Kosmetikerin allein“, damit klar ist, wer gemeint ist; Praxis/Patientinnen nicht umgesetzt, die Story muss zum Mi-Post der Kosmetikerin passen."
     }
    ]
   }

@@ -133,24 +133,24 @@
    "zeit": "18:00",
    "format": "reel",
    "saeule": "2 Vorher/Nachher",
-   "post": "posts/fr-reel-gutschein.js",
+   "post": "posts/fr-reel-bestellungen.js",
    "texte": "Fr 01.01.",
    "story": 5,
-   "thema": "Friseursalon nach Weihnachten: Kundinnen fragen per Mail und WhatsApp nach ihrem Gutschein (gültig? wie viel drauf? Termin?); die KI prüft die Gutscheinnummer im Kassensystem und bereitet Antwort mit Terminvorschlag vor",
+   "thema": "Bäckerei/Konditorei: Torten- und Brötchenbestellungen für Feiern kommen per Mail, WhatsApp und Zettel; die KI liest sie und trägt sie nach Abholtag in die Liste der Backstube ein",
    "quelle_typ": "eigen",
    "quellen": [],
    "persona_ziel": [
     "sabine"
    ],
-   "hook_idee": "Salon: Nach Weihnachten fragen alle nach Gutscheinen.",
+   "hook_idee": "Bäckerei: Tortenbestellung im WhatsApp, Backstube weiß nichts.",
    "kernaussage": {
-    "zielkunde": "Inhaberin eines Friseursalons mit 6 Mitarbeiterinnen.",
-    "problem": "Nach Weihnachten schreiben mir Kundinnen, ob ihr Gutschein noch gilt, wie viel drauf ist und wann sie damit kommen können.",
-    "folge": "Ich suche abends jede Gutscheinnummer im Kassensystem und im Terminbuch und tippe jede Antwort einzeln.",
-    "loesung": "Die KI liest jede Nachricht, findet die Gutscheinnummer, schaut im Kassensystem Wert und Gültigkeit nach, sucht freie Termine und legt dir eine fertige Antwort hin; abschicken tust du, und was sie nicht findet, landet bei dir.",
-    "nutzen": "Du prüfst fertige Antworten und schickst sie ab, statt jede Gutscheinnummer selbst zu suchen."
+    "zielkunde": "Inhaberin einer Bäckerei-Konditorei mit 12 Mitarbeiterinnen.",
+    "problem": "Kundinnen bestellen Torten und Brötchen für Feiern per Mail, WhatsApp und am Telefon, und die Bestellungen stecken in drei Kanälen und auf Zetteln.",
+    "folge": "Abends schreibe ich alles für die Backstube zusammen, und wenn ich eine Bestellung übersehe, steht morgens die Kundin ohne Torte da.",
+    "loesung": "Die KI liest jede Bestellung aus Mail und WhatsApp, erkennt Produkt, Menge und Abholtag und trägt sie in die Bestellliste der Backstube ein; was sie nicht eindeutig versteht, legt sie dir zur Kontrolle vor.",
+    "nutzen": "Die Backstube hat jeden Morgen die vollständige Liste für den Tag, und du schreibst abends nichts mehr zusammen."
    },
-   "szene_vorschlag": "navy: frei wählen aus noch freien Szenen (z. B. dochub, waechter, datenweg, ranking, retype), keine Wiederholung von KW 52 Mo (chaos, mailscan, faecher, feierabend); Nutzen als Textstation ohne Szene; ruhiger Neujahrs-Ton",
+   "szene_vorschlag": "navy: freie Szenen der Woche (z. B. datenweg, waechter, ranking, sterne, waage, calculator, hourglass), Nutzen als Textstation ohne Szene; ruhiger Neujahrs-Ton",
    "linkedin": null
   },
   {

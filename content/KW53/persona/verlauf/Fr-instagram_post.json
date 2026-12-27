@@ -1,11 +1,12 @@
 {
  "tag": "Fr",
  "art": "instagram_post",
- "status": "überarbeiten",
- "grund": "Kunden Ø 5,0 (Ziel 7)",
+ "status": "manuell prüfen",
+ "grund": "Kunden Ø 6,0 → 6,0 in zwei Runden, keine Verbesserung um 0,5: bitte selbst ansehen",
  "score_verlauf": [
   6.0,
-  5.0
+  5.0,
+  6.0
  ],
  "runden": [
   {
@@ -56,6 +57,29 @@
      "persona": "pruefer",
      "einwand": "Thema wiederholte die letzten 4 Wochen (Prüfer)",
      "aenderung": "Neu geschrieben: Gasthaus, Allergen-Fragen per Mail, KI bereitet Antworten aus der Allergenliste der Küche vor, Unklares geht an Wirtin oder Küche."
+    }
+   ]
+  },
+  {
+   "runde": 3,
+   "schnitt_handlung": 6.0,
+   "scores": {
+    "sabine": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 8,
+     "relevanz": 8,
+     "vertrauen": 5,
+     "handlung": 6
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Fr",
+     "art": "instagram_post",
+     "runde": 3,
+     "persona": "pruefer",
+     "einwand": "Allergen-Thema trägt nicht, Gesundheitsrisiko, passt nicht zu den Zielkunden.",
+     "aenderung": "Komplett neu: Friseursalon, Gutschein-Anfragen nach Weihnachten; KI schlägt die Gutscheinnummer im Kassensystem nach, sucht freie Termine, legt die Antwort zum Abschicken hin; Zielkundin Sabine."
     }
    ]
   }
