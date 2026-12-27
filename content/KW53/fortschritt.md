@@ -1,5 +1,5 @@
 # KW 53 – Fortschritt
 
-letzter fertiger Schritt: 5a Überarbeitung Runde 3 (Copywriter); Mi wird gerendert
+letzter fertiger Schritt: 5a Überarbeitung Runde 4 (letzte); Mi wird gerendert, Sa gestaltet
 gerenderte Tage: keine
-nächster Schritt: Persona und Prüfer Runde 3
+nächster Schritt: Persona und Prüfer Runde 4
