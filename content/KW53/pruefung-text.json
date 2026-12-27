@@ -1,0 +1,17 @@
+[
+ {"tag": "Mo", "art": "instagram_post", "ok": true, "grund": "", "ton": 7},
+ {"tag": "Mo", "art": "story", "ok": true, "grund": "", "ton": 7},
+ {"tag": "Di", "art": "instagram_post", "ok": false, "grund": "Wiederholung aus der Vorwoche: Lösung und Bild sind fast wörtlich KW 52 Di (KI legt Antwortentwurf an, Team prüft und klickt Senden, Heizungsausfall geht an einen Menschen); den Einwand „KI schreibt Falsches“ an einem anderen Ablauf zeigen, zum Beispiel KI liest Auftragsbestätigungen oder Lieferscheine und markiert Abweichungen, statt Antwortentwürfe.", "ton": 6, "ton_stellen": ["„Jede Antwort geht erst nach eurem Klick raus.“: Wechsel von Du auf ihr, sonst überall du/dein", "„Das Büro tippt alles selbst. Anfragen bleiben liegen.“: zwei Sätze statt eines kurzen vollständigen Satzes pro Slide"]},
+ {"tag": "Di", "art": "linkedin", "ok": false, "grund": "Folgt dem Reel: gleiche Wiederholung von KW 52 Di (Antwortentwurf, Klick auf Senden); mit dem neuen Ablauf des Reels neu schreiben.", "ton": 7},
+ {"tag": "Di", "art": "story", "ok": false, "grund": "Folgt dem Post, dessen Thema KW 52 Di wiederholt; mit dem neuen Ablauf neu schreiben und „ihr freigebt“ durch „du freigibst“ ersetzen.", "ton": 7},
+ {"tag": "Mi", "art": "instagram_post", "ok": true, "grund": "", "ton": 7},
+ {"tag": "Mi", "art": "linkedin_firma", "ok": true, "grund": "", "ton": 7},
+ {"tag": "Mi", "art": "story", "ok": true, "grund": "", "ton": 8},
+ {"tag": "Do", "art": "instagram_post", "ok": false, "grund": "Voraussetzung stimmt so nicht: Aus der normalen WhatsApp-Business-App und aus Gruppenchats kann keine Automatisierung Fotos holen; schreib „Voraussetzung: Deine Leute schicken die Fotos an eine eigene Firmennummer über die WhatsApp-Business-Plattform“ und streiche „Deine Leute schicken weiter per WhatsApp“ oder ergänze „an diese Nummer“.", "ton": 7},
+ {"tag": "Do", "art": "linkedin", "ok": false, "grund": "Gleiche unrealistische Voraussetzung wie im Post („WhatsApp Business im Betrieb“, „neu lernen muss es nichts“); auf eigene Firmennummer über die WhatsApp-Business-Plattform ändern und „neu lernen muss es nichts“ zu „nur an diese Nummer statt in die Gruppe“ ändern.", "ton": 7},
+ {"tag": "Do", "art": "story", "ok": true, "grund": "", "ton": 7},
+ {"tag": "Fr", "art": "instagram_post", "ok": false, "grund": "Thema aus den letzten 4 Wochen: KW 51 Do war schon das Rückfrage-Pingpong bei Anfragen, denen Angaben fehlen; für Sabine ein anderes Gasthaus-Problem wählen, zum Beispiel Lieferantenbestellungen oder Allergen-Anfragen, die die KI aus der Speisekarte vorbereitet.", "ton": 7},
+ {"tag": "Fr", "art": "story", "ok": false, "grund": "Folgt dem Post, dessen Thema KW 51 Do wiederholt; mit dem neuen Thema neu schreiben.", "ton": 7},
+ {"tag": "Sa", "art": "instagram_post", "ok": false, "grund": "Wiederholung der letzten Wochen: Mail oder Zettel ins Programm abtippen gab es KW 52 Do (Stundenzettel, Beispielrechnung) und KW 52 Sa (Anfrage ins Angebot), die Rechnung Minuten mal Anzahl mal Wochen schon KW 51 Sa; für „Rechnet sich das?“ ein anderes Thema mit anderer Rechnung wählen, etwa Zeit für die Suche nach Unterlagen oder verpasste Rückrufe.", "ton": 7},
+ {"tag": "Sa", "art": "story", "ok": false, "grund": "Folgt dem Post, dessen Thema KW 52 wiederholt; mit dem neuen Thema neu schreiben.", "ton": 7}
+]
