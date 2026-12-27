@@ -21,6 +21,7 @@ from common import PY, SKILL, week
 from gate import pruefen
 
 ap = argparse.ArgumentParser(); ap.add_argument("woche"); ap.add_argument("--nur", nargs="*")
+ap.add_argument("--ohne-flug", action="store_true", help="Drohnen-Reels auslassen"); ap.add_argument("--nur-flug", action="store_true", help="nur die Drohnen-Reels rendern")
 a = ap.parse_args()
 w, plan, out = week(a.woche)
 man = json.loads((out / "manifest.json").read_text()) if (out / "manifest.json").exists() else {}
@@ -43,6 +44,19 @@ for p in plan["posts"]:
         man[p["tag"]] = {"format": p["format"], "nicht_produziert": grund}
         (out / "manifest.json").write_text(json.dumps(man, indent=1, ensure_ascii=False)); continue
     src = w / p["post"]; d = out / p["tag"]; d.mkdir(exist_ok=True); m = {"format": p["format"]}
+    if p["format"] == "reel" and p.get("flug") and not a.ohne_flug:
+        # Drohnen-Reel zusätzlich (Daniel 21.12.2026, Design wie KW 48–50): flight.py split, Instagram-Fassung, nur als Vergleich auf der Freigabeseite
+        fok, fgrund = GATE["flug"].get(p["tag"], (False, "kein Eintrag"))
+        if fok:
+            fd = d / "flug"; fd.mkdir(exist_ok=True)
+            run(SKILL / "flight.py", w / p["flug"], "--out", fd, "--kanal", "instagram", "--keep", fd / "keep")
+            fv = next(fd.glob("*-flug.mp4")); man.setdefault(p["tag"], {})["flug"] = str(fv)
+        else:
+            print(f"» {p['tag']} Drohnen-Reel NICHT gerendert: {fgrund}", flush=True); man.setdefault(p["tag"], {})["flug_nicht"] = fgrund
+        (out / "manifest.json").write_text(json.dumps(man, indent=1, ensure_ascii=False))
+    if a.nur_flug: continue
+    for k in ("flug", "flug_nicht"):
+        if k in (man.get(p["tag"]) or {}): m[k] = man[p["tag"]][k]
     if p.get("linkedin"): m["linkedin_text_ok"], m["linkedin_grund"] = GATE["linkedin"][p["tag"]]
     if p.get("linkedin_firma"): m["linkedin_firma_text_ok"], m["linkedin_firma_grund"] = GATE["linkedin_firma"][p["tag"]]
     if p["format"] == "reel":
@@ -74,7 +88,7 @@ for p in plan["posts"]:
     man[p["tag"]] = m
     (out / "manifest.json").write_text(json.dumps(man, indent=1, ensure_ascii=False))
 
-if plan.get("storys") and not a.nur:
+if plan.get("storys") and not a.nur and not a.nur_flug:
     sd = out / "storys"; frei = [k for k, (ok, g) in GATE["storys"].items() if ok]
     for k, (ok, g) in GATE["storys"].items():
         if not ok: print(f"» Story {k} NICHT gerendert: {g}", flush=True)

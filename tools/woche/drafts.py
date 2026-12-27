@@ -123,6 +123,14 @@ for p in plan["posts"]:
         sv = {"type": "video", "url": up(pfad)}; when = f"{p['datum']}T{p['zeit']}:00"
         draft(p["tag"], "instagram", when, "", [sv], {"platformOptions": {"contentType": "story"}}, "Story")
         draft(p["tag"], "facebook", when, "", [sv], {"platformOptions": {"contentType": "story"}}, "Story")
+# Drohnen-Reels (Daniel 21.12.2026): zusätzlich, ohne Zernio-Entwurf, als Vergleichskarte auf der Freigabeseite (content/KWnn/vergleich.json)
+vf = w / "vergleich.json"; VG = json.loads(vf.read_text(encoding="utf-8")) if vf.exists() else {}
+for p in plan["posts"]:
+    fl = (man.get(p["tag"]) or {}).get("flug")
+    if not fl: continue
+    VG[p["tag"]] = [v for v in VG.get(p["tag"], []) if not v.get("drohne")] + [{"drohne": True, "titel": "Drohnen-Reel (zusätzlich)", "url": up(fl),
+        "text": "Gleiche Texte wie das Slide-Reel, als Drohnenflug. Nur zum Ansehen, kein Entwurf in Zernio. Willst du lieber dieses posten, sag Bescheid."}]
+if VG: vf.write_text(json.dumps(VG, indent=1, ensure_ascii=False))
 (out / "drafts.json").write_text(json.dumps(res, indent=1, ensure_ascii=False))
 (w / "drafts.json").write_text(json.dumps(res, indent=1, ensure_ascii=False))
 print(len(res), "Entwürfe angelegt ->", out / "drafts.json")
