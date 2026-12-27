@@ -2,9 +2,10 @@
  "tag": "Do",
  "art": "instagram_post",
  "status": "überarbeiten",
- "grund": "Prüfer: Voraussetzung stimmt so nicht: Aus der normalen WhatsApp-Business-App und aus Gruppenchats kann keine Automatisierung Fotos holen; schreib „Voraussetzung: Deine Leute schicken die Fotos an eine eigene Firmennummer über die WhatsApp-Business-Plattform“ und streiche „Deine Leute schicken weiter per WhatsApp“ oder ergänze „an diese Nummer“.",
+ "grund": "Kunden Ø 5,5 (Ziel 7)",
  "score_verlauf": [
-  7.0
+  7.0,
+  5.5
  ],
  "runden": [
   {
@@ -27,6 +28,52 @@
     }
    },
    "aenderungsgrund": []
+  },
+  {
+   "runde": 2,
+   "schnitt_handlung": 5.5,
+   "scores": {
+    "harald": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 7,
+     "relevanz": 8,
+     "vertrauen": 5,
+     "handlung": 5
+    },
+    "katrin": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 7,
+     "relevanz": 8,
+     "vertrauen": 4,
+     "handlung": 6
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Do",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "pruefer",
+     "einwand": "WhatsApp-Voraussetzung unrealistisch, aus Gruppen und der normalen Business-App holt keine Automatisierung Fotos.",
+     "aenderung": "Lösung jetzt: Fotos an eine eigene Firmennummer statt in die Gruppe, Voraussetzung „Die Firmennummer läuft über die WhatsApp-Business-Plattform“; „Deine Leute schicken weiter per WhatsApp“ gestrichen."
+    },
+    {
+     "tag": "Do",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "harald",
+     "einwand": "Baustelle und Regiebericht fehlen als Beispiel.",
+     "aenderung": "nicht umgesetzt: Zielkunde ist der Hausmeisterdienst, keine Branchenaufzählung; Hook auf seinen und Katrins Sieger C umgestellt („Nachweis gefragt, Foto irgendwo im Chat“), der Nachweis-Moment gilt auch für ihn."
+    },
+    {
+     "tag": "Do",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "katrin",
+     "einwand": "Unklar, wo die Fotos liegen und wer Zugriff hat.",
+     "aenderung": "Caption sagt jetzt „im Objektordner im Büro“ statt im Handy; Zugriffs- und Datenschutzaussage nicht umgesetzt, weil unbelegt."
+    }
+   ]
   }
  ]
 }

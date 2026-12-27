@@ -2,9 +2,10 @@
  "tag": "Mi",
  "art": "story",
  "status": "überarbeiten",
- "grund": "Kunden Ø 6,0 (Ziel 7)",
+ "grund": "Kunden Ø 5,0 (Ziel 7)",
  "score_verlauf": [
-  6.0
+  6.0,
+  5.0
  ],
  "runden": [
   {
@@ -20,6 +21,29 @@
     }
    },
    "aenderungsgrund": []
+  },
+  {
+   "runde": 2,
+   "schnitt_handlung": 5.0,
+   "scores": {
+    "andrea": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 8,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 5
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Mi",
+     "art": "story",
+     "runde": 2,
+     "persona": "andrea",
+     "einwand": "Kosmetikstudio passt nicht, sie ist Physio in einer Einzelpraxis.",
+     "aenderung": "nicht umgesetzt: Etikett „Einzelpraxis“ und Patientinnen würden von der Geschichte des Posts abweichen; stattdessen Etikett „Allein im Studio“ und Problem „Du behandelst, deine Kundinnen landen auf der Mailbox.“, das Alleinsein steht vorne."
+    }
+   ]
   }
  ]
 }

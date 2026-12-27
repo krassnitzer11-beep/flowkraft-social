@@ -2,9 +2,10 @@
  "tag": "Mo",
  "art": "instagram_post",
  "status": "überarbeiten",
- "grund": "Kunden Ø 6,0 (Ziel 7)",
+ "grund": "Kunden Ø 5,0 (Ziel 7)",
  "score_verlauf": [
-  6.0
+  6.0,
+  5.0
  ],
  "runden": [
   {
@@ -20,6 +21,45 @@
     }
    },
    "aenderungsgrund": []
+  },
+  {
+   "runde": 2,
+   "schnitt_handlung": 5.0,
+   "scores": {
+    "wolfgang": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 7,
+     "relevanz": 6,
+     "vertrauen": 5,
+     "handlung": 5
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Mo",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "wolfgang",
+     "einwand": "Was kostet das laufend?",
+     "aenderung": "nicht umgesetzt: kein Preis im Post (Daniels Regel); die letzte Slide verweist weiter auf den KI-ROI-Check, der mit seinen eigenen Zahlen rechnet."
+    },
+    {
+     "tag": "Mo",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "wolfgang",
+     "einwand": "Wo landen meine Kundendaten?",
+     "aenderung": "nicht umgesetzt: Datenschutzaussage ist in der Recherche nicht belegt; stattdessen steht in der Caption, dass die KI in seinem bestehenden Postfach läuft."
+    },
+    {
+     "tag": "Mo",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "wolfgang",
+     "einwand": "Es fehlt, wer das einrichtet und dass nichts ohne ihn rausgeht.",
+     "aenderung": "Slide 5 und Captions sagen jetzt „Antworten schreibst und schickst du selbst“, die Caption nennt das bestehende Postfach; Hook auf seinen Sieger B „KFZ-Werkstatt: Reklamation erst am Nachmittag gefunden.“ umgestellt, Slide 2 holt den Betriebsurlaub nach."
+    }
+   ]
   }
  ]
 }

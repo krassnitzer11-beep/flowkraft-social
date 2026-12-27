@@ -20,9 +20,9 @@
    "art": "instagram_post",
    "urteil": "überarbeiten",
    "freigegeben": false,
-   "grund": "Kunden Ø 6,0 (Ziel 7)",
-   "schnitt_handlung": 6.0,
-   "ueberarbeitungen": 0,
+   "grund": "Kunden Ø 5,0 (Ziel 7)",
+   "schnitt_handlung": 5.0,
+   "ueberarbeitungen": 1,
    "pruefer": {
     "tag": "Mo",
     "art": "instagram_post",
@@ -41,7 +41,32 @@
      }
     ]
    },
-   "aenderungen": [],
+   "aenderungen": [
+    {
+     "tag": "Mo",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "wolfgang",
+     "einwand": "Was kostet das laufend?",
+     "aenderung": "nicht umgesetzt: kein Preis im Post (Daniels Regel); die letzte Slide verweist weiter auf den KI-ROI-Check, der mit seinen eigenen Zahlen rechnet."
+    },
+    {
+     "tag": "Mo",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "wolfgang",
+     "einwand": "Wo landen meine Kundendaten?",
+     "aenderung": "nicht umgesetzt: Datenschutzaussage ist in der Recherche nicht belegt; stattdessen steht in der Caption, dass die KI in seinem bestehenden Postfach läuft."
+    },
+    {
+     "tag": "Mo",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "wolfgang",
+     "einwand": "Es fehlt, wer das einrichtet und dass nichts ohne ihn rausgeht.",
+     "aenderung": "Slide 5 und Captions sagen jetzt „Antworten schreibst und schickst du selbst“, die Caption nennt das bestehende Postfach; Hook auf seinen Sieger B „KFZ-Werkstatt: Reklamation erst am Nachmittag gefunden.“ umgestellt, Slide 2 holt den Betriebsurlaub nach."
+    }
+   ],
    "runden": [
     {
      "runde": 1,
@@ -64,6 +89,28 @@
        "zielkunde": true
       }
      ]
+    },
+    {
+     "runde": 2,
+     "schnitt_handlung": 5.0,
+     "reaktionen": [
+      {
+       "persona": "Werkstatt-Wolfgang",
+       "id": "wolfgang",
+       "erste_reaktion": "Postfach nach dem Urlaub, kenn ich, aber wer richtet das ein und was kostet es laufend?",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 7,
+       "relevanz": 6,
+       "vertrauen": 5,
+       "handlung": 5,
+       "ausstiegspunkt": "Kommentiere ROI und du bekommst den Link zum kostenlosen KI-ROI-Check.",
+       "hauptbedenken": "Was kostet das laufend, und wo landen meine Kundendaten? Dazu steht nichts im Post.",
+       "was_fehlt": "Eine Zahl in Stunden pro Woche und ein Satz, welches Postfach die KI liest.",
+       "verbesserung": "Sag konkret, welches Postfach die KI liest und dass nichts ohne mich rausgeht. Ein Stunden-Beispiel, klar als Beispiel gekennzeichnet, würde mich ansprechen.",
+       "verstanden_als": "Eine KI sortiert nach dem Urlaub das Postfach in Dringendes, Termine und Werbung, ich arbeite die Liste ab, und antworten tue ich selbst.",
+       "zielkunde": true
+      }
+     ]
     }
    ]
   },
@@ -72,9 +119,9 @@
    "art": "story",
    "urteil": "überarbeiten",
    "freigegeben": false,
-   "grund": "Kunden Ø 6,0 (Ziel 7)",
-   "schnitt_handlung": 6.0,
-   "ueberarbeitungen": 0,
+   "grund": "Kunden Ø 5,0 (Ziel 7)",
+   "schnitt_handlung": 5.0,
+   "ueberarbeitungen": 1,
    "pruefer": {
     "tag": "Mo",
     "art": "story",
@@ -83,7 +130,16 @@
     "ton": 7
    },
    "hook": null,
-   "aenderungen": [],
+   "aenderungen": [
+    {
+     "tag": "Mo",
+     "art": "story",
+     "runde": 2,
+     "persona": "wolfgang",
+     "einwand": "Eine Zeile reicht nicht, es fehlt, dass nichts ohne ihn rausgeht.",
+     "aenderung": "Nutzen-Zeile jetzt „KI sortiert dein Postfach, du entscheidest, was rausgeht.“"
+    }
+   ],
    "runden": [
     {
      "runde": 1,
@@ -106,6 +162,28 @@
        "zielkunde": true
       }
      ]
+    },
+    {
+     "runde": 2,
+     "schnitt_handlung": 5.0,
+     "reaktionen": [
+      {
+       "persona": "Werkstatt-Wolfgang",
+       "id": "wolfgang",
+       "erste_reaktion": "Kundenreklamation im Werbe-Chaos, das trifft mich, aber der Nutzen klingt nach Büro.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 8,
+       "relevanz": 5,
+       "vertrauen": 6,
+       "handlung": 5,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Mein Problem ist eher das Telefon und die Terminanfragen, nicht das Postfach.",
+       "was_fehlt": "Ein Hinweis, dass Terminanfragen auch dabei sind.",
+       "verbesserung": "Nenn in der Problem-Zeile die Terminanfragen, die am Telefon und per WhatsApp verloren gehen. Die Nutzen-Zeile mit „du entscheidest“ bleibt.",
+       "verstanden_als": "Die KI sortiert mein Postfach, und ich entscheide, was rausgeht.",
+       "zielkunde": true
+      }
+     ]
     }
    ]
   },
@@ -114,9 +192,9 @@
    "art": "instagram_post",
    "urteil": "überarbeiten",
    "freigegeben": false,
-   "grund": "Kunden Ø 6,5 (Ziel 7)",
-   "schnitt_handlung": 6.5,
-   "ueberarbeitungen": 0,
+   "grund": "Kunden Ø 5,0 (Ziel 7)",
+   "schnitt_handlung": 5.0,
+   "ueberarbeitungen": 1,
    "pruefer": {
     "tag": "Di",
     "art": "instagram_post",
@@ -142,10 +220,31 @@
       "gewaehlt": "C",
       "warum": "Klare Regel: kein Klick, keine Antwort. Das passt zu meinem Anspruch an Verlässlichkeit.",
       "wuerdest_du_stoppen": false
+     },
+     {
+      "persona": "Handwerks-Harald",
+      "gewaehlt": "A",
+      "warum": "Betrieb, Uhrzeit und Ausfall, das kenne ich von meinen Monteuren.",
+      "wuerdest_du_stoppen": true
+     },
+     {
+      "persona": "Verwaltungs-Katrin",
+      "gewaehlt": "C",
+      "warum": "Objekte und Ausfall, das kenne ich aus der Hausverwaltung.",
+      "wuerdest_du_stoppen": true
      }
     ]
    },
-   "aenderungen": [],
+   "aenderungen": [
+    {
+     "tag": "Di",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "pruefer",
+     "einwand": "Thema wiederholte die letzten 4 Wochen (Prüfer)",
+     "aenderung": "Neu geschrieben: Reinigungsfirma, Krankmeldung um 6 Uhr, KI schlägt Ersatz aus dem Einsatzplan vor, du entscheidest und schickst ab; durchgehend du statt ihr."
+    }
+   ],
    "runden": [
     {
      "runde": 1,
@@ -184,6 +283,44 @@
        "zielkunde": true
       }
      ]
+    },
+    {
+     "runde": 2,
+     "schnitt_handlung": 5.0,
+     "reaktionen": [
+      {
+       "persona": "Handwerks-Harald",
+       "id": "harald",
+       "erste_reaktion": "Ausfall um 6 Uhr, das kenne ich, aber wie kommt die KI an meinen Einsatzplan?",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 8,
+       "relevanz": 7,
+       "vertrauen": 5,
+       "handlung": 6,
+       "ausstiegspunkt": "Voraussetzung: Der Einsatzplan ist digital.",
+       "hauptbedenken": "Passt das zu meiner Branchensoftware, oder muss ich alles neu eintragen?",
+       "was_fehlt": "Welche Pläne die KI liest, Excel, Software oder Kalender.",
+       "verbesserung": "Nenn in der Caption, an welche Pläne die KI angebunden wird und dass sie nur vorschlägt. Ein Satz zum Monteur-Ausfall auf der Baustelle würde mich überzeugen.",
+       "verstanden_als": "Eine KI findet bei Krankheit eine Ersatzkraft im Plan, und ich entscheide und schicke die Nachricht ab.",
+       "zielkunde": true
+      },
+      {
+       "persona": "Verwaltungs-Katrin",
+       "id": "katrin",
+       "erste_reaktion": "Krankmeldung um 6 Uhr, Objekte ohne Personal, das kenne ich vom Technik-Außendienst, aber eine KI liest eine Krankmeldung?",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 8,
+       "relevanz": 6,
+       "vertrauen": 4,
+       "handlung": 4,
+       "ausstiegspunkt": "Die KI liest die Krankmeldung, erkennt, welche Objekte heute betroffen sind.",
+       "hauptbedenken": "Eine Krankmeldung ist ein Gesundheitsdatum, und der Post sagt nichts dazu, wo die KI das verarbeitet.",
+       "was_fehlt": "Ein klarer Satz zur Datenverarbeitung, sobald das belegt ist.",
+       "verbesserung": "Trenne im Text: Der Ausfall löst den Vorschlag aus, das Gesundheitsdatum bleibt außen vor. Ohne diesen Satz traue ich dem Post nicht.",
+       "verstanden_als": "Bei einem Ausfall schlägt eine KI aus dem Einsatzplan eine Ersatzkraft vor, und die Chefin entscheidet.",
+       "zielkunde": true
+      }
+     ]
     }
    ]
   },
@@ -192,9 +329,9 @@
    "art": "linkedin",
    "urteil": "überarbeiten",
    "freigegeben": false,
-   "grund": "Kunden Ø 6,0 (Ziel 7)",
-   "schnitt_handlung": 6.0,
-   "ueberarbeitungen": 0,
+   "grund": "Kunden Ø 4,5 (Ziel 7)",
+   "schnitt_handlung": 4.5,
+   "ueberarbeitungen": 1,
    "pruefer": {
     "tag": "Di",
     "art": "linkedin",
@@ -203,7 +340,16 @@
     "ton": 7
    },
    "hook": null,
-   "aenderungen": [],
+   "aenderungen": [
+    {
+     "tag": "Di",
+     "art": "linkedin",
+     "runde": 2,
+     "persona": "pruefer",
+     "einwand": "Thema wiederholte die letzten 4 Wochen (Prüfer)",
+     "aenderung": "Neu geschrieben: Reinigungsfirma, Krankmeldung um 6 Uhr, KI schlägt Ersatz aus dem Einsatzplan vor, du entscheidest und schickst ab; durchgehend du statt ihr."
+    }
+   ],
    "runden": [
     {
      "runde": 1,
@@ -242,6 +388,44 @@
        "zielkunde": true
       }
      ]
+    },
+    {
+     "runde": 2,
+     "schnitt_handlung": 4.5,
+     "reaktionen": [
+      {
+       "persona": "Handwerks-Harald",
+       "id": "harald",
+       "erste_reaktion": "Ablauf sauber erklärt, aber ohne Zahl, was es bringt, bleibt es Theorie.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 8,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 5,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Kein Hinweis, wie viel Zeit der Morgen dadurch spart.",
+       "was_fehlt": "Eine Beispielrechnung mit Stunden, klar als Beispiel gekennzeichnet.",
+       "verbesserung": "Ergänze einen Satz, an welche Pläne die KI angeschlossen wird, und eine gekennzeichnete Zeitangabe für die Telefonrunde am Morgen.",
+       "verstanden_als": "Die KI schlägt bei einer Krankmeldung eine Ersatzkraft vor, und ich bestätige, bevor etwas rausgeht.",
+       "zielkunde": true
+      },
+      {
+       "persona": "Verwaltungs-Katrin",
+       "id": "katrin",
+       "erste_reaktion": "Krankmeldung per Mail oder SMS in eine KI, bevor ich das sehe, bleibt mein Datenschutz-Gedanke hängen.",
+       "aufmerksamkeit": 5,
+       "verstaendnis": 8,
+       "relevanz": 6,
+       "vertrauen": 4,
+       "handlung": 4,
+       "ausstiegspunkt": "Krankmeldungen kommen per Mail oder SMS an.",
+       "hauptbedenken": "Gesundheitsdaten per Mail oder SMS, und der Text sagt nichts zur Ablage.",
+       "was_fehlt": "Ein Satz, wo die Krankmeldung bleibt und wer sie sehen kann.",
+       "verbesserung": "Ergänze einen Satz, dass die Krankmeldung nur für die Einsatzplanung genutzt wird, und nenn, wo sie abgelegt wird. Ohne das bleibt der Post für mich unseriös.",
+       "verstanden_als": "Die KI schlägt bei einer Krankmeldung einen Ersatz vor, und ich bestätige, bevor etwas rausgeht.",
+       "zielkunde": true
+      }
+     ]
     }
    ]
   },
@@ -250,9 +434,9 @@
    "art": "story",
    "urteil": "überarbeiten",
    "freigegeben": false,
-   "grund": "Kunden Ø 5,5 (Ziel 7)",
-   "schnitt_handlung": 5.5,
-   "ueberarbeitungen": 0,
+   "grund": "Kunden Ø 4,5 (Ziel 7)",
+   "schnitt_handlung": 4.5,
+   "ueberarbeitungen": 1,
    "pruefer": {
     "tag": "Di",
     "art": "story",
@@ -261,7 +445,16 @@
     "ton": 7
    },
    "hook": null,
-   "aenderungen": [],
+   "aenderungen": [
+    {
+     "tag": "Di",
+     "art": "story",
+     "runde": 2,
+     "persona": "pruefer",
+     "einwand": "Thema wiederholte die letzten 4 Wochen (Prüfer)",
+     "aenderung": "Neu geschrieben: Reinigungsfirma, Krankmeldung um 6 Uhr, KI schlägt Ersatz aus dem Einsatzplan vor, du entscheidest und schickst ab; durchgehend du statt ihr."
+    }
+   ],
    "runden": [
     {
      "runde": 1,
@@ -297,6 +490,44 @@
        "was_fehlt": "Anfragen von Mietern oder Eigentümern.",
        "verbesserung": "Schreib Anfragen statt Wartung. Dann passt es für jede Verwaltung mit Anfragen.",
        "verstanden_als": "Entwürfe liegen bereit, und das Büro gibt frei, was rausgeht.",
+       "zielkunde": true
+      }
+     ]
+    },
+    {
+     "runde": 2,
+     "schnitt_handlung": 4.5,
+     "reaktionen": [
+      {
+       "persona": "Handwerks-Harald",
+       "id": "harald",
+       "erste_reaktion": "Krank um 6 Uhr, Ersatz suchen, das kenne ich, der Nutzen ist klar.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 8,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 5,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Wie die KI an den Plan kommt, bleibt offen.",
+       "was_fehlt": "Ein Hinweis auf den Plan, mit dem die KI arbeitet.",
+       "verbesserung": "Problem-Zeile um die Stunde vor dem Frühstück ergänzen, Nutzen wie jetzt lassen.",
+       "verstanden_als": "Ich habe am Morgen einen Ersatzvorschlag, und ich entscheide.",
+       "zielkunde": true
+      },
+      {
+       "persona": "Verwaltungs-Katrin",
+       "id": "katrin",
+       "erste_reaktion": "Krank um 6 Uhr, Ersatz suchen, das kenne ich, aber Reinigung ist nicht mein Geschäft.",
+       "aufmerksamkeit": 5,
+       "verstaendnis": 8,
+       "relevanz": 6,
+       "vertrauen": 5,
+       "handlung": 4,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Kein Hinweis auf Datenschutz bei der Krankmeldung.",
+       "was_fehlt": "Eine Aussage zu den Gesundheitsdaten.",
+       "verbesserung": "Problem-Zeile neutraler formulieren: Ausfall meldet sich am Morgen, Objekte bleiben offen. Nutzen-Zeile bleibt.",
+       "verstanden_als": "Ich bekomme am Morgen einen Ersatzvorschlag und entscheide.",
        "zielkunde": true
       }
      ]
@@ -360,9 +591,9 @@
    "art": "linkedin_firma",
    "urteil": "überarbeiten",
    "freigegeben": false,
-   "grund": "Kunden Ø 6,5 (Ziel 7)",
-   "schnitt_handlung": 6.5,
-   "ueberarbeitungen": 0,
+   "grund": "Kunden Ø 5,5 (Ziel 7)",
+   "schnitt_handlung": 5.5,
+   "ueberarbeitungen": 1,
    "pruefer": {
     "tag": "Mi",
     "art": "linkedin_firma",
@@ -371,7 +602,24 @@
     "ton": 7
    },
    "hook": null,
-   "aenderungen": [],
+   "aenderungen": [
+    {
+     "tag": "Mi",
+     "art": "linkedin_firma",
+     "runde": 2,
+     "persona": "harald",
+     "einwand": "Die EPU-Zahl passt nicht zu Betrieben mit Mitarbeitern, ein Montage-Beispiel fehlt.",
+     "aenderung": "Einstieg ohne Statistik: „Wer mit den Händen beim Kunden ist, kann nicht abheben.“ gilt für Montage wie Behandlung; ein eigenes Montage-Beispiel nicht umgesetzt: der Text gehört zum Karussell (Kosmetikstudio), keine Branchenaufzählung."
+    },
+    {
+     "tag": "Mi",
+     "art": "linkedin_firma",
+     "runde": 2,
+     "persona": "katrin",
+     "einwand": "Die Österreich-Statistik gilt nicht für sie, Einzelunternehmen sind nicht ihre Zielgruppe.",
+     "aenderung": "WKO-Zahl aus dem Firmentext gestrichen, Abschluss „Ob sich das für deinen Betrieb rechnet, auch ganz ohne Angestellte“, Hashtag #kmu statt #selbstständig; Mieteranrufe als Beispiel nicht umgesetzt, weil das Karussell das Kosmetikstudio zeigt."
+    }
+   ],
    "runden": [
     {
      "runde": 1,
@@ -410,6 +658,44 @@
        "zielkunde": true
       }
      ]
+    },
+    {
+     "runde": 2,
+     "schnitt_handlung": 5.5,
+     "reaktionen": [
+      {
+       "persona": "Handwerks-Harald",
+       "id": "harald",
+       "erste_reaktion": "Kosmetikstudio, nicht meine Branche, aber der Mailbox-Gedanke ist auf meine Monteure übertragbar.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 8,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 6,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Das Beispiel ist ein Studio, kein Betrieb mit Monteuren auf der Baustelle.",
+       "was_fehlt": "Ein Satz, dass das auch für Monteure im Einsatz gilt.",
+       "verbesserung": "Ergänze im Text einen Satz: Das gilt genauso, wenn Monteure auf der Baustelle nicht ans Telefon kommen. Die Zahl ist weg, das passt jetzt.",
+       "verstanden_als": "Während der Arbeit landen Anrufe auf der Mailbox, eine KI schreibt sie heraus, und abends ruft man gezielt zurück.",
+       "zielkunde": true
+      },
+      {
+       "persona": "Verwaltungs-Katrin",
+       "id": "katrin",
+       "erste_reaktion": "Studio ohne Angestellte, nicht meine Welt, aber Mieteranrufe, die liegen bleiben, sind genau meins.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 8,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 5,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Das Beispiel ist ein Studio, aber das Prinzip passt auf meine Mieteranrufe.",
+       "was_fehlt": "Ein Satz, dass das auch bei vielen Anrufen in Verwaltungen gilt.",
+       "verbesserung": "Ergänze einen Satz zu Mieter- und Eigentümeranrufen mit wiederkehrenden Fragen. Der Abschluss mit #kmu passt.",
+       "verstanden_als": "Anrufe, die während der Arbeit auf der Mailbox landen, werden von einer KI herausgeschrieben, und man ruft gezielt zurück.",
+       "zielkunde": true
+      }
+     ]
     }
    ]
   },
@@ -418,9 +704,9 @@
    "art": "story",
    "urteil": "überarbeiten",
    "freigegeben": false,
-   "grund": "Kunden Ø 6,0 (Ziel 7)",
-   "schnitt_handlung": 6.0,
-   "ueberarbeitungen": 0,
+   "grund": "Kunden Ø 5,0 (Ziel 7)",
+   "schnitt_handlung": 5.0,
+   "ueberarbeitungen": 1,
    "pruefer": {
     "tag": "Mi",
     "art": "story",
@@ -429,7 +715,16 @@
     "ton": 8
    },
    "hook": null,
-   "aenderungen": [],
+   "aenderungen": [
+    {
+     "tag": "Mi",
+     "art": "story",
+     "runde": 2,
+     "persona": "andrea",
+     "einwand": "Kosmetikstudio passt nicht, sie ist Physio in einer Einzelpraxis.",
+     "aenderung": "nicht umgesetzt: Etikett „Einzelpraxis“ und Patientinnen würden von der Geschichte des Posts abweichen; stattdessen Etikett „Allein im Studio“ und Problem „Du behandelst, deine Kundinnen landen auf der Mailbox.“, das Alleinsein steht vorne."
+    }
+   ],
    "runden": [
     {
      "runde": 1,
@@ -452,6 +747,28 @@
        "zielkunde": true
       }
      ]
+    },
+    {
+     "runde": 2,
+     "schnitt_handlung": 5.0,
+     "reaktionen": [
+      {
+       "persona": "Solo-Andrea",
+       "id": "andrea",
+       "erste_reaktion": "Behandeln und Mailbox, genau mein Abend, aber „Studio“ und „Kundinnen“ sind nicht meine Worte.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 8,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 5,
+       "ausstiegspunkt": "Allein im Studio",
+       "hauptbedenken": "Ich bin Physiotherapeutin in einer Praxis mit Patientinnen, das Wort Studio sagt mir: nicht für mich.",
+       "was_fehlt": "Dass es für Einzelpraxen und nicht nur für Kosmetik gilt.",
+       "verbesserung": "Etikett „Allein in der Praxis“ und Problem-Zeile mit „Patientinnen“ statt „Kundinnen“. Der Nutzen bleibt.",
+       "verstanden_als": "Während der Behandlung landen Anrufe auf der Mailbox, und eine KI schreibt die Rückrufliste, damit ich abends gezielt zurückrufe.",
+       "zielkunde": true
+      }
+     ]
     }
    ]
   },
@@ -460,9 +777,9 @@
    "art": "instagram_post",
    "urteil": "überarbeiten",
    "freigegeben": false,
-   "grund": "Prüfer: Voraussetzung stimmt so nicht: Aus der normalen WhatsApp-Business-App und aus Gruppenchats kann keine Automatisierung Fotos holen; schreib „Voraussetzung: Deine Leute schicken die Fotos an eine eigene Firmennummer über die WhatsApp-Business-Plattform“ und streiche „Deine Leute schicken weiter per WhatsApp“ oder ergänze „an diese Nummer“.",
-   "schnitt_handlung": 7.0,
-   "ueberarbeitungen": 0,
+   "grund": "Kunden Ø 5,5 (Ziel 7)",
+   "schnitt_handlung": 5.5,
+   "ueberarbeitungen": 1,
    "pruefer": {
     "tag": "Do",
     "art": "instagram_post",
@@ -487,7 +804,32 @@
      }
     ]
    },
-   "aenderungen": [],
+   "aenderungen": [
+    {
+     "tag": "Do",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "pruefer",
+     "einwand": "WhatsApp-Voraussetzung unrealistisch, aus Gruppen und der normalen Business-App holt keine Automatisierung Fotos.",
+     "aenderung": "Lösung jetzt: Fotos an eine eigene Firmennummer statt in die Gruppe, Voraussetzung „Die Firmennummer läuft über die WhatsApp-Business-Plattform“; „Deine Leute schicken weiter per WhatsApp“ gestrichen."
+    },
+    {
+     "tag": "Do",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "harald",
+     "einwand": "Baustelle und Regiebericht fehlen als Beispiel.",
+     "aenderung": "nicht umgesetzt: Zielkunde ist der Hausmeisterdienst, keine Branchenaufzählung; Hook auf seinen und Katrins Sieger C umgestellt („Nachweis gefragt, Foto irgendwo im Chat“), der Nachweis-Moment gilt auch für ihn."
+    },
+    {
+     "tag": "Do",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "katrin",
+     "einwand": "Unklar, wo die Fotos liegen und wer Zugriff hat.",
+     "aenderung": "Caption sagt jetzt „im Objektordner im Büro“ statt im Handy; Zugriffs- und Datenschutzaussage nicht umgesetzt, weil unbelegt."
+    }
+   ],
    "runden": [
     {
      "runde": 1,
@@ -526,6 +868,44 @@
        "zielkunde": true
       }
      ]
+    },
+    {
+     "runde": 2,
+     "schnitt_handlung": 5.5,
+     "reaktionen": [
+      {
+       "persona": "Handwerks-Harald",
+       "id": "harald",
+       "erste_reaktion": "Nachweis gefragt, Foto im Chat, genau mein Regiebericht-Problem, aber die Nummer wird meine Leute nicht umstellen.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 7,
+       "relevanz": 8,
+       "vertrauen": 5,
+       "handlung": 5,
+       "ausstiegspunkt": "Voraussetzung: Die Firmennummer läuft über die WhatsApp-Business-Plattform.",
+       "hauptbedenken": "Meine Monteure schicken Fotos nicht an eine neue Nummer, das scheitert am Team.",
+       "was_fehlt": "Wie das in den Alltag passt, etwa Foto direkt zum Auftrag.",
+       "verbesserung": "Zeig den Nachweis-Moment bei einem Monteur-Auftrag und sag, wie der Mitarbeiter das Foto schickt. Ohne diesen Schritt bleibt es Theorie.",
+       "verstanden_als": "Fotos von der Arbeit gehen an eine eigene Firmennummer, die KI legt sie zum Objekt im Büro ab, und bei Unklarheit fragt sie nach.",
+       "zielkunde": true
+      },
+      {
+       "persona": "Verwaltungs-Katrin",
+       "id": "katrin",
+       "erste_reaktion": "Nachweis gefragt, Foto irgendwo im Chat: genau das passiert mir mit Schadensmeldungen, und WhatsApp mit Objektfotos macht mich nervös.",
+       "aufmerksamkeit": 8,
+       "verstaendnis": 7,
+       "relevanz": 8,
+       "vertrauen": 4,
+       "handlung": 6,
+       "ausstiegspunkt": "Voraussetzung: Die Firmennummer läuft über die WhatsApp-Business-Plattform.",
+       "hauptbedenken": "WhatsApp und Objektfotos mit Datenschutz, und unklar, wer Zugriff auf den Ordner hat.",
+       "was_fehlt": "Wo die Fotos liegen und wer Zugriff hat, in einem Satz.",
+       "verbesserung": "Sag, dass die Fotos im Objektordner im Büro liegen und nach welchen Rechten darauf zugegriffen wird. Das ist der Satz, den eine Hausverwaltung braucht.",
+       "verstanden_als": "Fotos von Objekten gehen an eine eigene Firmennummer, die KI legt sie dem Objekt zu, und bei Unklarheit fragt sie nach.",
+       "zielkunde": true
+      }
+     ]
     }
    ]
   },
@@ -534,9 +914,9 @@
    "art": "linkedin",
    "urteil": "überarbeiten",
    "freigegeben": false,
-   "grund": "Kunden Ø 6,0 (Ziel 7)",
-   "schnitt_handlung": 6.0,
-   "ueberarbeitungen": 0,
+   "grund": "Kunden Ø 5,0 (Ziel 7)",
+   "schnitt_handlung": 5.0,
+   "ueberarbeitungen": 1,
    "pruefer": {
     "tag": "Do",
     "art": "linkedin",
@@ -545,7 +925,32 @@
     "ton": 7
    },
    "hook": null,
-   "aenderungen": [],
+   "aenderungen": [
+    {
+     "tag": "Do",
+     "art": "linkedin",
+     "runde": 2,
+     "persona": "pruefer",
+     "einwand": "Gleiche unrealistische Voraussetzung und „neu lernen muss es nichts“.",
+     "aenderung": "Firmennummer über die WhatsApp-Business-Plattform, „Für das Team ändert sich nur die Nummer“ statt „neu lernen muss es nichts“."
+    },
+    {
+     "tag": "Do",
+     "art": "linkedin",
+     "runde": 2,
+     "persona": "harald",
+     "einwand": "Was passiert, wenn die KI sich nicht sicher ist?",
+     "aenderung": "Satz jetzt „Ist das Objekt unklar, fragt sie beim Mitarbeiter nach, statt zu raten.“"
+    },
+    {
+     "tag": "Do",
+     "art": "linkedin",
+     "runde": 2,
+     "persona": "katrin",
+     "einwand": "WhatsApp als Datenweg ohne Aussage, wo die Daten bleiben.",
+     "aenderung": "Der Text nennt den Weg (eigene Firmennummer) und den Ablageort (Objektordner im Büro); Rechts- oder Datenschutzaussage nicht umgesetzt, weil unbelegt."
+    }
+   ],
    "runden": [
     {
      "runde": 1,
@@ -584,6 +989,44 @@
        "zielkunde": true
       }
      ]
+    },
+    {
+     "runde": 2,
+     "schnitt_handlung": 5.0,
+     "reaktionen": [
+      {
+       "persona": "Handwerks-Harald",
+       "id": "harald",
+       "erste_reaktion": "Der Satz „Für das Team ändert sich nur die Nummer“ glaube ich erst, wenn ich es ausprobiert habe.",
+       "aufmerksamkeit": 5,
+       "verstaendnis": 7,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 5,
+       "ausstiegspunkt": "Für das Team ändert sich nur die Nummer.",
+       "hauptbedenken": "Der Satz klingt nach Werbung, nicht nach Erfahrung.",
+       "was_fehlt": "Ein Hinweis, wie der erste Test abläuft.",
+       "verbesserung": "Streich den Satz oder sag, was der Mitarbeiter konkret anders macht. Die Nachfrage bei Unklarheit ist der stärkste Satz im Text.",
+       "verstanden_als": "Die Fotos gehen an eine eigene Nummer, die KI ordnet sie dem Objekt zu und fragt bei Unklarheit nach.",
+       "zielkunde": true
+      },
+      {
+       "persona": "Verwaltungs-Katrin",
+       "id": "katrin",
+       "erste_reaktion": "Die eigene Nummer ist ein Datenweg, und „nur die Nummer ändert sich“ klingt nach Wunschdenken.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 7,
+       "relevanz": 8,
+       "vertrauen": 4,
+       "handlung": 5,
+       "ausstiegspunkt": "Für das Team ändert sich nur die Nummer.",
+       "hauptbedenken": "Der Datenweg bleibt offen, und der Satz zur Nummer ist unbelegt.",
+       "was_fehlt": "Ablageort und Zugriff, genauer als im Post.",
+       "verbesserung": "Nenn den Ablageort und wer Zugriff hat. Streich „nur die Nummer“, wenn es mehr Umstellung braucht.",
+       "verstanden_als": "Fotos gehen an eine eigene Nummer, die KI legt sie im Objektordner ab und fragt bei Unklarheit nach.",
+       "zielkunde": true
+      }
+     ]
     }
    ]
   },
@@ -592,9 +1035,9 @@
    "art": "story",
    "urteil": "überarbeiten",
    "freigegeben": false,
-   "grund": "Kunden Ø 6,0 (Ziel 7)",
-   "schnitt_handlung": 6.0,
-   "ueberarbeitungen": 0,
+   "grund": "Kunden Ø 5,5 (Ziel 7)",
+   "schnitt_handlung": 5.5,
+   "ueberarbeitungen": 1,
    "pruefer": {
     "tag": "Do",
     "art": "story",
@@ -603,7 +1046,24 @@
     "ton": 7
    },
    "hook": null,
-   "aenderungen": [],
+   "aenderungen": [
+    {
+     "tag": "Do",
+     "art": "story",
+     "runde": 2,
+     "persona": "harald",
+     "einwand": "Hausmeisterdienst ist nicht seine Branche.",
+     "aenderung": "nicht umgesetzt: Story folgt dem Post; Problem jetzt beim Nachweis-Moment („Hausverwaltung will Nachweis. Dein Büro sucht das Foto im Chat.“), den er von Regieberichten kennt."
+    },
+    {
+     "tag": "Do",
+     "art": "story",
+     "runde": 2,
+     "persona": "katrin",
+     "einwand": "Es fehlt, wo die Fotos liegen.",
+     "aenderung": "Nutzen-Zeile jetzt „KI legt jedes Foto im Objektordner im Büro ab.“"
+    }
+   ],
    "runden": [
     {
      "runde": 1,
@@ -642,6 +1102,44 @@
        "zielkunde": true
       }
      ]
+    },
+    {
+     "runde": 2,
+     "schnitt_handlung": 5.5,
+     "reaktionen": [
+      {
+       "persona": "Handwerks-Harald",
+       "id": "harald",
+       "erste_reaktion": "Hausverwaltung will Nachweis, Büro sucht im Chat, das kenne ich von Regieberichten.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 8,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 5,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Hausverwaltung ist nicht meine Branche, aber der Nachweis-Moment ist meiner.",
+       "was_fehlt": "Ein Hinweis, dass das auch für Regieberichte gilt.",
+       "verbesserung": "Problem-Zeile um Regieberichte oder Bautagebuch erweitern, Nutzen-Zeile bleibt.",
+       "verstanden_als": "Fotos landen automatisch im Objektordner, und der Nachweis ist später da.",
+       "zielkunde": true
+      },
+      {
+       "persona": "Verwaltungs-Katrin",
+       "id": "katrin",
+       "erste_reaktion": "Hausverwaltung will Nachweis, Büro sucht das Foto im Chat: genau mein Alltag mit Schadensmeldungen.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 9,
+       "relevanz": 8,
+       "vertrauen": 5,
+       "handlung": 6,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Wo genau der Ordner liegt und wer hineinsieht, bleibt offen.",
+       "was_fehlt": "Die Zugriffsfrage in einem Satz.",
+       "verbesserung": "Nutzen-Zeile bleibt. Problem-Zeile mit Schadensmeldung statt Foto ergänzen.",
+       "verstanden_als": "Jedes Foto landet automatisch im Objektordner, und der Nachweis steht bereit.",
+       "zielkunde": true
+      }
+     ]
     }
    ]
   },
@@ -650,9 +1148,9 @@
    "art": "instagram_post",
    "urteil": "überarbeiten",
    "freigegeben": false,
-   "grund": "Kunden Ø 6,0 (Ziel 7)",
-   "schnitt_handlung": 6.0,
-   "ueberarbeitungen": 0,
+   "grund": "Kunden Ø 5,0 (Ziel 7)",
+   "schnitt_handlung": 5.0,
+   "ueberarbeitungen": 1,
    "pruefer": {
     "tag": "Fr",
     "art": "instagram_post",
@@ -661,7 +1159,7 @@
     "ton": 7
    },
    "hook": {
-    "sieger": "A",
+    "sieger": "C",
     "stimmen": [
      {
       "persona": "Werkstatt-Wolfgang",
@@ -674,10 +1172,31 @@
       "gewaehlt": "C",
       "warum": "Geburtstag, Datum fehlt: Anfragen um 22 Uhr per WhatsApp kenn ich.",
       "wuerdest_du_stoppen": false
+     },
+     {
+      "persona": "Salon-Sabine",
+      "gewaehlt": "B",
+      "warum": "Die Frage nach dem Abend kenne ich von Kundinnen, jeden Abend.",
+      "wuerdest_du_stoppen": true
+     },
+     {
+      "persona": "Werkstatt-Wolfgang",
+      "gewaehlt": "C",
+      "warum": "Abends Papierkram und Liste suchen kenne ich, aber Gasthaus lässt mich weiterscrollen.",
+      "wuerdest_du_stoppen": false
      }
     ]
    },
-   "aenderungen": [],
+   "aenderungen": [
+    {
+     "tag": "Fr",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "pruefer",
+     "einwand": "Thema wiederholte die letzten 4 Wochen (Prüfer)",
+     "aenderung": "Neu geschrieben: Gasthaus, Allergen-Fragen per Mail, KI bereitet Antworten aus der Allergenliste der Küche vor, Unklares geht an Wirtin oder Küche."
+    }
+   ],
    "runden": [
     {
      "runde": 1,
@@ -716,6 +1235,44 @@
        "zielkunde": true
       }
      ]
+    },
+    {
+     "runde": 2,
+     "schnitt_handlung": 5.0,
+     "reaktionen": [
+      {
+       "persona": "Salon-Sabine",
+       "id": "sabine",
+       "erste_reaktion": "Gasthaus und Allergene, nicht mein Salon, aber Anfragen am Abend vom Sofa kenne ich.",
+       "aufmerksamkeit": 5,
+       "verstaendnis": 7,
+       "relevanz": 6,
+       "vertrauen": 6,
+       "handlung": 5,
+       "ausstiegspunkt": "Gasthaus: Gäste fragen per Mail nach Allergenen.",
+       "hauptbedenken": "Allergien sind bei mir kein Thema, und ich will nicht, dass eine KI Allergie-Fragen beantwortet.",
+       "was_fehlt": "Ein Satz, wie das bei Terminanfragen aussieht.",
+       "verbesserung": "Nimm das Beispiel auf Terminanfragen aus dem Salon oder sag in einem Satz, dass Unklares sofort bei mir landet.",
+       "verstanden_als": "Eine KI bereitet Antworten auf Fragen vor, die in einer Liste stehen, und ich prüfe und schicke ab.",
+       "zielkunde": true
+      },
+      {
+       "persona": "Werkstatt-Wolfgang",
+       "id": "wolfgang",
+       "erste_reaktion": "Gasthaus, nicht meins, aber Anfragen, die in einer Liste stehen, kenn ich auch.",
+       "aufmerksamkeit": 5,
+       "verstaendnis": 7,
+       "relevanz": 6,
+       "vertrauen": 6,
+       "handlung": 5,
+       "ausstiegspunkt": "Gasthaus: Gäste fragen per Mail nach Allergenen.",
+       "hauptbedenken": "Gasthaus und Allergene, nicht mein Geschäft.",
+       "was_fehlt": "Ein Satz, dass das auch für Werkstatt-Anfragen mit Teile-Listen gilt.",
+       "verbesserung": "Setz einen Satz für Werkstatt-Anfragen dazu, etwa Kunde fragt nach Teilen, KI sucht in der Liste, du prüfst. Das Gasthaus-Beispiel bleibt als Beispiel.",
+       "verstanden_als": "Eine KI bereitet Antworten aus einer Liste vor, und ich prüfe und schicke sie ab.",
+       "zielkunde": true
+      }
+     ]
     }
    ]
   },
@@ -726,7 +1283,7 @@
    "freigegeben": false,
    "grund": "Kunden Ø 5,0 (Ziel 7)",
    "schnitt_handlung": 5.0,
-   "ueberarbeitungen": 0,
+   "ueberarbeitungen": 1,
    "pruefer": {
     "tag": "Fr",
     "art": "story",
@@ -735,7 +1292,16 @@
     "ton": 7
    },
    "hook": null,
-   "aenderungen": [],
+   "aenderungen": [
+    {
+     "tag": "Fr",
+     "art": "story",
+     "runde": 2,
+     "persona": "pruefer",
+     "einwand": "Thema wiederholte die letzten 4 Wochen (Prüfer)",
+     "aenderung": "Neu geschrieben: Gasthaus, Allergen-Fragen per Mail, KI bereitet Antworten aus der Allergenliste der Küche vor, Unklares geht an Wirtin oder Küche."
+    }
+   ],
    "runden": [
     {
      "runde": 1,
@@ -774,6 +1340,44 @@
        "zielkunde": true
       }
      ]
+    },
+    {
+     "runde": 2,
+     "schnitt_handlung": 5.0,
+     "reaktionen": [
+      {
+       "persona": "Salon-Sabine",
+       "id": "sabine",
+       "erste_reaktion": "Gasthaus, Allergene, das bin nicht ich, aber „du prüfst“ beruhigt mich.",
+       "aufmerksamkeit": 5,
+       "verstaendnis": 7,
+       "relevanz": 6,
+       "vertrauen": 6,
+       "handlung": 5,
+       "ausstiegspunkt": "Deine Gäste fragen per Mail: Ist da Gluten drin?",
+       "hauptbedenken": "Gäste statt Kundinnen, das wirkt nicht für mich geschrieben.",
+       "was_fehlt": "Eine Frage aus einem Salon oder einer Beauty-Praxis.",
+       "verbesserung": "Schreib Kundinnen statt Gäste und nimm eine Terminfrage, die am Abend reinkommt.",
+       "verstanden_als": "Eine KI bereitet Antworten vor, und ich prüfe sie, bevor sie rausgehen.",
+       "zielkunde": true
+      },
+      {
+       "persona": "Werkstatt-Wolfgang",
+       "id": "wolfgang",
+       "erste_reaktion": "Gasthaus-Geschichte, aber Mail-Anfragen prüfen, das kann auch meine Werkstatt brauchen.",
+       "aufmerksamkeit": 5,
+       "verstaendnis": 8,
+       "relevanz": 6,
+       "vertrauen": 6,
+       "handlung": 5,
+       "ausstiegspunkt": "Deine Gäste fragen per Mail: Ist da Gluten drin?",
+       "hauptbedenken": "Gäste statt Kunden, das wirkt für mich nicht geschrieben.",
+       "was_fehlt": "Ein Hinweis für Werkstatt oder Handwerk.",
+       "verbesserung": "Schreib Kunden statt Gäste und nimm eine Teile- oder Terminanfrage aus der Werkstatt.",
+       "verstanden_als": "Eine KI bereitet Antworten aus einer Liste vor, und ich prüfe sie vor dem Abschicken.",
+       "zielkunde": true
+      }
+     ]
     }
    ]
   },
@@ -782,9 +1386,9 @@
    "art": "instagram_post",
    "urteil": "überarbeiten",
    "freigegeben": false,
-   "grund": "Prüfer: Wiederholung der letzten Wochen: Mail oder Zettel ins Programm abtippen gab es KW 52 Do (Stundenzettel, Beispielrechnung) und KW 52 Sa (Anfrage ins Angebot), die Rechnung Minuten mal Anzahl mal Wochen schon KW 51 Sa; für „Rechnet sich das?“ ein anderes Thema mit anderer Rechnung wählen, etwa Zeit für die Suche nach Unterlagen oder verpasste Rückrufe.",
-   "schnitt_handlung": 7.0,
-   "ueberarbeitungen": 0,
+   "grund": "Kunden Ø 6,5 (Ziel 7)",
+   "schnitt_handlung": 6.5,
+   "ueberarbeitungen": 1,
    "pruefer": {
     "tag": "Sa",
     "art": "instagram_post",
@@ -806,10 +1410,31 @@
       "gewaehlt": "C",
       "warum": "Eine Zahl will ich sehen, aber ohne Quelle glaube ich sie nicht.",
       "wuerdest_du_stoppen": false
+     },
+     {
+      "persona": "Handwerks-Harald",
+      "gewaehlt": "B",
+      "warum": "Lieferschein im Auto ist bei uns Alltag, und Material nie verrechnet tut weh.",
+      "wuerdest_du_stoppen": true
+     },
+     {
+      "persona": "Werkstatt-Wolfgang",
+      "gewaehlt": "C",
+      "warum": "Selbst bezahltes Material ist der Verlust, den ich kenne.",
+      "wuerdest_du_stoppen": true
      }
     ]
    },
-   "aenderungen": [],
+   "aenderungen": [
+    {
+     "tag": "Sa",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "pruefer",
+     "einwand": "Thema wiederholte die letzten 4 Wochen (Prüfer)",
+     "aenderung": "Neu geschrieben: Installateur, Material laut Lieferschein nie verrechnet, gekennzeichnete Beispielrechnung 2 × 60 € × 12 = 1.440 €, KI trägt Lieferscheine beim Auftrag ein."
+    }
+   ],
    "runden": [
     {
      "runde": 1,
@@ -848,6 +1473,44 @@
        "zielkunde": true
       }
      ]
+    },
+    {
+     "runde": 2,
+     "schnitt_handlung": 6.5,
+     "reaktionen": [
+      {
+       "persona": "Handwerks-Harald",
+       "id": "harald",
+       "erste_reaktion": "Material verbaut und nicht verrechnet, das ist Geld, das ich kenne, aber 2 Lieferscheine im Monat sind eine Annahme.",
+       "aufmerksamkeit": 8,
+       "verstaendnis": 8,
+       "relevanz": 8,
+       "vertrauen": 6,
+       "handlung": 7,
+       "ausstiegspunkt": "Wer heute schon jeden Lieferschein sauber zuordnet, spart damit nichts.",
+       "hauptbedenken": "Die Beispielzahl ist mir zu niedrig oder zu hoch, und der Satz „spart damit nichts“ verwirrt mich.",
+       "was_fehlt": "Eine Frage an mich, wie viele Lieferscheine bei uns offen liegen, statt einer fremden Zahl.",
+       "verbesserung": "Streich den Satz „spart damit nichts“ und schreib: Rechne mit deinen eigenen Lieferscheinen. Erklär kurz, was die KI bei einem Lieferschein genau tut.",
+       "verstanden_als": "Eine KI liest den Lieferschein vom Monteur und trägt das Material beim richtigen Auftrag ein, und die Rechnung wird vollständig.",
+       "zielkunde": true
+      },
+      {
+       "persona": "Werkstatt-Wolfgang",
+       "id": "wolfgang",
+       "erste_reaktion": "Teile verbaut und nicht verrechnet, das passiert auch bei mir, aber 1.440 Euro sind eine erfundene Rechnung.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 7,
+       "relevanz": 8,
+       "vertrauen": 5,
+       "handlung": 6,
+       "ausstiegspunkt": "2 × 60 € × 12 Monate = 1.440 € im Jahr.",
+       "hauptbedenken": "Die Zahl ist angenommen, und ich glaube keiner Rechnung, die ich nicht selbst gesehen habe.",
+       "was_fehlt": "Dass das Foto vom Lieferschein auch für Teile und Reifen reicht.",
+       "verbesserung": "Statt der Beispielrechnung: Wie viele Lieferscheine liegen bei dir offen? Der KI-ROI-Check rechnet mit deiner Zahl.",
+       "verstanden_als": "Eine KI liest den Lieferschein vom Monteur und trägt das Material beim richtigen Auftrag ein.",
+       "zielkunde": true
+      }
+     ]
     }
    ]
   },
@@ -858,7 +1521,7 @@
    "freigegeben": false,
    "grund": "Kunden Ø 5,5 (Ziel 7)",
    "schnitt_handlung": 5.5,
-   "ueberarbeitungen": 0,
+   "ueberarbeitungen": 1,
    "pruefer": {
     "tag": "Sa",
     "art": "story",
@@ -867,7 +1530,16 @@
     "ton": 7
    },
    "hook": null,
-   "aenderungen": [],
+   "aenderungen": [
+    {
+     "tag": "Sa",
+     "art": "story",
+     "runde": 2,
+     "persona": "pruefer",
+     "einwand": "Thema wiederholte die letzten 4 Wochen (Prüfer)",
+     "aenderung": "Neu geschrieben: Installateur, Material laut Lieferschein nie verrechnet, gekennzeichnete Beispielrechnung 2 × 60 € × 12 = 1.440 €, KI trägt Lieferscheine beim Auftrag ein."
+    }
+   ],
    "runden": [
     {
      "runde": 1,
@@ -903,6 +1575,44 @@
        "was_fehlt": "Der Bezug zu Eingangsrechnungen, die bei uns von Hand erfasst werden.",
        "verbesserung": "Nenn in der Story Eingangsrechnungen, die das Büro abtippt. Das trifft mein Problem.",
        "verstanden_als": "Stammkunden-Mails gehen per KI ins Programm, das Büro prüft.",
+       "zielkunde": true
+      }
+     ]
+    },
+    {
+     "runde": 2,
+     "schnitt_handlung": 5.5,
+     "reaktionen": [
+      {
+       "persona": "Handwerks-Harald",
+       "id": "harald",
+       "erste_reaktion": "Lieferschein im Auto, Material weg, klarer Schmerz, der Nutzen ist greifbar.",
+       "aufmerksamkeit": 7,
+       "verstaendnis": 9,
+       "relevanz": 8,
+       "vertrauen": 7,
+       "handlung": 6,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Wie genau, bleibt im Satz offen, aber das frage ich dann im Check.",
+       "was_fehlt": "Ein Wort zu Lieferanten, mit denen es funktioniert.",
+       "verbesserung": "Nutzen-Zeile bleibt. In der Problem-Zeile die Zahl der Lieferscheine weglassen und den Monteur nennen, das reicht.",
+       "verstanden_als": "Verbautes Material landet beim Auftrag, bevor die Rechnung rausgeht.",
+       "zielkunde": true
+      },
+      {
+       "persona": "Werkstatt-Wolfgang",
+       "id": "wolfgang",
+       "erste_reaktion": "Lieferschein im Auto, das kenne ich, der Installateur ist nicht meiner, aber die Teile-Geschichte passt.",
+       "aufmerksamkeit": 6,
+       "verstaendnis": 8,
+       "relevanz": 7,
+       "vertrauen": 6,
+       "handlung": 5,
+       "ausstiegspunkt": "keiner",
+       "hauptbedenken": "Installationsbetrieb, aber meine Werkstatt hat Teile statt Rohre.",
+       "was_fehlt": "Ein Hinweis auf Werkstatt oder Reifenhandel.",
+       "verbesserung": "Etikett auf Werkstatt oder Handwerk ändern, Nutzen-Zeile bleibt.",
+       "verstanden_als": "Verbautes Material landet beim Auftrag, bevor die Rechnung rausgeht.",
        "zielkunde": true
       }
      ]

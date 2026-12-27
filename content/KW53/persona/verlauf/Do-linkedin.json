@@ -2,9 +2,10 @@
  "tag": "Do",
  "art": "linkedin",
  "status": "überarbeiten",
- "grund": "Kunden Ø 6,0 (Ziel 7)",
+ "grund": "Kunden Ø 5,0 (Ziel 7)",
  "score_verlauf": [
-  6.0
+  6.0,
+  5.0
  ],
  "runden": [
   {
@@ -27,6 +28,52 @@
     }
    },
    "aenderungsgrund": []
+  },
+  {
+   "runde": 2,
+   "schnitt_handlung": 5.0,
+   "scores": {
+    "harald": {
+     "aufmerksamkeit": 5,
+     "verstaendnis": 7,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 5
+    },
+    "katrin": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 7,
+     "relevanz": 8,
+     "vertrauen": 4,
+     "handlung": 5
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Do",
+     "art": "linkedin",
+     "runde": 2,
+     "persona": "pruefer",
+     "einwand": "Gleiche unrealistische Voraussetzung und „neu lernen muss es nichts“.",
+     "aenderung": "Firmennummer über die WhatsApp-Business-Plattform, „Für das Team ändert sich nur die Nummer“ statt „neu lernen muss es nichts“."
+    },
+    {
+     "tag": "Do",
+     "art": "linkedin",
+     "runde": 2,
+     "persona": "harald",
+     "einwand": "Was passiert, wenn die KI sich nicht sicher ist?",
+     "aenderung": "Satz jetzt „Ist das Objekt unklar, fragt sie beim Mitarbeiter nach, statt zu raten.“"
+    },
+    {
+     "tag": "Do",
+     "art": "linkedin",
+     "runde": 2,
+     "persona": "katrin",
+     "einwand": "WhatsApp als Datenweg ohne Aussage, wo die Daten bleiben.",
+     "aenderung": "Der Text nennt den Weg (eigene Firmennummer) und den Ablageort (Objektordner im Büro); Rechts- oder Datenschutzaussage nicht umgesetzt, weil unbelegt."
+    }
+   ]
   }
  ]
 }

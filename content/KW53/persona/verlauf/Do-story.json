@@ -2,9 +2,10 @@
  "tag": "Do",
  "art": "story",
  "status": "überarbeiten",
- "grund": "Kunden Ø 6,0 (Ziel 7)",
+ "grund": "Kunden Ø 5,5 (Ziel 7)",
  "score_verlauf": [
-  6.0
+  6.0,
+  5.5
  ],
  "runden": [
   {
@@ -27,6 +28,44 @@
     }
    },
    "aenderungsgrund": []
+  },
+  {
+   "runde": 2,
+   "schnitt_handlung": 5.5,
+   "scores": {
+    "harald": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 8,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 5
+    },
+    "katrin": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 9,
+     "relevanz": 8,
+     "vertrauen": 5,
+     "handlung": 6
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Do",
+     "art": "story",
+     "runde": 2,
+     "persona": "harald",
+     "einwand": "Hausmeisterdienst ist nicht seine Branche.",
+     "aenderung": "nicht umgesetzt: Story folgt dem Post; Problem jetzt beim Nachweis-Moment („Hausverwaltung will Nachweis. Dein Büro sucht das Foto im Chat.“), den er von Regieberichten kennt."
+    },
+    {
+     "tag": "Do",
+     "art": "story",
+     "runde": 2,
+     "persona": "katrin",
+     "einwand": "Es fehlt, wo die Fotos liegen.",
+     "aenderung": "Nutzen-Zeile jetzt „KI legt jedes Foto im Objektordner im Büro ab.“"
+    }
+   ]
   }
  ]
 }

@@ -4,6 +4,7 @@
  "status": "überarbeiten",
  "grund": "Kunden Ø 5,5 (Ziel 7)",
  "score_verlauf": [
+  5.5,
   5.5
  ],
  "runden": [
@@ -27,6 +28,36 @@
     }
    },
    "aenderungsgrund": []
+  },
+  {
+   "runde": 2,
+   "schnitt_handlung": 5.5,
+   "scores": {
+    "harald": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 9,
+     "relevanz": 8,
+     "vertrauen": 7,
+     "handlung": 6
+    },
+    "wolfgang": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 8,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 5
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Sa",
+     "art": "story",
+     "runde": 2,
+     "persona": "pruefer",
+     "einwand": "Thema wiederholte die letzten 4 Wochen (Prüfer)",
+     "aenderung": "Neu geschrieben: Installateur, Material laut Lieferschein nie verrechnet, gekennzeichnete Beispielrechnung 2 × 60 € × 12 = 1.440 €, KI trägt Lieferscheine beim Auftrag ein."
+    }
+   ]
   }
  ]
 }
