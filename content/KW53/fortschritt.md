@@ -1,5 +1,5 @@
 # KW 53 – Fortschritt
 
-letzter fertiger Schritt: 1 Plan (themen.py pruefen ok)
+letzter fertiger Schritt: 2 Recherche
 gerenderte Tage: keine
-nächster Schritt: 2 Recherche
+nächster Schritt: 3 Texte
