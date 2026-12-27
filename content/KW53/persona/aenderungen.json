@@ -174,5 +174,221 @@
   "persona": "pruefer",
   "einwand": "Thema wiederholte die letzten 4 Wochen (Prüfer)",
   "aenderung": "Neu geschrieben: Installateur, Material laut Lieferschein nie verrechnet, gekennzeichnete Beispielrechnung 2 × 60 € × 12 = 1.440 €, KI trägt Lieferscheine beim Auftrag ein."
+ },
+ {
+  "tag": "Mo",
+  "art": "instagram_post",
+  "runde": 3,
+  "persona": "wolfgang",
+  "einwand": "Unklar, welches Postfach die KI liest und ob etwas ohne ihn rausgeht.",
+  "aenderung": "Caption sagt jetzt: Sie liest dein bestehendes Werkstatt-Postfach, ohne dich geht keine Antwort raus."
+ },
+ {
+  "tag": "Mo",
+  "art": "instagram_post",
+  "runde": 3,
+  "persona": "wolfgang",
+  "einwand": "Wünscht ein Stunden-Beispiel.",
+  "aenderung": "nicht umgesetzt: keine belegte Zahl in recherche.md, Stunden wären erfunden; der ROI-Check rechnet mit seinen eigenen Zahlen."
+ },
+ {
+  "tag": "Mo",
+  "art": "story",
+  "runde": 3,
+  "persona": "wolfgang",
+  "einwand": "Terminanfragen fehlen in der Problem-Zeile.",
+  "aenderung": "Problem-Zeile nennt jetzt Reklamationen und Terminwünsche zwischen Werbung, „nach Urlaub“ steht im Etikett; Telefon und WhatsApp nicht ergänzt, der Post handelt vom Postfach."
+ },
+ {
+  "tag": "Di",
+  "art": "instagram_post",
+  "runde": 3,
+  "persona": "pruefer",
+  "einwand": "Krankmeldung = Gesundheitsdaten, unnötiges Risiko; Floskel „Wo prüft ein Mensch? Bei dir:“.",
+  "aenderung": "Überall Ausfall statt Krankmeldung (Hook, Kalender „Fällt heute aus“, „Büro Huber offen“, Flowpanel „Ausfall“), Satz „Die KI sieht nur, wer heute fehlt, nicht warum.“ ergänzt, Floskel gestrichen."
+ },
+ {
+  "tag": "Di",
+  "art": "instagram_post",
+  "runde": 3,
+  "persona": "katrin",
+  "einwand": "Gesundheitsdatum muss vom Vorschlag getrennt sein.",
+  "aenderung": "Die KI bekommt keinen Grund mehr zu sehen: „Die KI sieht nur, wer heute fehlt, nicht warum.“; das Wort krank kommt nicht mehr vor."
+ },
+ {
+  "tag": "Di",
+  "art": "instagram_post",
+  "runde": 3,
+  "persona": "harald",
+  "einwand": "Welche Pläne die KI liest, und dass sie nur vorschlägt.",
+  "aenderung": "Caption: „Eine KI wird an deinen bestehenden digitalen Einsatzplan angebunden und schlägt nur vor.“; Monteur-Baustelle nicht ergänzt, Zielkunde ist die Reinigungsfirma, keine Branchen-Aufzählung."
+ },
+ {
+  "tag": "Di",
+  "art": "linkedin",
+  "runde": 3,
+  "persona": "pruefer",
+  "einwand": "Einstieg ohne Betrieb, Gegensatz-Muster, Krankmeldungen ausdrücklich genannt.",
+  "aenderung": "Einstieg jetzt „Reinigungsfirma, 6 Uhr: Eine Mitarbeiterin fällt heute aus.“, Gegensatz-Satz gestrichen, „Ausfälle kommen per Mail oder SMS an“ statt Krankmeldungen, Satz zum fehlenden Grund ergänzt."
+ },
+ {
+  "tag": "Di",
+  "art": "linkedin",
+  "runde": 3,
+  "persona": "katrin",
+  "einwand": "Wo die Krankmeldung bleibt und wer sie sieht.",
+  "aenderung": "nicht umgesetzt: Ablage- und Zugriffsaussage ist unbelegt; gelöst, indem keine Krankmeldung mehr verarbeitet wird („sieht nur, wer heute fehlt, nicht warum“)."
+ },
+ {
+  "tag": "Di",
+  "art": "linkedin",
+  "runde": 3,
+  "persona": "harald",
+  "einwand": "Anbindung an welche Pläne und eine Zeitangabe für die Telefonrunde.",
+  "aenderung": "Anbindung an den bestehenden digitalen Einsatzplan steht in Punkt 1; Zeitangabe nicht umgesetzt: unbelegt, wäre erfunden."
+ },
+ {
+  "tag": "Di",
+  "art": "story",
+  "runde": 3,
+  "persona": "katrin",
+  "einwand": "Problem-Zeile neutraler, ohne Krankheit.",
+  "aenderung": "Problem jetzt „6 Uhr: Deine Mitarbeiterin fällt aus, ihre Objekte sind offen.“"
+ },
+ {
+  "tag": "Di",
+  "art": "story",
+  "runde": 3,
+  "persona": "harald",
+  "einwand": "Stunde vor dem Frühstück und Hinweis auf den Plan.",
+  "aenderung": "Teilweise: offene Objekte statt Frage; Stunde nicht umgesetzt (unbelegte Zeitangabe), Plan bleibt im Post."
+ },
+ {
+  "tag": "Mi",
+  "art": "linkedin_firma",
+  "runde": 3,
+  "persona": "harald",
+  "einwand": "Satz zu Monteuren auf der Baustelle.",
+  "aenderung": "nicht umgesetzt: Text gehört zum Karussell der Kosmetikerin, Branchen-Zusatz wäre eine Aufzählung; der Einstieg „Wer mit den Händen beim Kunden ist“ gilt bereits allgemein."
+ },
+ {
+  "tag": "Mi",
+  "art": "linkedin_firma",
+  "runde": 3,
+  "persona": "katrin",
+  "einwand": "Satz zu Mieter- und Eigentümeranrufen in Verwaltungen.",
+  "aenderung": "nicht umgesetzt: passt nicht zur Kosmetikerin ohne Angestellte, Text bleibt beim Thema des Karussells."
+ },
+ {
+  "tag": "Mi",
+  "art": "story",
+  "runde": 3,
+  "persona": "andrea",
+  "einwand": "Etikett „Allein im Studio“ als Ausstiegspunkt, Wunsch nach Praxis/Patientinnen.",
+  "aenderung": "Etikett jetzt „Kosmetikerin allein“, damit klar ist, wer gemeint ist; Praxis/Patientinnen nicht umgesetzt, die Story muss zum Mi-Post der Kosmetikerin passen."
+ },
+ {
+  "tag": "Do",
+  "art": "instagram_post",
+  "runde": 3,
+  "persona": "katrin",
+  "einwand": "Wo die Fotos liegen und wer Zugriff hat.",
+  "aenderung": "Caption: Foto liegt im Objektordner im Büro, Zugriff wie bisher; keine weitergehende Rechte- oder Datenschutzaussage (unbelegt)."
+ },
+ {
+  "tag": "Do",
+  "art": "instagram_post",
+  "runde": 3,
+  "persona": "harald",
+  "einwand": "Wie der Mitarbeiter das Foto schickt und der Nachweis-Moment.",
+  "aenderung": "Caption: Deine Leute schreiben im selben WhatsApp nur eine andere Nummer an; neu: „Will die Hausverwaltung einen Nachweis, öffnest du den Ordner.“"
+ },
+ {
+  "tag": "Do",
+  "art": "linkedin",
+  "runde": 3,
+  "persona": "katrin",
+  "einwand": "Ablageort und Zugriff, „nur die Nummer“ streichen.",
+  "aenderung": "„Für das Team ändert sich nur die Nummer.“ gestrichen, stattdessen konkret: im selben WhatsApp eine eigene Firmennummer anschreiben; Ablage im Objektordner im Büro, Zugriff wie bisher."
+ },
+ {
+  "tag": "Do",
+  "art": "linkedin",
+  "runde": 3,
+  "persona": "harald",
+  "einwand": "Satz „nur die Nummer“ streichen oder sagen, was der Mitarbeiter anders macht.",
+  "aenderung": "Satz gestrichen, der Ablauf sagt jetzt, was der Mitarbeiter tut; der werbliche Einstieg „sollte mit einem Griff zu finden sein“ ersetzt durch Betrieb und Lage."
+ },
+ {
+  "tag": "Do",
+  "art": "story",
+  "runde": 3,
+  "persona": "harald",
+  "einwand": "Regieberichte oder Bautagebuch ergänzen.",
+  "aenderung": "nicht umgesetzt: anderes Thema, die Story bleibt beim Foto-Nachweis des Posts."
+ },
+ {
+  "tag": "Do",
+  "art": "story",
+  "runde": 3,
+  "persona": "katrin",
+  "einwand": "Zugriffsfrage, Schadensmeldung.",
+  "aenderung": "nicht geändert: Story ist frei, Zugriff steht in der Caption, die Problem-Zeile bleibt beim Nachweis."
+ },
+ {
+  "tag": "Fr",
+  "art": "instagram_post",
+  "runde": 3,
+  "persona": "pruefer",
+  "einwand": "Allergen-Thema trägt nicht, Gesundheitsrisiko, passt nicht zu den Zielkunden.",
+  "aenderung": "Komplett neu: Friseursalon, Gutschein-Anfragen nach Weihnachten; KI schlägt die Gutscheinnummer im Kassensystem nach, sucht freie Termine, legt die Antwort zum Abschicken hin; Zielkundin Sabine."
+ },
+ {
+  "tag": "Fr",
+  "art": "story",
+  "runde": 3,
+  "persona": "pruefer",
+  "einwand": "Story folgt dem neuen Salon-Thema.",
+  "aenderung": "Neu: Etikett „Salon nach Weihnachten“, Problem „Deine Kundinnen fragen: Gilt mein Gutschein noch?“, Nutzen „KI sucht die Nummer im Kassensystem, du schickst ab.“"
+ },
+ {
+  "tag": "Sa",
+  "art": "instagram_post",
+  "runde": 3,
+  "persona": "pruefer",
+  "einwand": "„spart damit nichts“ verwirrt, Caption zu lang, „Setz deine eigenen Zahlen ein.“ doppelt.",
+  "aenderung": "Satz jetzt „Ordnest du heute schon jeden Lieferschein zu, bringt dir das nichts.“, „Setz deine eigenen Zahlen ein.“ und „nicht gemessen“ gestrichen, „oder in der Mappe“ gestrichen."
+ },
+ {
+  "tag": "Sa",
+  "art": "instagram_post",
+  "runde": 3,
+  "persona": "harald",
+  "einwand": "Satz streichen, „Rechne mit deinen eigenen Lieferscheinen“, erklären, was die KI tut.",
+  "aenderung": "KI-Schritt in einem Satz: liest Positionen und Baustelle, sucht den Auftrag, trägt das Material ein; „Rechne mit deinen eigenen Lieferscheinen“ steht in der Facebook-ROI-Zeile; die ehrliche Grenze bleibt umformuliert (Prüfer, recherche.md)."
+ },
+ {
+  "tag": "Sa",
+  "art": "instagram_post",
+  "runde": 3,
+  "persona": "wolfgang",
+  "einwand": "Statt Beispielrechnung nach der eigenen Zahl fragen.",
+  "aenderung": "nicht umgesetzt: Säule 4 braucht die gekennzeichnete Beispielrechnung; die eigene Zahl holt der ROI-Check."
+ },
+ {
+  "tag": "Sa",
+  "art": "story",
+  "runde": 3,
+  "persona": "harald",
+  "einwand": "Zahl weglassen, Monteur nennen.",
+  "aenderung": "Problem jetzt „Dein Monteur holt Material. Der Lieferschein bleibt im Auto.“, ohne Zahl."
+ },
+ {
+  "tag": "Sa",
+  "art": "story",
+  "runde": 3,
+  "persona": "wolfgang",
+  "einwand": "Etikett auf Werkstatt oder Handwerk ändern.",
+  "aenderung": "nicht umgesetzt: Zielkunde des Posts ist der Installationsbetrieb, Etikett bleibt."
  }
 ]

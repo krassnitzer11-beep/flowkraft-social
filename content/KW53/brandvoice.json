@@ -8,7 +8,7 @@
    "ok": true,
    "ton": 7,
    "runde": 1,
-   "hash": "31bde2c551a9",
+   "hash": "00f1ab72279d",
    "harte": [],
    "warnungen": []
   },
@@ -19,7 +19,7 @@
    "ok": true,
    "ton": 7,
    "runde": 1,
-   "hash": "70d8de92bbc8",
+   "hash": "872bd2f645e9",
    "harte": [],
    "warnungen": []
   },
@@ -29,8 +29,8 @@
    "urteil": "korrigieren",
    "ok": false,
    "ton": 6,
-   "runde": 2,
-   "hash": "91254bdd1b68",
+   "runde": 3,
+   "hash": "91d828da78f7",
    "harte": [],
    "warnungen": []
   },
@@ -40,8 +40,8 @@
    "urteil": "korrigieren",
    "ok": false,
    "ton": 6,
-   "runde": 1,
-   "hash": "75266964fefe",
+   "runde": 2,
+   "hash": "61d19a6e5dda",
    "harte": [],
    "warnungen": []
   },
@@ -52,7 +52,7 @@
    "ok": true,
    "ton": 7,
    "runde": 1,
-   "hash": "462e88404153",
+   "hash": "2083bf6cf821",
    "harte": [],
    "warnungen": []
   },
@@ -85,7 +85,7 @@
    "ok": true,
    "ton": 8,
    "runde": 1,
-   "hash": "35267ceed008",
+   "hash": "ea6a5333ec7f",
    "harte": [],
    "warnungen": []
   },
@@ -96,7 +96,7 @@
    "ok": true,
    "ton": 7,
    "runde": 1,
-   "hash": "abd9f7748cff",
+   "hash": "faecd62628db",
    "harte": [],
    "warnungen": []
   },
@@ -107,7 +107,7 @@
    "ok": true,
    "ton": 7,
    "runde": 1,
-   "hash": "17420e4b0e02",
+   "hash": "fa772eb7a8a2",
    "harte": [],
    "warnungen": []
   },
@@ -129,7 +129,7 @@
    "ok": true,
    "ton": 7,
    "runde": 1,
-   "hash": "941c9c510612",
+   "hash": "94fcbfa2949b",
    "harte": [],
    "warnungen": []
   },
@@ -140,7 +140,7 @@
    "ok": true,
    "ton": 7,
    "runde": 1,
-   "hash": "a64e1e3fbc5b",
+   "hash": "bc306233d190",
    "harte": [],
    "warnungen": []
   },
@@ -150,8 +150,8 @@
    "urteil": "korrigieren",
    "ok": false,
    "ton": 6,
-   "runde": 1,
-   "hash": "aa6c922baca1",
+   "runde": 2,
+   "hash": "694b4db3af24",
    "harte": [],
    "warnungen": []
   },
@@ -162,7 +162,7 @@
    "ok": true,
    "ton": 7,
    "runde": 1,
-   "hash": "eff1437fd2b8",
+   "hash": "9db40c9fbb54",
    "harte": [],
    "warnungen": []
   }
