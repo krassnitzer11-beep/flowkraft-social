@@ -1,0 +1,32 @@
+{
+ "tag": "Fr",
+ "art": "instagram_post",
+ "status": "überarbeiten",
+ "grund": "Kunden Ø 6,0 (Ziel 7)",
+ "score_verlauf": [
+  6.0
+ ],
+ "runden": [
+  {
+   "runde": 1,
+   "schnitt_handlung": 6.0,
+   "scores": {
+    "wolfgang": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 7,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 6
+    },
+    "sabine": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 7,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 6
+    }
+   },
+   "aenderungsgrund": []
+  }
+ ]
+}

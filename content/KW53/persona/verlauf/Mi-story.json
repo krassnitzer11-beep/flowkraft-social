@@ -1,0 +1,25 @@
+{
+ "tag": "Mi",
+ "art": "story",
+ "status": "überarbeiten",
+ "grund": "Kunden Ø 6,0 (Ziel 7)",
+ "score_verlauf": [
+  6.0
+ ],
+ "runden": [
+  {
+   "runde": 1,
+   "schnitt_handlung": 6.0,
+   "scores": {
+    "andrea": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 8,
+     "relevanz": 8,
+     "vertrauen": 6,
+     "handlung": 6
+    }
+   },
+   "aenderungsgrund": []
+  }
+ ]
+}

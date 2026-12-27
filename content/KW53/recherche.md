@@ -59,3 +59,14 @@ Quellenlage: Extern belegt ist nur eine Zahl (EPU-Anteil, Mi). Alle Mengen in de
   - Differenz: 72 − 12 = **60 Stunden im Jahr**, die das Büro nicht mehr abtippt (geprüft: 4.320/60 = 72, 720/60 = 12).
   - Pflichtsatz: „Setz deine eigenen Zahlen ein.“ Kein Amortisationsversprechen, keine Kosten der Lösung (keine Preise vorhanden).
 - **Darf nicht versprechen:** „keine Fehler mehr“, „nie wieder Neudruck“; Anbindung an ein bestimmtes Auftragsprogramm (Schnittstelle im Einzelfall offen, unbelegt).
+
+---
+
+## Nachtrag nach Textprüfung Runde 1 (Head of Content, 27.12.2026)
+
+Der Prüfer hat Di, Fr und Sa wegen Wiederholung aus den letzten 4 Wochen (KW 51 Do Rückfragen, KW 52 Di Antwortentwurf, KW 52 Do/Sa Abtippen, KW 51 Sa Minuten-Rechnung) abgelehnt. Neue Themen im Plan:
+
+- **Di, Reinigungsfirma, Krankmeldung um 6 Uhr:** Schmerz: Ausfall früh am Morgen, Objekte müssen trotzdem geputzt werden, die Chefin telefoniert herum. Einwand dahinter: „Wo prüft ein Mensch?“ Grenze: Die KI schlägt nur vor und formuliert die Nachricht, sie teilt niemanden ein und schickt nichts selbst. Ob WhatsApp angebunden werden kann: nur über die WhatsApp-Business-Plattform mit eigener Firmennummer (siehe Do), sonst Mail oder SMS. Keine Zahlen, alles unbelegt.
+- **Fr, Gasthaus, Allergen-Fragen:** In Österreich und der EU müssen Gastronomiebetriebe über die 14 Hauptallergene informieren (Lebensmittelinformationsverordnung, VO (EU) Nr. 1169/2011, https://eur-lex.europa.eu/eli/reg/2011/1169/oj). Die Allergenliste der Küche ist also meist vorhanden. Grenze: Die KI antwortet nur aus dieser Liste; Unklares (Spuren, Zubereitung, neue Gerichte) geht an Wirtin oder Küche. Keine Aussagen zur Haftung, keine Gesundheitsversprechen. Keine Zahlen.
+- **Sa, Installateur, Material nie verrechnet (Säule 4):** Beispielrechnung in Euro, alle Annahmen sichtbar, keine Messwerte:
+  Annahme: 2 Lieferscheine pro Monat landen auf keiner Rechnung, je 60 € Material. 2 × 60 € × 12 Monate = **1.440 € im Jahr** (Beispielrechnung). Ob und wie viel tatsächlich vergessen wird, ist unbelegt und von Betrieb zu Betrieb verschieden. Ehrliche Grenze: Wer heute schon jeden Lieferschein sauber zuordnet, spart damit nichts.

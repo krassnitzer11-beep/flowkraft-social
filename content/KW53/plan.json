@@ -35,25 +35,25 @@
    "zeit": "18:00",
    "format": "reel",
    "saeule": "2 Vorher/Nachher",
-   "post": "posts/di-reel-freigabe.js",
+   "post": "posts/di-reel-krankmeldung.js",
    "texte": "Di 29.12.",
    "story": 2,
-   "thema": "Einwand „Die KI schreibt meinen Kunden was Falsches“: Sanitärbetrieb gibt jeden Antwortentwurf per Klick frei",
+   "thema": "Einwand „Wo prüft ein Mensch?“: Reinigungsfirma, Krankmeldung um 6 Uhr früh, Einsatzplan umbauen; die KI schlägt Ersatz vor, die Chefin entscheidet",
    "quelle_typ": "einwand",
    "quellen": [],
    "persona_ziel": [
     "harald",
     "katrin"
    ],
-   "hook_idee": "Installateur: Kein Entwurf geht ohne Klick raus.",
+   "hook_idee": "Reinigungsfirma: Krankmeldung um sechs Uhr früh.",
    "kernaussage": {
-    "zielkunde": "Inhaber eines Sanitär- und Heizungsbetriebs mit 15 Mitarbeitern.",
-    "problem": "Ich lasse doch keine KI meinen Kunden schreiben, wenn da ein falscher Termin drinsteht, ruft der Kunde mich an.",
-    "folge": "Also tippt das Büro jede Anfrage zur Heizungswartung weiter selbst, und Antworten bleiben tagelang liegen.",
-    "loesung": "Die KI liest die Anfrage, sucht freie Wartungstermine im Kalender und legt einen Antwortentwurf an; die Bürokraft prüft und klickt auf Senden, und was die KI nicht sicher erkennt, markiert sie, statt zu raten.",
-    "nutzen": "Jede Antwort geht erst nach eurem Klick raus, und das Büro prüft, statt jede Mail neu zu schreiben."
+    "zielkunde": "Inhaberin einer Reinigungsfirma mit 25 Mitarbeiterinnen.",
+    "problem": "Um sechs Uhr früh schreibt mir eine Mitarbeiterin per WhatsApp, dass sie krank ist, und ihre Objekte müssen heute trotzdem geputzt werden.",
+    "folge": "Ich suche vor dem Frühstück im Einsatzplan, wer Zeit hat und in der Nähe ist, und telefoniere herum, bis jemand zusagt.",
+    "loesung": "Die KI liest die Krankmeldung, erkennt, welche Objekte heute betroffen sind, sucht im Einsatzplan, wer frei ist und in der Nähe arbeitet, und legt dir einen Vorschlag mit fertiger Nachricht an die Kollegin hin. Entscheiden und absenden tust du, die KI schickt nichts selbst.",
+    "nutzen": "Du entscheidest beim ersten Kaffee mit einem Klick, statt eine Stunde herumzutelefonieren, und behältst die Kontrolle über jede Einteilung."
    },
-   "szene_vorschlag": "mist: calendar (Problem, items 3 Anfragen), hourglass (Folge, text 'Offen'), flowpanel (Anfrage → F → Entwurf → Freigabe, status 'Wartet auf deinen Klick'), Nutzen als Textstation ohne Szene; LinkedIn-Fassung 4:5",
+   "szene_vorschlag": "mist: team (Problem: eine Person fällt aus), calendar (Folge: Einsatzplan mit Lücken), flowpanel (Krankmeldung → F → Einsatzplan → Vorschlag, status 'Wartet auf deine Entscheidung'), Nutzen als Textstation ohne Szene; LinkedIn-Fassung 4:5",
    "linkedin": {
     "datum": "2026-12-29",
     "zeit": "18:00",
@@ -133,25 +133,25 @@
    "zeit": "18:00",
    "format": "reel",
    "saeule": "2 Vorher/Nachher",
-   "post": "posts/fr-reel-feieranfrage.js",
+   "post": "posts/fr-reel-allergene.js",
    "texte": "Fr 01.01.",
    "story": 5,
-   "thema": "Gasthaus: Anfragen für Feiern 2027 ohne Datum, Personenzahl oder Menüwunsch, Hin und Her per Mail",
+   "thema": "Gasthaus: Gäste fragen per Mail und Instagram nach Allergenen im Menü; die KI bereitet die Antwort aus der Allergenliste der Küche vor",
    "quelle_typ": "eigen",
    "quellen": [],
    "persona_ziel": [
     "sabine",
     "wolfgang"
    ],
-   "hook_idee": "Gasthaus: Feieranfrage ohne Datum und Personenzahl.",
+   "hook_idee": "Gasthaus: Gäste fragen nach Allergenen. Du suchst.",
    "kernaussage": {
     "zielkunde": "Wirtin eines Gasthauses mit 14 Mitarbeitern.",
-    "problem": "Zu Jahresbeginn kommen Anfragen für Geburtstage und Taufen, aber in jeder fehlt etwas: Datum, Personenzahl oder Menüwunsch.",
-    "folge": "Ich schreibe nach Küchenschluss drei Mails hin und her, bevor ich überhaupt sagen kann, ob der Saal frei ist.",
-    "loesung": "Die KI liest jede Anfrage, erkennt, was fehlt, fragt Datum, Personenzahl und Allergien selbst beim Gast nach, schaut im Reservierungsbuch, ob der Saal frei ist, und legt dir die vollständige Anfrage mit Vorschlag zur Bestätigung hin.",
-    "nutzen": "Du bekommst nur noch vollständige Anfragen und sagst mit einem Klick zu, statt nach Küchenschluss nachzufragen."
+    "problem": "Gäste fragen per Mail und Instagram, ob im Menü Gluten, Nüsse oder Laktose drin sind, und ich suche jedes Mal in der Allergenliste der Küche.",
+    "folge": "Nach Küchenschluss sitze ich noch da, schlage Gericht für Gericht nach und tippe die Antworten.",
+    "loesung": "Die KI liest jede Frage, sucht die Gerichte in der Allergenliste deiner Küche und legt eine fertige Antwort an; was nicht eindeutig in der Liste steht, schickt sie an dich oder die Küche, statt zu raten.",
+    "nutzen": "Du prüfst fertige Antworten und schickst sie ab, statt abends jede Frage selbst nachzuschlagen."
    },
-   "szene_vorschlag": "navy: pile (Problem, folder 'Feier'), none (Folge), retype (Lösung, left 'Anfrage', right 'Reservierung', checks), Nutzen als Textstation ohne Szene; ruhiger Neujahrs-Ton",
+   "szene_vorschlag": "navy: dochub (Problem: Fragen laufen auf die Allergenliste), clock oder comment (Folge), abgleich (Lösung: Frage gegen Allergenliste), Nutzen als Textstation ohne Szene; ruhiger Neujahrs-Ton",
    "linkedin": null
   },
   {
@@ -160,25 +160,25 @@
    "zeit": "18:00",
    "format": "post",
    "saeule": "4 Rechnet sich das?",
-   "post": "posts/sa-post-bestellungen.js",
+   "post": "posts/sa-post-lieferscheine.js",
    "texte": "Sa 02.01.",
    "story": 6,
-   "thema": "Druckerei: Bestellungen von Stammkunden per Mail werden ins Auftragsprogramm abgetippt (Beispielrechnung)",
+   "thema": "Installateur/Werkstatt: Material laut Lieferschein verbaut, aber nie verrechnet (Beispielrechnung in Euro)",
    "quelle_typ": "eigen",
    "quellen": [],
    "persona_ziel": [
     "harald",
     "wolfgang"
    ],
-   "hook_idee": "Druckerei: Jede Mailbestellung von Hand abgetippt.",
+   "hook_idee": "Material verbaut. Auf keiner Rechnung.",
    "kernaussage": {
-    "zielkunde": "Inhaber einer Druckerei mit 10 Mitarbeitern.",
-    "problem": "Stammkunden bestellen Visitenkarten, Flyer und Nachdrucke per Mail, und das Büro tippt jede Bestellung ins Auftragsprogramm ab.",
-    "folge": "Jede Bestellung kostet Minuten Abtipparbeit, und ein Zahlendreher bei Auflage oder Format heißt Neudruck.",
-    "loesung": "Die KI liest die Bestellmail samt Anhang, erkennt Kunde, Produkt, Auflage und Liefertermin, legt den Auftrag im Auftragsprogramm an und fragt beim Kunden selbst nach, wenn eine Angabe fehlt.",
-    "nutzen": "Das Büro prüft den fertigen Auftrag statt abzutippen; was das pro Jahr an Stunden ausmacht, zeigt eine gekennzeichnete Beispielrechnung."
+    "zielkunde": "Inhaber eines Installationsbetriebs mit 12 Mitarbeitern.",
+    "problem": "Meine Monteure holen Material beim Großhändler, die Lieferscheine liegen im Auto oder in der Mappe, und manches landet nie auf der Kundenrechnung.",
+    "folge": "Material, das ich bezahlt habe, verrechne ich nicht weiter, und ich merke es erst bei der Nachkalkulation oder gar nicht.",
+    "loesung": "Die Monteure fotografieren den Lieferschein, die KI liest Positionen und Baustelle, ordnet sie dem richtigen Auftrag zu und trägt sie dort ein; was sie keinem Auftrag zuordnen kann, legt sie dem Büro vor.",
+    "nutzen": "Verbautes Material steht beim richtigen Auftrag, bevor die Rechnung rausgeht; was das wert sein kann, zeigt eine gekennzeichnete Beispielrechnung."
    },
-   "szene_vorschlag": "dark: yeargrid (Beispielrechnung, title 'Abtippen pro Jahr', note 'Beispielrechnung'), clean: true",
+   "szene_vorschlag": "dark: calculator (Beispielrechnung in Euro, Annahmen sichtbar, 'Beispielrechnung'), clean: true",
    "linkedin": null
   }
  ],

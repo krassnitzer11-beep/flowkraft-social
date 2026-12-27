@@ -1,0 +1,32 @@
+{
+ "tag": "Fr",
+ "art": "story",
+ "status": "überarbeiten",
+ "grund": "Kunden Ø 5,0 (Ziel 7)",
+ "score_verlauf": [
+  5.0
+ ],
+ "runden": [
+  {
+   "runde": 1,
+   "schnitt_handlung": 5.0,
+   "scores": {
+    "wolfgang": {
+     "aufmerksamkeit": 5,
+     "verstaendnis": 7,
+     "relevanz": 6,
+     "vertrauen": 6,
+     "handlung": 5
+    },
+    "sabine": {
+     "aufmerksamkeit": 5,
+     "verstaendnis": 7,
+     "relevanz": 5,
+     "vertrauen": 6,
+     "handlung": 5
+    }
+   },
+   "aenderungsgrund": []
+  }
+ ]
+}

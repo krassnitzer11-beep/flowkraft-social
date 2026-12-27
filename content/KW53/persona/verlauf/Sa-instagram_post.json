@@ -1,0 +1,32 @@
+{
+ "tag": "Sa",
+ "art": "instagram_post",
+ "status": "überarbeiten",
+ "grund": "Prüfer: Wiederholung der letzten Wochen: Mail oder Zettel ins Programm abtippen gab es KW 52 Do (Stundenzettel, Beispielrechnung) und KW 52 Sa (Anfrage ins Angebot), die Rechnung Minuten mal Anzahl mal Wochen schon KW 51 Sa; für „Rechnet sich das?“ ein anderes Thema mit anderer Rechnung wählen, etwa Zeit für die Suche nach Unterlagen oder verpasste Rückrufe.",
+ "score_verlauf": [
+  7.0
+ ],
+ "runden": [
+  {
+   "runde": 1,
+   "schnitt_handlung": 7.0,
+   "scores": {
+    "wolfgang": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 8,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 7
+    },
+    "harald": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 8,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 7
+    }
+   },
+   "aenderungsgrund": []
+  }
+ ]
+}

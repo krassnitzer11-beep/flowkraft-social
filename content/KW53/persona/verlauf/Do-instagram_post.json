@@ -1,0 +1,32 @@
+{
+ "tag": "Do",
+ "art": "instagram_post",
+ "status": "überarbeiten",
+ "grund": "Prüfer: Voraussetzung stimmt so nicht: Aus der normalen WhatsApp-Business-App und aus Gruppenchats kann keine Automatisierung Fotos holen; schreib „Voraussetzung: Deine Leute schicken die Fotos an eine eigene Firmennummer über die WhatsApp-Business-Plattform“ und streiche „Deine Leute schicken weiter per WhatsApp“ oder ergänze „an diese Nummer“.",
+ "score_verlauf": [
+  7.0
+ ],
+ "runden": [
+  {
+   "runde": 1,
+   "schnitt_handlung": 7.0,
+   "scores": {
+    "harald": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 7,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 7
+    },
+    "katrin": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 7,
+     "relevanz": 8,
+     "vertrauen": 6,
+     "handlung": 7
+    }
+   },
+   "aenderungsgrund": []
+  }
+ ]
+}
