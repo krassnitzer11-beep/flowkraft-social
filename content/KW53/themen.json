@@ -1,0 +1,118 @@
+{
+  "trends": [
+    {
+      "thema": "Datenleck bei einem Shop-Dienstleister",
+      "kernaussage": "Über einen externen Software-Dienstleister von Online-Shops sind Namen, Adressen, Telefonnummern und Bestelldaten von Millionen Kunden abgeflossen, auch bei bekannten Händlern.",
+      "praxisbezug": "Wer Kundendaten an ein Tool oder eine Automatisierung gibt, sollte wissen, welche Daten wohin gehen und welcher Anbieter sie speichert (passt zum Einwand „welche Daten gehen wohin“).",
+      "quelle": "https://www.heise.de/news/IKEA-Flaconi-Co-Datenabfluss-bei-Dienstleister-betrifft-Millionen-11571923.html"
+    },
+    {
+      "thema": "Industrieverband sieht KI als Chance",
+      "kernaussage": "Der BDI sieht KI als möglichen Wachstumsmotor für die deutsche Industrie, wenn Betriebe ihr Prozesswissen mit eigenen Daten verbinden und diese Daten geschützt bleiben.",
+      "praxisbezug": "Die Aussage gilt Konzernen, aber das Prinzip passt auch für den Kleinbetrieb: eigenes Wissen plus eigene Daten, KI übernimmt Routine; guter Aufhänger gegen „nur was für Große“.",
+      "quelle": "https://www.heise.de/news/Industrie-Produktion-geht-zurueck-Chancen-durch-KI-11571931.html"
+    },
+    {
+      "thema": "PCs und Laptops bleiben teuer",
+      "kernaussage": "Lange Lieferverträge für Speicherchips deuten darauf hin, dass Arbeitsspeicher und SSDs teuer bleiben und PCs, Laptops und Smartphones laut IDC 2027 noch teurer werden.",
+      "praxisbezug": "Wer 2027 neue Büro-Hardware plant, rechnet mit höheren Preisen; Automatisierung, die in der Cloud läuft, braucht keinen neuen Rechner (Kostenvergleich nur als gekennzeichnete Beispielrechnung).",
+      "quelle": "https://www.heise.de/news/Speicherkrise-koennte-durch-noch-laengere-Rahmenvertraege-anhalten-11571909.html"
+    },
+    {
+      "thema": "WhatsApp stellt Verschlüsselung um",
+      "kernaussage": "Meta stellt WhatsApp schrittweise auf eine Verschlüsselung um, die auch gegen künftige Quantenrechner halten soll, zuerst bei Einzelchats, bis Ende 2027 überall.",
+      "praxisbezug": "Viele Salons und Handwerker sprechen mit Kunden per WhatsApp; ob die Umstellung auch WhatsApp Business betrifft, sagt der Artikel nicht (unbelegt).",
+      "quelle": "https://www.heise.de/news/WhatsApp-Private-Chats-werden-postquantensicher-11571579.html"
+    }
+  ],
+  "luecken": [],
+  "saison": [
+    {
+      "anlass": "Zwischen den Jahren, Betriebsurlaub (28.–31.12.2026)",
+      "aufhaenger": "Der Betrieb hat zu, die Anfragen kommen trotzdem: Automatisierung liest und sortiert sie, beantwortet nichts ohne dich, und am ersten Arbeitstag liegt eine geordnete Liste bereit."
+    },
+    {
+      "anlass": "Silvester (31.12.2026)",
+      "aufhaenger": "Ein Vorsatz, der hält: eine wiederkehrende Büroarbeit benennen, die 2027 nicht mehr von Hand läuft."
+    },
+    {
+      "anlass": "Neujahr (01.01.2027, Feiertag in AT, DE, CH)",
+      "aufhaenger": "Ruhiger Ton: Welche Aufgabe hat dich 2026 am meisten Abende gekostet, und kann die jemand anderes lesen und vorsortieren?"
+    },
+    {
+      "anlass": "Berchtoldstag (02.01.2027, Feiertag in vielen Schweizer Kantonen)",
+      "aufhaenger": "Brückentag-Samstag: was liegen bleibt, wenn nur einer im Büro ist, und wie Nachfragen automatisch rausgehen (nur in der Schweiz Feiertag, für AT/DE nicht als Feiertag nennen)."
+    },
+    {
+      "anlass": "Erste volle Arbeitswoche 2027 (ab 04.01.2027)",
+      "aufhaenger": "Der volle Posteingang nach dem Urlaub: KI liest Mails und Anhänge, ordnet sie nach dringend, Auftrag, Rechnung, und du arbeitest die Liste ab statt den Stapel."
+    },
+    {
+      "anlass": "Heilige Drei Könige (06.01.2027, Feiertag in AT, Bayern, Baden-Württemberg, Sachsen-Anhalt, einigen Kantonen)",
+      "aufhaenger": "Kurze Woche nach dem Jahresstart: Belege fürs Vorjahr landen verstreut in Mail und WhatsApp, Automatisierung sammelt und benennt sie für die Buchhaltung (kein Thema, das die Buchhaltungssoftware schon selbst erledigt, vorher prüfen)."
+    }
+  ],
+  "einwaende": [
+    {
+      "einwand": "Dass der Anbieter den deutschen Markt und DATEV kennt, steht nirgends.",
+      "anzahl": 4,
+      "quellen": [
+        "KW51",
+        "KW52"
+      ]
+    },
+    {
+      "einwand": "Ein Post, der zeigt, welche Daten wohin gehen und wer im Büro jede Antwort freigibt.",
+      "anzahl": 2,
+      "quellen": [
+        "KW52",
+        "ideen.md"
+      ]
+    },
+    {
+      "einwand": "Ein Post: Was passiert, wenn der Status falsch ist und der Kunde trotzdem anruft.",
+      "anzahl": 2,
+      "quellen": [
+        "KW52",
+        "ideen.md"
+      ]
+    },
+    {
+      "einwand": "Der Regiebericht ist nur ein Satz, ohne Schritte und ohne Beispiel aus meinem Betrieb.",
+      "anzahl": 2,
+      "quellen": [
+        "KW50",
+        "KW52"
+      ]
+    },
+    {
+      "einwand": "Schreib mir ROI klingt nach Kaufabsicht.",
+      "anzahl": 2,
+      "quellen": [
+        "KW51"
+      ]
+    },
+    {
+      "einwand": "Auf LinkedIn bin ich nicht, und das Video klingt nach Büro.",
+      "anzahl": 2,
+      "quellen": [
+        "KW51"
+      ]
+    },
+    {
+      "einwand": "Wie schnell rechnet sich das, das sagt der Text nicht.",
+      "anzahl": 2,
+      "quellen": [
+        "KW51"
+      ]
+    },
+    {
+      "einwand": "Jugendherberge ist weit weg von meinem Betrieb.",
+      "anzahl": 2,
+      "quellen": [
+        "KW50",
+        "KW51"
+      ]
+    }
+  ]
+}
