@@ -1,0 +1,186 @@
+{
+ "kw": 53,
+ "jahr": 2026,
+ "theme_default": "dark",
+ "posts": [
+  {
+   "tag": "Mo",
+   "datum": "2026-12-28",
+   "zeit": "18:00",
+   "format": "karussell",
+   "saeule": "1 Zeitfresser",
+   "post": "posts/mo-karussell-postfach.js",
+   "texte": "Mo 28.12.",
+   "story": 1,
+   "thema": "KFZ-Werkstatt nach dem Betriebsurlaub: voller Posteingang mit Anfragen, Reklamationen und Werbung durcheinander",
+   "quelle_typ": "saison",
+   "quellen": [],
+   "persona_ziel": [
+    "wolfgang"
+   ],
+   "hook_idee": "Erster Arbeitstag: Werkstatt-Postfach voll, alles durcheinander.",
+   "kernaussage": {
+    "zielkunde": "Inhaber einer KFZ-Werkstatt mit 12 Mitarbeitern.",
+    "problem": "Nach dem Betriebsurlaub liegen Terminanfragen, Reklamationen, Angebote von Lieferanten und Werbung im Postfach wild durcheinander.",
+    "folge": "Der erste Arbeitstag geht mit Sortieren drauf, und die verärgerte Reklamation findest du erst am Nachmittag.",
+    "loesung": "Die KI liest während des Urlaubs jede Mail samt Anhang, erkennt Terminanfrage, Reklamation oder Werbung, ordnet Kennzeichen und Kunde zu und legt dir eine Liste an, das Dringende oben, je ein Satz Zusammenfassung; beantwortet wird nichts ohne dich.",
+    "nutzen": "Am ersten Arbeitstag weißt du beim ersten Kaffee, was zuerst dran ist, und arbeitest eine Liste ab statt einen Stapel."
+   },
+   "szene_vorschlag": "dark: chaos (Hook, a '@' E-Mail, count true), none (Folge), mailscan (tag 'Reklamation ✓'), extract (fields Kunde / Kennzeichen / Anliegen), beforeafter (Nutzen), none (CTA)",
+   "linkedin": null
+  },
+  {
+   "tag": "Di",
+   "datum": "2026-12-29",
+   "zeit": "18:00",
+   "format": "reel",
+   "saeule": "2 Vorher/Nachher",
+   "post": "posts/di-reel-freigabe.js",
+   "texte": "Di 29.12.",
+   "story": 2,
+   "thema": "Einwand „Die KI schreibt meinen Kunden was Falsches“: Sanitärbetrieb gibt jeden Antwortentwurf per Klick frei",
+   "quelle_typ": "einwand",
+   "quellen": [],
+   "persona_ziel": [
+    "harald",
+    "katrin"
+   ],
+   "hook_idee": "Installateur: Kein Entwurf geht ohne Klick raus.",
+   "kernaussage": {
+    "zielkunde": "Inhaber eines Sanitär- und Heizungsbetriebs mit 15 Mitarbeitern.",
+    "problem": "Ich lasse doch keine KI meinen Kunden schreiben, wenn da ein falscher Termin drinsteht, ruft der Kunde mich an.",
+    "folge": "Also tippt das Büro jede Anfrage zur Heizungswartung weiter selbst, und Antworten bleiben tagelang liegen.",
+    "loesung": "Die KI liest die Anfrage, sucht freie Wartungstermine im Kalender und legt einen Antwortentwurf an; die Bürokraft prüft und klickt auf Senden, und was die KI nicht sicher erkennt, markiert sie, statt zu raten.",
+    "nutzen": "Jede Antwort geht erst nach eurem Klick raus, und das Büro prüft, statt jede Mail neu zu schreiben."
+   },
+   "szene_vorschlag": "mist: calendar (Problem, items 3 Anfragen), hourglass (Folge, text 'Offen'), flowpanel (Anfrage → F → Entwurf → Freigabe, status 'Wartet auf deinen Klick'), Nutzen als Textstation ohne Szene; LinkedIn-Fassung 4:5",
+   "linkedin": {
+    "datum": "2026-12-29",
+    "zeit": "18:00",
+    "typ": "video",
+    "quelle": "Di",
+    "texte": "Di 29.12."
+   }
+  },
+  {
+   "tag": "Mi",
+   "datum": "2026-12-30",
+   "zeit": "18:00",
+   "format": "karussell",
+   "saeule": "3 Haltung",
+   "post": "posts/mi-karussell-mailbox.js",
+   "texte": "Mi 30.12.",
+   "story": 3,
+   "thema": "Einwand „Für mich allein lohnt sich das nicht“: Kosmetikerin ohne Angestellte, Sprachnachrichten auf der Mailbox während der Behandlung",
+   "quelle_typ": "einwand",
+   "quellen": [],
+   "persona_ziel": [
+    "andrea"
+   ],
+   "hook_idee": "Kosmetikerin allein: Mailbox voll, Kundin wartet.",
+   "kernaussage": {
+    "zielkunde": "Kosmetikerin mit eigenem Studio, ohne Angestellte.",
+    "problem": "Während ich behandle, sprechen Kundinnen auf die Mailbox, und abends höre ich mir alles einzeln an und rufe zurück.",
+    "folge": "Der Abend geht fürs Abhören und Zurückrufen drauf, und wer zu lange wartet, bucht woanders.",
+    "loesung": "Die KI hört jede Sprachnachricht ab, schreibt Name, Anliegen und Rückrufnummer heraus, schickt der Kundin eine kurze Nachricht, dass ihr Anruf angekommen ist, und legt dir eine Rückrufliste an, Terminwünsche oben.",
+    "nutzen": "Du behandelst in Ruhe weiter und rufst am Abend nur noch die zurück, die wirklich ein Gespräch brauchen."
+   },
+   "szene_vorschlag": "navy: clock (Folge), extract (fields Name / Anliegen / Rückruf, file 'Rückrufliste'), folders (out 'Rückrufliste'), feierabend (Nutzen), none (CTA); Hook als Textslide",
+   "linkedin": null,
+   "linkedin_firma": {
+    "datum": "2026-12-30",
+    "zeit": "18:00",
+    "quelle": "Mi",
+    "texte": "Mi 30.12."
+   }
+  },
+  {
+   "tag": "Do",
+   "datum": "2026-12-31",
+   "zeit": "18:00",
+   "format": "post",
+   "saeule": "1 Zeitfresser",
+   "post": "posts/do-post-objektfotos.js",
+   "texte": "Do 31.12.",
+   "story": 4,
+   "thema": "Hausmeisterservice: Fotos der Mitarbeiter per WhatsApp, niemand weiß mehr, zu welchem Objekt sie gehören",
+   "quelle_typ": "saison",
+   "quellen": [],
+   "persona_ziel": [
+    "katrin",
+    "harald"
+   ],
+   "hook_idee": "Hausmeisterservice: Fotos im Handy, Objekt unbekannt.",
+   "kernaussage": {
+    "zielkunde": "Geschäftsführerin eines Hausmeister- und Reinigungsdienstes mit 30 Mitarbeitern.",
+    "problem": "Meine Leute schicken Fotos von Schäden und erledigten Arbeiten per WhatsApp, und im Büro weiß keiner mehr, zu welchem Haus welches Foto gehört.",
+    "folge": "Fragt eine Hausverwaltung nach einem Nachweis, sucht das Büro eine halbe Ewigkeit im Handy und fragt die Mitarbeiter nach.",
+    "loesung": "Die Automatisierung nimmt jedes Foto aus dem WhatsApp-Chat, die KI erkennt aus der Nachricht Objekt und Anlass, legt das Foto mit Datum im Ordner des Objekts ab und fragt beim Mitarbeiter selbst nach, wenn das Objekt fehlt.",
+    "nutzen": "Ein Nachweis für die Hausverwaltung ist mit einem Griff im Ordner des Objekts gefunden, und der Vorsatz für 2027 hält ohne Zusatzarbeit."
+   },
+   "szene_vorschlag": "dark: dochub (chips Foto / Objekt / Datum / Anlass), ruhiger Silvester-Ton, clean: true",
+   "linkedin": {
+    "datum": "2026-12-31",
+    "zeit": "18:00",
+    "typ": "bild",
+    "quelle": "Do",
+    "texte": "Do 31.12."
+   }
+  },
+  {
+   "tag": "Fr",
+   "datum": "2027-01-01",
+   "zeit": "18:00",
+   "format": "reel",
+   "saeule": "2 Vorher/Nachher",
+   "post": "posts/fr-reel-feieranfrage.js",
+   "texte": "Fr 01.01.",
+   "story": 5,
+   "thema": "Gasthaus: Anfragen für Feiern 2027 ohne Datum, Personenzahl oder Menüwunsch, Hin und Her per Mail",
+   "quelle_typ": "eigen",
+   "quellen": [],
+   "persona_ziel": [
+    "sabine",
+    "wolfgang"
+   ],
+   "hook_idee": "Gasthaus: Feieranfrage ohne Datum und Personenzahl.",
+   "kernaussage": {
+    "zielkunde": "Wirtin eines Gasthauses mit 14 Mitarbeitern.",
+    "problem": "Zu Jahresbeginn kommen Anfragen für Geburtstage und Taufen, aber in jeder fehlt etwas: Datum, Personenzahl oder Menüwunsch.",
+    "folge": "Ich schreibe nach Küchenschluss drei Mails hin und her, bevor ich überhaupt sagen kann, ob der Saal frei ist.",
+    "loesung": "Die KI liest jede Anfrage, erkennt, was fehlt, fragt Datum, Personenzahl und Allergien selbst beim Gast nach, schaut im Reservierungsbuch, ob der Saal frei ist, und legt dir die vollständige Anfrage mit Vorschlag zur Bestätigung hin.",
+    "nutzen": "Du bekommst nur noch vollständige Anfragen und sagst mit einem Klick zu, statt nach Küchenschluss nachzufragen."
+   },
+   "szene_vorschlag": "navy: pile (Problem, folder 'Feier'), none (Folge), retype (Lösung, left 'Anfrage', right 'Reservierung', checks), Nutzen als Textstation ohne Szene; ruhiger Neujahrs-Ton",
+   "linkedin": null
+  },
+  {
+   "tag": "Sa",
+   "datum": "2027-01-02",
+   "zeit": "18:00",
+   "format": "post",
+   "saeule": "4 Rechnet sich das?",
+   "post": "posts/sa-post-bestellungen.js",
+   "texte": "Sa 02.01.",
+   "story": 6,
+   "thema": "Druckerei: Bestellungen von Stammkunden per Mail werden ins Auftragsprogramm abgetippt (Beispielrechnung)",
+   "quelle_typ": "eigen",
+   "quellen": [],
+   "persona_ziel": [
+    "harald",
+    "wolfgang"
+   ],
+   "hook_idee": "Druckerei: Jede Mailbestellung von Hand abgetippt.",
+   "kernaussage": {
+    "zielkunde": "Inhaber einer Druckerei mit 10 Mitarbeitern.",
+    "problem": "Stammkunden bestellen Visitenkarten, Flyer und Nachdrucke per Mail, und das Büro tippt jede Bestellung ins Auftragsprogramm ab.",
+    "folge": "Jede Bestellung kostet Minuten Abtipparbeit, und ein Zahlendreher bei Auflage oder Format heißt Neudruck.",
+    "loesung": "Die KI liest die Bestellmail samt Anhang, erkennt Kunde, Produkt, Auflage und Liefertermin, legt den Auftrag im Auftragsprogramm an und fragt beim Kunden selbst nach, wenn eine Angabe fehlt.",
+    "nutzen": "Das Büro prüft den fertigen Auftrag statt abzutippen; was das pro Jahr an Stunden ausmacht, zeigt eine gekennzeichnete Beispielrechnung."
+   },
+   "szene_vorschlag": "dark: yeargrid (Beispielrechnung, title 'Abtippen pro Jahr', note 'Beispielrechnung'), clean: true",
+   "linkedin": null
+  }
+ ],
+ "storys": "posts/storys.js"
+}
