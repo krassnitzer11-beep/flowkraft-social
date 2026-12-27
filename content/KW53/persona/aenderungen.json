@@ -1,0 +1,178 @@
+[
+ {
+  "tag": "Mo",
+  "art": "instagram_post",
+  "runde": 2,
+  "persona": "wolfgang",
+  "einwand": "Was kostet das laufend?",
+  "aenderung": "nicht umgesetzt: kein Preis im Post (Daniels Regel); die letzte Slide verweist weiter auf den KI-ROI-Check, der mit seinen eigenen Zahlen rechnet."
+ },
+ {
+  "tag": "Mo",
+  "art": "instagram_post",
+  "runde": 2,
+  "persona": "wolfgang",
+  "einwand": "Wo landen meine Kundendaten?",
+  "aenderung": "nicht umgesetzt: Datenschutzaussage ist in der Recherche nicht belegt; stattdessen steht in der Caption, dass die KI in seinem bestehenden Postfach läuft."
+ },
+ {
+  "tag": "Mo",
+  "art": "instagram_post",
+  "runde": 2,
+  "persona": "wolfgang",
+  "einwand": "Es fehlt, wer das einrichtet und dass nichts ohne ihn rausgeht.",
+  "aenderung": "Slide 5 und Captions sagen jetzt „Antworten schreibst und schickst du selbst“, die Caption nennt das bestehende Postfach; Hook auf seinen Sieger B „KFZ-Werkstatt: Reklamation erst am Nachmittag gefunden.“ umgestellt, Slide 2 holt den Betriebsurlaub nach."
+ },
+ {
+  "tag": "Mo",
+  "art": "story",
+  "runde": 2,
+  "persona": "wolfgang",
+  "einwand": "Eine Zeile reicht nicht, es fehlt, dass nichts ohne ihn rausgeht.",
+  "aenderung": "Nutzen-Zeile jetzt „KI sortiert dein Postfach, du entscheidest, was rausgeht.“"
+ },
+ {
+  "tag": "Mi",
+  "art": "linkedin_firma",
+  "runde": 2,
+  "persona": "harald",
+  "einwand": "Die EPU-Zahl passt nicht zu Betrieben mit Mitarbeitern, ein Montage-Beispiel fehlt.",
+  "aenderung": "Einstieg ohne Statistik: „Wer mit den Händen beim Kunden ist, kann nicht abheben.“ gilt für Montage wie Behandlung; ein eigenes Montage-Beispiel nicht umgesetzt: der Text gehört zum Karussell (Kosmetikstudio), keine Branchenaufzählung."
+ },
+ {
+  "tag": "Mi",
+  "art": "linkedin_firma",
+  "runde": 2,
+  "persona": "katrin",
+  "einwand": "Die Österreich-Statistik gilt nicht für sie, Einzelunternehmen sind nicht ihre Zielgruppe.",
+  "aenderung": "WKO-Zahl aus dem Firmentext gestrichen, Abschluss „Ob sich das für deinen Betrieb rechnet, auch ganz ohne Angestellte“, Hashtag #kmu statt #selbstständig; Mieteranrufe als Beispiel nicht umgesetzt, weil das Karussell das Kosmetikstudio zeigt."
+ },
+ {
+  "tag": "Mi",
+  "art": "story",
+  "runde": 2,
+  "persona": "andrea",
+  "einwand": "Kosmetikstudio passt nicht, sie ist Physio in einer Einzelpraxis.",
+  "aenderung": "nicht umgesetzt: Etikett „Einzelpraxis“ und Patientinnen würden von der Geschichte des Posts abweichen; stattdessen Etikett „Allein im Studio“ und Problem „Du behandelst, deine Kundinnen landen auf der Mailbox.“, das Alleinsein steht vorne."
+ },
+ {
+  "tag": "Do",
+  "art": "instagram_post",
+  "runde": 2,
+  "persona": "pruefer",
+  "einwand": "WhatsApp-Voraussetzung unrealistisch, aus Gruppen und der normalen Business-App holt keine Automatisierung Fotos.",
+  "aenderung": "Lösung jetzt: Fotos an eine eigene Firmennummer statt in die Gruppe, Voraussetzung „Die Firmennummer läuft über die WhatsApp-Business-Plattform“; „Deine Leute schicken weiter per WhatsApp“ gestrichen."
+ },
+ {
+  "tag": "Do",
+  "art": "instagram_post",
+  "runde": 2,
+  "persona": "harald",
+  "einwand": "Baustelle und Regiebericht fehlen als Beispiel.",
+  "aenderung": "nicht umgesetzt: Zielkunde ist der Hausmeisterdienst, keine Branchenaufzählung; Hook auf seinen und Katrins Sieger C umgestellt („Nachweis gefragt, Foto irgendwo im Chat“), der Nachweis-Moment gilt auch für ihn."
+ },
+ {
+  "tag": "Do",
+  "art": "instagram_post",
+  "runde": 2,
+  "persona": "katrin",
+  "einwand": "Unklar, wo die Fotos liegen und wer Zugriff hat.",
+  "aenderung": "Caption sagt jetzt „im Objektordner im Büro“ statt im Handy; Zugriffs- und Datenschutzaussage nicht umgesetzt, weil unbelegt."
+ },
+ {
+  "tag": "Do",
+  "art": "linkedin",
+  "runde": 2,
+  "persona": "pruefer",
+  "einwand": "Gleiche unrealistische Voraussetzung und „neu lernen muss es nichts“.",
+  "aenderung": "Firmennummer über die WhatsApp-Business-Plattform, „Für das Team ändert sich nur die Nummer“ statt „neu lernen muss es nichts“."
+ },
+ {
+  "tag": "Do",
+  "art": "linkedin",
+  "runde": 2,
+  "persona": "harald",
+  "einwand": "Was passiert, wenn die KI sich nicht sicher ist?",
+  "aenderung": "Satz jetzt „Ist das Objekt unklar, fragt sie beim Mitarbeiter nach, statt zu raten.“"
+ },
+ {
+  "tag": "Do",
+  "art": "linkedin",
+  "runde": 2,
+  "persona": "katrin",
+  "einwand": "WhatsApp als Datenweg ohne Aussage, wo die Daten bleiben.",
+  "aenderung": "Der Text nennt den Weg (eigene Firmennummer) und den Ablageort (Objektordner im Büro); Rechts- oder Datenschutzaussage nicht umgesetzt, weil unbelegt."
+ },
+ {
+  "tag": "Do",
+  "art": "story",
+  "runde": 2,
+  "persona": "harald",
+  "einwand": "Hausmeisterdienst ist nicht seine Branche.",
+  "aenderung": "nicht umgesetzt: Story folgt dem Post; Problem jetzt beim Nachweis-Moment („Hausverwaltung will Nachweis. Dein Büro sucht das Foto im Chat.“), den er von Regieberichten kennt."
+ },
+ {
+  "tag": "Do",
+  "art": "story",
+  "runde": 2,
+  "persona": "katrin",
+  "einwand": "Es fehlt, wo die Fotos liegen.",
+  "aenderung": "Nutzen-Zeile jetzt „KI legt jedes Foto im Objektordner im Büro ab.“"
+ },
+ {
+  "tag": "Di",
+  "art": "instagram_post",
+  "runde": 2,
+  "persona": "pruefer",
+  "einwand": "Thema wiederholte die letzten 4 Wochen (Prüfer)",
+  "aenderung": "Neu geschrieben: Reinigungsfirma, Krankmeldung um 6 Uhr, KI schlägt Ersatz aus dem Einsatzplan vor, du entscheidest und schickst ab; durchgehend du statt ihr."
+ },
+ {
+  "tag": "Di",
+  "art": "linkedin",
+  "runde": 2,
+  "persona": "pruefer",
+  "einwand": "Thema wiederholte die letzten 4 Wochen (Prüfer)",
+  "aenderung": "Neu geschrieben: Reinigungsfirma, Krankmeldung um 6 Uhr, KI schlägt Ersatz aus dem Einsatzplan vor, du entscheidest und schickst ab; durchgehend du statt ihr."
+ },
+ {
+  "tag": "Di",
+  "art": "story",
+  "runde": 2,
+  "persona": "pruefer",
+  "einwand": "Thema wiederholte die letzten 4 Wochen (Prüfer)",
+  "aenderung": "Neu geschrieben: Reinigungsfirma, Krankmeldung um 6 Uhr, KI schlägt Ersatz aus dem Einsatzplan vor, du entscheidest und schickst ab; durchgehend du statt ihr."
+ },
+ {
+  "tag": "Fr",
+  "art": "instagram_post",
+  "runde": 2,
+  "persona": "pruefer",
+  "einwand": "Thema wiederholte die letzten 4 Wochen (Prüfer)",
+  "aenderung": "Neu geschrieben: Gasthaus, Allergen-Fragen per Mail, KI bereitet Antworten aus der Allergenliste der Küche vor, Unklares geht an Wirtin oder Küche."
+ },
+ {
+  "tag": "Sa",
+  "art": "instagram_post",
+  "runde": 2,
+  "persona": "pruefer",
+  "einwand": "Thema wiederholte die letzten 4 Wochen (Prüfer)",
+  "aenderung": "Neu geschrieben: Installateur, Material laut Lieferschein nie verrechnet, gekennzeichnete Beispielrechnung 2 × 60 € × 12 = 1.440 €, KI trägt Lieferscheine beim Auftrag ein."
+ },
+ {
+  "tag": "Fr",
+  "art": "story",
+  "runde": 2,
+  "persona": "pruefer",
+  "einwand": "Thema wiederholte die letzten 4 Wochen (Prüfer)",
+  "aenderung": "Neu geschrieben: Gasthaus, Allergen-Fragen per Mail, KI bereitet Antworten aus der Allergenliste der Küche vor, Unklares geht an Wirtin oder Küche."
+ },
+ {
+  "tag": "Sa",
+  "art": "story",
+  "runde": 2,
+  "persona": "pruefer",
+  "einwand": "Thema wiederholte die letzten 4 Wochen (Prüfer)",
+  "aenderung": "Neu geschrieben: Installateur, Material laut Lieferschein nie verrechnet, gekennzeichnete Beispielrechnung 2 × 60 € × 12 = 1.440 €, KI trägt Lieferscheine beim Auftrag ein."
+ }
+]

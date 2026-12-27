@@ -8,7 +8,7 @@
    "ok": true,
    "ton": 7,
    "runde": 1,
-   "hash": "36ce50e85096",
+   "hash": "31bde2c551a9",
    "harte": [],
    "warnungen": []
   },
@@ -19,7 +19,7 @@
    "ok": true,
    "ton": 7,
    "runde": 1,
-   "hash": "7fb11262d466",
+   "hash": "70d8de92bbc8",
    "harte": [],
    "warnungen": []
   },
@@ -29,8 +29,8 @@
    "urteil": "korrigieren",
    "ok": false,
    "ton": 6,
-   "runde": 1,
-   "hash": "da55940ad411",
+   "runde": 2,
+   "hash": "91254bdd1b68",
    "harte": [],
    "warnungen": []
   },
@@ -41,7 +41,7 @@
    "ok": true,
    "ton": 7,
    "runde": 1,
-   "hash": "6231b618abf5",
+   "hash": "75266964fefe",
    "harte": [],
    "warnungen": []
   },
@@ -52,7 +52,7 @@
    "ok": true,
    "ton": 7,
    "runde": 1,
-   "hash": "480c2055eeef",
+   "hash": "462e88404153",
    "harte": [],
    "warnungen": []
   },
@@ -74,7 +74,7 @@
    "ok": true,
    "ton": 7,
    "runde": 1,
-   "hash": "6db2112ceec3",
+   "hash": "8df6a00b1121",
    "harte": [],
    "warnungen": []
   },
@@ -85,7 +85,7 @@
    "ok": true,
    "ton": 8,
    "runde": 1,
-   "hash": "e599481c1842",
+   "hash": "35267ceed008",
    "harte": [],
    "warnungen": []
   },
@@ -96,7 +96,7 @@
    "ok": true,
    "ton": 7,
    "runde": 1,
-   "hash": "c8455966304a",
+   "hash": "abd9f7748cff",
    "harte": [],
    "warnungen": []
   },
@@ -107,7 +107,7 @@
    "ok": true,
    "ton": 7,
    "runde": 1,
-   "hash": "6a777d8de681",
+   "hash": "17420e4b0e02",
    "harte": [],
    "warnungen": []
   },
@@ -118,7 +118,7 @@
    "ok": true,
    "ton": 7,
    "runde": 1,
-   "hash": "97075e8edd94",
+   "hash": "6f491ddec020",
    "harte": [],
    "warnungen": []
   },
@@ -129,7 +129,7 @@
    "ok": true,
    "ton": 7,
    "runde": 1,
-   "hash": "6a15fb341df3",
+   "hash": "941c9c510612",
    "harte": [],
    "warnungen": []
   },
@@ -140,7 +140,7 @@
    "ok": true,
    "ton": 7,
    "runde": 1,
-   "hash": "d0008526838e",
+   "hash": "a64e1e3fbc5b",
    "harte": [],
    "warnungen": []
   },
@@ -151,7 +151,7 @@
    "ok": true,
    "ton": 7,
    "runde": 1,
-   "hash": "7ce648ac8413",
+   "hash": "aa6c922baca1",
    "harte": [],
    "warnungen": []
   },
@@ -162,7 +162,7 @@
    "ok": true,
    "ton": 7,
    "runde": 1,
-   "hash": "cc0f2d718c8c",
+   "hash": "eff1437fd2b8",
    "harte": [],
    "warnungen": []
   }

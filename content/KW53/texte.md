@@ -4,38 +4,38 @@ Grundlage: `content/KW53/plan.json` (kernaussage pro Post), `content/KW53/gegenp
 
 Alle Posts Mo bis Sa um 18:00 Wien. Jeder Feed-Post endet mit dem KI-ROI-Check: Instagram mit dem festen ROI-Satz ohne Link, Facebook mit Link, LinkedIn privat (Di Video, Do Standbild) über den Profil-Link, LinkedIn-Firmenseite (Mi) mit Link. Storys ohne ROI-Zeile, nur Etikett, Problem und Nutzen. Reels: genau 4 gerade Slides (Problem, Folge, Lösung, Nutzen), je ein kurzer vollständiger Satz, letztes Wort als Schmuckwort, letzte Slide ohne Button. Karussells: letzte Slide mittig mit cta_instagram und cta. Standbilder ohne CTA im Bild. Was in „…“ steht, ist Bildschirmtext und wird wörtlich übernommen; Szene und Animation stehen in Klammern.
 
-Zahlen: Mi „Rund 60 % der Unternehmen in Österreich haben keine Angestellten“ (WKO, Factsheet Ein-Personen-Unternehmen 2026, nur für Österreich). Sa nur die gekennzeichnete Beispielrechnung aus der Recherche (15 Bestellungen × 48 Wochen × 6 Minuten = 72 Stunden; Prüfen 1 Minute = 12 Stunden). Sonst keine Zahlen, keine Preise, keine Kundenstimmen, keine Datenschutz- oder Rechtsaussagen. Di, Do und LinkedIn ohne Austriazismen (Katrin).
+Zahlen: Mi „Rund 60 % der Unternehmen in Österreich haben keine Angestellten“ (WKO, Factsheet Ein-Personen-Unternehmen 2026, nur für Österreich, nur im Karussell). Sa nur die gekennzeichnete Beispielrechnung aus dem Recherche-Nachtrag (2 Lieferscheine × 60 € × 12 Monate = 1.440 € im Jahr, Annahmen sichtbar). Sonst keine Zahlen, keine Preise, keine Kundenstimmen, keine Datenschutz- oder Rechtsaussagen. Di, Do und LinkedIn ohne Austriazismen (Katrin). Runde 2: Di, Fr, Sa mit neuen Themen nach Prüfer, Do mit realistischer WhatsApp-Voraussetzung (eigene Firmennummer über die WhatsApp-Business-Plattform).
 
-Szenen der Woche (jede nur einmal): Mo `chaos`, `mailscan`, `extract`, `faecher`, `beforeafter`; Di `calendar`, `hourglass`, `flowpanel`; Mi `pin`, `clock`, `pflichtliste`, `zuerst`, `folders`, `feierabend`; Do `dochub`; Fr `pile`, `comment`, `retype`; Sa `yeargrid`; dazu `none` für Textslides. Storys nutzen die Szene ihres eigenen Tagesposts.
+Szenen der Woche (jede nur einmal): Mo `chaos`, `mailscan`, `extract`, `faecher`, `beforeafter`; Di `calendar`, `team`, `flowpanel`; Mi `pin`, `clock`, `pflichtliste`, `zuerst`, `folders`, `feierabend`; Do `dochub`; Fr `comment`, `pile`, `abgleich`; Sa `yeargrid`; dazu `none` für Textslides. Storys nutzen die Szene ihres eigenen Tagesposts.
 
 ---
 
 ## Mo 28.12. · Karussell · Säule 1 Zeitfresser · Dunkel
 
-**Hook:** Werkstatt nach Betriebsurlaub: Postfach voll, alles durcheinander.
-- A (beste): Werkstatt nach Betriebsurlaub: Postfach voll, alles durcheinander.
-- B: KFZ-Werkstatt: Reklamation erst am Nachmittag gefunden.
+**Hook (Runde 2, Persona-Sieger B übernommen):** KFZ-Werkstatt: Reklamation erst am Nachmittag gefunden.
+- A: Werkstatt nach Betriebsurlaub: Postfach voll, alles durcheinander.
+- B (beste): KFZ-Werkstatt: Reklamation erst am Nachmittag gefunden.
 - C: Erster Tag nach dem Urlaub: Werkstattpostfach voll.
 
-A nennt Betrieb, Moment und Problem so, wie Wolfgang es am ersten Arbeitstag selbst sagen würde. B ist stark, setzt aber die Folge vor das Problem. C nennt den Betrieb erst am Ende.
+B hat Wolfgang gewählt: Die verpasste Reklamation ist der Schmerz, den er kennt, und der Betrieb steht vorne. Slide 2 holt sofort den Urlaub und das volle Postfach nach, damit die Geschichte vollständig ist.
 
 **Slides (7)**
 
-1. Hook. outline „Werkstatt nach Betriebsurlaub:“, title „Postfach voll, alles“, script „durcheinander.“ (Szene `chaos` mit a „@“, aLabel „E-Mail“, `count: false`, `badge: false`: kein Zähler, kein Haken. Animation: Mails schießen aus dem Postfach hoch und stapeln sich schief, die Schrift steht ab dem ersten Bild.)
-2. Problem und Folge. title „Du sortierst den Vormittag lang. Die verärgerte Reklamation findest du am“, script „Nachmittag.“, p „Dazwischen: Terminanfragen, Lieferantenangebote, Werbung.“ (Szene `none`, Text mittig. Animation: Die drei Wörter im Fließtext tippen sich nacheinander ein, „Nachmittag.“ schreibt sich zuletzt.)
+1. Hook. outline „KFZ-Werkstatt:“, title „Reklamation erst am Nachmittag“, script „gefunden.“ (Szene `chaos` mit a „@“, aLabel „E-Mail“, `count: false`, `badge: false`: kein Zähler, kein Haken. Animation: Mails schießen aus dem Postfach hoch und stapeln sich schief, die Schrift steht ab dem ersten Bild.)
+2. Problem und Folge. title „Nach dem Betriebsurlaub sortierst du den ganzen“, script „Vormittag.“, p „Im Postfach: Terminanfragen, Lieferantenangebote, Werbung, irgendwo die Reklamation.“ (Szene `none`, Text mittig. Animation: Die Begriffe im Fließtext tippen sich nacheinander ein, „Vormittag.“ schreibt sich zuletzt.)
 3. num „01“, title „Die KI liest jede Mail samt Anhang und erkennt die“, script „Reklamation.“, p „Sie versteht den Inhalt, auch bei harmlosem Betreff.“ (Szene `mailscan` mit tag „Reklamation“, `scans: 1`. Animation: Ein Umschlag kommt an, der Scan läuft darüber, das Schild „Reklamation“ setzt sich.)
 4. num „02“, title „Sie ordnet Kunde und Kennzeichen zu, ein Satz pro“, script „Mail.“, p „Fehlt das Kennzeichen, bleibt das Feld leer.“ (Szene `extract` mit fields „Kunde“, „Kennzeichen“, „Anliegen“, file „Liste“. Animation: Der Scan liest die Mail, drei Felder füllen sich nacheinander, der Dateiname tippt sich.)
-5. num „03“, title „Alles landet auf einer Liste, das Dringende ganz“, script „oben.“, p „Beantwortet wird nichts ohne dich.“ (Szene `faecher` mit trays „Dringend“, „Termine“, „Werbung“, `hot: 0`, inbox „Postfach“. Animation: Drei Mails fliegen in die drei Fächer, das Fach „Dringend“ hebt sich und leuchtet.)
+5. num „03“, title „Alles landet auf einer Liste, das Dringende ganz“, script „oben.“, p „Antworten schreibst und schickst du selbst.“ (Szene `faecher` mit trays „Dringend“, „Termine“, „Werbung“, `hot: 0`, inbox „Postfach“. Animation: Drei Mails fliegen in die drei Fächer, das Fach „Dringend“ hebt sich und leuchtet.)
 6. Ergebnis. title „Beim ersten Kaffee steht fest, was zuerst kommt. Du arbeitest eine Liste ab statt einen“, script „Stapel.“ (Szene `beforeafter` mit before „Mails sortieren“, „Reklamation suchen“, „Kunden zuordnen“, rightTitle „Nachher: Liste abarbeiten“. Animation: Die drei Aufgaben links werden nacheinander gestrichen, rechts erscheint die Liste.)
 7. Nächster Schritt. title „Wie viel Vormittag kostet dich dein“, script „Postfach?“, p „Der KI-ROI-Check rechnet mit deinen Zahlen.“, cta_instagram „Kommentiere ROI“, cta „KI-ROI-Check auf flowkraft.at“ (Szene `none`, Text mittig, Logo und Etikett oben. Animation: Die Frage baut sich auf, dann kommt der Button.)
 
 **Caption Instagram**
 
-Werkstatt nach Betriebsurlaub: Postfach voll, alles durcheinander.
+KFZ-Werkstatt: Reklamation erst am Nachmittag gefunden.
 
-Terminanfragen, Angebote von Lieferanten und Werbung liegen übereinander. Du sortierst den Vormittag lang, die verärgerte Reklamation findest du erst am Nachmittag.
+Nach dem Betriebsurlaub liegen Terminanfragen, Angebote von Lieferanten und Werbung übereinander. Du sortierst den ganzen Vormittag, und die verärgerte Reklamation taucht erst nach dem Mittag auf.
 
-So kann das laufen: Eine KI liest während des Urlaubs jede Mail samt Anhang, ordnet Kunde und Kennzeichen zu und legt dir eine Liste an, das Dringende oben. Beantwortet wird nichts ohne dich. Fehlt in der Mail das Kennzeichen, bleibt das Feld leer.
+So kann das laufen: Eine KI liest während des Urlaubs jede Mail samt Anhang, ordnet Kunde und Kennzeichen zu und legt dir eine Liste an, das Dringende oben. Sie läuft in deinem bestehenden Postfach. Antworten schreibst und schickst du selbst.
 
 Kommentiere ROI und du bekommst den Link zum kostenlosen KI-ROI-Check.
 
@@ -43,11 +43,11 @@ Kommentiere ROI und du bekommst den Link zum kostenlosen KI-ROI-Check.
 
 **Caption Facebook**
 
-Werkstatt nach Betriebsurlaub: Postfach voll, alles durcheinander.
+KFZ-Werkstatt: Reklamation erst am Nachmittag gefunden.
 
-Terminanfragen, Angebote von Lieferanten und Werbung liegen übereinander. Du sortierst den Vormittag lang, die verärgerte Reklamation findest du erst am Nachmittag.
+Nach dem Betriebsurlaub liegen Terminanfragen, Angebote von Lieferanten und Werbung übereinander. Du sortierst den ganzen Vormittag, und die verärgerte Reklamation taucht erst nach dem Mittag auf.
 
-So kann das laufen: Eine KI liest während des Urlaubs jede Mail samt Anhang, ordnet Kunde und Kennzeichen zu und legt dir eine Liste an, das Dringende oben. Beantwortet wird nichts ohne dich. Fehlt in der Mail das Kennzeichen, bleibt das Feld leer.
+So kann das laufen: Eine KI liest während des Urlaubs jede Mail samt Anhang, ordnet Kunde und Kennzeichen zu und legt dir eine Liste an, das Dringende oben. Sie läuft in deinem bestehenden Postfach. Antworten schreibst und schickst du selbst.
 
 Mach den kostenlosen KI-ROI-Check: https://www.flowkraft.at/ki-check/
 
@@ -56,71 +56,73 @@ Mach den kostenlosen KI-ROI-Check: https://www.flowkraft.at/ki-check/
 **Story:**
 - Etikett: KFZ-Werkstatt
 - Problem: Nach dem Urlaub: Deine Kunden reklamieren zwischen lauter Werbung.
-- Nutzen: KI sortiert dein Postfach, das Dringende steht oben.
+- Nutzen: KI sortiert dein Postfach, du entscheidest, was rausgeht.
 
 ---
 
 ## Di 29.12. · Reel · Säule 2 Vorher/Nachher · Mist
 
-**Hook:** Heizungsbetrieb: Keine KI schreibt meinen Kunden.
-- A (beste): Heizungsbetrieb: Keine KI schreibt meinen Kunden.
-- B: Heizungsbetrieb: Falscher Termin in der KI-Antwort?
-- C: Installateur: Kein Entwurf geht ohne Klick raus.
+**Neues Thema (Runde 2, Head of Content nach Prüfer: Antwortentwurf wiederholte KW 52 Di):** Reinigungsfirma, Krankmeldung um 6 Uhr früh. Einwand „Wo prüft ein Mensch?“: Die KI schlägt Ersatz vor, die Chefin entscheidet und schickt ab.
 
-A ist der Einwand wörtlich, so wie Harald ihn sagt, und nennt den Betrieb. B fragt nur, C nimmt die Lösung vorweg, bevor das Problem steht.
+**Hook:** Reinigungsfirma, 6 Uhr: Mitarbeiterin meldet sich krank.
+- A (beste): Reinigungsfirma, 6 Uhr: Mitarbeiterin meldet sich krank.
+- B: Reinigungsfirma: Krankmeldung per Nachricht um sechs Uhr.
+- C: Reinigungsfirma: Wer putzt heute ihre Objekte?
+
+A nennt Betrieb, Uhrzeit und Ereignis, so wie die Chefin den Morgen selbst erzählt. B ist dasselbe, nur sperriger. C stellt die Frage, bevor klar ist, wer fehlt.
 
 **Stationen (4 gerade Slides 9:16, Text und Motion Graphic zusammen, F-Ball als Übergang; Variante `mist`, Schrift dunkel)**
 
-1. Problem (Hook). outline „Heizungsbetrieb:“, title „Keine KI schreibt meinen“, script „Kunden.“ (Szene `calendar` mit items „Anfrage Wartung“, „Anfrage Wartung“, „Anfrage Wartung“: drei Wartungsanfragen von Kunden kommen an, keine wird beantwortet.)
-2. Folge. title „Das Büro tippt alles selbst. Anfragen bleiben“, script „liegen.“ (Szene `hourglass` mit text „Offen“: die Sanduhr läuft, die Anfragen bleiben offen.)
-3. Lösung. title „KI sucht den Termin, das Büro gibt“, script „frei.“ (Szene `flowpanel` mit nodes Anfrage, F, Kalender, Entwurf, status „Wartet auf deinen Klick“: die Anfrage läuft zur KI, die holt den freien Termin aus dem Kalender, der Entwurf bleibt stehen, bis jemand klickt.)
-4. Nutzen. title „Jede Antwort geht erst nach eurem Klick“, script „raus.“ (Keine Szene, Nutzen groß, kein Button.)
+1. Problem (Hook). outline „Reinigungsfirma, 6 Uhr:“, title „Mitarbeiterin meldet sich“, script „krank.“ (Szene `calendar` mit items „Bin heute krank“, „Arztpraxis offen“, „Kanzlei offen“, itemIcon „chat“: die Krankmeldung kommt an, danach zwei Objekte der Mitarbeiterin, ihre Felder im Plan leuchten als Lücken.)
+2. Folge. title „Du telefonierst herum, bis jemand“, script „zusagt.“ (Szene `team`: der Zettel kommt in die Mitte, Linien laufen nacheinander zu allen Figuren, erst ganz am Ende ein Haken.)
+3. Lösung. title „KI schlägt Ersatz vor, du“, script „entscheidest.“ (Szene `flowpanel` mit nodes [chat „Krankmeldung“], [F], [calendar „Einsatzplan“], [user „Vorschlag“], status „Wartet auf deine Entscheidung“, `labInk: true`: die Krankmeldung läuft zur KI, die sucht im Einsatzplan, der Vorschlag bleibt stehen, bis du entscheidest.)
+4. Nutzen. title „Beim ersten Kaffee prüfst du einen“, script „Vorschlag.“ (Keine Szene, Nutzen groß, kein Button.)
 
 **Caption Instagram**
 
-Heizungsbetrieb: Keine KI schreibt meinen Kunden.
+Reinigungsfirma, 6 Uhr: Mitarbeiterin meldet sich krank.
 
-Die Sorge ist berechtigt: Steht ein falscher Termin in der Antwort, ruft der Kunde dich an. Also tippt das Büro jede Wartungsanfrage selbst, und Antworten bleiben liegen.
+Ihre Objekte müssen heute trotzdem sauber werden. Also suchst du vor dem Frühstück im Einsatzplan, wer frei ist und in der Nähe arbeitet, und telefonierst herum.
 
-So kann das laufen: Eine KI liest die Anfrage, sucht freie Wartungstermine im Kalender und legt einen Antwortentwurf an. Deine Bürokraft prüft und klickt auf Senden. Was die KI nicht sicher erkennt, markiert sie, statt zu raten. Notfälle wie ein Heizungsausfall gehen an einen Menschen.
+So kann das laufen: Eine KI liest die Krankmeldung, erkennt die betroffenen Objekte und sucht im Einsatzplan passende Kolleginnen. Du bekommst einen Vorschlag mit fertiger Nachricht. Wo prüft ein Mensch? Bei dir: Du entscheidest und schickst ab, die KI teilt niemanden selbst ein. Voraussetzung: Der Einsatzplan ist digital.
 
 Kommentiere ROI und du bekommst den Link zum kostenlosen KI-ROI-Check.
 
-#heizung #sanitär #handwerk #kmu
+#reinigungsfirma #gebäudereinigung #kmu #einsatzplanung
 
 **Caption Facebook**
 
-Heizungsbetrieb: Keine KI schreibt meinen Kunden.
+Reinigungsfirma, 6 Uhr: Mitarbeiterin meldet sich krank.
 
-Die Sorge ist berechtigt: Steht ein falscher Termin in der Antwort, ruft der Kunde dich an. Also tippt das Büro jede Wartungsanfrage selbst, und Antworten bleiben liegen.
+Ihre Objekte müssen heute trotzdem sauber werden. Also suchst du vor dem Frühstück im Einsatzplan, wer frei ist und in der Nähe arbeitet, und telefonierst herum.
 
-So kann das laufen: Eine KI liest die Anfrage, sucht freie Wartungstermine im Kalender und legt einen Antwortentwurf an. Deine Bürokraft prüft und klickt auf Senden. Was die KI nicht sicher erkennt, markiert sie, statt zu raten. Notfälle wie ein Heizungsausfall gehen an einen Menschen.
+So kann das laufen: Eine KI liest die Krankmeldung, erkennt die betroffenen Objekte und sucht im Einsatzplan passende Kolleginnen. Du bekommst einen Vorschlag mit fertiger Nachricht. Wo prüft ein Mensch? Bei dir: Du entscheidest und schickst ab, die KI teilt niemanden selbst ein. Voraussetzung: Der Einsatzplan ist digital.
 
-Mach den kostenlosen KI-ROI-Check: https://www.flowkraft.at/ki-check/
+Was dich die Telefonrunde am Morgen kostet, rechnet der kostenlose KI-ROI-Check: https://www.flowkraft.at/ki-check/
 
-#heizung #sanitär #handwerk #kmu
+#reinigungsfirma #gebäudereinigung #kmu #einsatzplanung
 
 **LinkedIn: Video am Di 29.12. um 18:00** (dieses Reel, die 4 Slides als 4:5-Videos hintereinander)
 
-Kein Antwortentwurf geht ohne Klick an den Kunden. Das ist die erste Regel, wenn ein Heizungsbetrieb KI im Büro einsetzt.
+Die KI teilt niemanden ein. Sie schlägt vor, du entscheidest.
 
-Die Sorge dahinter ist berechtigt: ein falscher Termin in der Antwort, und der Kunde ruft an. Deshalb tippt das Büro Wartungsanfragen oft weiter selbst, und Antworten bleiben liegen.
+So kann KI im Einsatzplan einer Reinigungsfirma laufen, wenn sich um 6 Uhr eine Mitarbeiterin krank meldet. Ihre Objekte müssen trotzdem gereinigt werden. Ohne Hilfe heißt das: Einsatzplan durchsehen und herumtelefonieren, bis jemand zusagt.
 
 Der Ablauf im Video:
-1. Eine KI liest die Anfrage und sucht freie Wartungstermine im Kalender.
-2. Sie legt einen Antwortentwurf an.
-3. Die Bürokraft prüft und klickt auf Senden.
+1. Eine KI liest die Krankmeldung und erkennt, welche Objekte heute betroffen sind.
+2. Sie sucht im Einsatzplan, wer frei ist und in der Nähe arbeitet.
+3. Du bekommst einen Vorschlag mit fertiger Nachricht an die Kollegin, prüfst und schickst selbst ab.
 
-Was die KI nicht sicher erkennt, markiert sie. Preise, Diagnosen und Notfälle bleiben beim Menschen. Voraussetzung: Der Kalender ist digital gepflegt.
+Ohne deine Entscheidung geht keine Nachricht raus. Voraussetzung: Der Einsatzplan ist digital, und Krankmeldungen kommen per Mail oder SMS an.
 
-Den KI-ROI-Check findest du über den Link in meinem Profil.
+Was die Telefonrunde am Morgen kostet, rechnet der KI-ROI-Check. Den Link findest du in meinem Profil.
 
-#heizung #handwerk #automatisierung
+#gebäudereinigung #einsatzplanung #automatisierung
 
 **Story:**
-- Etikett: Heizungsbetrieb
-- Problem: Deine Kunden fragen nach Wartung. Dein Büro tippt jede Antwort.
-- Nutzen: Entwürfe liegen bereit. Raus geht nur, was ihr freigebt.
+- Etikett: Reinigungsfirma
+- Problem: 6 Uhr: Deine Mitarbeiterin meldet sich krank. Wer übernimmt?
+- Nutzen: KI schlägt Ersatz vor, du entscheidest und schickst ab.
 
 ---
 
@@ -170,78 +172,78 @@ Mach den kostenlosen KI-ROI-Check: https://www.flowkraft.at/ki-check/
 
 **Firmenseite LinkedIn** (Mi 30.12. um 18:00, Bilder: dieses Karussell „Kosmetikerin behandelt, Kundinnen sprechen auf die Mailbox.“ als 4:5)
 
-Rund 60 % der Unternehmen in Österreich haben keine Angestellten (WKO). Für sie unterbricht jeder Anruf die Arbeit.
+Wer mit den Händen beim Kunden ist, kann nicht abheben. Am Abend heißt das: jede Nachricht auf der Mailbox abhören, mitschreiben, zurückrufen.
 
-Beispiel Kosmetikstudio: Während der Behandlung landen Anrufe auf der Mailbox. Abends wird jede Nachricht einzeln abgehört und zurückgerufen.
+Beispiel Kosmetikstudio ohne Angestellte: Während der Behandlung landen Anrufe auf der Mailbox. Abends wird jede Nachricht einzeln abgehört.
 
 Das Karussell zeigt, wie das laufen kann:
 1. Eine KI hört jede Sprachnachricht ab und schreibt Name, Anliegen und Rückrufnummer heraus.
-2. Die Kundin bekommt eine kurze Nachricht, dass ihr Anruf angekommen ist.
+2. Wer angerufen hat, bekommt eine kurze Nachricht, dass der Anruf angekommen ist.
 3. Am Abend liegt eine Rückrufliste bereit, Terminwünsche vorne.
 
 Termine vergibt die KI nicht, Unklares bleibt zum Selbst-Anhören markiert. Voraussetzung: Der Telefonanbieter gibt Sprachnachrichten als Datei weiter.
 
-Ob sich das für dich ohne Angestellte rechnet, zeigt der kostenlose KI-ROI-Check: https://www.flowkraft.at/ki-check/
+Ob sich das für deinen Betrieb rechnet, auch ganz ohne Angestellte, zeigt der kostenlose KI-ROI-Check: https://www.flowkraft.at/ki-check/
 
-#epu #selbstständig #automatisierung
+#epu #kmu #automatisierung
 
 **Story:**
-- Etikett: Kosmetikstudio
-- Problem: Deine Kundinnen sprechen auf die Mailbox, während du behandelst.
+- Etikett: Allein im Studio
+- Problem: Du behandelst, deine Kundinnen landen auf der Mailbox.
 - Nutzen: KI schreibt die Rückrufliste, du rufst abends gezielt zurück.
 
 ---
 
 ## Do 31.12. · Post (Standbild) · Säule 1 Zeitfresser · Dunkel
 
-**Hook (Text im Bild):** Hausmeisterdienst: Welches Foto gehört zu welchem Haus?
-- A (beste): Hausmeisterdienst: Welches Foto gehört zu welchem Haus?
+**Hook (Text im Bild, Runde 2, Persona-Sieger C mit Betrieb vorne):** Hausmeisterdienst: Nachweis gefragt, Foto irgendwo im Chat.
+- A: Hausmeisterdienst: Welches Foto gehört zu welchem Haus?
 - B: Hausmeisterservice: Fotos im Handy, Objekt unbekannt.
-- C: Hausverwaltung will Nachweis. Foto irgendwo im Chat.
+- C (beste): Hausmeisterdienst: Nachweis gefragt, Foto irgendwo im Chat.
 
-A ist die Frage, die im Büro fällt, sobald eine Hausverwaltung einen Nachweis will, und nennt den Betrieb. B klingt nach Stichwortzettel, C nennt den eigenen Betrieb nicht.
+C haben Harald und Katrin gewählt: Der Moment, in dem die Hausverwaltung einen Nachweis will, ist der eigentliche Schmerz. Ergänzt um den Betrieb vorne, damit klar ist, wer das Problem hat.
 
 **Bild (Standbild, `clean: true`)**
 
-outline „Hausmeisterdienst:“, title „Welches Foto gehört zu welchem“, script „Haus?“ (Szene `dochub` mit chips „Foto“, „Objekt“, „Datum“, „Anlass“: ein WhatsApp-Foto geht an den Agenten, die vier Angaben setzen sich daran. Ruhiger Silvester-Ton, kein weiterer Text im Bild, keine Zahl.)
+outline „Hausmeisterdienst:“, title „Nachweis gefragt, Foto irgendwo im“, script „Chat.“ (Szene `dochub` mit chips „Foto“, „Objekt“, „Datum“, „Anlass“: ein Foto geht an den Agenten, die vier Angaben setzen sich daran. Ruhiger Silvester-Ton, kein weiterer Text im Bild, keine Zahl.)
 
 **Caption Instagram**
 
-Hausmeisterdienst: Welches Foto gehört zu welchem Haus?
+Hausmeisterdienst: Nachweis gefragt, Foto irgendwo im Chat.
 
-Deine Leute schicken Fotos von Schäden und erledigten Arbeiten per WhatsApp. Will die Hausverwaltung einen Nachweis, sucht das Büro im Handy und fragt herum.
+Deine Leute schicken Fotos von Schäden und erledigten Arbeiten in die WhatsApp-Gruppe. Will die Hausverwaltung einen Nachweis, sucht das Büro im Handy und fragt herum.
 
-So kann das laufen: Die KI nimmt jedes Foto aus dem Chat, erkennt aus der Nachricht Objekt und Anlass und legt es mit Datum im Ordner des Objekts ab. Fehlt das Objekt, fragt sie beim Mitarbeiter nach. Deine Leute schicken weiter per WhatsApp. Voraussetzung: WhatsApp Business im Betrieb.
+So kann das laufen: Deine Leute schicken die Fotos an eine eigene Firmennummer statt in die Gruppe. Die KI erkennt aus der Nachricht Objekt und Anlass und legt jedes Foto mit Datum im Objektordner im Büro ab. Ist das Objekt unklar, fragt sie beim Mitarbeiter nach, statt zu raten. Voraussetzung: Die Firmennummer läuft über die WhatsApp-Business-Plattform.
 
 Einen guten Rutsch.
 
 Kommentiere ROI und du bekommst den Link zum kostenlosen KI-ROI-Check.
 
-#hausmeisterservice #gebäudereinigung #facilitymanagement #kmu
+#hausmeisterservice #hausverwaltung #facilitymanagement #kmu
 
 **Caption Facebook**
 
-Hausmeisterdienst: Welches Foto gehört zu welchem Haus?
+Hausmeisterdienst: Nachweis gefragt, Foto irgendwo im Chat.
 
-Deine Leute schicken Fotos von Schäden und erledigten Arbeiten per WhatsApp. Will die Hausverwaltung einen Nachweis, sucht das Büro im Handy und fragt herum.
+Deine Leute schicken Fotos von Schäden und erledigten Arbeiten in die WhatsApp-Gruppe. Will die Hausverwaltung einen Nachweis, sucht das Büro im Handy und fragt herum.
 
-So kann das laufen: Die KI nimmt jedes Foto aus dem Chat, erkennt aus der Nachricht Objekt und Anlass und legt es mit Datum im Ordner des Objekts ab. Fehlt das Objekt, fragt sie beim Mitarbeiter nach. Deine Leute schicken weiter per WhatsApp. Voraussetzung: WhatsApp Business im Betrieb.
+So kann das laufen: Deine Leute schicken die Fotos an eine eigene Firmennummer statt in die Gruppe. Die KI erkennt aus der Nachricht Objekt und Anlass und legt jedes Foto mit Datum im Objektordner im Büro ab. Ist das Objekt unklar, fragt sie beim Mitarbeiter nach, statt zu raten. Voraussetzung: Die Firmennummer läuft über die WhatsApp-Business-Plattform.
 
 Einen guten Rutsch.
 
-Mach den kostenlosen KI-ROI-Check: https://www.flowkraft.at/ki-check/
+Was dich die Suche nach Fotos kostet, zeigt der kostenlose KI-ROI-Check: https://www.flowkraft.at/ki-check/
 
-#hausmeisterservice #gebäudereinigung #facilitymanagement #kmu
+#hausmeisterservice #hausverwaltung #facilitymanagement #kmu
 
 **LinkedIn: Standbild am Do 31.12. um 18:00** (Bild dieses Posts, 4:5)
 
-Ein Nachweis für die Hausverwaltung sollte mit einem Griff zu finden sein. Im Alltag eines Hausmeisterdienstes steckt er oft irgendwo in einem WhatsApp-Verlauf.
+Ein Nachweis für die Hausverwaltung sollte mit einem Griff zu finden sein. Im Alltag eines Hausmeisterdienstes steckt er oft irgendwo in einer WhatsApp-Gruppe.
 
-Die Mitarbeiter fotografieren Schäden und erledigte Arbeiten und schicken die Fotos per WhatsApp. Im Büro weiß später keiner, welches Foto zu welchem Objekt gehört.
+Die Mitarbeiter fotografieren Schäden und erledigte Arbeiten und schicken die Fotos in die Gruppe. Im Büro weiß später keiner, welches Foto zu welchem Objekt gehört.
 
-Der Ablauf im Bild: Eine Automatisierung übernimmt jedes Foto aus dem Chat. Eine KI erkennt aus der Nachricht Objekt und Anlass und legt das Foto mit Datum im Ordner des Objekts ab. Fehlt das Objekt, fragt sie beim Mitarbeiter nach. Das Team schickt weiter per WhatsApp, neu lernen muss es nichts.
+Der Ablauf im Bild: Die Mitarbeiter schicken die Fotos an eine eigene Firmennummer statt in die Gruppe. Eine KI erkennt aus der Nachricht Objekt und Anlass und legt das Foto mit Datum im Objektordner im Büro ab. Ist das Objekt unklar, fragt sie beim Mitarbeiter nach, statt zu raten. Für das Team ändert sich nur die Nummer.
 
-Voraussetzung: WhatsApp Business im Betrieb.
+Voraussetzung: Die Firmennummer läuft über die WhatsApp-Business-Plattform.
 
 Was die Suche nach Fotos dein Büro kostet, rechnet der KI-ROI-Check. Den Link findest du in meinem Profil.
 
@@ -249,104 +251,108 @@ Was die Suche nach Fotos dein Büro kostet, rechnet der KI-ROI-Check. Den Link f
 
 **Story:**
 - Etikett: Hausmeisterdienst
-- Problem: Deine Leute schicken Fotos per WhatsApp. Zu welchem Haus?
-- Nutzen: KI legt jedes Foto im Ordner des Objekts ab.
+- Problem: Hausverwaltung will Nachweis. Dein Büro sucht das Foto im Chat.
+- Nutzen: KI legt jedes Foto im Objektordner im Büro ab.
 
 ---
 
 ## Fr 01.01. · Reel · Säule 2 Vorher/Nachher · Navy
 
-**Hook:** Gasthaus: Feieranfrage ohne Datum und Personenzahl.
-- A (beste): Gasthaus: Feieranfrage ohne Datum und Personenzahl.
-- B: Wirtin: Taufe angefragt, aber für wie viele?
-- C: Geburtstag angefragt. Datum fehlt, Personenzahl auch.
+**Neues Thema (Runde 2, Head of Content nach Prüfer: Rückfragen bei Anfragen wiederholte KW 51 Do):** Gasthaus, Allergen-Fragen der Gäste. Die KI bereitet Antworten aus der Allergenliste der Küche vor, Unklares geht an Wirtin oder Küche. Ruhiger Neujahrs-Ton.
 
-A nennt Betrieb und die zwei Angaben, die Sabine in jeder Anfrage nachfragen muss. B ist lebendig, aber nur ein Fall. C lässt offen, wer betroffen ist.
+**Hook:** Gasthaus: Gäste fragen per Mail nach Allergenen.
+- A (beste): Gasthaus: Gäste fragen per Mail nach Allergenen.
+- B: Wirtin: Ist da Gluten drin? Jeden Abend.
+- C: Gasthaus: Allergenliste durchsuchen nach Küchenschluss.
+
+A nennt Betrieb, wer fragt und was, so wie Sabine es selbst sagen würde. B ist lebendig, lässt aber offen, wo die Frage ankommt. C beginnt bei der Folge.
 
 **Stationen (4 gerade Slides 9:16, Text und Motion Graphic zusammen, F-Ball als Übergang; Variante navy, ruhiger Neujahrs-Ton)**
 
-1. Problem (Hook). outline „Gasthaus:“, title „Feieranfrage ohne Datum und“, script „Personenzahl.“ (Szene `pile` mit folder „Feier“: Anfragen fallen auf den Stapel, die Lupe sucht und findet nichts.)
-2. Folge. title „Du schreibst nach Küchenschluss hin und“, script „her.“ (Szene `comment` mit word „Wie viele Personen?“: die Rückfrage tippt sich ins Feld, geht raus, eine neue Frage kommt zurück.)
-3. Lösung. title „KI fragt fehlende Angaben selbst beim Gast“, script „nach.“ (Szene `retype` mit left „Anfrage“, `messy: true`, right „Reservierung“, `checks: true`: links die lückenhafte Anfrage, rechts füllen sich Datum, Personen und Saal mit Haken.)
-4. Nutzen. title „Du bekommst die Anfrage vollständig und sagst“, script „zu.“ (Keine Szene, Nutzen groß, kein Button.)
+1. Problem (Hook). outline „Gasthaus:“, title „Gäste fragen per Mail nach“, script „Allergenen.“ (Szene `comment` mit word „Ist da Gluten drin?“, icon „mail“: die Frage des Gastes tippt sich ins Feld und kommt an.)
+2. Folge. title „Nach Küchenschluss schlägst du alles“, script „nach.“ (Szene `pile` mit folder „Allergenliste“: Papierstapel, die Lupe sucht Blatt für Blatt.)
+3. Lösung. title „KI bereitet Antworten aus deiner Allergenliste“, script „vor.“ (Szene `abgleich` mit title „Allergenliste“, items [Icon Ähre „Gluten“], [Icon Nuss „Nüsse“], [Icon Tropfen „Laktose“], gap 2, missing „An die Küche“: zwei Zeilen bekommen Haken, die dritte geht als unklar an die Küche.)
+4. Nutzen. title „Du prüfst die Antwort und schickst sie“, script „ab.“ (Keine Szene, Nutzen groß, kein Button.)
 
 **Caption Instagram**
 
-Gasthaus: Feieranfrage ohne Datum und Personenzahl.
+Gasthaus: Gäste fragen per Mail nach Allergenen.
 
-Zu Jahresbeginn kommen Anfragen für Geburtstage und Taufen, und in jeder fehlt etwas. Nach Küchenschluss schreibst du hin und her, bevor du weißt, ob der Saal frei ist.
+Ist im Neujahrsmenü Gluten drin, Nüsse, Laktose? Nach Küchenschluss schlägst du Gericht für Gericht in der Allergenliste nach und tippst die Antworten.
 
-So kann das laufen: Eine KI liest jede Anfrage, fragt Datum, Personenzahl und Allergien selbst beim Gast nach und schaut im Reservierungsbuch, ob der Saal frei ist. Dann liegt die Anfrage mit Vorschlag bei dir, zusagen tust du. Voraussetzung: Das Reservierungsbuch ist digital.
+So kann das laufen: Eine KI liest jede Frage, sucht die Gerichte in der Allergenliste deiner Küche und legt eine Antwort an. Du prüfst und schickst ab. Was nicht eindeutig in der Liste steht, etwa Spuren oder ein neues Gericht, geht an dich oder die Küche, statt dass die KI rät.
 
 Ein gutes neues Jahr.
 
 Kommentiere ROI und du bekommst den Link zum kostenlosen KI-ROI-Check.
 
-#gasthaus #gastronomie #wirtshaus #kmu
+#gasthaus #gastronomie #wirtshaus #allergene
 
 **Caption Facebook**
 
-Gasthaus: Feieranfrage ohne Datum und Personenzahl.
+Gasthaus: Gäste fragen per Mail nach Allergenen.
 
-Zu Jahresbeginn kommen Anfragen für Geburtstage und Taufen, und in jeder fehlt etwas. Nach Küchenschluss schreibst du hin und her, bevor du weißt, ob der Saal frei ist.
+Ist im Neujahrsmenü Gluten drin, Nüsse, Laktose? Nach Küchenschluss schlägst du Gericht für Gericht in der Allergenliste nach und tippst die Antworten.
 
-So kann das laufen: Eine KI liest jede Anfrage, fragt Datum, Personenzahl und Allergien selbst beim Gast nach und schaut im Reservierungsbuch, ob der Saal frei ist. Dann liegt die Anfrage mit Vorschlag bei dir, zusagen tust du. Voraussetzung: Das Reservierungsbuch ist digital.
+So kann das laufen: Eine KI liest jede Frage, sucht die Gerichte in der Allergenliste deiner Küche und legt eine Antwort an. Du prüfst und schickst ab. Was nicht eindeutig in der Liste steht, etwa Spuren oder ein neues Gericht, geht an dich oder die Küche, statt dass die KI rät.
 
 Ein gutes neues Jahr.
 
-Mach den kostenlosen KI-ROI-Check: https://www.flowkraft.at/ki-check/
+Ob sich das für dein Gasthaus rechnet, zeigt der kostenlose KI-ROI-Check: https://www.flowkraft.at/ki-check/
 
-#gasthaus #gastronomie #wirtshaus #kmu
+#gasthaus #gastronomie #wirtshaus #allergene
 
 **Story:**
 - Etikett: Gasthaus
-- Problem: Deine Gäste fragen nach einer Feier. Datum und Personenzahl fehlen.
-- Nutzen: KI fragt beim Gast nach. Du sagst per Klick zu.
+- Problem: Deine Gäste fragen per Mail: Ist da Gluten drin?
+- Nutzen: KI bereitet Antworten aus der Allergenliste vor, du prüfst.
 
 ---
 
 ## Sa 02.01. · Post (Standbild) · Säule 4 Rechnet sich das? · Dunkel
 
-**Hook (Text im Bild):** Druckerei: Jede Mailbestellung wird von Hand abgetippt.
-- A (beste): Druckerei: Jede Mailbestellung wird von Hand abgetippt.
-- B: Druckerei: Zahlendreher in der Auflage heißt Neudruck.
-- C: Druckerei: 72 Stunden im Jahr nur Abtippen.
+**Neues Thema (Runde 2, Head of Content nach Prüfer: Abtippen und Minuten-Rechnung wiederholten KW 51/52):** Installateur, Material laut Lieferschein verbaut, aber nie verrechnet. Beispielrechnung in Euro mit sichtbaren Annahmen.
 
-A nennt Betrieb und Handarbeit, die Harald und Wolfgang aus dem eigenen Büro kennen. B ist die Folge, C stellt eine Beispielzahl ungekennzeichnet in die Überschrift.
+**Hook (Text im Bild):** Installateur: Lieferschein im Auto, Material nie verrechnet.
+- A: Installateur: Material verbaut, aber nie verrechnet.
+- B (beste): Installateur: Lieferschein im Auto, Material nie verrechnet.
+- C: Installateur: Lieferschein vergessen, Material selbst bezahlt.
+
+B nennt Betrieb, Ort und Folge in einem Bild, das Harald und Wolfgang aus dem eigenen Betrieb kennen. A sagt nicht, wo das Material verloren geht. C klingt nach Vorwurf an die Monteure.
 
 **Bild (Standbild, `clean: true`)**
 
-outline „Druckerei:“, title „Jede Mailbestellung wird von Hand“, script „abgetippt.“ (Szene `yeargrid` mit title „Abtippen pro Jahr“, value 72, unit „h“, note „Beispielrechnung“: die Kästchen füllen sich bis 72 h, darunter sichtbar „Beispielrechnung“. Kein weiterer Text im Bild.)
+outline „Installateur:“, title „Lieferschein im Auto, Material nie“, script „verrechnet.“ (Szene `yeargrid` mit title „Lieferscheine ohne Rechnung“, value „1.440“, unit „€“, note „Beispielrechnung“, cells 24, cols 12: 2 Lieferscheine × 12 Monate als 24 Kästchen, die sich füllen, darunter sichtbar „Beispielrechnung“. Kein weiterer Text im Bild.)
 
 **Caption Instagram**
 
-Druckerei: Jede Mailbestellung wird von Hand abgetippt.
+Installateur: Lieferschein im Auto, Material nie verrechnet.
 
-Stammkunden bestellen Visitenkarten, Flyer und Nachdrucke per Mail. Das Büro tippt jede Bestellung ins Auftragsprogramm, und ein Zahlendreher bei der Auflage heißt Neudruck.
+Deine Monteure holen Material beim Großhändler. Der Lieferschein bleibt im Auto oder in der Mappe, und manches Teil landet auf keiner Kundenrechnung. Bezahlt hast du es trotzdem.
 
-Eine Beispielrechnung mit angenommenen Werten: 15 Bestellungen pro Woche × 48 Wochen × 6 Minuten = 72 Stunden im Jahr. Nur prüfen, 1 Minute pro Auftrag: 12 Stunden. Setz deine eigenen Zahlen ein.
+Beispielrechnung mit angenommenen Werten, nicht gemessen: 2 Lieferscheine pro Monat bleiben liegen, je 60 € Material. 2 × 60 € × 12 Monate = 1.440 € im Jahr. Wer heute schon jeden Lieferschein sauber zuordnet, spart damit nichts. Setz deine eigenen Zahlen ein.
 
-So kann das laufen: Eine KI liest die Bestellmail samt Anhang, legt den Auftrag im Auftragsprogramm an und fragt beim Kunden nach, wenn eine Angabe fehlt. Dein Büro prüft vor dem Druck.
+So kann das laufen: Der Monteur macht ein Foto vom Lieferschein. Eine KI liest Positionen und Baustelle und trägt das Material beim passenden Auftrag ein. Was sie keinem Auftrag zuordnen kann, legt sie deinem Büro vor.
 
 Kommentiere ROI und du bekommst den Link zum kostenlosen KI-ROI-Check.
 
-#druckerei #handwerk #kmu #beispielrechnung
+#installateur #sanitär #handwerk #beispielrechnung
 
 **Caption Facebook**
 
-Druckerei: Jede Mailbestellung wird von Hand abgetippt.
+Installateur: Lieferschein im Auto, Material nie verrechnet.
 
-Stammkunden bestellen Visitenkarten, Flyer und Nachdrucke per Mail. Das Büro tippt jede Bestellung ins Auftragsprogramm, und ein Zahlendreher bei der Auflage heißt Neudruck.
+Deine Monteure holen Material beim Großhändler. Der Lieferschein bleibt im Auto oder in der Mappe, und manches Teil landet auf keiner Kundenrechnung. Bezahlt hast du es trotzdem.
 
-Eine Beispielrechnung mit angenommenen Werten: 15 Bestellungen pro Woche × 48 Wochen × 6 Minuten = 72 Stunden im Jahr. Nur prüfen, 1 Minute pro Auftrag: 12 Stunden. Setz deine eigenen Zahlen ein.
+Beispielrechnung mit angenommenen Werten, nicht gemessen: 2 Lieferscheine pro Monat bleiben liegen, je 60 € Material. 2 × 60 € × 12 Monate = 1.440 € im Jahr. Wer heute schon jeden Lieferschein sauber zuordnet, spart damit nichts. Setz deine eigenen Zahlen ein.
 
-So kann das laufen: Eine KI liest die Bestellmail samt Anhang, legt den Auftrag im Auftragsprogramm an und fragt beim Kunden nach, wenn eine Angabe fehlt. Dein Büro prüft vor dem Druck.
+So kann das laufen: Der Monteur macht ein Foto vom Lieferschein. Eine KI liest Positionen und Baustelle und trägt das Material beim passenden Auftrag ein. Was sie keinem Auftrag zuordnen kann, legt sie deinem Büro vor.
 
-Mach den kostenlosen KI-ROI-Check: https://www.flowkraft.at/ki-check/
+Rechne mit deinen eigenen Lieferscheinen im kostenlosen KI-ROI-Check: https://www.flowkraft.at/ki-check/
 
-#druckerei #handwerk #kmu #beispielrechnung
+#installateur #sanitär #handwerk #beispielrechnung
 
 **Story:**
-- Etikett: Druckerei
-- Problem: Deine Stammkunden bestellen per Mail. Dein Büro tippt alles ab.
-- Nutzen: KI legt den Auftrag im Programm an. Dein Büro kontrolliert.
+- Etikett: Installationsbetrieb
+- Problem: Deine Monteure holen Material. Der Lieferschein bleibt im Auto.
+- Nutzen: Verbautes Material steht beim Auftrag, bevor die Rechnung rausgeht.
