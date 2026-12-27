@@ -1,12 +1,13 @@
 {
  "tag": "Mo",
  "art": "instagram_post",
- "status": "manuell prüfen",
- "grund": "Kunden Ø 6,0 → 6,0 in zwei Runden, keine Verbesserung um 0,5: bitte selbst ansehen",
+ "status": "freigeben",
+ "grund": "",
  "score_verlauf": [
   6.0,
   5.0,
-  6.0
+  6.0,
+  7.0
  ],
  "runden": [
   {
@@ -90,6 +91,37 @@
      "persona": "wolfgang",
      "einwand": "Wünscht ein Stunden-Beispiel.",
      "aenderung": "nicht umgesetzt: keine belegte Zahl in recherche.md, Stunden wären erfunden; der ROI-Check rechnet mit seinen eigenen Zahlen."
+    }
+   ]
+  },
+  {
+   "runde": 4,
+   "schnitt_handlung": 7.0,
+   "scores": {
+    "wolfgang": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 8,
+     "relevanz": 9,
+     "vertrauen": 6,
+     "handlung": 7
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Mo",
+     "art": "instagram_post",
+     "runde": 4,
+     "persona": "wolfgang",
+     "einwand": "Unklar, wer das einrichtet und ob etwas ohne ihn rausgeht.",
+     "aenderung": "Slide 3 und Caption sagen jetzt gleich beim Lösungsschritt: einmal für dein Postfach eingerichtet, raus geht nichts ohne dich; Slide 5 ohne doppelten Fließtext."
+    },
+    {
+     "tag": "Mo",
+     "art": "instagram_post",
+     "runde": 4,
+     "persona": "wolfgang",
+     "einwand": "Was kostet das laufend?",
+     "aenderung": "nicht umgesetzt: kein Preis im Post (Daniels Regel); die eigene Rechnung macht der KI-ROI-Check."
     }
    ]
   }

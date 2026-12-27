@@ -1,11 +1,12 @@
 {
  "tag": "Mo",
  "art": "story",
- "status": "manuell prüfen",
- "grund": "Kunden Ø 6,0 → 6,0 in zwei Runden, keine Verbesserung um 0,5: bitte selbst ansehen",
+ "status": "nicht freigegeben",
+ "grund": "Kunden Ø 6,0 (Ziel 7)",
  "score_verlauf": [
   6.0,
   5.0,
+  6.0,
   6.0
  ],
  "runden": [
@@ -66,6 +67,29 @@
      "persona": "wolfgang",
      "einwand": "Terminanfragen fehlen in der Problem-Zeile.",
      "aenderung": "Problem-Zeile nennt jetzt Reklamationen und Terminwünsche zwischen Werbung, „nach Urlaub“ steht im Etikett; Telefon und WhatsApp nicht ergänzt, der Post handelt vom Postfach."
+    }
+   ]
+  },
+  {
+   "runde": 4,
+   "schnitt_handlung": 6.0,
+   "scores": {
+    "wolfgang": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 6,
+     "relevanz": 8,
+     "vertrauen": 6,
+     "handlung": 6
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Mo",
+     "art": "story",
+     "runde": 4,
+     "persona": "wolfgang",
+     "einwand": "Eine Zeile zur Einrichtung fehlt.",
+     "aenderung": "nicht umgesetzt: Story hat nur Etikett, Problem, Nutzen; Etikett jetzt „Postfach nach dem Urlaub“, Nutzen greifbar „Kein Sortier-Vormittag“."
     }
    ]
   }

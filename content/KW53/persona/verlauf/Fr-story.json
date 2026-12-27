@@ -1,11 +1,12 @@
 {
  "tag": "Fr",
  "art": "story",
- "status": "überarbeiten",
+ "status": "nicht freigegeben",
  "grund": "Kunden Ø 6,0 (Ziel 7)",
  "score_verlauf": [
   5.0,
   5.0,
+  6.0,
   6.0
  ],
  "runden": [
@@ -80,6 +81,29 @@
      "persona": "pruefer",
      "einwand": "Story folgt dem neuen Salon-Thema.",
      "aenderung": "Neu: Etikett „Salon nach Weihnachten“, Problem „Deine Kundinnen fragen: Gilt mein Gutschein noch?“, Nutzen „KI sucht die Nummer im Kassensystem, du schickst ab.“"
+    }
+   ]
+  },
+  {
+   "runde": 4,
+   "schnitt_handlung": 6.0,
+   "scores": {
+    "sabine": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 7,
+     "relevanz": 7,
+     "vertrauen": 7,
+     "handlung": 6
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Fr",
+     "art": "story",
+     "runde": 4,
+     "persona": "sabine",
+     "einwand": "Salons ohne Kassensystem sehen keinen Nutzen.",
+     "aenderung": "Story zum neuen Thema: Etikett „Bestellung im WhatsApp“, Nutzen „Statt abends abzuschreiben, prüfst du nur, was unklar ist.“"
     }
    ]
   }

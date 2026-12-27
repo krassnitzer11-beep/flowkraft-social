@@ -1,12 +1,13 @@
 {
  "tag": "Di",
  "art": "linkedin",
- "status": "manuell prüfen",
- "grund": "Kunden Ø 6,0 → 5,0 in zwei Runden, keine Verbesserung um 0,5: bitte selbst ansehen",
+ "status": "nicht freigegeben",
+ "grund": "Kunden Ø 6,0 (Ziel 7)",
  "score_verlauf": [
   6.0,
   4.5,
-  5.0
+  5.0,
+  6.0
  ],
  "runden": [
   {
@@ -103,6 +104,44 @@
      "persona": "harald",
      "einwand": "Anbindung an welche Pläne und eine Zeitangabe für die Telefonrunde.",
      "aenderung": "Anbindung an den bestehenden digitalen Einsatzplan steht in Punkt 1; Zeitangabe nicht umgesetzt: unbelegt, wäre erfunden."
+    }
+   ]
+  },
+  {
+   "runde": 4,
+   "schnitt_handlung": 6.0,
+   "scores": {
+    "harald": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 8,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 6
+    },
+    "katrin": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 8,
+     "relevanz": 7,
+     "vertrauen": 7,
+     "handlung": 6
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Di",
+     "art": "linkedin",
+     "runde": 4,
+     "persona": "harald",
+     "einwand": "Nutzen steht erst weit unten.",
+     "aenderung": "Erster Satz ist jetzt Lage und Nutzen: Mitarbeiterin fällt um 6 Uhr aus, statt herumzutelefonieren prüfst du beim ersten Kaffee einen Vorschlag."
+    },
+    {
+     "tag": "Di",
+     "art": "linkedin",
+     "runde": 4,
+     "persona": "katrin",
+     "einwand": "Voraussetzung „Mail oder SMS“ passt nicht zum Betrieb.",
+     "aenderung": "Voraussetzungs-Satz gestrichen, ein Kanal im Ablauf: Ausfallmeldung per SMS aufs Firmenhandy."
     }
    ]
   }

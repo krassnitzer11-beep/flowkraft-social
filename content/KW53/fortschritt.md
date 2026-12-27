@@ -1,5 +1,5 @@
 # KW 53 – Fortschritt
 
-letzter fertiger Schritt: 5a Überarbeitung Runde 4 (letzte); Mi wird gerendert, Sa gestaltet
+letzter fertiger Schritt: 5 Textfreigabe abgeschlossen (frei: Mo, Mi, Do, Sa Feed-Posts; nicht frei: Di, Fr, alle Storys, LinkedIn privat und Firma)
 gerenderte Tage: keine
-nächster Schritt: Persona und Prüfer Runde 4
+nächster Schritt: 7 Design Mo, Do; Rendern Mi (läuft), Sa

@@ -9,9 +9,9 @@
  {"tag": "Mi", "art": "story", "ok": true, "grund": "", "ton": 8},
  {"tag": "Do", "art": "instagram_post", "ok": true, "grund": "", "ton": 7},
  {"tag": "Do", "art": "linkedin", "ok": true, "grund": "", "ton": 7},
- {"tag": "Do", "art": "story", "ok": true, "grund": "", "ton": 7},
- {"tag": "Fr", "art": "instagram_post", "ok": false, "grund": "Wiederholung aus der Vorwoche: KW 52 Mo zeigte schon den Friseursalon, in dem Kundinnen per Nachricht fragen und die Inhaberin abends jede Antwort tippt, bis die KI die Antwort vorbereitet; Gutschein statt Preisliste ist für Sabine kein neues Thema, darum für Fr einen anderen Betrieb mit anderem Ablauf wählen, etwa eine Bäckerei, deren Bestellungen für Feiern aus Mail und WhatsApp die KI liest und in die Bestellliste für die Backstube überträgt.", "ton": 7},
- {"tag": "Fr", "art": "story", "ok": false, "grund": "Folgt dem Post: Gleiches Salon-Thema wie KW 52 Mo, mit dem neuen Thema des Freitags neu schreiben.", "ton": 7},
+ {"tag": "Do", "art": "story", "ok": false, "grund": "Aussage kommt nicht an: Seit dem neuen Etikett nennt die Story den Betrieb nirgends mehr und zeigt keine Automatisierung, darum die Problemzeile mit dem Betrieb beginnen („Hausmeisterdienst: Hausverwaltung will Nachweis, das Foto steckt im Chat.“) und den Nutzen mit KI schreiben („KI legt jedes Foto mit Datum im Objektordner ab.“).", "ton": 7},
+ {"tag": "Fr", "art": "instagram_post", "ok": true, "grund": "", "ton": 7},
+ {"tag": "Fr", "art": "story", "ok": true, "grund": "", "ton": 7},
  {"tag": "Sa", "art": "instagram_post", "ok": true, "grund": "", "ton": 7},
  {"tag": "Sa", "art": "story", "ok": true, "grund": "", "ton": 7}
 ]

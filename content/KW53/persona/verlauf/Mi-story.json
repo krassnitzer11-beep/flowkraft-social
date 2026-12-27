@@ -1,12 +1,13 @@
 {
  "tag": "Mi",
  "art": "story",
- "status": "manuell prüfen",
- "grund": "Kunden Ø 6,0 → 5,0 in zwei Runden, keine Verbesserung um 0,5: bitte selbst ansehen",
+ "status": "nicht freigegeben",
+ "grund": "Kunden Ø 6,0 (Ziel 7)",
  "score_verlauf": [
   6.0,
   5.0,
-  5.0
+  5.0,
+  6.0
  ],
  "runden": [
   {
@@ -66,6 +67,29 @@
      "persona": "andrea",
      "einwand": "Etikett „Allein im Studio“ als Ausstiegspunkt, Wunsch nach Praxis/Patientinnen.",
      "aenderung": "Etikett jetzt „Kosmetikerin allein“, damit klar ist, wer gemeint ist; Praxis/Patientinnen nicht umgesetzt, die Story muss zum Mi-Post der Kosmetikerin passen."
+    }
+   ]
+  },
+  {
+   "runde": 4,
+   "schnitt_handlung": 6.0,
+   "scores": {
+    "andrea": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 8,
+     "relevanz": 8,
+     "vertrauen": 7,
+     "handlung": 6
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Mi",
+     "art": "story",
+     "runde": 4,
+     "persona": "andrea",
+     "einwand": "Etikett sagt Kosmetik, nicht Praxis.",
+     "aenderung": "Etikett „Mailbox während der Behandlung“ (Problem statt Branche), Problem-Zeile nennt die Kosmetikerin, Nutzen „Du rufst abends nur zurück, wer ein Gespräch braucht.“"
     }
    ]
   }

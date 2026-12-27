@@ -1,11 +1,12 @@
 {
  "tag": "Fr",
  "art": "instagram_post",
- "status": "manuell prüfen",
- "grund": "Kunden Ø 6,0 → 6,0 in zwei Runden, keine Verbesserung um 0,5: bitte selbst ansehen",
+ "status": "nicht freigegeben",
+ "grund": "Kunden Ø 6,0 (Ziel 7)",
  "score_verlauf": [
   6.0,
   5.0,
+  6.0,
   6.0
  ],
  "runden": [
@@ -80,6 +81,29 @@
      "persona": "pruefer",
      "einwand": "Allergen-Thema trägt nicht, Gesundheitsrisiko, passt nicht zu den Zielkunden.",
      "aenderung": "Komplett neu: Friseursalon, Gutschein-Anfragen nach Weihnachten; KI schlägt die Gutscheinnummer im Kassensystem nach, sucht freie Termine, legt die Antwort zum Abschicken hin; Zielkundin Sabine."
+    }
+   ]
+  },
+  {
+   "runde": 4,
+   "schnitt_handlung": 6.0,
+   "scores": {
+    "sabine": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 8,
+     "relevanz": 7,
+     "vertrauen": 7,
+     "handlung": 6
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Fr",
+     "art": "instagram_post",
+     "runde": 4,
+     "persona": "sabine",
+     "einwand": "Ohne Kassensystem geht das bei mir nicht (Salon-Gutschein).",
+     "aenderung": "Thema nach Prüfer ersetzt: Bäckerei-Konditorei, Bestellungen aus Mail und WhatsApp, KI liest und trägt in die Backstuben-Liste ein, Unklares an die Inhaberin; keine Kassensystem-Voraussetzung mehr."
     }
    ]
   }

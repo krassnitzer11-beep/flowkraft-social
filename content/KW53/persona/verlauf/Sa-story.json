@@ -1,12 +1,13 @@
 {
  "tag": "Sa",
  "art": "story",
- "status": "überarbeiten",
- "grund": "Kunden Ø 6,0 (Ziel 7)",
+ "status": "nicht freigegeben",
+ "grund": "Kunden Ø 6,5 (Ziel 7)",
  "score_verlauf": [
   5.5,
   5.5,
-  6.0
+  6.0,
+  6.5
  ],
  "runden": [
   {
@@ -95,6 +96,44 @@
      "persona": "wolfgang",
      "einwand": "Etikett auf Werkstatt oder Handwerk ändern.",
      "aenderung": "nicht umgesetzt: Zielkunde des Posts ist der Installationsbetrieb, Etikett bleibt."
+    }
+   ]
+  },
+  {
+   "runde": 4,
+   "schnitt_handlung": 6.5,
+   "scores": {
+    "harald": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 8,
+     "relevanz": 8,
+     "vertrauen": 7,
+     "handlung": 7
+    },
+    "wolfgang": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 8,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 6
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Sa",
+     "art": "story",
+     "runde": 4,
+     "persona": "wolfgang",
+     "einwand": "Etikett Installateur passt nicht für Werkstatt.",
+     "aenderung": "Etikett „Lieferschein im Auto“, Problem-Zeile nennt weiter den Installateur."
+    },
+    {
+     "tag": "Sa",
+     "art": "story",
+     "runde": 4,
+     "persona": "harald",
+     "einwand": "Weg vom Lieferschein ins Büro fehlt.",
+     "aenderung": "Nutzen jetzt „Foto vom Lieferschein, Material steht vor der Rechnung beim Auftrag.“"
     }
    ]
   }

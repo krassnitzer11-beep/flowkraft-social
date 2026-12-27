@@ -1,12 +1,13 @@
 {
  "tag": "Di",
  "art": "story",
- "status": "manuell prüfen",
- "grund": "Kunden Ø 5,5 → 5,0 in zwei Runden, keine Verbesserung um 0,5: bitte selbst ansehen",
+ "status": "nicht freigegeben",
+ "grund": "Kunden Ø 6,0 (Ziel 7)",
  "score_verlauf": [
   5.5,
   4.5,
-  5.0
+  5.0,
+  6.0
  ],
  "runden": [
   {
@@ -95,6 +96,44 @@
      "persona": "harald",
      "einwand": "Stunde vor dem Frühstück und Hinweis auf den Plan.",
      "aenderung": "Teilweise: offene Objekte statt Frage; Stunde nicht umgesetzt (unbelegte Zeitangabe), Plan bleibt im Post."
+    }
+   ]
+  },
+  {
+   "runde": 4,
+   "schnitt_handlung": 6.0,
+   "scores": {
+    "harald": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 7,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 6
+    },
+    "katrin": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 7,
+     "relevanz": 7,
+     "vertrauen": 7,
+     "handlung": 6
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Di",
+     "art": "story",
+     "runde": 4,
+     "persona": "harald",
+     "einwand": "Nutzen ist nur „du entscheidest“.",
+     "aenderung": "Nutzen jetzt „Keine Telefonrunde um 6 Uhr. Du entscheidest per Klick.“"
+    },
+    {
+     "tag": "Di",
+     "art": "story",
+     "runde": 4,
+     "persona": "katrin",
+     "einwand": "Etikett Reinigungsfirma spricht andere nicht an.",
+     "aenderung": "Etikett „Ausfall um 6 Uhr“, die Problem-Zeile nennt weiter die Reinigungsfirma."
     }
    ]
   }
