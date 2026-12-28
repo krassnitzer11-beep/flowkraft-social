@@ -102,6 +102,7 @@ Ablauf im Detail: `WOCHE.md`. Kurz:
 - **10.12.2026: Zernio API v2.** Alle Skripte in `tools/woche/` rufen `https://api.zernio.com/v2` auf (gleicher Schlüssel). Getestet: Konten, Posts, Kennzahlen, Follower, Kommentare (nur lesend), Entwurfs-Format über Zernios Probelauf, Upload. Das Make-Szenario „flowkraft Freigabe“ hat Daniel am 10.12.2026 auf v2 umgestellt (PATCH bzw. DELETE auf `https://api.zernio.com/v2/posts/{id}`, geprüft); es ist weiter ausgeschaltet. Die alten Testskripte in `tools/zernio/` bleiben auf v1.
 - Vor dem Wiedereinschalten von „flowkraft Freigabe“: in Make die Webhook-Warteschlange von `flowkraft-freigabe` leeren. Ein ausgeschalteter Webhook sammelt Klicks und würde sie beim Einschalten ausführen. Einschalten nur auf Daniels ausdrückliches Ja.
 - Instagram wartet auf das Firmen-Bankkonto.
+- **28.12.2026: KW 53 komplett eingeplant** (27 Posts, Storys und LinkedIn, alle 18:00 Wien). Storys, Di, Fr und LinkedIn auf Daniels Entscheidung trotz Kunden Ø unter 7 produziert (`content/KW53/daniel-freigabe.json`). Neu: Bild-Vorschläge des Prüfers werden vor dem Rendern umgesetzt (`WOCHE.md` 8a); gelöschte Zernio-Entwürfe nehmen ihre Medien mit.
 - 28.11.2026: Homepage online, KI-ROI-Check live. Für „ROI“-Kommentare und -DMs gibt es noch keine Automatik: der Community-Agent entwirft die Antwort mit Link, Daniel schickt sie ab. Daniel trägt den Link noch im LinkedIn-Profil und in der Instagram-Bio ein.
 
 ## Geräte
