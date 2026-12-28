@@ -454,7 +454,8 @@ Object.assign(HEROES, {
     return { anchors: {grid: gr, res},
       seek(t, TM, H0, L) { g.style.transform = tilt(TAU*L); const s = TM['h:grid'], x = prog(t, s + .1, 2.1), n = Math.floor(NC*inOut(x));
         popIn(t, [[p.root, s, 1.4, .55]]); cells.forEach((c, i) => c.style.background = i < n ? (i === n-1 && SPLIT === 1 && (NC === 240 || n < NC) ? '#eaf0f5' : i < NC*SPLIT ? '#2878B5' : C2) : 'rgba(var(--hrgb),.1)');
-        res.textContent = Math.round((P.value ?? 40) * n/NC) + ' ' + (P.unit ?? 'Stunden'); },
+        const VS = typeof P.value === 'string', VN = VS ? Number(P.value.replace(/\./g, '').replace(',', '.')) : (P.value ?? 40), rv = Math.round(VN * n/NC);   // KW 53: value als Text ('1.440') = Tausenderpunkt
+        res.textContent = (VS && P.value.includes('.') ? String(rv).replace(/\B(?=(\d{3})+(?!\d))/g, '.') : rv) + ' ' + (P.unit ?? 'Stunden'); },
       events(TM) { const s = TM['h:grid'], e = [{k:'pop', t: s, x: 540, f: 500}]; for (let i = 0; i < 26; i++) e.push({k:'tick', t: s + .15 + i*.08, x: 200 + i*26, f: 1500 + i*40, v: .05}); return e; } };
   },
   // ---- Dunkel 3: dieselben Daten werden noch einmal getippt ----
@@ -543,6 +544,16 @@ Object.assign(HEROES, {
     if (P.sources) return HEROES.dochubFan(P);
     const g = stageG('540px 210px');
     const d = paper(g, 150, 62, 216, 280, 16, 4);
+    if (P.photo) {   // Handyfoto statt Textblatt (KW 53 Do, Prüfer: „im Text geht es um ein Handyfoto“): Haus im Bild, Kamera-Ecke, Zeitstempel
+      d.face.style.padding = '0'; d.face.style.overflow = 'hidden';
+      d.face.innerHTML = `<svg viewBox="0 0 216 280" width="216" height="280" style="display:block"><defs><linearGradient id="phs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9CCBF0"/><stop offset="1" stop-color="#dcecf8"/></linearGradient></defs>
+        <rect width="216" height="280" fill="url(#phs)"/><circle cx="168" cy="52" r="18" fill="#ffffff" opacity=".9"/>
+        <rect x="0" y="210" width="216" height="70" fill="#7fae8c"/>
+        <path d="M44 214V138l64-50 64 50v76Z" fill="#eaf0f5" stroke="#17324d" stroke-width="5" stroke-linejoin="round"/><path d="M30 146l78-62 78 62" fill="none" stroke="#2878B5" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="92" y="166" width="32" height="48" rx="3" fill="#2878B5"/><rect x="58" y="146" width="24" height="24" rx="3" fill="#17324d" opacity=".75"/><rect x="134" y="146" width="24" height="24" rx="3" fill="#17324d" opacity=".75"/>
+        <rect x="10" y="10" width="52" height="38" rx="8" fill="#17324d"/><circle cx="36" cy="30" r="10" fill="none" stroke="#ffffff" stroke-width="4"/><rect x="20" y="14" width="12" height="6" rx="2" fill="#ffffff"/>
+        <rect x="0" y="252" width="216" height="28" fill="#17324d" opacity=".72"/><text x="12" y="272" font-size="17" font-weight="700" fill="#ffffff" font-family="inherit">${P.photo === true ? 'IMG_0412.jpg' : P.photo}</text></svg>`;
+    }
     const hub = pn(g, 640, 112, 190, 190, '26%', 34, `<img src="${FMARK}" alt="" style="height:112px">`);
     const line = abs(g, `left:380px;top:202px;width:250px;height:8px;border-radius:4px;background:${GRAD};transform-origin:left`);
     const chips = $$('[data-chip]'), ars = $$('[data-ar]');
@@ -551,7 +562,7 @@ Object.assign(HEROES, {
         popIn(t, [[d.root, s, 1.8, .55], [hub.root, s + .35, 2, .5]]); line.style.transform = `scaleX(${inOut(prog(t, s + .15, .4)).toFixed(4)})`;
         chips.forEach((c, i) => { const k = TM['h:c' + i]; c.style.visibility = t >= k ? 'visible' : 'hidden'; c.style.display = 'inline-block'; c.style.transform = `scale(${lift(t, k, .5, 2.2).toFixed(4)})`; });
         ars.forEach((a, i) => a.style.opacity = prog(t, TM['h:c' + i] + .1, .3)); },
-      events(TM) { return [{k:'pop', t: TM['h:doc'], x: 260, f: 480}, ...hitEvents(TM, ['c0','c1','c2'], 560)]; } };
+      events(TM) { return [{k:'pop', t: TM['h:doc'], x: 260, f: 480}, ...hitEvents(TM, ['c0','c1','c2'].filter(k => TM['h:' + k] != null), 560)]; } };   // ohne chips (Story) keine Treffer-Töne
   },
   // ---- dochub mit sources (KW 49): Programme als Chips in der Szene, jeder mit eigener Linie zum Blatt ----
   dochubFan(P) {
@@ -1044,7 +1055,7 @@ function buildSlide(sl, n) {
   const nChips = sl.chips ? sl.chips.length : sc === 'dochub' && sl.props?.sources ? Math.min(3, sl.props.sources.length) : 0;   // sources: Chips in der Szene
   if (sc === 'beforeafter' && (sl.props?.before?.length ?? 3) < 3) order = order.filter(k => k !== 'h:c' && (sl.props.before.length > 1 || k !== 'h:b'));
   if (sc === 'clock' && sl.props?.coins === false) order = order.filter(k => !/^h:c\d/.test(k));   // KW 52: Uhr ohne Münzen
-  if (sc === 'dochub' && nChips) order = order.filter(k => !/^h:c\d/.test(k) || +k[3] < nChips);
+  if (sc === 'dochub') order = order.filter(k => !/^h:c\d/.test(k) || +k[3] < nChips);
   return {html, order, wait: WAITS[sc], hook, scene: sc, props: sl.props ?? {}, dy: sl.dy ?? 0, s: sl.sceneScale ?? 1};
 }
 const SL = POST.slides[SID - 1];
