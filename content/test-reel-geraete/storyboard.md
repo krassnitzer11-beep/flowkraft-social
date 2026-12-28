@@ -86,3 +86,7 @@ Daniel: „gleich viel Text wie im Karussell … sonst nimm ein anderes Karussel
 | 6 | Am Abend wartet eine Rückrufliste, Terminwünsche ganz vorne. | Tablet: Rückrufliste, Terminwünsche oben |
 | 7 | Du behandelst in Ruhe und rufst nur zurück, wer ein Gespräch braucht. | Handy: Rückruf Lisa M. + Tablet: nur sie ist markiert |
 | 8 | Rechnet sich das auch für dich allein? / Im KI-ROI-Check rechnest du mit deinem Studio. | Knopf „Kommentiere ROI“ |
+
+### Änderung 28.12.2026 (Daniel: „nicht nur Tablet und Handy, auch normale Icons wie bisher“)
+
+Geräte nur noch an Station 1 (Mailbox), 4 (Eckdaten) und 6 (Rückrufliste). Die anderen Stationen zeigen die Icon-Szenen des Karussells: 2 Uhr, 3 Österreich-Pin mit Person, 5 Mailbox → Kundin mit „Dein Anruf ist angekommen“, 7 Feierabend (Lampe, Uhr, Schalter), 8 Knopf „Kommentiere ROI“.
