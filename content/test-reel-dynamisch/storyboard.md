@@ -1,0 +1,35 @@
+# Test-Reels „dynamisch“ (28.12.2026)
+
+Daniel: „Mir passen die Reels so nicht mehr. Halte dich am aktuellen Stil, nur mach es viel dynamischer. Elemente können von oben, links, rechts, unten eingeblendet werden … es soll interaktiver werden. Du belässt mein Design, Schriften, Hintergründe … du nutzt nur den Aufbau, die Übergänge. Mach mir 3 neue Reelbeispiele!“
+
+Vorbilder: 8 Videos von X (Launch- und Showreel-Videos). Übernommen wurde nur der Aufbau: kurze Takte, Text Wort für Wort (aus der Maske, mit Unschärfe, fallend), Karten und Geräte aus allen Richtungen, ein Finger tippt (Anruf, Abspielen, Schalter, Senden), Zähler und Tippen in Echtzeit, Listen sortieren sich, Übergänge per Wischen, F-Ball, Zoom und Blatt von unten, Schluss mit Logo.
+
+Unverändert: Farben, Hintergründe (navy, mist, dark), Wasserzeichen, Open Sans Condensed mit Outline-Wort und Aesthetic-Romance-Schmuckwort, Karten-Look, F-Ball, Töne nur aus Code, keine Musik, kein Voiceover. 4 Takte (Problem, Folge, Lösung, Nutzen), höchstens 8 Wörter, Text steht so lange wie bisher (1,2 s + 0,38 s pro Wort, mal 1,25). Kein ROI-Knopf im Reel.
+
+Technik: neue Engine `skill/flowkraft-motion-skill/engine/dynamic.html` + `dynamic.py` (Reel-Datei mit `window.REEL.build`). Die bisherige `engine.html` bleibt unverändert.
+
+| Reel | Thema (KW 53) | Variante | Übergänge |
+|---|---|---|---|
+| A `a-baeckerei.js` | Fr: Bäckerei, Bestellungen | navy | Wischen, F-Ball, Zoom |
+| B `b-reinigung.js` | Di: Reinigungsfirma, Ausfall | mist | Blatt von unten, Zoom, F-Ball |
+| C `c-kosmetik.js` | Mi: Kosmetikerin, Mailbox | dark | F-Ball, Blatt von unten, Wischen |
+
+## A Bäckerei
+1. „Bäckerei: Tortenbestellung im WhatsApp, Backstube weiß nichts.“ Handy fährt von rechts herein, Kundin tippt (Punkte), zwei Nachrichten poppen auf; Backstube-Karte kommt von links, bleibt leer, Fragezeichen wackelt.
+2. „Abends schreibst du alles für die Backstube ab.“ Chip „Abends“ fällt von oben, drei Bestellzettel fliegen schief herein, Finger tippt jeden an, rechts tippt sich die Backstuben-Liste Zeile für Zeile.
+3. „KI liest jede Bestellung und trägt sie ein.“ F-Ball saugt drei Bestellungen von links, rechts und unten ein, Liste fährt von unten hoch, Zeilen kommen von rechts mit Haken, die unklare mit „Du prüfst“.
+4. „Morgens liegt die Liste für die Backstube bereit.“ Groß und mittig, Sonne geht auf, Finger schaltet „Liste Backstube“ ein. Schluss: F-Ball rollt herein, Logo.
+
+## B Reinigungsfirma
+1. „Reinigungsfirma, 6 Uhr: Mitarbeiterin fällt heute aus.“ Firmenhandy fährt von unten hoch, Uhr springt 05:57 → 06:00, SMS „Fällt heute aus“ fällt von oben; Einsatzplan kommt von rechts, zwei Felder blinken; „Büro Huber offen“, „Kanzlei offen“.
+2. „Du telefonierst herum, bis jemand zusagt.“ Blatt von unten, Liste „Wer kann einspringen?“, Finger ruft drei Kolleginnen an, klingelt, „keine Antwort“, „besetzt“, „sagt zu“, Zähler „Anrufe“.
+3. „KI schlägt Ersatz vor, du entscheidest.“ Ausfall → F-Ball → Einsatzplan, Vorschlag fährt hoch, „Wartet auf deine Entscheidung“, Finger zögert über „Senden“.
+4. „Beim ersten Kaffee prüfst du einen Vorschlag.“ Kaffeetasse mit Dampf, Finger tippt „Senden“ → „Gesendet“. Schluss mit Logo.
+
+## C Kosmetikerin
+1. „Kosmetikerin behandelt, Kundinnen sprechen auf die Mailbox.“ Chip „In Behandlung“, Telefon klingelt dreimal, auf dem Handy fallen drei Sprachnachrichten herein, Zähler 1–3.
+2. „Abends hörst du jede Nachricht einzeln ab.“ Text fällt Wort für Wort, Finger spielt jede Nachricht ab, Welle läuft voll, Uhr dreht.
+3. „Die KI hört ab und schreibt die Eckdaten.“ (gekürzt aus dem Karussell, höchstens 8 Wörter) Wellen fliegen in den F-Ball, Tabelle fährt hoch, Name und Anliegen tippen sich, Unklares gelb markiert.
+4. „Am Abend wartet eine Rückrufliste, Terminwünsche ganz vorne.“ Liste sortiert sich: Terminwünsche rutschen nach oben, Finger tippt den ersten Rückruf. Schluss mit Logo.
+
+Offen für Daniel: Länge 30–32 s (durch die Lesezeit-Regel), gefällt die Richtung, welche Übergänge bleiben.
