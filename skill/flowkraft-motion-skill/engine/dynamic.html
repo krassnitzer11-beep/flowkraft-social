@@ -240,7 +240,61 @@ const wave = (n = 26, color = LIGHT, hgt = 44, seed = 1) => `<div class="row wv"
 function fball(parent, size = 132) { const b = box(parent, 0, 0, size, size, ballHTML(), '', `margin:${-size / 2}px 0 0 ${-size / 2}px`); return A(b); }
 
 // ---------------- Übergänge zwischen Takten ----------------
+// Block-Übergänge (Daniel 28.12.2026: „Übergänge blockartig … Slide 1 ist ein Block, der in 3D wegdreht, und Slide 2 öffnet“):
+// jede Seite bekommt den Hintergrund, damit der Takt wie die Fläche eines Würfels wirkt
+const beatsEl = document.getElementById('beats'); beatsEl.style.cssText = 'position:absolute;inset:0;perspective:2600px;transform-origin:50% 50%';
+const BEATS_A = A(beatsEl);
+function face(b) {
+  if (b.face) return; b.face = true; b.n.style.overflow = 'hidden';
+  const s = document.createElement('div'); s.className = 'sbg'; s.style.cssText = `position:absolute;left:-90px;top:-110px;width:1260px;height:2140px;background:${V === 'mist' ? '#fff' : BGCSS}`;
+  b.n.insertBefore(s, b.n.firstChild);
+  if (V === 'mist') { const s2 = s.cloneNode(); s2.style.background = BGCSS; s2.style.opacity = TH.bgO; s.after(s2); }
+  if (TH.mark) { const m = document.createElement('img'); m.src = 'assets/bildmarke.svg'; m.style.cssText = 'position:absolute;left:636px;top:980px;height:820px;width:624px;opacity:.1'; (V === 'mist' ? s.nextSibling : s).after(m); }
+  const sh = document.createElement('div'); sh.style.cssText = `position:absolute;inset:0;background:${V === 'mist' ? '#17324d' : '#03080e'};opacity:0;z-index:50;pointer-events:none`; b.n.appendChild(sh); b.shade = A(sh); b.shade.k_(0, {o: 0});
+}
+function cube(A_, B_, t, axis = 'y', dir = 1, d = 1.0) {
+  face(A_); face(B_);
+  const Y = axis === 'y', L = Y ? 1080 : 1920;
+  const oA = Y ? (dir > 0 ? '100% 50%' : '0% 50%') : (dir > 0 ? '50% 0%' : '50% 100%');   // gemeinsame Kante
+  const oB = Y ? (dir > 0 ? '0% 50%' : '100% 50%') : (dir > 0 ? '50% 100%' : '50% 0%');
+  upd(tt => { const on = tt >= t - .02 && tt <= t + d + .02; A_.n.style.transformOrigin = on ? oA : ''; B_.n.style.transformOrigin = on ? oB : ''; });
+  if (Y) { A_.a.k_(t, {x: 0, ry: 0, o: 1}).k_(t + d, {x: -L * dir, ry: -90 * dir}, 'io');
+           B_.a.k_(t, {x: L * dir, ry: 90 * dir, o: 1}, 'lin').k_(t + d, {x: 0, ry: 0}, 'io'); }
+  else   { A_.a.k_(t, {y: 0, rx: 0, o: 1}).k_(t + d, {y: L * dir, rx: -90 * dir}, 'io');
+           B_.a.k_(t, {y: -L * dir, rx: 90 * dir, o: 1}, 'lin').k_(t + d, {y: 0, rx: 0}, 'io'); }
+  const SO = V === 'mist' ? .3 : .75; A_.shade.k_(t, {o: 0}).k_(t + d, {o: SO}, 'io'); B_.shade.k_(t, {o: SO}, 'lin').k_(t + d, {o: 0}, 'io');
+  BEATS_A.k_(t, {s: 1}).k_(t + d * .5, {s: .72}, 'io').k_(t + d, {s: 1}, 'io');   // Block zoomt kurz heraus: man sieht die Kante
+  ev(t, 'whoosh', 540, {d: d * .9}); ev(t + d - .05, 'thud');
+  return t + d;
+}
+// Block fährt herein (wie im Vorbild „EVERY FRAME“): neuer Takt ist eine Fläche mit runden Ecken, gleitet leicht gedreht
+// aus der Seite über den alten, wird bildfüllend und eckig; der alte tritt dunkel zurück. Danach öffnet sich der Inhalt.
+function block(A_, B_, t, dir = 'right', d = .85) {
+  face(A_); face(B_);
+  const off = {right: {x: 1150, ry: -22}, left: {x: -1150, ry: 22}, bottom: {y: 2000, rx: 18}, top: {y: -2000, rx: -18}}[dir];
+  B_.a.k_(t, {...off, s: .82, o: 1}, 'lin').k_(t + d * .75, {x: 0, y: 0, rx: 0, ry: 0, s: .9}, 'expo').k_(t + d, {s: 1}, 'io');
+  upd(tt => { const u = clamp((tt - t - d * .6) / (d * .4)); B_.n.style.borderRadius = tt < t ? '' : `${(80 * (1 - E.io(u))).toFixed(1)}px`;
+    B_.n.style.boxShadow = tt >= t && tt < t + d ? '0 50px 120px rgba(3,8,14,.6)' : ''; });
+  const back = {right: {x: -140}, left: {x: 140}, bottom: {y: -200}, top: {y: 200}}[dir];
+  A_.a.k_(t, {x: 0, y: 0, s: 1}).k_(t + d, {...back, s: .9}, 'io');
+  A_.shade.k_(t, {o: 0}).k_(t + d, {o: V === 'mist' ? .3 : .7}, 'io');
+  ev(t, 'whoosh', 540, {d: .7}); ev(t + d * .75, 'thud');
+  return t + d;
+}
+// Zoom ins Wort (Vorbild „ON PURPOSE“ → „OSE.“): die Kamera fährt in das Schmuckwort, dahinter öffnet sich der nächste Takt
+function zoomWord(A_, B_, t, wordEl, d = .8) {
+  face(B_);
+  let cx = 540, cy = 600, got = false;
+  upd(tt => { if (tt < t - .02) { A_.n.style.transformOrigin = ''; return; }
+    if (!got) { const tr = A_.n.style.transform; A_.n.style.transform = 'none'; const r = wordEl.getBoundingClientRect(); A_.n.style.transform = tr; cx = r.left + r.width / 2; cy = r.top + r.height / 2; got = true; }
+    A_.n.style.transformOrigin = `${cx}px ${cy}px`; });
+  A_.a.k_(t, {s: 1, b: 0, o: 1}).k_(t + d, {s: 16, b: 10, o: 0}, 'in');
+  B_.a.k_(t + d * .55, {s: .55, o: 0, b: 16}, 'lin').k_(t + d * 1.3, {s: 1, o: 1, b: 0}, 'expo');
+  ev(t, 'whoosh', 540, {d: .9});
+  return t + d * 1.3;
+}
 const TR = {
+  cube, block, zoomWord,
   whip(A_, B_, t, dir = 1) {   // Wischen: alter Takt fliegt mit Unschärfe raus, neuer kommt nach
     A_.a.k_(t, {x: 0, b: 0, sx: 1}).k_(t + .42, {x: -1150 * dir, b: 26, sx: 1.06}, 'in');
     B_.a.k_(t + .18, {x: 1150 * dir, b: 26, sx: 1.06, o: 1}, 'lin').k_(t + .7, {x: 0, b: 0, sx: 1}, 'expo');

@@ -26,8 +26,8 @@ window.REEL = {
     ev(3.9, 'buzz', 490);
     // ---------- Takt 2: Folge (Wischen) ----------
     const B2 = beat(6.2, 15.0), n2 = B2.n;
-    TR.whip(B1, B2, 6.2);
-    const s2 = 6.75;
+    TR.block(B1, B2, 6.2, 'right'); B1.t1 = 7.1;   // Block fährt von rechts herein
+    const s2 = 7.2;
     const t2 = words(n2, [{t: 'Abends schreibst du alles für die Backstube', st: 'b'}, {t: 'ab.', st: 'sc'}], {t0: s2, mode: 'rise'});
     const moon = box(n2, 80, 760, null, null, chip('Abends', {icon: 'moon', size: 30}));
     enter(A(moon), s2 + .5, 'top', {dist: 400, d: .7});
@@ -69,9 +69,9 @@ window.REEL = {
       const r = l.r.querySelector('.rt'); const ra = A(r); ra.k_(0, {s: 0, o: 0}); pop(ra, t + .45); ev(t + .5, i < 2 ? 'coin' : 'tick', 800);
     });
     // ---------- Takt 4: Nutzen (Zoom durch) ----------
-    const tp = 21.6, B4 = beat(tp + .2, 29), n4 = B4.n;
-    TR.push(B3, B4, tp);
-    const s4 = tp + .5;
+    const tp = 21.6, B4 = beat(tp, 29), n4 = B4.n;
+    TR.cube(B3, B4, tp, 'x', 1); B3.t1 = tp + 1.05;   // Würfel kippt nach unten
+    const s4 = tp + 1.1;
     const t4 = words(n4, [{t: 'Morgens liegt die Liste für die Backstube', st: 'b'}, {t: 'bereit.', st: 'sc'}], {t0: s4, y: 470, size: 116, align: 'center', mode: 'blur', step: .09});
     const sun = box(n4, 470, 1080, 140, 140, `<div style="width:140px;height:140px;border-radius:50%;background:${GRAD};display:flex;align-items:center;justify-content:center;box-shadow:0 0 60px rgba(156,203,240,.45)">${ic('sun', 76, '#eaf0f5', 2)}</div>`);
     const sa = A(sun); sa.k_(s4 + .6, {y: 260, o: 0}, 'lin').k_(s4 + 1.4, {y: 0, o: 1}, 'soft'); ev(s4 + .6, 'whoosh', 540, {d: .7});

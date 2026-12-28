@@ -45,9 +45,9 @@ window.REEL = {
     enter(A(clk), s2 + .7, 'right', {dist: 500, d: .7});
     upd(t => { clk.querySelector('.h1').style.transform = `rotate(${(t - s2) * 240}deg)`; clk.querySelector('.h2').style.transform = `rotate(${(t - s2) * 20}deg)`; });
     // ---------- Takt 3: Lösung (Blatt von unten) ----------
-    const ts = Math.max(t2.end + t2.read, plays[2] + 1.7), B3 = beat(ts, 40, {sheet: true}), n3 = B3.n;
-    B2.t1 = ts + .8; TR.sheet(B2, B3, ts);
-    const s3 = ts + .7;
+    const ts = Math.max(t2.end + t2.read, plays[2] + 1.7), B3 = beat(ts, 40), n3 = B3.n;
+    B2.t1 = ts + .9; TR.block(B2, B3, ts, 'bottom');   // Block fährt von unten herein
+    const s3 = ts + .95;
     const t3 = words(n3, [{t: 'Die KI hört ab und schreibt die', st: 'b'}, {t: 'Eckdaten.', st: 'sc'}], {t0: s3});
     const ball = fball(n3, 150); ball.k_(0, {x: 540, y: 820}); pop(ball, s3 + .7, {d: .6, from: .2});
     [-1, 1, 0].forEach((side, i) => {
@@ -67,9 +67,9 @@ window.REEL = {
       const c3 = r.querySelector('.c3'); c3.innerHTML = ok ? okDot(48) : chip('prüfen', {bg: AMBER, size: 22, pad: '8px 16px'}); const ca = A(c3.firstChild); ca.k_(0, {o: 0}); pop(ca, t + .9); ev(t + .95, ok ? 'coin' : 'tick', 900);
     });
     // ---------- Takt 4: Nutzen (Wischen) ----------
-    const tw = Math.max(t3.end + t3.read, s3 + 5.6), B4 = beat(tw, 60), n4 = B4.n;
-    B3.t1 = tw + .5; TR.whip(B3, B4, tw);
-    const s4 = tw + .55;
+    const tw = Math.max(t3.end + t3.read, s3 + 5.6), B4 = beat(tw + .4, 60), n4 = B4.n;
+    B3.t1 = tw + .85; TR.zoomWord(B3, B4, tw, t3.list[t3.list.length - 1].s);   // Zoom ins Schmuckwort „Eckdaten.“
+    const s4 = tw + .8;
     const t4 = words(n4, [{t: 'Am Abend wartet eine Rückrufliste, Terminwünsche ganz', st: 'b'}, {t: 'vorne.', st: 'sc'}], {t0: s4});
     const rl = card(n4, 120, 830, 840, 600, 'Rückrufliste');
     enter(rl.a, s4 + .8, 'right', {dist: 900, d: .8});

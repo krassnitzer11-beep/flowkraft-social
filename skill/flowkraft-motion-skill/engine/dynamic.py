@@ -47,6 +47,7 @@ def sound(tl, path):
         elif k == "ding": add(sfx._lowpass(sfx.bell([1567.98, 2093.0], 1.6, .06, .45), 4000), t, p)
         elif k == "coin": add(sfx._lowpass(sfx.bell([2349.3], .5, .05, .1), 5000), t + .02, p)
         elif k == "sparkle": add(sfx._lowpass(sfx.sparkle(.6, .035), 6000), t, p)
+        elif k == "thud": add(sfx._lowpass(sfx.bubble(140, .3, .16), 700), t, p)
         elif k == "buzz": add(sfx._lowpass(sfx.bubble(170, .22, .12), 900), t, p)
     ir = sfx.RNG.normal(0, 1, int(.45 * SR)) * np.exp(-np.arange(int(.45 * SR)) / SR / .12) * .02
     for ch in (L, R):

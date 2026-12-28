@@ -10,9 +10,9 @@ Technik: neue Engine `skill/flowkraft-motion-skill/engine/dynamic.html` + `dynam
 
 | Reel | Thema (KW 53) | Variante | Übergänge |
 |---|---|---|---|
-| A `a-baeckerei.js` | Fr: Bäckerei, Bestellungen | navy | Wischen, F-Ball, Zoom |
-| B `b-reinigung.js` | Di: Reinigungsfirma, Ausfall | mist | Blatt von unten, Zoom, F-Ball |
-| C `c-kosmetik.js` | Mi: Kosmetikerin, Mailbox | dark | F-Ball, Blatt von unten, Wischen |
+| A `a-baeckerei.js` | Fr: Bäckerei, Bestellungen | navy | Block von rechts, F-Ball, Würfel kippt nach unten |
+| B `b-reinigung.js` | Di: Reinigungsfirma, Ausfall | mist | Würfel dreht zur Seite, Block von links, F-Ball |
+| C `c-kosmetik.js` | Mi: Kosmetikerin, Mailbox | dark | F-Ball, Block von unten, Zoom ins Schmuckwort |
 
 ## A Bäckerei
 1. „Bäckerei: Tortenbestellung im WhatsApp, Backstube weiß nichts.“ Handy fährt von rechts herein, Kundin tippt (Punkte), zwei Nachrichten poppen auf; Backstube-Karte kommt von links, bleibt leer, Fragezeichen wackelt.
@@ -33,3 +33,11 @@ Technik: neue Engine `skill/flowkraft-motion-skill/engine/dynamic.html` + `dynam
 4. „Am Abend wartet eine Rückrufliste, Terminwünsche ganz vorne.“ Liste sortiert sich: Terminwünsche rutschen nach oben, Finger tippt den ersten Rückruf. Schluss mit Logo.
 
 Offen für Daniel: Länge 30–32 s (durch die Lesezeit-Regel), gefällt die Richtung, welche Übergänge bleiben.
+
+## Block-Übergänge (28.12.2026, zweite Fassung)
+
+Daniel: „kannst du in diesen reels auch übergänge blockartig einbauen. zum Beispiel ist slide 1 ein block der in 3d block slided und slide 2 öffnet“, Vorbild ajith_io („EVERY FRAME ON PURPOSE“).
+
+- `TR.cube(A, B, t, 'y'|'x', dir)`: Würfel. Takt 1 und Takt 2 sind zwei Seiten eines 3D-Blocks, der Block zoomt kurz heraus und dreht zur Seite (`y`) oder kippt nach unten (`x`). Die abgewandte Seite wird dunkler (in mist nur leicht).
+- `TR.block(A, B, t, 'right'|'left'|'bottom'|'top')`: Takt 2 fährt als Fläche mit runden Ecken leicht gedreht über Takt 1, wird bildfüllend und eckig, erst dann öffnet sich der Inhalt.
+- `TR.zoomWord(A, B, t, wort)`: Die Kamera fährt ins Schmuckwort, dahinter öffnet sich der nächste Takt (wie „ON PURPOSE“ → „OSE.“ im Vorbild).

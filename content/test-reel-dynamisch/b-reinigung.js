@@ -31,9 +31,9 @@ window.REEL = {
       enter(A(c), 3.6 + i * .35, 'right', {dist: 600, d: .7});
     });
     // ---------- Takt 2: Folge (Blatt von unten) ----------
-    const ts = 6.0, B2 = beat(ts, 13.3, {sheet: true}), n2 = B2.n;
-    TR.sheet(B1, B2, ts);
-    const s2 = ts + .7;
+    const ts = 6.0, B2 = beat(ts, 13.3), n2 = B2.n;
+    TR.cube(B1, B2, ts, 'y', 1); B1.t1 = ts + 1.05;   // Würfel dreht zur Seite
+    const s2 = ts + 1.1;
     const t2 = words(n2, [{t: 'Du telefonierst herum, bis jemand', st: 'b'}, {t: 'zusagt.', st: 'sc'}], {t0: s2});
     const cnt = box(n2, 88, 640, null, null, `<div class="chip" style="background:rgba(23,50,77,.08);color:${TH.ink};font-size:30px;padding:14px 26px">${ic('phone', 30, TH.ink, 2)}Anrufe <b class="n" style="min-width:24px">0</b></div>`);
     enter(A(cnt), s2 + .6, 'left', {dist: 500, d: .6});
@@ -56,9 +56,9 @@ window.REEL = {
     upd(t => { const k = calls.filter(c => t >= c + .1).length; cnt.querySelector('.n').textContent = k; });
     finger(n2, [{t: calls[0] - .6, x: 878, y: 955}, {t: calls[0], x: 878, y: 955, tap: true}, {t: calls[1], x: 878, y: 1111, tap: true}, {t: calls[2], x: 878, y: 1267, tap: true, out: calls[2] + 1}]);
     // ---------- Takt 3: Lösung (Zoom durch) ----------
-    const tp = 12.9, B3 = beat(tp + .2, 19.8), n3 = B3.n;
-    TR.push(B2, B3, tp);
-    const s3 = tp + .55;
+    const tp = 12.9, B3 = beat(tp, 19.8), n3 = B3.n;
+    TR.block(B2, B3, tp, 'left'); B2.t1 = tp + .9;   // Block fährt von links herein
+    const s3 = tp + .95;
     const t3 = words(n3, [{t: 'KI schlägt Ersatz vor, du', st: 'b'}, {t: 'entscheidest.', st: 'sc'}], {t0: s3});
     const flow = [['chat', 'Ausfall', 'left', 180], [null, '', 'scale', 540], ['calendar', 'Einsatzplan', 'right', 900]];
     const fy = 760;
