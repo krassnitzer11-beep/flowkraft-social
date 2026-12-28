@@ -6,6 +6,6 @@ window.POST = {
   name: 'kw53-do-objektfotos', theme: 'dark', clean: true,
   slides: [
     { layout: 'bottom', outline: 'Hausmeisterdienst:', title: 'Nachweis gefragt, Foto irgendwo im', script: 'Chat.',
-      chips: ['Foto', 'Objekt', 'Datum', 'Anlass'], scene: 'dochub' },
+      chips: ['Foto', 'Objekt', 'Datum', 'Anlass'], scene: 'dochub', props: { photo: true } },   // Prüfer 28.12.: Handyfoto statt Textblatt
   ],
 };

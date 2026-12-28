@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Baut die Freigabeseite der Woche und lädt sie hoch. Link landet in out/KWnn/freigabe-link.txt.
 
-  python3 tools/woche/freigabe.py content/KW48 [--lokal]
+  python3 tools/woche/freigabe.py content/KW48 [--lokal] [--gleicher-link]   (--gleicher-link: nach einer Nachbesserung derselbe Link wie in freigabe-link.txt)
 
 Jeder Post hat „Freigeben“ / „Nicht posten“. Ein Klick ruft den Make-Webhook MAKE_APPROVE_URL auf:
   ?id=<Zernio-ID>&zeit=<YYYY-MM-DDTHH:MM:SS>&aktion=ok|stop
@@ -22,7 +22,8 @@ def netlify_deploy(f, kw):
     """Lädt die Seite zu Netlify (NETLIFY_TOKEN, NETLIFY_SITE_ID). Pfad mit Zufallsteil: nicht erratbar, nicht in Suchmaschinen."""
     tok, site = os.environ.get("NETLIFY_TOKEN"), os.environ.get("NETLIFY_SITE_ID")
     if not (tok and site): sys.exit("NETLIFY_TOKEN oder NETLIFY_SITE_ID fehlt.")
-    slug = f"kw{kw}-{secrets.token_urlsafe(9)}"; buf = io.BytesIO()
+    alt = (w / "freigabe-link.txt").read_text().strip().rstrip("/").rsplit("/", 1)[-1] if "--gleicher-link" in sys.argv and (w / "freigabe-link.txt").exists() else ""
+    slug = alt if alt.startswith(f"kw{kw}-") else f"kw{kw}-{secrets.token_urlsafe(9)}"; buf = io.BytesIO()   # --gleicher-link (28.12.2026): Nachbesserung unter dem Link aus der Montags-Mail
     with zipfile.ZipFile(buf, "w", zipfile.ZIP_DEFLATED) as z:
         z.writestr(f"{slug}/index.html", f.read_text()); z.writestr("robots.txt", "User-agent: *\nDisallow: /\n")
         z.writestr("index.html", "<!doctype html><meta name=robots content=noindex><title>flowkraft</title>")

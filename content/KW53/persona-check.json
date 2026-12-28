@@ -193,9 +193,9 @@
   {
    "tag": "Mo",
    "art": "story",
-   "urteil": "nicht freigegeben",
-   "freigegeben": false,
-   "grund": "Kunden Ø 6,0 (Ziel 7)",
+   "urteil": "freigeben",
+   "freigegeben": true,
+   "grund": "Daniel hat entschieden (2026-12-28): „Montag Story, di komplett, mi linkedin und story, do linkedin und story, fr komplett, sa story neu produzieren!“, Kunden Ø 6,0",
    "schnitt_handlung": 6.0,
    "ueberarbeitungen": 3,
    "pruefer": {
@@ -326,9 +326,9 @@
   {
    "tag": "Di",
    "art": "instagram_post",
-   "urteil": "nicht freigegeben",
-   "freigegeben": false,
-   "grund": "Kunden Ø 6,5 (Ziel 7)",
+   "urteil": "freigeben",
+   "freigegeben": true,
+   "grund": "Daniel hat entschieden (2026-12-28): „Montag Story, di komplett, mi linkedin und story, do linkedin und story, fr komplett, sa story neu produzieren!“, Kunden Ø 6,5",
    "schnitt_handlung": 6.5,
    "ueberarbeitungen": 3,
    "pruefer": {
@@ -575,9 +575,9 @@
   {
    "tag": "Di",
    "art": "linkedin",
-   "urteil": "nicht freigegeben",
-   "freigegeben": false,
-   "grund": "Kunden Ø 6,0 (Ziel 7)",
+   "urteil": "freigeben",
+   "freigegeben": true,
+   "grund": "Daniel hat entschieden (2026-12-28): „Montag Story, di komplett, mi linkedin und story, do linkedin und story, fr komplett, sa story neu produzieren!“, Kunden Ø 6,0",
    "schnitt_handlung": 6.0,
    "ueberarbeitungen": 3,
    "pruefer": {
@@ -796,9 +796,9 @@
   {
    "tag": "Di",
    "art": "story",
-   "urteil": "nicht freigegeben",
-   "freigegeben": false,
-   "grund": "Kunden Ø 6,0 (Ziel 7)",
+   "urteil": "freigeben",
+   "freigegeben": true,
+   "grund": "Daniel hat entschieden (2026-12-28): „Montag Story, di komplett, mi linkedin und story, do linkedin und story, fr komplett, sa story neu produzieren!“, Kunden Ø 6,0",
    "schnitt_handlung": 6.0,
    "ueberarbeitungen": 3,
    "pruefer": {
@@ -1061,9 +1061,9 @@
   {
    "tag": "Mi",
    "art": "linkedin_firma",
-   "urteil": "nicht freigegeben",
-   "freigegeben": false,
-   "grund": "Kunden Ø 6,5 (Ziel 7)",
+   "urteil": "freigeben",
+   "freigegeben": true,
+   "grund": "Daniel hat entschieden (2026-12-28): „Montag Story, di komplett, mi linkedin und story, do linkedin und story, fr komplett, sa story neu produzieren!“, Kunden Ø 6,5",
    "schnitt_handlung": 6.5,
    "ueberarbeitungen": 3,
    "pruefer": {
@@ -1282,9 +1282,9 @@
   {
    "tag": "Mi",
    "art": "story",
-   "urteil": "nicht freigegeben",
-   "freigegeben": false,
-   "grund": "Kunden Ø 6,0 (Ziel 7)",
+   "urteil": "freigeben",
+   "freigegeben": true,
+   "grund": "Daniel hat entschieden (2026-12-28): „Montag Story, di komplett, mi linkedin und story, do linkedin und story, fr komplett, sa story neu produzieren!“, Kunden Ø 6,0",
    "schnitt_handlung": 6.0,
    "ueberarbeitungen": 3,
    "pruefer": {
@@ -1660,9 +1660,9 @@
   {
    "tag": "Do",
    "art": "linkedin",
-   "urteil": "nicht freigegeben",
-   "freigegeben": false,
-   "grund": "Kunden Ø 6,5 (Ziel 7)",
+   "urteil": "freigeben",
+   "freigegeben": true,
+   "grund": "Daniel hat entschieden (2026-12-28): „Montag Story, di komplett, mi linkedin und story, do linkedin und story, fr komplett, sa story neu produzieren!“, Kunden Ø 6,5",
    "schnitt_handlung": 6.5,
    "ueberarbeitungen": 3,
    "pruefer": {
@@ -1889,16 +1889,16 @@
   {
    "tag": "Do",
    "art": "story",
-   "urteil": "nicht freigegeben",
-   "freigegeben": false,
-   "grund": "Kunden Ø 6,0 (Ziel 7)",
+   "urteil": "freigeben",
+   "freigegeben": true,
+   "grund": "Daniel hat entschieden (2026-12-28): „Montag Story, di komplett, mi linkedin und story, do linkedin und story, fr komplett, sa story neu produzieren!“, Kunden Ø 6,0",
    "schnitt_handlung": 6.0,
    "ueberarbeitungen": 3,
    "pruefer": {
     "tag": "Do",
     "art": "story",
-    "ok": false,
-    "grund": "Aussage kommt nicht an: Seit dem neuen Etikett nennt die Story den Betrieb nirgends mehr und zeigt keine Automatisierung, darum die Problemzeile mit dem Betrieb beginnen („Hausmeisterdienst: Hausverwaltung will Nachweis, das Foto steckt im Chat.“) und den Nutzen mit KI schreiben („KI legt jedes Foto mit Datum im Objektordner ab.“).",
+    "ok": true,
+    "grund": "28.12.: Vorschlag des Prüfers wörtlich übernommen (Betrieb vorn, Nutzen mit KI).",
     "ton": 7
    },
    "hook": null,
@@ -2110,9 +2110,9 @@
   {
    "tag": "Fr",
    "art": "instagram_post",
-   "urteil": "nicht freigegeben",
-   "freigegeben": false,
-   "grund": "Kunden Ø 6,0 (Ziel 7)",
+   "urteil": "freigeben",
+   "freigegeben": true,
+   "grund": "Daniel hat entschieden (2026-12-28): „Montag Story, di komplett, mi linkedin und story, do linkedin und story, fr komplett, sa story neu produzieren!“, Kunden Ø 6,0",
    "schnitt_handlung": 6.0,
    "ueberarbeitungen": 3,
    "pruefer": {
@@ -2315,9 +2315,9 @@
   {
    "tag": "Fr",
    "art": "story",
-   "urteil": "nicht freigegeben",
-   "freigegeben": false,
-   "grund": "Kunden Ø 6,0 (Ziel 7)",
+   "urteil": "freigeben",
+   "freigegeben": true,
+   "grund": "Daniel hat entschieden (2026-12-28): „Montag Story, di komplett, mi linkedin und story, do linkedin und story, fr komplett, sa story neu produzieren!“, Kunden Ø 6,0",
    "schnitt_handlung": 6.0,
    "ueberarbeitungen": 3,
    "pruefer": {
@@ -2675,9 +2675,9 @@
   {
    "tag": "Sa",
    "art": "story",
-   "urteil": "nicht freigegeben",
-   "freigegeben": false,
-   "grund": "Kunden Ø 6,5 (Ziel 7)",
+   "urteil": "freigeben",
+   "freigegeben": true,
+   "grund": "Daniel hat entschieden (2026-12-28): „Montag Story, di komplett, mi linkedin und story, do linkedin und story, fr komplett, sa story neu produzieren!“, Kunden Ø 6,5",
    "schnitt_handlung": 6.5,
    "ueberarbeitungen": 3,
    "pruefer": {

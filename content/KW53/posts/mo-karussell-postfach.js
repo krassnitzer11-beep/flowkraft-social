@@ -18,8 +18,8 @@ window.POST = {
       p: 'Einmal für dein Postfach eingerichtet. Raus geht nichts ohne dich.', scene: 'mailscan', props: { tag: 'Reklamation', scans: 1 } },
     { layout: 'stack', num: '02', size: 100, dy: 70, title: 'Sie ordnet Kunde und Kennzeichen zu, ein Satz pro', script: 'Mail.',
       p: 'Fehlt das Kennzeichen, bleibt das Feld leer.', scene: 'extract', props: { fields: ['Kunde', 'Kennzeichen', 'Anliegen'], file: 'Liste' } },
-    { layout: 'bottom', num: '03', size: 100, dy: -110, sceneScale: .78, title: 'Alles landet auf einer Liste, das Dringende ganz', script: 'oben.',
-      scene: 'faecher', props: { trays: ['Dringend', 'Termine', 'Werbung'], hot: 0, inbox: 'Postfach' } },
+    { layout: 'bottom', num: '03', size: 100, dy: -330, title: 'Alles landet auf einer Liste, das Dringende ganz', script: 'oben.',
+      scene: 'ranking', props: { title: 'Deine Liste', right: 'heute zuerst', bars: [96, 62, 28], labels: ['Reklamation', 'Termine', 'Werbung'] } },   // Prüfer 28.12.: statt Fächer (wie KW 52) die Liste mit dem Dringenden oben, kein leerer Postfach-Kasten
     { layout: 'top', size: 92, dy: 120, title: 'Beim ersten Kaffee steht fest, was zuerst kommt. Du arbeitest eine Liste ab statt einen', script: 'Stapel.',
       scene: 'beforeafter', props: { before: ['Mails sortieren', 'Reklamation suchen', 'Kunden zuordnen'], rightTitle: 'Nachher: Liste abarbeiten' } },
     { layout: 'center', middle: true, title: 'Wie viel Vormittag kostet dich dein', script: 'Postfach?',

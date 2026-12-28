@@ -6,7 +6,7 @@ Alle Posts Mo bis Sa um 18:00 Wien. Jeder Feed-Post endet mit dem KI-ROI-Check: 
 
 Zahlen: Mi „Rund 60 % der Unternehmen in Österreich haben keine Angestellten“ (WKO, Factsheet Ein-Personen-Unternehmen 2026, nur für Österreich, nur im Karussell). Sa nur die gekennzeichnete Beispielrechnung aus dem Recherche-Nachtrag (2 Lieferscheine × 60 € × 12 Monate = 1.440 € im Jahr, Annahmen sichtbar). Sonst keine Zahlen, keine Preise, keine Kundenstimmen, keine Datenschutz- oder Rechtsaussagen. Di, Do und LinkedIn ohne Austriazismen (Katrin). Runde 2: Di, Fr, Sa mit neuen Themen nach Prüfer, Do mit realistischer WhatsApp-Voraussetzung (eigene Firmennummer über die WhatsApp-Business-Plattform). Runde 3: Fr neu (Friseursalon, Gutschein-Anfragen), Di ohne Gesundheitsdaten (Ausfall statt Krankmeldung), Mo, Do, Sa geschärft, Mi-Karussell unverändert. Runde 4: Fr neu (Bäckerei-Konditorei, Bestellungen für Feiern), Technik-Voraussetzungen aus Captions und LinkedIn gestrichen oder alltagsnah als Halbsatz, LinkedIn mit Lage und Nutzen im ersten Satz, Story-Etiketten nennen das Problem statt der Branche; Mi- und Sa-Post unverändert.
 
-Szenen der Woche (jede nur einmal): Mo `chaos`, `mailscan`, `extract`, `faecher`, `beforeafter`; Di `calendar`, `team`, `flowpanel`; Mi `pin`, `clock`, `pflichtliste`, `zuerst`, `folders`, `feierabend`; Do `dochub`; Fr `datenweg`, `retype`, `roiform`; Sa `yeargrid`; dazu `none` für Textslides. Storys nutzen die Szene ihres eigenen Tagesposts.
+Szenen der Woche (jede nur einmal): Mo `chaos`, `mailscan`, `extract`, `ranking`, `beforeafter`; Di `calendar`, `team`, `flowpanel`; Mi `pin`, `clock`, `pflichtliste`, `zuerst`, `folders`, `feierabend`; Do `dochub`; Fr `datenweg`, `retype`, `roiform`; Sa `yeargrid`; dazu `none` für Textslides. Storys nutzen die Szene ihres eigenen Tagesposts.
 
 ---
 
@@ -25,7 +25,7 @@ B hat Wolfgang gewählt: Die verpasste Reklamation ist der Schmerz, den er kennt
 2. Problem und Folge. title „Nach dem Betriebsurlaub sortierst du den ganzen“, script „Vormittag.“, p „Im Postfach: Terminanfragen, Lieferantenangebote, Werbung, irgendwo die Reklamation.“ (Szene `none`, Text mittig. Animation: Die Begriffe im Fließtext tippen sich nacheinander ein, „Vormittag.“ schreibt sich zuletzt.)
 3. num „01“, title „Die KI liest jede Mail und erkennt die“, script „Reklamation.“, p „Einmal für dein Postfach eingerichtet. Raus geht nichts ohne dich.“ (Szene `mailscan` mit tag „Reklamation“, `scans: 1`. Animation: Ein Umschlag kommt an, der Scan läuft darüber, das Schild „Reklamation“ setzt sich.)
 4. num „02“, title „Sie ordnet Kunde und Kennzeichen zu, ein Satz pro“, script „Mail.“, p „Fehlt das Kennzeichen, bleibt das Feld leer.“ (Szene `extract` mit fields „Kunde“, „Kennzeichen“, „Anliegen“, file „Liste“. Animation: Der Scan liest die Mail, drei Felder füllen sich nacheinander, der Dateiname tippt sich.)
-5. num „03“, title „Alles landet auf einer Liste, das Dringende ganz“, script „oben.“ (Szene `faecher` mit trays „Dringend“, „Termine“, „Werbung“, `hot: 0`, inbox „Postfach“. Animation: Drei Mails fliegen in die drei Fächer, das Fach „Dringend“ hebt sich und leuchtet.)
+5. num „03“, title „Alles landet auf einer Liste, das Dringende ganz“, script „oben.“ (Szene `ranking` mit title „Deine Liste“, right „heute zuerst“, labels „Reklamation“, „Termine“, „Werbung“. Animation: Drei Balken wachsen, die Reklamation steht oben. Geändert 28.12. nach dem Prüfer: statt `faecher` wie in KW 52, ohne leeren Postfach-Kasten.)
 6. Ergebnis. title „Beim ersten Kaffee steht fest, was zuerst kommt. Du arbeitest eine Liste ab statt einen“, script „Stapel.“ (Szene `beforeafter` mit before „Mails sortieren“, „Reklamation suchen“, „Kunden zuordnen“, rightTitle „Nachher: Liste abarbeiten“. Animation: Die drei Aufgaben links werden nacheinander gestrichen, rechts erscheint die Liste.)
 7. Nächster Schritt. title „Wie viel Vormittag kostet dich dein“, script „Postfach?“, p „Der KI-ROI-Check rechnet mit deinen Zahlen.“, cta_instagram „Kommentiere ROI“, cta „KI-ROI-Check auf flowkraft.at“ (Szene `none`, Text mittig, Logo und Etikett oben. Animation: Die Frage baut sich auf, dann kommt der Button.)
 
@@ -252,8 +252,8 @@ Was die Suche nach Fotos dein Büro kostet, rechnet der KI-ROI-Check. Den Link f
 
 **Story:**
 - Etikett: Nachweis fürs Büro
-- Problem: Hausverwaltung will Nachweis. Dein Büro sucht das Foto im Chat.
-- Nutzen: Dein Büro findet das Foto mit Datum im Objektordner.
+- Problem: Hausmeisterdienst: Hausverwaltung will Nachweis, das Foto steckt im Chat.
+- Nutzen: KI legt jedes Foto mit Datum im Objektordner ab.
 
 ---
 

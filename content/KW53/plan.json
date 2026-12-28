@@ -60,7 +60,8 @@
     "typ": "video",
     "quelle": "Di",
     "texte": "Di 29.12."
-   }
+   },
+   "flug": "posts/di-flug-ausfall.js"
   },
   {
    "tag": "Mi",
@@ -151,7 +152,8 @@
     "nutzen": "Die Backstube hat jeden Morgen die vollständige Liste für den Tag, und du schreibst abends nichts mehr zusammen."
    },
    "szene_vorschlag": "navy: freie Szenen der Woche (z. B. datenweg, waechter, ranking, sterne, waage, calculator, hourglass), Nutzen als Textstation ohne Szene; ruhiger Neujahrs-Ton",
-   "linkedin": null
+   "linkedin": null,
+   "flug": "posts/fr-flug-bestellungen.js"
   },
   {
    "tag": "Sa",

@@ -18,7 +18,8 @@ Kein leeres Lob. Jeder Einwand mit Regel, Beleg und konkretem Vorschlag.
 **Persona-Urteil übernehmen:** Lies `content/KWnn/persona-check.json`. „nicht freigegeben“ = rot und nicht produziert. Du prüfst trotzdem unabhängig nach deinen Kriterien; ein freigegebenes Persona-Urteil macht einen Regelverstoß nicht grün.
 
 **Ampel für Daniel (Pflicht):** Zusätzlich `content/KWnn/ampel.json` schreiben, eine Zeile pro Post:
-`[{"tag": "Mo", "thema": "Terminmails", "ampel": "gruen|gelb|rot", "grund": "höchstens 8 Wörter, verständlich ohne Bericht", "punkte": [{"was": "Was genau nicht passt, ein Satz", "vorschlag": "Konkrete Änderung, ein Satz"}]}]`
+`[{"tag": "Mo", "thema": "Terminmails", "ampel": "gruen|gelb|rot", "grund": "höchstens 8 Wörter, verständlich ohne Bericht", "punkte": [{"art": "bild|info", "was": "Was genau nicht passt, ein Satz", "vorschlag": "Konkrete Änderung, ein Satz"}], "erledigt": ["Was nach deinem Vorschlag schon geändert wurde, ein Satz"]}]`
+`art: "bild"` = der Designer kann es in der Post-Datei ändern (Motiv, Überlappung, Wiederholung, Bild passt nicht zum Text); diese Punkte werden vor dem Rendern umgesetzt (WOCHE.md 8a), danach prüfst du nur diese Posts noch einmal und verschiebst Umgesetztes nach `erledigt`. `art: "info"` = Hinweis oder Entscheidung für Daniel (z. B. Story nicht frei). Die Ampel richtet sich nach dem Stand nach der Korrektur.
 - `punkte` nur bei gelb und rot, höchstens 3 pro Post. Daraus entsteht „Was nicht passt“ unten auf der Freigabeseite.
 - gruen = postbereit, gelb = kleiner Hinweis, rot = sollte so nicht raus. Leerer Grund nur bei gruen.
 - Daraus entstehen Mail und Übersicht der Freigabeseite. Keine Dateinamen, keine Regel-Nummern, kein Markdown im Grund.

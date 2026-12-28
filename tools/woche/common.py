@@ -170,7 +170,8 @@ def probleme_html(w, plan):
                      f"{'<br><span class=sub>Vorschlag: ' + H.escape(q['vorschlag'].replace('`', '')) + '</span>' if isinstance(q, dict) and q.get('vorschlag') else ''}</li>"
                      for q in x.get("punkte", []))
         items.append(f'<div class="prob" style="border-left:4px solid {c}"><b>{p["tag"]} · {FORMAT.get(p["format"], p["format"])}</b> '
-                     f'<span style="color:{c};font-weight:700">{lab}</span><p>{H.escape(x.get("grund", ""))}</p>{"<ul>" + pk + "</ul>" if pk else ""}</div>')
+                     f'<span style="color:{c};font-weight:700">{lab}</span><p>{H.escape(x.get("grund", ""))}</p>{"<ul>" + pk + "</ul>" if pk else ""}'
+                     + (f'<p style="color:#2e9e6a">Schon korrigiert: {H.escape(" ".join(x["erledigt"]))}</p>' if x.get("erledigt") else '') + '</div>')
     return "".join(items) or '<p>Alles grün, nichts offen.</p>'
 
 
@@ -282,6 +283,8 @@ def tag_feedback_html(w, plan, tag):
                      f'{"<br><span class=sub>Vorschlag: " + e(q["vorschlag"]) + "</span>" if isinstance(q, dict) and q.get("vorschlag") else ""}</li>'
                      for q in x.get("punkte", []))
         if pk: out.append(f'<p class="fb-h">Was nicht passt</p><ul class="fb-l">{pk}</ul>')
+        ek = "".join(f'<li>{e(s)}</li>' for s in x.get("erledigt", []))   # 28.12.2026: umgesetzte Prüfer-Vorschläge, das Bild zeigt schon die neue Fassung
+        if ek: out.append(f'<p class="fb-h" style="color:#2e9e6a">Schon korrigiert</p><ul class="fb-l">{ek}</ul>')
     f = w / "persona-check.json"
     posts = [p for p in json.loads(f.read_text(encoding="utf-8"))["posts"] if p["tag"] == tag] if f.exists() else []
     if posts: out.append('<p class="fb-h">Was die Kunden sagen</p>')

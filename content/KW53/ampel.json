@@ -1,28 +1,106 @@
 [
- {"tag": "Mo", "thema": "Werkstatt-Postfach nach dem Urlaub", "ampel": "gelb", "grund": "Gut, aber Bildfolge fast wie letzter Montag", "punkte": [
-  {"was": "Slide 1, 3 und 5 zeigen dieselben Motive in derselben Reihenfolge wie das Karussell vom letzten Montag (Mail-Stapel, Umschlag mit Scan, drei Fächer).", "vorschlag": "Für Slide 5 ein anderes Motiv nehmen, zum Beispiel die Liste mit dem Dringenden oben statt der drei Fächer."},
-  {"was": "Auf Slide 5 schwebt oben rechts ein leerer Kasten „Postfach“ ohne erkennbare Aufgabe.", "vorschlag": "Kasten weglassen oder Mails sichtbar aus ihm in die Fächer fliegen lassen."},
-  {"was": "Die Story des Tages ist nach 3 Überarbeitungen nicht frei (Kunden Ø 6,0) und geht nicht raus.", "vorschlag": "Montag ohne Story posten oder die Story nächste Woche neu schreiben."}
- ]},
- {"tag": "Di", "thema": "Reinigungsfirma: Ausfall um 6 Uhr", "ampel": "rot", "grund": "Text nach 3 Überarbeitungen nicht frei, Ø 6,5", "punkte": [
-  {"was": "Das Reel kam bei den Zielkunden nach 3 Überarbeitungen nur auf Ø 6,5 (Ziel 7) und wurde nicht produziert.", "vorschlag": "Thema in einer späteren Woche mit neuem Hook neu aufsetzen."},
-  {"was": "Auch der LinkedIn-Post (Ø 6,0) und die Story (Ø 6,0) sind nicht frei, LinkedIn privat hat am Dienstag damit nichts.", "vorschlag": "Dienstag diese Woche auslassen statt eine Notlösung zu posten."}
- ]},
- {"tag": "Mi", "thema": "Kosmetikerin: Mailbox während der Behandlung", "ampel": "gelb", "grund": "Postbereit, Firmenseite und Story nicht frei", "punkte": [
-  {"was": "Der Text für die LinkedIn-Firmenseite ist nach 3 Überarbeitungen nicht frei (Ø 6,5), die Firmenseite bekommt diese Woche keinen Post.", "vorschlag": "Firmenseite diese Woche auslassen oder den Text selbst kürzen und neu prüfen lassen."},
-  {"was": "Uhr, Kurznachricht an die Kundin, Ordner und Feierabend-Lampe kamen alle schon letzte Woche vor.", "vorschlag": "Ab nächster Woche diese vier Motive eine Weile ruhen lassen."},
-  {"was": "Die Story des Tages ist nicht frei (Ø 6,0).", "vorschlag": "Mittwoch ohne Story posten."}
- ]},
- {"tag": "Do", "thema": "Hausmeisterdienst: Fotonachweis im Chat", "ampel": "gelb", "grund": "Bild zeigt ein Textblatt statt ein Foto", "punkte": [
-  {"was": "Oben im Bild geht ein beschriebenes Blatt an den Agenten, im Text geht es aber um ein Handyfoto.", "vorschlag": "Das Blatt durch ein Foto-Symbol ersetzen (Bild mit Haus oder Kamera)."},
-  {"was": "Das Motiv (Dokument an den Agenten) lief letzte Woche schon im Dienstag-Reel und in einer Story.", "vorschlag": "Mit dem Foto-Symbol wirkt es neu, sonst ein anderes Motiv wählen."},
-  {"was": "LinkedIn privat (Ø 6,5) und die Story (Ø 6,0) sind nicht frei, LinkedIn bekommt am Donnerstag nichts.", "vorschlag": "Donnerstag nur Instagram und Facebook posten."}
- ]},
- {"tag": "Fr", "thema": "Bäckerei: Tortenbestellung per WhatsApp", "ampel": "rot", "grund": "Text nach 3 Überarbeitungen nicht frei, Ø 6,0", "punkte": [
-  {"was": "Das Reel kam bei den Zielkunden nach 3 Überarbeitungen nur auf Ø 6,0 (Ziel 7) und wurde nicht produziert.", "vorschlag": "Freitag (Neujahr) auslassen, das Thema später neu schreiben."},
-  {"was": "Die Story des Tages ist ebenfalls nicht frei (Ø 6,0).", "vorschlag": "Keine Story am Neujahrstag."}
- ]},
- {"tag": "Sa", "thema": "Installateur: Lieferschein nie verrechnet", "ampel": "gelb", "grund": "Bild postbereit, nur Story nicht frei", "punkte": [
-  {"was": "Die Story des Tages ist nach 3 Überarbeitungen nicht frei (Ø 6,5) und geht nicht raus.", "vorschlag": "Samstag nur mit dem Bild posten, das Bild selbst passt."}
- ]}
+ {
+  "tag": "Mo",
+  "thema": "Werkstatt-Postfach nach dem Urlaub",
+  "ampel": "gelb",
+  "grund": "Slide 5 neu, nur Story nicht frei",
+  "punkte": [
+   {
+    "was": "Die Story des Tages ist nach 3 Überarbeitungen nicht frei (Kunden Ø 6,0) und geht nicht raus.",
+    "vorschlag": "Montag ohne Story posten oder die Story nächste Woche neu schreiben.",
+    "art": "info"
+   }
+  ],
+  "erledigt": [
+   "Slide 5 zeigt statt der drei Fächer (wie letzten Montag) jetzt die Liste „Deine Liste“ mit der Reklamation oben; der leere Kasten „Postfach“ ist weg."
+  ]
+ },
+ {
+  "tag": "Di",
+  "thema": "Reinigungsfirma: Ausfall um 6 Uhr",
+  "ampel": "rot",
+  "grund": "Text nach 3 Überarbeitungen nicht frei, Ø 6,5",
+  "punkte": [
+   {
+    "was": "Das Reel kam bei den Zielkunden nach 3 Überarbeitungen nur auf Ø 6,5 (Ziel 7) und wurde nicht produziert.",
+    "vorschlag": "Thema in einer späteren Woche mit neuem Hook neu aufsetzen.",
+    "art": "info"
+   },
+   {
+    "was": "Auch der LinkedIn-Post (Ø 6,0) und die Story (Ø 6,0) sind nicht frei, LinkedIn privat hat am Dienstag damit nichts.",
+    "vorschlag": "Dienstag diese Woche auslassen statt eine Notlösung zu posten.",
+    "art": "info"
+   }
+  ]
+ },
+ {
+  "tag": "Mi",
+  "thema": "Kosmetikerin: Mailbox während der Behandlung",
+  "ampel": "gelb",
+  "grund": "Postbereit, Firmenseite und Story nicht frei",
+  "punkte": [
+   {
+    "was": "Der Text für die LinkedIn-Firmenseite ist nach 3 Überarbeitungen nicht frei (Ø 6,5), die Firmenseite bekommt diese Woche keinen Post.",
+    "vorschlag": "Firmenseite diese Woche auslassen oder den Text selbst kürzen und neu prüfen lassen.",
+    "art": "info"
+   },
+   {
+    "was": "Uhr, Kurznachricht an die Kundin, Ordner und Feierabend-Lampe kamen alle schon letzte Woche vor.",
+    "vorschlag": "Ab nächster Woche diese vier Motive eine Weile ruhen lassen.",
+    "art": "info"
+   },
+   {
+    "was": "Die Story des Tages ist nicht frei (Ø 6,0).",
+    "vorschlag": "Mittwoch ohne Story posten.",
+    "art": "info"
+   }
+  ]
+ },
+ {
+  "tag": "Do",
+  "thema": "Hausmeisterdienst: Fotonachweis im Chat",
+  "ampel": "gelb",
+  "grund": "Bild passt jetzt, LinkedIn und Story nicht frei",
+  "punkte": [
+   {
+    "was": "LinkedIn privat (Ø 6,5) und die Story (Ø 6,0) sind nicht frei, LinkedIn bekommt am Donnerstag nichts.",
+    "vorschlag": "Donnerstag nur Instagram und Facebook posten.",
+    "art": "info"
+   }
+  ],
+  "erledigt": [
+   "Das Textblatt ist durch ein Handyfoto (Haus mit Kamera-Ecke) ersetzt, das an den Agenten geht. Damit ist auch das Motiv neu gegenüber letzter Woche."
+  ]
+ },
+ {
+  "tag": "Fr",
+  "thema": "Bäckerei: Tortenbestellung per WhatsApp",
+  "ampel": "rot",
+  "grund": "Text nach 3 Überarbeitungen nicht frei, Ø 6,0",
+  "punkte": [
+   {
+    "was": "Das Reel kam bei den Zielkunden nach 3 Überarbeitungen nur auf Ø 6,0 (Ziel 7) und wurde nicht produziert.",
+    "vorschlag": "Freitag (Neujahr) auslassen, das Thema später neu schreiben.",
+    "art": "info"
+   },
+   {
+    "was": "Die Story des Tages ist ebenfalls nicht frei (Ø 6,0).",
+    "vorschlag": "Keine Story am Neujahrstag.",
+    "art": "info"
+   }
+  ]
+ },
+ {
+  "tag": "Sa",
+  "thema": "Installateur: Lieferschein nie verrechnet",
+  "ampel": "gelb",
+  "grund": "Bild postbereit, nur Story nicht frei",
+  "punkte": [
+   {
+    "was": "Die Story des Tages ist nach 3 Überarbeitungen nicht frei (Ø 6,5) und geht nicht raus.",
+    "vorschlag": "Samstag nur mit dem Bild posten, das Bild selbst passt.",
+    "art": "info"
+   }
+  ]
+ }
 ]

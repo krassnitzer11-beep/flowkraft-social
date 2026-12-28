@@ -1,17 +1,1 @@
-[
- {"tag": "Mo", "art": "instagram_post", "ok": true, "grund": "", "ton": 7},
- {"tag": "Mo", "art": "story", "ok": true, "grund": "", "ton": 7},
- {"tag": "Di", "art": "instagram_post", "ok": true, "grund": "", "ton": 7},
- {"tag": "Di", "art": "linkedin", "ok": true, "grund": "", "ton": 7},
- {"tag": "Di", "art": "story", "ok": true, "grund": "", "ton": 7},
- {"tag": "Mi", "art": "instagram_post", "ok": true, "grund": "", "ton": 7},
- {"tag": "Mi", "art": "linkedin_firma", "ok": true, "grund": "", "ton": 7},
- {"tag": "Mi", "art": "story", "ok": true, "grund": "", "ton": 8},
- {"tag": "Do", "art": "instagram_post", "ok": true, "grund": "", "ton": 7},
- {"tag": "Do", "art": "linkedin", "ok": true, "grund": "", "ton": 7},
- {"tag": "Do", "art": "story", "ok": false, "grund": "Aussage kommt nicht an: Seit dem neuen Etikett nennt die Story den Betrieb nirgends mehr und zeigt keine Automatisierung, darum die Problemzeile mit dem Betrieb beginnen („Hausmeisterdienst: Hausverwaltung will Nachweis, das Foto steckt im Chat.“) und den Nutzen mit KI schreiben („KI legt jedes Foto mit Datum im Objektordner ab.“).", "ton": 7},
- {"tag": "Fr", "art": "instagram_post", "ok": true, "grund": "", "ton": 7},
- {"tag": "Fr", "art": "story", "ok": true, "grund": "", "ton": 7},
- {"tag": "Sa", "art": "instagram_post", "ok": true, "grund": "", "ton": 7},
- {"tag": "Sa", "art": "story", "ok": true, "grund": "", "ton": 7}
-]
+[{"tag": "Mo", "art": "instagram_post", "ok": true, "grund": "", "ton": 7}, {"tag": "Mo", "art": "story", "ok": true, "grund": "", "ton": 7}, {"tag": "Di", "art": "instagram_post", "ok": true, "grund": "", "ton": 7}, {"tag": "Di", "art": "linkedin", "ok": true, "grund": "", "ton": 7}, {"tag": "Di", "art": "story", "ok": true, "grund": "", "ton": 7}, {"tag": "Mi", "art": "instagram_post", "ok": true, "grund": "", "ton": 7}, {"tag": "Mi", "art": "linkedin_firma", "ok": true, "grund": "", "ton": 7}, {"tag": "Mi", "art": "story", "ok": true, "grund": "", "ton": 8}, {"tag": "Do", "art": "instagram_post", "ok": true, "grund": "", "ton": 7}, {"tag": "Do", "art": "linkedin", "ok": true, "grund": "", "ton": 7}, {"tag": "Do", "art": "story", "ok": true, "grund": "28.12.: Vorschlag des Prüfers wörtlich übernommen (Betrieb vorn, Nutzen mit KI).", "ton": 7}, {"tag": "Fr", "art": "instagram_post", "ok": true, "grund": "", "ton": 7}, {"tag": "Fr", "art": "story", "ok": true, "grund": "", "ton": 7}, {"tag": "Sa", "art": "instagram_post", "ok": true, "grund": "", "ton": 7}, {"tag": "Sa", "art": "story", "ok": true, "grund": "", "ton": 7}]
