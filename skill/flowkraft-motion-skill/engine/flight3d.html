@@ -357,7 +357,10 @@ function buildSplit() {
       P.V = P.C.clone().add(new THREE.Vector3(0, 0, 1).applyQuaternion(G.root.quaternion).multiplyScalar(P.D));
       return; }
     P.side = side; P.D = P.group ? Math.max(wW / 1.25, 460) : P.kind === 'h' ? Math.max(wW / .9, hW / 1.1, 800) : P.kind === 'ht' ? Math.max(wW / 1.0, hW / 1.12, 800) : Math.max(wW / .8, hW / 1.0, 800);   // Szene füllt das Bild fast ganz   // Abstand beim besten Blick: Element füllt das Bild gut
-    const root = new THREE.Group(); P.root = root; root.rotation.y = P.kind === 'ht' ? -side * .2 : -side * .42;   // gemeinsame Station: flacher gedreht, wirkt gerader
+    const WELT = (params.get('tempo') || POST.tempo) === 'welt';   // Daniel 28.12.2026: „Texte und Elemente in die Welt eingebaut, nicht so gerade“
+    const root = new THREE.Group(); P.root = root;
+    if (WELT) { root.rotation.order = 'YXZ'; root.rotation.y = -side * .38; root.rotation.x = -.2; root.rotation.z = side * .03; }   // schräg in der Landschaft, oben leicht zurückgelehnt
+    else root.rotation.y = P.kind === 'ht' ? -side * .2 : -side * .42;   // gemeinsame Station: flacher gedreht, wirkt gerader
     P.C = new THREE.Vector3(side * (P.group ? 430 + (P.gk % 2) * 90 : 470), P.group ? [0, 180, -140, 160, -120, 150][P.S.i % 6] + (P.gk % 2 ? 60 : -40) : [0, 180, -140, 160, -120, 150][P.j % 6], zc); root.position.copy(P.C); scene.add(root);
     if (P.kind === 'ht') { root.add(fullPlane(P.S.tex.h, cx, cy, KS)); root.add(fullPlane(P.S.tex.t, cx, cy, KS)); } else root.add(fullPlane(P.S.tex[P.kind], cx, cy, KS));
     const cat = new THREE.Mesh(new THREE.PlaneGeometry(wW, hW), new THREE.ShadowMaterial({opacity: V === 'mist' ? .22 : .45})); cat.position.z = 1; cat.receiveShadow = true; root.add(cat);
@@ -365,6 +368,8 @@ function buildSplit() {
     const loc = (X, Y, z = 10) => new THREE.Vector3((X - cx) * KS, (cy - Y) * KS, z);
     P.loc = loc; P.world = (X, Y) => root.localToWorld(loc(X, Y));
     const n = new THREE.Vector3(0, 0, 1).applyQuaternion(root.quaternion); P.V = P.C.clone().add(n.multiplyScalar(P.D));
+    if (WELT) { const arc = a => n.clone().normalize().applyAxisAngle(new THREE.Vector3(0, 1, 0), a).multiplyScalar(P.D * 1.04);   // Bogen um die Station: schräg hinein, fast frontal hinaus
+      P.Vin = P.C.clone().add(arc(side * .36).multiplyScalar(1.14)).add(new THREE.Vector3(0, 90, 0)); P.Vout = P.C.clone().add(arc(-side * .14)).add(new THREE.Vector3(0, -30, 0)); }
     P.words = [];
     if (P.kind === 't' || P.kind === 'ht') P.S.L.words.forEach(w => {
       const f = w.script ? FONT.script : FONT.bold, mats = w.script ? [M.sfront, M.sside] : w.ol ? [M.glass, M.gside] : [M.front, M.side];
@@ -380,11 +385,17 @@ let TSs = [], SSs = [];
 function pathSplit() {
   const pts = [], idx = [], V0 = PARTS[0].V;
   pts.push(new THREE.Vector3(V0.x + 180, V0.y + 220, V0.z + 1800));
+  const WELT = (params.get('tempo') || POST.tempo) === 'welt';
+  if (WELT) {   // Daniel 28.12.2026: „mehr fliegen, bei den Stationen sanft“: Bogen um jede Station, dazwischen tief über die Lichtlinien
+    PARTS.forEach((P, j) => { idx.push(pts.length); pts.push(P.Vin.clone()); idx.push(pts.length); pts.push(P.Vout.clone());
+      if (j < PARTS.length - 1) { const A = P.Vout, N = PARTS[j + 1].Vin;
+        pts.push(new THREE.Vector3(A.x * .45 + N.x * .1, (j % 2 ? 420 : -380), A.z * .7 + N.z * .3), new THREE.Vector3(A.x * .1 + N.x * .45, (j % 2 ? -200 : 300), A.z * .3 + N.z * .7)); } });
+  } else
   PARTS.forEach((P, j) => { if (P.group && P.gk === 0) pts.push(P.V.clone().add(new THREE.Vector3(-650, 0, 420)));   // Panel: von links einfahren
     idx.push(pts.length); pts.push(P.V.clone());
     if (P.group && P.gk === P.G.n - 1) pts.push(P.V.clone().add(new THREE.Vector3(600, 0, -150)));   // rechts ausfahren
     if (j < PARTS.length - 1 && !(PARTS[j + 1].group && PARTS[j + 1].gk === 0)) { const N = PARTS[j + 1].V, g = PARTS[j + 1].group && PARTS[j + 1].gk > 0; pts.push(new THREE.Vector3((P.V.x + N.x) / 2 - P.side * (g ? 30 : 120), g ? (P.V.y + N.y) / 2 : (j % 2 ? 560 : -420), (P.V.z + N.z) / 2)); } });   // zwischen den Stationen: abwechselnd tief über die Hügel und hoch hinauf
-  const E = PARTS[PARTS.length - 1].V; pts.push(new THREE.Vector3(E.x, E.y + 40, E.z - 900));
+  const E = WELT ? PARTS[PARTS.length - 1].Vout : PARTS[PARTS.length - 1].V; pts.push(new THREE.Vector3(E.x, E.y + 40, E.z - 900));
   curve = new THREE.CatmullRomCurve3(pts, false, 'centripetal', .5);
   { // Bahn glätten: keine harten Kurven (gleitender Mittelwert über ~900 Einheiten), Stationen bleiben erhalten
     const M = 1600, raw = curve.getSpacedPoints(M), seg = curve.getLength() / M, R = Math.round(450 / seg), out = [];
@@ -405,6 +416,31 @@ function pathSplit() {
       const d = g ? clamp(ds / 420, .9, 1.6) : clamp(ds / 1000, 1.8, 2.5); keys.push({t: keys[keys.length - 1].t + d, s: SH[j], v: VA}); }
     keys.push({t: keys[keys.length - 1].t + .9, s: SH[SH.length - 1] + VA * .9, v: VA});
     const SLOW = +(params.get('slow') || POST.slow || 2);   // 1,6 × 1,25 (Daniel, 22.12.2026: 25 % langsamer) keys.forEach(k => { k.t *= SLOW; k.v /= SLOW; });
+  } else if (WELT) {
+    // An der Station: langsamer Bogen von SHin bis SHout (nie Stillstand). Dazwischen schneller, langer Flug.
+    // v(u) = v0 + (v1 − v0)(u − sin 2πu / 2π) + A sin²(πu): gleiche Geschwindigkeit und Beschleunigung null an jeder Naht.
+    const woerter = P => { const sl = POST.slides[P.S.i] || {};
+      return ['outline', 'title', 'script', 'p', 'cta', 'cta_instagram'].map(k => sl[k] || '').join(' ').split(/\s+/).filter(Boolean).length; };
+    const SLOW = +(params.get('slow') || POST.slow || 1.25);
+    const halt = P => Math.max(clamp(1.2 + .38 * woerter(P), 3, 7.5) * SLOW, (P.b - P.a) + 2.2);
+    const SI = PARTS.map((P, j) => SH[2 * j]), SO = PARTS.map((P, j) => SH[2 * j + 1]);
+    const VS = PARTS.map((P, j) => (SO[j] - SI[j]) / halt(P));
+    const segs = []; let t0 = 0;
+    PARTS.forEach((P, j) => {
+      if (j) { const D = SI[j] - SO[j - 1], d = clamp(D / 1500, 1.7, 2.6), v0 = VS[j - 1], v1 = VS[j]; segs.push({t0, d, s0: SO[j - 1], v0, v1, A: 2 * (D - d * (v0 + v1) / 2) / d}); t0 += d; }
+      segs.push({t0, d: halt(P), s0: SI[j], v0: VS[j], v1: VS[j], A: 0}); t0 += halt(P); });
+    const sOf = (g, td) => { const u = td / g.d; return g.s0 + g.v0 * td + (g.v1 - g.v0) * g.d * (u * u / 2 + (Math.cos(2 * Math.PI * u) - 1) / (4 * Math.PI * Math.PI)) + g.A * g.d * (u / 2 - Math.sin(2 * Math.PI * u) / (4 * Math.PI)); };
+    TSs = []; SSs = [];
+    segs.forEach(g => { for (let q = 0; q < 120 * g.d; q++) { const td = q / 120; TSs.push(g.t0 + td); SSs.push(sOf(g, td)); } });
+    const GL = segs[segs.length - 1]; TSs.push(GL.t0 + GL.d); SSs.push(sOf(GL, GL.d));
+    TS = TSs; SSv = SSs;
+    const tAt = x => { let lo = 0, hi = SSs.length - 1; while (hi - lo > 1) { const m = (lo + hi) >> 1; if (SSs[m] < x) lo = m; else hi = m; } return TSs[lo]; };
+    SH = PARTS.map((P, j) => (SI[j] + SO[j]) / 2);   // Blick-Gewichte der Kamera: Mitte des Bogens
+    PARTS.forEach((P, j) => { P.tView = tAt(SI[j]); P.rs = j ? P.tView - 2.0 : P.tView - .2; });   // die Station baut sich schon im Anflug auf: sie steht in der Welt, bevor die Drohne ankommt
+    ST.forEach(S => { S.R = S.runs.flatMap(r => r.parts); });
+    STOPS3 = []; PARTS.forEach(P => P.stops.forEach(st => STOPS3.push({t: P.rs + (st.t - P.a), p: P.world(st.x, st.y), P})));
+    STOPS3.sort((x, y) => x.t - y.t);
+    T = Math.round((GL.t0 + GL.d) * FPS) / FPS; window.T = T; return;
   } else if ((params.get('tempo') || POST.tempo) === 'gleiten') {
     // Daniel 28.12.2026: „flüssig fliegen, ohne Ruckeln, schnell zwischen den Stationen und flüssig und langsam bei der Station“.
     // An der Station gleitet die Drohne langsam weiter (nie Stillstand), dazwischen ein schneller Zug. Geschwindigkeit v = VH + A·sin²(πu):

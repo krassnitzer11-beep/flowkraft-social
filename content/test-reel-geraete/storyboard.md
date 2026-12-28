@@ -90,3 +90,9 @@ Daniel: „gleich viel Text wie im Karussell … sonst nimm ein anderes Karussel
 ### Änderung 28.12.2026 (Daniel: „nicht nur Tablet und Handy, auch normale Icons wie bisher“)
 
 Geräte nur noch an Station 1 (Mailbox), 4 (Eckdaten) und 6 (Rückrufliste). Die anderen Stationen zeigen die Icon-Szenen des Karussells: 2 Uhr, 3 Österreich-Pin mit Person, 5 Mailbox → Kundin mit „Dein Anruf ist angekommen“, 7 Feierabend (Lampe, Uhr, Schalter), 8 Knopf „Kommentiere ROI“.
+
+### Fassung 3 (28.12.2026, Daniel: „hat nichts mit einem Drohnenflug zu tun. Mehr fliegen, bei den Stationen sanft. Texte und Elemente in die Welt eingebaut, nicht so gerade“)
+
+- Flug `tempo: 'welt'`: zwischen den Stationen 1,7–2,6 s tief über die Lichtlinien, mit Kurven und Neigung. An jeder Station fliegt die Drohne einen langsamen Bogen um die Station (schräg hinein, fast frontal hinaus), nie Stillstand. Tempowechsel ohne Ruck.
+- Jede Station steht schräg in der Landschaft (gedreht und oben leicht zurückgelehnt) und baut sich schon im Anflug auf.
+- Gilt die Regel vom 21.12. („gerade, nicht schief“) für diesen Testflug nicht mehr? Daniel entscheidet nach dem Testvideo.

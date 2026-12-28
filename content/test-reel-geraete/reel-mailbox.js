@@ -9,7 +9,7 @@ const I_NAME = '<rect x="2.5" y="5" width="19" height="14" rx="2.5"/><circle cx=
 const I_ANLIEGEN = '<path d="M4 5.5h16a1.5 1.5 0 0 1 1.5 1.5v9a1.5 1.5 0 0 1-1.5 1.5H10l-4.5 3.5v-3.5H4A1.5 1.5 0 0 1 2.5 16V7A1.5 1.5 0 0 1 4 5.5Z"/><path d="M7 10h10M7 13.5h6"/>';
 const I_RUECKRUF = '<path d="M5 3.5h3l1.5 4-2 1.3a11 11 0 0 0 5.2 5.2l1.3-2 4 1.5v3a2 2 0 0 1-2 2A16 16 0 0 1 3 5.5a2 2 0 0 1 2-2Z"/><path d="M15 3.5a5.5 5.5 0 0 1 5.5 5.5"/><path d="m18 3 -3 .5.5 3"/>';
 window.POST = {
-  name: 'test-mailbox', theme: 'navy', label: 'HALTUNG', tempo: 'gleiten', together: true,
+  name: 'test-mailbox', theme: 'navy', label: 'HALTUNG', tempo: 'welt', together: true,
   slides: [
     { hook: true, first: 'text', layout: 'top', pack: 200, size: 104, outline: 'Kosmetikerin behandelt,', title: 'Kundinnen sprechen auf die', script: 'Mailbox.',
       scene: 'studio', props: { step: 'mailbox' }, dy: 420 },
