@@ -25,6 +25,16 @@ if "--behalten" in sys.argv and (out / "drafts.json").exists():
         if st == 200 and (r.get("post", r)).get("status") == "scheduled":
             KEEP[(x["tag"], x["kanal"], x.get("typ", ""))] = {**x, "eingeplant": True}
     print(len(KEEP), "schon eingeplante Posts bleiben stehen")
+# --alte-behalten Mi Sa (28.12.2026): bei einer Nachproduktion einzelner Tage bleiben die Entwürfe der genannten Tage
+# aus dem letzten drafts.json unverändert (nicht neu hochgeladen, nicht doppelt angelegt), solange sie in Zernio noch existieren
+if "--alte-behalten" in sys.argv and (out / "drafts.json").exists():
+    i = sys.argv.index("--alte-behalten"); tage = [x for x in sys.argv[i + 1:] if not x.startswith("--")]
+    for x in json.loads((out / "drafts.json").read_text()):
+        if x.get("tag") not in tage or not x.get("id"): continue
+        st, r = call("GET", f"/posts/{x['id']}")
+        if st == 200 and (r.get("post", r)).get("status") in ("draft", "scheduled"):
+            KEEP[(x["tag"], x["kanal"], x.get("typ", ""))] = x
+    print(len(KEEP), "Entwürfe der Tage", " ".join(tage), "bleiben stehen")
 def up(p):
     if p not in URL: URL[p] = upload(p); print("  hochgeladen", Path(p).name)
     return URL[p]
@@ -130,6 +140,9 @@ for p in plan["posts"]:
     if not fl: continue
     VG[p["tag"]] = [v for v in VG.get(p["tag"], []) if not v.get("drohne")] + [{"drohne": True, "titel": "Drohnen-Reel (zusätzlich)", "url": up(fl),
         "text": "Gleiche Texte wie das Slide-Reel, als Drohnenflug. Nur zum Ansehen, kein Entwurf in Zernio. Willst du lieber dieses posten, sag Bescheid."}]
+for k, x in KEEP.items():   # behaltene Einträge von Tagen, die diesmal nicht produziert wurden
+    if x not in res: res.append(x)
+res.sort(key=lambda x: (x.get("zeit", ""), x.get("tag", "")))
 if VG: vf.write_text(json.dumps(VG, indent=1, ensure_ascii=False))
 (out / "drafts.json").write_text(json.dumps(res, indent=1, ensure_ascii=False))
 (w / "drafts.json").write_text(json.dumps(res, indent=1, ensure_ascii=False))

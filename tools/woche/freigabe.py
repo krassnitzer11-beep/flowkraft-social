@@ -53,6 +53,7 @@ for d in drafts:
 <p class="typ">{html.escape(d.get('typ', ''))}</p>
 <div class="media">{media(d['medien'])}</div>
 <details><summary>Text</summary><pre>{html.escape(d['text'])}</pre></details>
+{('<p class="st">Korrigierte Fassung, noch nicht eingeplant (oben ist die eingeplante):</p><div class="media">' + media(d['neue_fassung']) + '</div>') if d.get('neue_fassung') else ''}
 {'<p class="st">Schon eingeplant (von dir freigegeben). Mit „Nicht posten“ nimmst du ihn wieder raus.</p>' if d.get('eingeplant') else ''}{'<p class="st vorschau">Nur Vorschau: Instagram ist in Zernio noch nicht verbunden, dieser Post wird nicht gepostet.</p>' if d.get('vorschau') else '<p class="st">Kein Knopf: Story mit Sticker postest du selbst in der App.</p>' if d.get('manuell') else '<div class="btns"><button class="ok">Freigeben</button><button class="stop">Nicht posten</button><span class="st"></span></div>'}</article>''')
 
 vf = w / 'vergleich.json'
@@ -153,4 +154,5 @@ let lbX = null; LB.addEventListener('touchstart', e => lbX = e.touches[0].client
 f = out / "freigabe.html"; f.write_text(page)
 if lokal: print("lokal:", f); sys.exit()
 # Kommentar-Seite bleibt erhalten; alte Freigabeseiten (kw…) werden entfernt, damit ihre Knöpfe nichts mehr einplanen
-link = netlify_seite(f"kw{plan['kw']}", f.read_text(), behalten_von_prefix=0, auch_entfernen=("kw",)); (out / "freigabe-link.txt").write_text(link + "\n"); (w / "freigabe-link.txt").write_text(link + "\n"); print("Freigabeseite:", link)
+alt = (w / "freigabe-link.txt").read_text().strip().rstrip("/").rsplit("/", 1)[-1] if "--gleicher-link" in sys.argv and (w / "freigabe-link.txt").exists() else None   # 28.12.2026: Nachbesserung unter dem Link aus der Montags-Mail
+link = netlify_seite(f"kw{plan['kw']}", f.read_text(), behalten_von_prefix=0, auch_entfernen=("kw",), slug=alt); (out / "freigabe-link.txt").write_text(link + "\n"); (w / "freigabe-link.txt").write_text(link + "\n"); print("Freigabeseite:", link)

@@ -1,8 +1,8 @@
-// Di 29.12. · ZUSÄTZLICHES Drohnen-Reel (flight.py split), Design wie KW 48–50 (Daniel, 21.12.2026), weicher Flug (tempo: 'fluss').
+// Di 29.12. · ZUSÄTZLICHES Drohnen-Reel (flight.py split), Design wie KW 48–50 (Daniel, 21.12.2026), Stillstand an jeder Station bis lesbar (ohne tempo: 'fluss', 28.12.: fluss war zu schnell zum Lesen).
 // Kurze Stationen ohne Fließtext, Hook mittig mit Szene, sonst top/bottom mit dy; kein middle, row, hitPad, tall.
 // Texte wörtlich wie das Slide-Reel (texte.md „## Di 29.12.“). Letzte Station Nutzen groß, kein Button.
 window.POST = {
-  name: 'kw53-di-flug', theme: 'mist', contrast: true, depth: .04, label: 'VORHER / NACHHER', tempo: 'fluss',
+  name: 'kw53-di-flug', theme: 'mist', contrast: true, depth: .04, label: 'VORHER / NACHHER',
   slides: [
     { hook: true, first: 'text', layout: 'center', size: 130, outline: 'Reinigungsfirma, 6 Uhr:', title: 'Mitarbeiterin fällt heute', script: 'aus.',
       scene: 'calendar', props: { items: ['Fällt heute aus', 'Büro Huber offen', 'Kanzlei offen'], itemIcon: 'chat' }, dy: -40 },

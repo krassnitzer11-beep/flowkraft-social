@@ -311,7 +311,7 @@ def persona_ideen_html(w):
     return "<ul>" + "".join(f"<li>{H.escape(i)}</li>" for i in ideen) + "</ul>" if ideen else '<p class="sub">Keine.</p>'
 
 
-def netlify_seite(prefix, html, behalten_von_prefix=1, ext_files=None, auch_entfernen=()):
+def netlify_seite(prefix, html, behalten_von_prefix=1, ext_files=None, auch_entfernen=(), slug=None):
     """Lädt eine Seite nach /<prefix>-<zufall>/ zu Netlify und BEHÄLT die anderen Seiten der Site (Digest-Deploy).
     Von älteren Seiten mit demselben Prefix bleiben nur die letzten `behalten_von_prefix` (Kommentare: 0 = nur die neue).
     Gibt die volle Adresse zurück. Braucht NETLIFY_TOKEN, NETLIFY_SITE_ID."""
@@ -330,7 +330,7 @@ def netlify_seite(prefix, html, behalten_von_prefix=1, ext_files=None, auch_entf
     for p in gleiche[:max(0, len(gleiche) - behalten_von_prefix)]: vorhanden.pop(p)
     # weitere Seiten entfernen, z. B. alle alten Freigabeseiten (kw…), damit dort keine Knöpfe mehr funktionieren
     for p in [p for p in vorhanden if any(p.startswith(f"/{x}") for x in auch_entfernen)]: vorhanden.pop(p)
-    slug = f"{prefix}-{secrets.token_urlsafe(9)}"
+    slug = slug if slug and slug.startswith(f"{prefix}-") else f"{prefix}-{secrets.token_urlsafe(9)}"   # slug: gleicher Link (freigabe.py --gleicher-link)
     neu = ({f"/{slug}/index.html": html.encode()} if html is not None else {}) | {
            "/robots.txt": b"User-agent: *\nDisallow: /\n",
            "/index.html": b"<!doctype html><meta name=robots content=noindex><title>flowkraft</title>",

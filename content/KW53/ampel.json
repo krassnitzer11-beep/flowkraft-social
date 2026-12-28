@@ -3,55 +3,54 @@
   "tag": "Mo",
   "thema": "Werkstatt-Postfach nach dem Urlaub",
   "ampel": "gelb",
-  "grund": "Slide 5 neu, nur Story nicht frei",
+  "grund": "Eingeplant ist noch die alte Fassung",
   "punkte": [
    {
-    "was": "Die Story des Tages ist nach 3 Überarbeitungen nicht frei (Kunden Ø 6,0) und geht nicht raus.",
-    "vorschlag": "Montag ohne Story posten oder die Story nächste Woche neu schreiben.",
+    "was": "Das Karussell ist schon eingeplant, und zwar mit der alten Slide 5 (drei Fächer). Die korrigierte Slide 5 („Deine Liste“) ist fertig, aber nicht eingeplant.",
+    "vorschlag": "Sag „Mo tauschen“, dann nehme ich die alte Fassung aus der Planung und lege die neue als Entwurf an. Sonst geht heute 18:00 die alte raus.",
+    "art": "info"
+   },
+   {
+    "was": "Die Story ist auf deine Entscheidung vom 28.12. produziert (Kunden Ø unter 7, Prüfer und Brand Voice ok).",
+    "vorschlag": "Freigeben, wenn sie dir passt.",
     "art": "info"
    }
   ],
   "erledigt": [
-   "Slide 5 zeigt statt der drei Fächer (wie letzten Montag) jetzt die Liste „Deine Liste“ mit der Reklamation oben; der leere Kasten „Postfach“ ist weg."
+   "Slide 5 zeigt statt der drei Fächer (wie letzten Montag) jetzt die Liste „Deine Liste“ mit der Reklamation oben; der leere Kasten „Postfach“ ist weg.",
+   "Story neu: Postfach-Chaos mit Etikett, Problem und Nutzen, Motion Graphic darunter."
   ]
  },
  {
   "tag": "Di",
   "thema": "Reinigungsfirma: Ausfall um 6 Uhr",
-  "ampel": "rot",
-  "grund": "Text nach 3 Überarbeitungen nicht frei, Ø 6,5",
+  "ampel": "gelb",
+  "grund": "Komplett neu produziert, Ø unter 7",
   "punkte": [
    {
-    "was": "Das Reel kam bei den Zielkunden nach 3 Überarbeitungen nur auf Ø 6,5 (Ziel 7) und wurde nicht produziert.",
-    "vorschlag": "Thema in einer späteren Woche mit neuem Hook neu aufsetzen.",
-    "art": "info"
-   },
-   {
-    "was": "Auch der LinkedIn-Post (Ø 6,0) und die Story (Ø 6,0) sind nicht frei, LinkedIn privat hat am Dienstag damit nichts.",
-    "vorschlag": "Dienstag diese Woche auslassen statt eine Notlösung zu posten.",
+    "was": "Reel, LinkedIn privat (Video 4:5) und Story sind auf deine Entscheidung vom 28.12. produziert (Kunden Ø unter 7, Prüfer und Brand Voice ok).",
+    "vorschlag": "Freigeben, wenn sie dir passen.",
     "art": "info"
    }
+  ],
+  "erledigt": [
+   "Reel als gerade Slides (Problem, Folge, Lösung, Nutzen) und zusätzlich das Drohnen-Reel zum Vergleich, beide auf Überlagerungen und Anschnitt geprüft."
   ]
  },
  {
   "tag": "Mi",
   "thema": "Kosmetikerin: Mailbox während der Behandlung",
   "ampel": "gelb",
-  "grund": "Postbereit, Firmenseite und Story nicht frei",
+  "grund": "Post eingeplant, Firmenseite und Story neu",
   "punkte": [
    {
-    "was": "Der Text für die LinkedIn-Firmenseite ist nach 3 Überarbeitungen nicht frei (Ø 6,5), die Firmenseite bekommt diese Woche keinen Post.",
-    "vorschlag": "Firmenseite diese Woche auslassen oder den Text selbst kürzen und neu prüfen lassen.",
+    "was": "LinkedIn-Firmenseite und Story sind auf deine Entscheidung vom 28.12. produziert (Kunden Ø unter 7, Prüfer und Brand Voice ok).",
+    "vorschlag": "Freigeben, wenn sie dir passen.",
     "art": "info"
    },
    {
     "was": "Uhr, Kurznachricht an die Kundin, Ordner und Feierabend-Lampe kamen alle schon letzte Woche vor.",
     "vorschlag": "Ab nächster Woche diese vier Motive eine Weile ruhen lassen.",
-    "art": "info"
-   },
-   {
-    "was": "Die Story des Tages ist nicht frei (Ø 6,0).",
-    "vorschlag": "Mittwoch ohne Story posten.",
     "art": "info"
    }
   ]
@@ -60,45 +59,49 @@
   "tag": "Do",
   "thema": "Hausmeisterdienst: Fotonachweis im Chat",
   "ampel": "gelb",
-  "grund": "Bild passt jetzt, LinkedIn und Story nicht frei",
+  "grund": "Eingeplant ist noch die alte Fassung",
   "punkte": [
    {
-    "was": "LinkedIn privat (Ø 6,5) und die Story (Ø 6,0) sind nicht frei, LinkedIn bekommt am Donnerstag nichts.",
-    "vorschlag": "Donnerstag nur Instagram und Facebook posten.",
+    "was": "Der Post ist schon eingeplant, und zwar mit dem alten Bild (Textblatt). Das neue Bild mit Handyfoto ist fertig, aber nicht eingeplant.",
+    "vorschlag": "Sag „Do tauschen“, dann nehme ich die alte Fassung aus der Planung und lege die neue als Entwurf an.",
+    "art": "info"
+   },
+   {
+    "was": "LinkedIn privat (mit dem neuen Bild) und die Story sind auf deine Entscheidung vom 28.12. produziert (Kunden Ø unter 7, Prüfer und Brand Voice ok).",
+    "vorschlag": "Freigeben, wenn sie dir passen.",
     "art": "info"
    }
   ],
   "erledigt": [
-   "Das Textblatt ist durch ein Handyfoto (Haus mit Kamera-Ecke) ersetzt, das an den Agenten geht. Damit ist auch das Motiv neu gegenüber letzter Woche."
+   "Das Textblatt ist durch ein Handyfoto (Haus mit Kamera-Ecke) ersetzt, das an den Agenten geht. Damit ist auch das Motiv neu gegenüber letzter Woche.",
+   "Story übernimmt wörtlich den Vorschlag des Prüfers (Hausverwaltung will Nachweis, KI legt das Foto im Objektordner ab)."
   ]
  },
  {
   "tag": "Fr",
   "thema": "Bäckerei: Tortenbestellung per WhatsApp",
-  "ampel": "rot",
-  "grund": "Text nach 3 Überarbeitungen nicht frei, Ø 6,0",
+  "ampel": "gelb",
+  "grund": "Komplett neu produziert, Ø unter 7",
   "punkte": [
    {
-    "was": "Das Reel kam bei den Zielkunden nach 3 Überarbeitungen nur auf Ø 6,0 (Ziel 7) und wurde nicht produziert.",
-    "vorschlag": "Freitag (Neujahr) auslassen, das Thema später neu schreiben.",
-    "art": "info"
-   },
-   {
-    "was": "Die Story des Tages ist ebenfalls nicht frei (Ø 6,0).",
-    "vorschlag": "Keine Story am Neujahrstag.",
+    "was": "Reel und Story sind auf deine Entscheidung vom 28.12. produziert (Kunden Ø unter 7, Prüfer und Brand Voice ok). Freitag ist Neujahr, der Ton ist ruhig.",
+    "vorschlag": "Freigeben, wenn sie dir passen.",
     "art": "info"
    }
+  ],
+  "erledigt": [
+   "Reel als gerade Slides und zusätzlich das Drohnen-Reel zum Vergleich, beide auf Überlagerungen und Anschnitt geprüft."
   ]
  },
  {
   "tag": "Sa",
   "thema": "Installateur: Lieferschein nie verrechnet",
-  "ampel": "gelb",
-  "grund": "Bild postbereit, nur Story nicht frei",
+  "ampel": "gruen",
+  "grund": "Bild eingeplant, Story neu",
   "punkte": [
    {
-    "was": "Die Story des Tages ist nach 3 Überarbeitungen nicht frei (Ø 6,5) und geht nicht raus.",
-    "vorschlag": "Samstag nur mit dem Bild posten, das Bild selbst passt.",
+    "was": "Die Story ist auf deine Entscheidung vom 28.12. produziert (Kunden Ø unter 7, Prüfer und Brand Voice ok).",
+    "vorschlag": "Freigeben, wenn sie dir passt.",
     "art": "info"
    }
   ]
