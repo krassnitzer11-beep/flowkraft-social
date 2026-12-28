@@ -64,3 +64,25 @@ Alle Daten sind erfunden und klar als Beispiel gedacht: keine echten Namen, kein
 2. Ich baue die Szene „Handy + Tablet“ in der Engine.
 3. Du bekommst Testbilder: pro Station ein Standbild, jedes mit eingezeichneten Zonen geprüft.
 4. Erst nach deinem Ok rendere ich das Reel.
+
+---
+
+## Fassung 2 (28.12.2026, nach Daniels Rückmeldung)
+
+Daniel: „gleich viel Text wie im Karussell … sonst nimm ein anderes Karussell und baue dieses Reel auch so auf. Neben den Icons kann auch ruhig Text stehen. Die Drohne sollte flüssig fliegen, ohne Ruckeln, schnell zwischen den Stationen und flüssig und langsam bei der Station.“
+
+- KW 53 hat kein Bäckerei-Karussell. Grundlage ist deshalb das Mi-Karussell „Mailbox“ (Kosmetikerin, freigegeben): 8 Slides = 8 Stationen, Texte wörtlich mit Überschrift und Zusatzzeile.
+- Jede Station zeigt Text oben und darunter Handy oder Tablet **in einem Bild** (`together: true`). Text kommt zuerst, dann baut sich das Gerät auf.
+- Flug `tempo: 'gleiten'`: an der Station gleitet die Drohne langsam weiter (nie Stillstand), zwischen den Stationen ein schneller Zug von 1,1–1,7 s. Das Tempo ändert sich weich (ohne Ruck).
+- Geräte-Szene `studio` in der Engine. Namen, Uhrzeiten und Anliegen sind Beispieldaten.
+
+| # | Text (wörtlich aus dem Karussell) | Gerät |
+|---|---|---|
+| 1 | Kosmetikerin behandelt, Kundinnen sprechen auf die Mailbox. | Handy: Mailbox, 3 neue Sprachnachrichten, Kärtchen „In Behandlung“ |
+| 2 | Abends hörst du jede Nachricht einzeln ab und rufst zurück. / Wer zu lange wartet, bucht vielleicht woanders. | Handy 21:15, die Nachrichten laufen nacheinander ab |
+| 3 | Nur für Große? Du bist keine Ausnahme. / Rund 60 % der Unternehmen in Österreich haben keine Angestellten (WKO). | Tablet: 60 % zählt hoch, Balken füllt sich |
+| 4 | Die KI hört jede Sprachnachricht ab und schreibt die Eckdaten. / Unklares bleibt markiert, das hörst du selbst. | Handy (Mailbox) + Tablet „Eckdaten“: Name, Anliegen, Nummer; dritte Zeile gelb „unklar, selbst anhören“ |
+| 5 | Jede Kundin bekommt eine kurze Nachricht: Dein Anruf ist angekommen. / Termine vergibt die KI nicht. | Handy: drei Nachrichten „Dein Anruf ist angekommen.“ |
+| 6 | Am Abend wartet eine Rückrufliste, Terminwünsche ganz vorne. | Tablet: Rückrufliste, Terminwünsche oben |
+| 7 | Du behandelst in Ruhe und rufst nur zurück, wer ein Gespräch braucht. | Handy: Rückruf Lisa M. + Tablet: nur sie ist markiert |
+| 8 | Rechnet sich das auch für dich allein? / Im KI-ROI-Check rechnest du mit deinem Studio. | Knopf „Kommentiere ROI“ |

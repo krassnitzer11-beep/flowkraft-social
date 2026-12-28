@@ -1018,9 +1018,10 @@ const ORDERS = {
   waage: ['h:pv','h:l','h:r','num','g0','g1','script','p','arrow','cta'], faecher: ['h:in','h:t0','h:t1','h:t2','num','g0','g1','script','p','arrow','cta'],
   pflichtliste: ['num','g0','g1','script','h:r0','h:r1','h:r2','p','arrow','cta'],
   abgleich: ['num','g0','g1','script','h:r0','h:r1','h:r2','p','arrow','cta'],
-  geraete: ['h:dev','h:a','num','g0','g1','script','h:b','h:c','p','arrow','cta'],   // Test 28.12.2026: Handy + Tablet wie im Header von flowkraft.at
+  geraete: ['h:dev','h:a','num','g0','g1','script','h:b','h:c','p','arrow','cta'],
+  studio: ['num','g0','g1','script','h:dev','h:a','h:b','h:c','p','arrow','cta'],   // Test 28.12.2026: erst der Satz, dann die Geräte   // Test 28.12.2026: Handy + Tablet wie im Header von flowkraft.at
 };
-const WAITS = {comment: {'h:send': .95}, retype: {'p': 1.1}, geraete: {'h:c': 1.6}};   // geraete: Abtippen bzw. Eintragen braucht Zeit bis zum letzten Treffer
+const WAITS = {comment: {'h:send': .95}, retype: {'p': 1.1}, geraete: {'h:c': 1.6}, studio: {'h:a': .6, 'h:b': .6, 'h:c': .9}};   // geraete: Abtippen bzw. Eintragen braucht Zeit bis zum letzten Treffer
 function buildSlide(sl, n) {
   const story = TALL, total = POST.slides.length, hook = !!sl.hook, layout = sl.layout ?? 'stack', sc = sl.scene ?? 'none';
   const size = sl.size ?? (hook ? 170 : sl.cta ? 140 : sl.num ? 124 : 120), ss = Math.round(size * 1.13), center = layout === 'center' && !sl.steps;   // Story mit steps: alles linksbündig
@@ -1057,6 +1058,7 @@ function buildSlide(sl, n) {
   if (sc === 'beforeafter' && (sl.props?.before?.length ?? 3) < 3) order = order.filter(k => k !== 'h:c' && (sl.props.before.length > 1 || k !== 'h:b'));
   if (sc === 'clock' && sl.props?.coins === false) order = order.filter(k => !/^h:c\d/.test(k));   // KW 52: Uhr ohne Münzen
   if (sc === 'dochub') order = order.filter(k => !/^h:c\d/.test(k) || +k[3] < nChips);
+  if (sc === 'studio') { const K = {mailbox: 'dev a b c', abhoeren: 'dev a b c', zahl: 'dev a b', eckdaten: 'dev a b c', nachricht: 'dev a b c', liste: 'dev a b c', ruhe: 'dev a b'}[sl.props?.step ?? 'mailbox'].split(' '); order = order.filter(k => !k.startsWith('h:') || K.includes(k.slice(2))); }
   if (sc === 'geraete') { const K = {problem: ['dev','a'], folge: ['dev','a','b','c'], loesung: ['a','b','c'], nutzen: ['dev','c']}[sl.props?.step ?? 'problem']; order = order.filter(k => !k.startsWith('h:') || K.includes(k.slice(2))); }
   return {html, order, wait: WAITS[sc], hook, scene: sc, props: sl.props ?? {}, dy: sl.dy ?? 0, s: sl.sceneScale ?? 1};
 }
@@ -1138,6 +1140,99 @@ HEROES.geraete = (P) => {
         for (let i = 0; i < 22; i++) e.push({k:'tick', t: TM['h:b'] + .1 + (TM['h:c'] - TM['h:b'] - .1) * i / 22, x: 760, f: 1500 + (i % 3) * 170, v: .08}); }
       if (step === 'loesung') e.push({k:'pop', t: TM['h:a'], x: 220, f: 620}, {k:'click', t: TM['h:b'], x: 760}, {k:'click', t: TM['h:b'] + .45, x: 760}, {k:'click', t: TM['h:c'], x: 760}, {k:'ding', t: TM['h:c'] + .3, x: 800});
       if (step === 'nutzen') { e.push({k:'thud', t: s, x: 540}); rowsD.slice(0, 4).forEach((_, i) => e.push({k:'click', t: lerp(s + .25, TM['h:c'] - .45, i / 3) + .1, x: 540 + i * 40})); e.push({k:'ding', t: TM['h:c'], x: 800}); }
+      return e; } };
+};
+// Test 28.12.2026 (Daniel: „gleich viel Text wie im Karussell“): Kosmetikstudio-Geschichte mit Handy und Tablet, Look wie der Header von flowkraft.at.
+// step: mailbox | abhoeren | zahl | eckdaten | nachricht | liste | ruhe. Treffer: dev (Gerät erscheint), a, b, c (drei Schritte der Animation).
+HEROES.studio = (P) => {
+  const g = scene('none'), step = P.step ?? 'mailbox';
+  const BEZ = '#0b1724', SCR = '#f3f6f9', INK = '#17324d', SUB = '#6b7f93', BLUE = '#2878B5', AMB = '#d98e04', GRN = '#1fa855';
+  const dev = (x, y, w, h, r, pad) => { const s = slab(g, {x, y, w, h, r: r + 'px', depth: 22, face: BEZ, side: '#050c14'});
+    s.face.style.boxShadow = '0 40px 90px -30px rgba(0,0,0,.75), 0 0 0 2px rgba(156,203,240,.35)';
+    const sc = abs(s.face, `left:${pad}px;top:${pad}px;right:${pad}px;bottom:${pad}px;border-radius:${r - pad}px;background:${SCR};overflow:hidden`); return {...s, sc}; };
+  const av = (txt, bg, d = 52) => `<span style="flex:none;width:${d}px;height:${d}px;border-radius:50%;background:${bg};color:#fff;font-size:${d * .42}px;font-weight:800;display:flex;align-items:center;justify-content:center">${txt}</span>`;
+  const phone = (x, y, w, h, time, head, sub, avHtml) => { const d = dev(x, y, w, h, 52, 12);
+    abs(d.sc, `left:50%;top:12px;width:${w*.34}px;height:30px;margin-left:-${w*.17}px;border-radius:15px;background:${BEZ}`);
+    abs(d.sc, `left:26px;top:14px;font-size:22px;font-weight:700;color:${INK}`, time);
+    abs(d.sc, `left:0;right:0;top:56px;height:84px;display:flex;align-items:center;gap:14px;padding:0 20px;border-bottom:2px solid #dde6ee;box-sizing:border-box`,
+      `${avHtml}<span style="display:flex;flex-direction:column;line-height:1.15"><b style="font-size:27px;color:${INK}">${head}</b><span style="font-size:20px;color:${SUB}">${sub}</span></span>`);
+    const body = abs(d.sc, 'left:16px;right:16px;top:156px;bottom:16px;display:flex;flex-direction:column;gap:14px');
+    return {d, body}; };
+  const tablet = (x, y, w, h, head, right) => { const d = dev(x, y, w, h, 38, 16);
+    abs(d.sc, `left:26px;right:26px;top:18px;height:58px;display:flex;align-items:center;justify-content:space-between`,
+      `<b style="font-size:32px;color:${INK}">${head}</b><span style="font-size:22px;font-weight:700;color:${SUB}">${right ?? ''}</span>`);
+    const body = abs(d.sc, 'left:24px;right:24px;top:90px;bottom:20px;display:flex;flex-direction:column;gap:12px');
+    return {d, body}; };
+  const wave = (n, c) => `<span style="display:flex;align-items:center;gap:4px;flex:1">${Array.from({length: n}, (_, i) => `<i style="display:block;width:5px;border-radius:3px;background:${c};height:${8 + Math.round(22 * Math.abs(Math.sin(i * 1.7 + 0.6)))}px"></i>`).join('')}</span>`;
+  const voice = (parent, who, when, dur) => { const e = el('div', `position:relative;display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:18px;background:#fff;border:2px solid #dbe5ee;overflow:hidden`,
+      `<span style="flex:none;width:48px;height:48px;border-radius:50%;background:${BLUE};display:flex;align-items:center;justify-content:center"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M8 5v14l11-7z" fill="#fff"/></svg></span>
+       <span style="display:flex;flex-direction:column;flex:1;gap:6px;min-width:0"><span style="display:flex;justify-content:space-between;font-size:22px;font-weight:700;color:${INK}"><span>${who}</span><span style="color:${SUB};font-weight:600">${when}</span></span>
+       <span style="display:flex;align-items:center;gap:10px">${wave(14, '#9db8cf')}<span style="font-size:19px;font-weight:700;color:${SUB}">${dur}</span></span></span>`, parent);
+    const bar = abs(e, `left:0;bottom:0;height:6px;width:0;background:${GRAD}`); return {e, bar}; };
+  const NAMES = [['Lisa M.', '10:12', '0:42'], ['Petra K.', '11:47', '1:05'], ['Unbekannt', '14:30', '0:18']];
+  const row = (parent, cells, fs = 24) => { const e = el('div', `display:grid;grid-template-columns:1.1fr 2fr 56px;align-items:center;gap:12px;padding:0 18px;height:72px;border-radius:14px;background:#fff;border:2px solid #dbe5ee;font-size:${fs}px;font-weight:700;color:${INK};box-sizing:border-box`,
+      cells.map(c => `<span data-c style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${c}</span>`).join(''), parent); return {e, c: [...e.querySelectorAll('[data-c]')]}; };
+  const pill = (txt, bg, fg) => `<span style="display:inline-block;padding:5px 12px;border-radius:999px;background:${bg};color:${fg};font-size:19px;font-weight:800;letter-spacing:.02em">${txt}</span>`;
+  const okIc = (d = 40, bg = GRAD) => `<span style="width:${d}px;height:${d}px;border-radius:50%;background:${bg};display:flex;align-items:center;justify-content:center">${icon('check', d * .6, '#fff', 3.2)}</span>`;
+  let ph = null, tb = null, A = [], an = {}, extra = {};
+  const MB = av(icon('phone', 26, '#fff', 2.2), BLUE);
+  if (step === 'mailbox' || step === 'abhoeren') {
+    ph = phone(355, 290, 370, 700, step === 'mailbox' ? '11:50' : '21:15', 'Mailbox', step === 'mailbox' ? '3 neue Nachrichten' : '3 Nachrichten abhören', MB);
+    A = NAMES.map(n => voice(ph.body, ...n));
+    if (step === 'mailbox') { extra.tag = slab(g, {x: 760, y: 330, w: 250, h: 96, r: '26px', depth: 12, face: 'rgba(11,23,36,.6)', side: 'rgba(5,12,20,.5)',
+      html: `<div style="display:flex;align-items:center;gap:12px;font-size:25px;font-weight:700;color:#9CCBF0">${icon('user', 34, '#9CCBF0', 2)}In Behandlung</div>`}); }
+    an = {dev: ph.d.face, a: A[0].e, b: A[1].e, c: A[2].e};
+  } else if (step === 'zahl') {
+    tb = tablet(170, 300, 740, 560, 'Unternehmen in Österreich', 'Quelle: WKO');
+    const big = el('div', `display:flex;align-items:baseline;gap:18px;margin-top:20px;color:${INK}`, `<b data-n style="font-size:150px;line-height:1;letter-spacing:-.02em">0</b><b style="font-size:70px">%</b>`, tb.body);
+    el('div', `font-size:34px;font-weight:700;color:${SUB};margin-top:6px`, 'ohne Angestellte', tb.body);
+    const track = el('div', 'position:relative;height:34px;border-radius:17px;background:#dbe5ee;margin-top:34px;overflow:hidden', '', tb.body);
+    extra.fill = abs(track, `left:0;top:0;bottom:0;width:0;border-radius:17px;background:${GRAD}`); extra.n = big.querySelector('[data-n]');
+    an = {dev: tb.d.face, a: track, b: big};
+  } else if (step === 'eckdaten') {
+    ph = phone(40, 330, 300, 600, '21:15', 'Mailbox', 'KI hört ab', MB); A = NAMES.map(n => voice(ph.body, n[0], n[1], n[2]));
+    A.forEach(v => { v.e.style.padding = '10px 12px'; v.e.querySelector('span').style.width = v.e.querySelector('span').style.height = '40px'; });
+    tb = tablet(380, 380, 660, 470, 'Eckdaten', 'aus 3 Nachrichten');
+    el('div', `display:grid;grid-template-columns:1.1fr 2fr 56px;gap:12px;padding:0 18px;font-size:17px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:${SUB}`, '<span>Name</span><span>Anliegen</span><span>Nr.</span>', tb.body);
+    extra.rows = [['Lisa M.', 'Termin Gesichtspflege', okIc()], ['Petra K.', 'Frage zum Gutschein', okIc()], ['?', pill('unklar, selbst anhören', '#fdf0d5', AMB), okIc(40, '#c7d3de')]].map(c => row(tb.body, c, 22));
+    extra.rows[2].e.style.borderColor = AMB; extra.rows[2].e.style.borderStyle = 'dashed';
+    an = {dev: ph.d.face, a: extra.rows[0].e, b: extra.rows[1].e, c: extra.rows[2].e};
+  } else if (step === 'nachricht') {
+    ph = phone(355, 290, 370, 700, '11:52', 'Nachrichten', 'automatisch gesendet', av(icon('chat', 26, '#fff', 2.2), GRN));
+    A = NAMES.slice(0, 3).map(([n]) => el('div', `display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:18px;background:#fff;border:2px solid #dbe5ee`,
+      `${av(n === 'Unbekannt' ? '?' : n[0], n === 'Unbekannt' ? '#8aa0b4' : BLUE, 46)}<span style="display:flex;flex-direction:column;gap:6px;flex:1;min-width:0"><b style="font-size:22px;color:${INK}">${n === 'Unbekannt' ? 'Nummer 0664 …' : n}</b>
+       <span style="align-self:flex-end;max-width:100%;padding:9px 14px;border-radius:16px 16px 4px 16px;background:${BLUE};color:#fff;font-size:20px;font-weight:600;line-height:1.2">Dein Anruf ist angekommen.</span></span>`, ph.body));
+    an = {dev: ph.d.face, a: A[0], b: A[1], c: A[2]};
+  } else if (step === 'liste' || step === 'ruhe') {
+    const big = step === 'liste';
+    if (!big) ph = phone(40, 330, 300, 600, '19:05', 'Lisa M.', 'Rückruf', av('L', BLUE));
+    tb = big ? tablet(130, 300, 820, 590, 'Rückrufliste', 'heute 19:00') : tablet(380, 380, 660, 470, 'Rückrufliste', 'heute 19:00');
+    const R = [['Lisa M.', pill('Terminwunsch', '#dcebf7', BLUE)], ['Anna S.', pill('Terminwunsch', '#dcebf7', BLUE)], ['Petra K.', 'Gutschein'], ['Unbekannt', pill('unklar', '#fdf0d5', AMB)]];
+    extra.rows = R.map(([n, a], i) => row(tb.body, [n, a, big ? icon('phone', 30, BLUE, 2) : i ? '<span style="font-size:19px;color:#8aa0b4">später</span>' : icon('phone', 30, '#fff', 2.2)], big ? 26 : 22));
+    if (big) extra.rows.forEach(r => r.e.style.height = '84px');
+    if (!big) { const r0 = extra.rows[0]; r0.e.style.background = BLUE; r0.e.style.color = '#fff'; r0.e.style.borderColor = BLUE;
+      extra.call = el('div', 'flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px', `<span style="font-size:30px;font-weight:700;color:${INK}">Gespräch</span><span data-call style="width:96px;height:96px;border-radius:50%;background:${GRN};display:flex;align-items:center;justify-content:center">${icon('phone', 46, '#fff', 2.2)}</span>`, ph.body).querySelector('[data-call]');
+      an = {dev: ph.d.face, a: extra.rows[0].e, b: extra.call}; }
+    else an = {dev: tb.d.face, a: extra.rows[0].e, b: extra.rows[1].e, c: extra.rows[3].e};
+  }
+  return { anchors: an,
+    seek(t, TM) { const s = TM['h:dev'] ?? TM['h:a'] - .5;
+      if (ph) popIn(t, [[ph.d.root, s, 1.5, .55]]);
+      if (tb) popIn(t, [[tb.d.root, ph ? s + .2 : s, 1.5, .55]]);
+      if (extra.tag) popIn(t, [[extra.tag.root, s + .35, 1.6, .5]]);
+      const ks = ['a', 'b', 'c'].map(k => TM['h:' + k]);
+      if (step === 'mailbox') A.forEach((v, i) => { const x = prog(t, ks[i], .35); v.e.style.opacity = x; v.e.style.transform = `translateY(${(18 * (1 - x)).toFixed(1)}px)`; });
+      if (step === 'abhoeren') A.forEach((v, i) => { const k = ks[i] ?? 99, x = clamp((t - k) / .9); v.bar.style.width = (100 * x).toFixed(1) + '%'; v.e.style.borderColor = t >= k && x < 1 ? BLUE : '#dbe5ee'; });
+      if (step === 'eckdaten') { A.forEach((v, i) => { const k = ks[i] ?? 99, x = clamp((t - k + .7) / .7); v.bar.style.width = (100 * x).toFixed(1) + '%'; });
+        extra.rows.forEach((r, i) => { const x = prog(t, ks[i], .35); r.e.style.opacity = .25 + .75 * x; r.c.forEach(c => c.style.opacity = x); }); }
+      if (step === 'nachricht') A.forEach((v, i) => { const x = prog(t, ks[i], .35); v.style.opacity = x; v.style.transform = `translateX(${(30 * (1 - x)).toFixed(1)}px)`; });
+      if (step === 'zahl') { const x = clamp((t - ks[0]) / 1.1), e = 1 - (1 - x) ** 3; extra.fill.style.width = (60 * e).toFixed(1) + '%'; extra.n.textContent = Math.round(60 * e); }
+      if (step === 'liste') extra.rows.forEach((r, i) => { const k = i < 2 ? ks[i] : ks[2] - (3 - i) * .25, x = prog(t, k, .35); r.e.style.opacity = x; r.e.style.transform = `translateY(${(16 * (1 - x)).toFixed(1)}px)`; });
+      if (step === 'ruhe') { extra.rows.forEach((r, i) => r.e.style.opacity = i ? .55 : 1); const p = t >= ks[1] ? 1 + .08 * Math.sin((t - ks[1]) * 6) : lift(t, s + .3, .4, 2); extra.call.style.transform = `scale(${p.toFixed(3)})`;
+        extra.call.style.boxShadow = t >= ks[1] ? `0 0 0 ${(10 + 10 * Math.abs(Math.sin((t - ks[1]) * 3))).toFixed(1)}px rgba(31,168,85,.25)` : 'none'; } },
+    events(TM) { const e = [], s = TM['h:dev'] ?? TM['h:a'] - .5; e.push({k:'thud', t: s, x: 540});
+      ['a', 'b', 'c'].forEach((k, i) => { if (TM['h:' + k] != null) e.push({k: step === 'nachricht' ? 'pop' : step === 'zahl' ? 'tick' : 'click', t: TM['h:' + k], x: 400 + i * 120, f: 620 + i * 60}); });
+      if (step === 'zahl' || step === 'liste' || step === 'eckdaten') e.push({k:'ding', t: (TM['h:c'] ?? TM['h:b'] ?? TM['h:a']) + .5, x: 800});
       return e; } };
 };
 const heroEl = document.getElementById('hero');
