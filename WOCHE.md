@@ -104,3 +104,5 @@ Daniel führt die Branches bei Gelegenheit in `main` zusammen.
 - Storys automatisch, ohne Sticker (keine Umfrage, keine Frage-Box): die Frage steht als Text in der Story.
 - Reels nur als Drohnenflug. Einzel-Posts als Standbild. LinkedIn privat: Di Video 4:5, Do Standbild, kein PDF. LinkedIn-Firmenseite: Mi, Karussell der Woche als Bilder, eigener Text mit Link. Privat und Firma nie vermischen.
 - Nie selbst veröffentlichen: nur Entwürfe (`isDraft: true`).
+
+> **Achtung (28.12.2026):** Löscht man einen Zernio-Entwurf, verschwinden auch seine hochgeladenen Medien (Links geben 404). Medien-Links nie von einem gelöschten Entwurf übernehmen, sondern neu hochladen und danach alle Links auf der Freigabeseite prüfen.
