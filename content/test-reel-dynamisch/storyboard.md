@@ -42,18 +42,19 @@ Daniel: „kannst du in diesen reels auch übergänge blockartig einbauen. zum B
 - `TR.block(A, B, t, 'right'|'left'|'bottom'|'top')`: Takt 2 fährt als Fläche mit runden Ecken leicht gedreht über Takt 1, wird bildfüllend und eckig, erst dann öffnet sich der Inhalt.
 - `TR.zoomWord(A, B, t, wort)`: Die Kamera fährt ins Schmuckwort, dahinter öffnet sich der nächste Takt (wie „ON PURPOSE“ → „OSE.“ im Vorbild).
 
-## D: Aufbau 1:1 wie das Vorbild (28.12.2026, dritte Fassung)
+## D: Aufbau wie das Vorbild, im flowkraft-Stil (28.12.2026)
 
-Daniel: „Du sollst mir so ein Reel genau gleicher Aufbau bauen!“ (Vorbild x.com/ajith_io, 15 s, 8 Szenen, Schnitte auf 120 BPM).
-Eigene Seite `engine/showreel.html`, Inhalt `d-aufbau-vorbild.js`, Rendern: `dynamic.py d-aufbau-vorbild.js --page showreel.html`.
-Zeiten wie im Vorbild × 1,25, nach dem Satz 1,6 s Lesepause, gesamt 20,4 s.
+Daniel: „Du sollst mir so ein Reel genau gleicher Aufbau bauen!“, dann „Bitte schon im Flowkraft stil und gleich ein thema auswählen und einfügen!“
+Vorbild x.com/ajith_io: 15 s, 8 Szenen, Schnitte auf 120 BPM. Engine `engine/showreel.html`, Inhalt `d-kfz-werkstatt.js`,
+Rendern: `dynamic.py content/test-reel-dynamisch/d-kfz-werkstatt.js --page showreel.html`.
+Thema Mo 28.12. (KFZ-Werkstatt, Postfach nach dem Urlaub), Texte aus dem freigegebenen Karussell, höchstens 8 Wörter.
+Logo und Etikett oben, Text oben, Grafik darunter. Jede Szene steht so lange, wie die Leseregel verlangt (Bewegung läuft langsam weiter). Rund 35 s.
 
-1. Dunkel: ein Punkt, teilt sich in 2, 4, 8 im Ring, fällt zu einem Punkt zusammen.
-2. Der Punkt wird zur blauen Fläche: „WENIGER [BÜRO] MEHR Betrieb.“ Wort für Wort, Kamera schwenkt und wischt, Buchstaben von BÜRO fallen in die Klammer, am Ende Zoom ins Schmuckwort.
-3. Dunkel: Form im Auswahlrahmen mit Griffen und Winkelanzeige: Kreis → Quadrat → Dreieck → Blüte → Linienraster.
-4. Mist: Punktkugel öffnet sich zum Punktraster, Wellen laufen durch, Raster kippt in 3D.
-5. Navy: Punktebene → Kugel → Ring → Wolke → Drahtwürfel, Kamera fliegt durch den Würfel.
-6. Hellblau: gestreifter Schlauch (Navy, Weiß, Blau) gleitet herein, schlingt sich, gleitet hinaus.
-7. Dunkel: Laufbänder (Automation, KI-Agenten, Mails, Rechnungen …) biegen sich zu Ringen um den Punkt, drehen, verschwinden.
-8. Mist öffnet sich als Kreis, der Punkt springt ins Logo und wird zum F, darunter flowkraft.at.
-Rahmen über allem: Eckmarken, „flowkraft · reel 2026“, Takt n/8, Bildzähler.
+1. Dunkel: „KFZ-Werkstatt: Reklamation erst am Nachmittag gefunden.“ Mails teilen sich zum Ring, fallen zu einem Punkt zusammen.
+2. Der Punkt wird zur blauen Fläche: „NACH DEM [BETRIEBSURLAUB] SORTIERST DU DEN GANZEN Vormittag.“ Kamera schwenkt, Zoom ins Schmuckwort.
+3. Dunkel: „KI liest jede Mail und erkennt die Reklamation.“ Auswahlrahmen: Neue Mail → Terminanfrage → Werbung → Reklamation.
+4. Mist: „Eine Liste, das Dringende ganz oben.“ Punktkugel wird Raster, die dringenden Punkte wandern in die oberste Reihe, Raster kippt.
+5. Navy: „Raus geht nichts ohne dich.“ Punkte werden Kugel, Ring, Wolke, Würfel mit F-Ball, Kamera fliegt durch.
+6. Hellblau: „Kein Sortier-Vormittag mehr.“ Gestreifter Schlauch schlingt sich und läuft weiter.
+7. Dunkel: „Beim ersten Kaffee steht fest, was zuerst kommt.“ Laufbänder biegen sich zu Ringen um den F-Ball.
+8. Mist öffnet sich als Kreis, der F-Ball wird zum F im Logo, flowkraft.at. Kein ROI-Knopf (steht in der Caption).
