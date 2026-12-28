@@ -41,3 +41,19 @@ Daniel: „kannst du in diesen reels auch übergänge blockartig einbauen. zum B
 - `TR.cube(A, B, t, 'y'|'x', dir)`: Würfel. Takt 1 und Takt 2 sind zwei Seiten eines 3D-Blocks, der Block zoomt kurz heraus und dreht zur Seite (`y`) oder kippt nach unten (`x`). Die abgewandte Seite wird dunkler (in mist nur leicht).
 - `TR.block(A, B, t, 'right'|'left'|'bottom'|'top')`: Takt 2 fährt als Fläche mit runden Ecken leicht gedreht über Takt 1, wird bildfüllend und eckig, erst dann öffnet sich der Inhalt.
 - `TR.zoomWord(A, B, t, wort)`: Die Kamera fährt ins Schmuckwort, dahinter öffnet sich der nächste Takt (wie „ON PURPOSE“ → „OSE.“ im Vorbild).
+
+## D: Aufbau 1:1 wie das Vorbild (28.12.2026, dritte Fassung)
+
+Daniel: „Du sollst mir so ein Reel genau gleicher Aufbau bauen!“ (Vorbild x.com/ajith_io, 15 s, 8 Szenen, Schnitte auf 120 BPM).
+Eigene Seite `engine/showreel.html`, Inhalt `d-aufbau-vorbild.js`, Rendern: `dynamic.py d-aufbau-vorbild.js --page showreel.html`.
+Zeiten wie im Vorbild × 1,25, nach dem Satz 1,6 s Lesepause, gesamt 20,4 s.
+
+1. Dunkel: ein Punkt, teilt sich in 2, 4, 8 im Ring, fällt zu einem Punkt zusammen.
+2. Der Punkt wird zur blauen Fläche: „WENIGER [BÜRO] MEHR Betrieb.“ Wort für Wort, Kamera schwenkt und wischt, Buchstaben von BÜRO fallen in die Klammer, am Ende Zoom ins Schmuckwort.
+3. Dunkel: Form im Auswahlrahmen mit Griffen und Winkelanzeige: Kreis → Quadrat → Dreieck → Blüte → Linienraster.
+4. Mist: Punktkugel öffnet sich zum Punktraster, Wellen laufen durch, Raster kippt in 3D.
+5. Navy: Punktebene → Kugel → Ring → Wolke → Drahtwürfel, Kamera fliegt durch den Würfel.
+6. Hellblau: gestreifter Schlauch (Navy, Weiß, Blau) gleitet herein, schlingt sich, gleitet hinaus.
+7. Dunkel: Laufbänder (Automation, KI-Agenten, Mails, Rechnungen …) biegen sich zu Ringen um den Punkt, drehen, verschwinden.
+8. Mist öffnet sich als Kreis, der Punkt springt ins Logo und wird zum F, darunter flowkraft.at.
+Rahmen über allem: Eckmarken, „flowkraft · reel 2026“, Takt n/8, Bildzähler.

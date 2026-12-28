@@ -65,13 +65,14 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("reel"); ap.add_argument("--out", default="videos"); ap.add_argument("--theme")
     ap.add_argument("--stills", nargs="*", type=float)
+    ap.add_argument("--page", default="dynamic.html")   # andere Seite mit gleichem Protokoll, z. B. showreel.html
     a = ap.parse_args()
     reel = pathlib.Path(a.reel).resolve(); out = pathlib.Path(a.out).resolve(); out.mkdir(parents=True, exist_ok=True)
     with sync_playwright() as p:
         b = launch(p, ["--force-color-profile=srgb", "--font-render-hinting=none"])
         pg = b.new_page(viewport={"width": 1080, "height": 1920}, device_scale_factor=SS)
         pg.on("pageerror", lambda e: print("JS-FEHLER", e))
-        pg.goto(HTML.as_uri() + f"?post={reel.as_uri()}" + (f"&v={a.theme}" if a.theme else ""))
+        pg.goto(HTML.with_name(a.page).as_uri() + f"?post={reel.as_uri()}" + (f"&v={a.theme}" if a.theme else ""))
         pg.evaluate("window.ready")
         T, fps, tl = pg.evaluate("[window.T, window.FPS, window.TL]")
         name = tl["name"]; print("T=", round(T, 2))

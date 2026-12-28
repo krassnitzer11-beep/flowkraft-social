@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8">
+<!-- flowkraft Showreel (Test 28.12.2026): Aufbau 1:1 nach dem Vorbild, das Daniel geschickt hat (Punkt → Fläche mit Satz → Formen im
+     Auswahlrahmen → Punktraster → 3D-Punkte → Schlauch → Textringe → Logo), in Daniels Farben, Schriften und Hintergründen, 9:16.
+     Gleiches Protokoll wie dynamic.html (window.ready, T, FPS, TL, seek), gerendert mit dynamic.py --page showreel.html.
+     Zeiten stehen in Vorbild-Sekunden (r); die echte Zeit ist r × 1,25 (Daniel: Reels 25 % langsamer) plus eine Lesepause nach dem Satz. -->
+<style>
+@font-face{font-family:'Aesthetic Romance';src:url(assets/AestheticRomance.ttf) format('truetype');font-weight:400;font-display:block}
+@font-face{font-family:'Open Sans Condensed';src:url(assets/OpenSansCondensed-Regular.woff2) format('woff2');font-weight:400;font-display:block}
+@font-face{font-family:'Open Sans Condensed';src:url(assets/OpenSansCondensed-Bold.woff2) format('woff2');font-weight:700;font-display:block}
+html,body{margin:0;background:#000}
+#st{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:'Open Sans Condensed',sans-serif}
+.L{position:absolute;inset:0}
+.bg{background-size:cover;background-position:center}
+#cv{position:absolute;inset:0}
+#txt{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0}
+.ln{position:absolute;left:0;width:1080px;text-align:center;font-weight:700;text-transform:uppercase;color:#fff;line-height:1;white-space:nowrap}
+.ol{color:transparent;-webkit-text-stroke:5px #fff}
+.sc{font-family:'Aesthetic Romance';text-transform:none;font-weight:400}
+.mask{overflow:hidden}
+.hud{position:absolute;font-size:22px;letter-spacing:.22em;font-weight:700;text-transform:uppercase}
+.wm{position:absolute;left:636px;top:980px;height:820px;opacity:.1}
+</style></head>
+<body><div id="st">
+  <div class="L bg" id="bgDark" style="background-image:url(assets/bg-nacht.png)"></div>
+  <div class="L bg" id="bgNavy" style="background-image:url(assets/aurora-navy.jpg)"></div>
+  <div class="L" id="bgMist" style="background:#fff"><div class="L bg" style="background-image:url(assets/bg-mist.jpg);opacity:.4"></div></div>
+  <img class="wm" id="wm" src="assets/bildmarke.svg">
+  <canvas id="cv" width="1080" height="1920"></canvas>
+  <div id="txt"></div>
+  <div class="L" id="outro"></div>
+  <div class="L" id="hud"></div>
+</div>
+<script>
+const FPS = 30, W = 1080, H = 1920, CX = 540, CY = 960;
+const S = 1.25, HOLD_AT = 3.42, HOLD = 1.25;                 // Tempo und Lesepause (Vorbild-Sekunden)
+const NAVY = '#17324d', INK = '#0e2236', BLUE = '#2878B5', BLUE2 = '#3F8FCD', LIGHT = '#9ccbf0', SUB = '#8C9DB0', DOT = '#4c9fe0';
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x)), lerp = (a, b, u) => a + (b - a) * u;
+const seg = (r, a, b) => clamp((r - a) / (b - a));
+const E = {io: u => u < .5 ? 4 * u * u * u : 1 - Math.pow(-2 * u + 2, 3) / 2, out: u => 1 - Math.pow(1 - u, 3), in: u => u * u * u,
+  expo: u => u >= 1 ? 1 : 1 - Math.pow(2, -10 * u), back: u => 1 + 2.7 * Math.pow(u - 1, 3) + 1.7 * Math.pow(u - 1, 2)};
+const toT = r => (r < HOLD_AT ? r : r + HOLD) * S;          // Vorbild-Zeit → echte Zeit
+const toR = t => { const q = t / S; return q < HOLD_AT ? [q, 0] : q < HOLD_AT + HOLD ? [HOLD_AT, q - HOLD_AT] : [q - HOLD, HOLD]; };
+const EVENTS = [], ev = (r, k, x = 540, o = {}) => EVENTS.push({t: +toT(r).toFixed(3), k, x, ...o});
+const $ = id => document.getElementById(id), cv = $('cv'), g = cv.getContext('2d');
+const P = new URLSearchParams(location.search); let REEL = {};
+const mk = (tag, css, html = '', cls = '') => { const e = document.createElement(tag); if (cls) e.className = cls; e.style.cssText = css; e.innerHTML = html; return e; };
+
+// ---------- Szenen (Vorbild-Sekunden) ----------
+const SC = [[0, 1.9, 'dark'], [1.9, 3.75, 'blue'], [3.75, 5.75, 'dark'], [5.75, 7.5, 'mist'], [7.5, 9.5, 'navy'], [9.5, 11.2, 'light'], [11.2, 13.15, 'dark'], [13.15, 99, 'dark']];
+const sceneAt = r => SC.findIndex(s => r >= s[0] && r < s[1]);
+const END = 15.06;
+
+// ---------- HUD ----------
+let hud = {};
+function buildHud() {
+  const h = $('hud'); const c = 'position:absolute;width:34px;height:34px;border-color:currentColor;border-style:solid;border-width:0';
+  [['left:44px;top:44px', 'border-left-width:3px;border-top-width:3px'], ['right:44px;top:44px', 'border-right-width:3px;border-top-width:3px'],
+   ['left:44px;bottom:44px', 'border-left-width:3px;border-bottom-width:3px'], ['right:44px;bottom:44px', 'border-right-width:3px;border-bottom-width:3px']]
+    .forEach(([p, b]) => h.appendChild(mk('div', `${c};${p};${b}`)));
+  hud.tl = mk('div', 'left:96px;top:52px', REEL.hudLabel || 'flowkraft · reel', 'hud'); h.appendChild(hud.tl);
+  hud.tr = mk('div', 'right:96px;top:52px;text-align:right', '', 'hud'); h.appendChild(hud.tr);
+  hud.br = mk('div', 'right:96px;bottom:52px;text-align:right', '', 'hud'); h.appendChild(hud.br);
+  hud.bl = mk('div', 'left:96px;bottom:52px', REEL.hudFoot || 'flowkraft.at', 'hud'); h.appendChild(hud.bl);
+}
+function drawHud(t, r, light) {
+  $('hud').style.color = light ? 'rgba(23,50,77,.55)' : 'rgba(234,240,245,.55)';
+  const k = clamp(sceneAt(r) + 1, 1, 8), blink = Math.floor(t * 2) % 2 ? '●' : '○';
+  hud.tr.innerHTML = `<span style="color:${BLUE2}">${blink}</span>&nbsp; Takt ${k}/8 · 120 bpm`;
+  const f = Math.round(t * FPS), ss = Math.floor(f / FPS), ff = f % FPS;
+  hud.br.textContent = `Frame 00:00:${String(ss).padStart(2, '0')}:${String(ff).padStart(2, '0')}`;
+}
+
+// ---------- Szene 1: Punkte ----------
+function dots(r) {
+  if (r < .12) return;
+  const c = {x: CX, y: lerp(640, CY, E.io(seg(r, .3, 1.75)))};
+  g.save(); g.strokeStyle = 'rgba(234,240,245,.25)'; g.lineWidth = 2; g.beginPath(); g.moveTo(c.x - 14, c.y); g.lineTo(c.x + 14, c.y); g.moveTo(c.x, c.y - 14); g.lineTo(c.x, c.y + 14); g.stroke(); g.restore();
+  const pop = E.back(seg(r, .12, .3)); let pts = [], rad = 11 * pop;
+  if (r < .5) pts = [[0, 0]];
+  else if (r < .95) { const s = 46 * E.out(seg(r, .5, .7)); pts = [[-s * .9, -s * .4], [s * .9, s * .4]]; }
+  else if (r < 1.4) { const s = 70 * E.back(seg(r, .95, 1.15)), a0 = .4 + (r - .95) * 1.2; for (let i = 0; i < 4; i++) { const a = a0 + i * Math.PI / 2; pts.push([Math.cos(a) * s, Math.sin(a) * s]); } }
+  else if (r < 1.72) { const s = 110 * E.back(seg(r, 1.4, 1.58)), a0 = (r - 1.4) * 1.6; for (let i = 0; i < 8; i++) { const a = a0 + i * Math.PI / 4; pts.push([Math.cos(a) * s, Math.sin(a) * s]); } }
+  else { const u = E.in(seg(r, 1.72, 1.84)); for (let i = 0; i < 8; i++) { const a = .51 + i * Math.PI / 4; pts.push([Math.cos(a) * 110 * (1 - u), Math.sin(a) * 110 * (1 - u)]); } rad = lerp(11, 30, E.out(seg(r, 1.78, 1.86))); }
+  g.fillStyle = DOT; pts.forEach(([x, y]) => { g.beginPath(); g.arc(c.x + x, c.y + y, rad, 0, 7); g.fill(); });
+}
+function blockFill(r) {   // Punkt wird zur Fläche
+  const u = E.io(seg(r, 1.84, 2.02)), rad = lerp(30, 1250, u);
+  const gr = g.createLinearGradient(0, 0, W, H); gr.addColorStop(0, BLUE); gr.addColorStop(1, BLUE2);
+  g.fillStyle = gr; g.beginPath(); g.arc(CX, CY, rad, 0, 7); g.fill();
+}
+
+// ---------- Szene 2: Satz ----------
+let TX = {};
+function buildText() {
+  const t = $('txt'), L = REEL.lines;
+  const a = mk('div', 'top:600px;font-size:190px', L[0], 'ln'); t.appendChild(a);
+  const b = mk('div', 'top:805px;font-size:190px', '', 'ln'); t.appendChild(b);
+  const inner = mk('span', 'position:relative;display:inline-block;padding:0 46px'); b.appendChild(inner);
+  TX.letters = [...L[1]].map(ch => { const s = mk('span', 'display:inline-block', ch, 'ol'); inner.appendChild(s); return s; });
+  TX.br = ['left:0;border-left-width:7px', 'right:0;border-right-width:7px'].map(p => { const e = mk('i', `position:absolute;top:8px;bottom:8px;width:26px;border:0 solid #fff;border-top-width:7px;border-bottom-width:7px;${p}`); inner.appendChild(e); return e; });
+  const c = mk('div', 'top:1010px;height:200px;font-size:190px', '', 'ln mask'); TX.c = mk('span', 'display:inline-block', L[2]); c.appendChild(TX.c); t.appendChild(c);
+  TX.d = mk('div', 'top:1185px;font-size:250px;color:#fff', L[3], 'ln sc'); t.appendChild(TX.d);
+  TX.a = a; TX.b = b;
+}
+function text(r, h) {
+  const el = $('txt'); el.style.display = r >= 1.92 && r < 3.75 ? 'block' : 'none'; if (el.style.display === 'none') return;
+  // Kamera: Fokuspunkt, Zoom, Wischen
+  const keys = [[1.92, 540, 690, 1.25], [2.18, 540, 700, 1.25], [2.33, 540, 800, 1.0], [2.68, 540, 805, 1.0], [2.83, 360, 960, 1.32], [3.12, 380, 975, 1.32], [3.27, 540, 990, .97], [3.42, 540, 990, .97]];
+  let k = keys[0].slice(1); for (let i = 0; i < keys.length - 1; i++) { const [r0, ...a] = keys[i], [r1, ...b] = keys[i + 1]; if (r >= r0) k = r >= r1 ? b : a.map((v, j) => lerp(v, b[j], E.io(seg(r, r0, r1)))); }
+  let [fx, fy, s] = k; s *= 1 + h * .03;                                   // in der Lesepause leicht heranfahren
+  const fl = REEL.focusWord || [560, 1320];                                // Zoom ins Schmuckwort am Ende
+  const z = E.in(seg(r, 3.47, 3.75)); fx = lerp(fx, fl[0], E.out(seg(r, 3.42, 3.55))); fy = lerp(fy, fl[1], E.out(seg(r, 3.42, 3.55))); s *= Math.pow(18, z);
+  el.style.transform = `translate(${CX}px,${CY}px) scale(${s}) translate(${-fx}px,${-fy}px)`;
+  const whip = Math.max(Math.sin(Math.PI * seg(r, 2.18, 2.33)), Math.sin(Math.PI * seg(r, 2.68, 2.83)), Math.sin(Math.PI * seg(r, 3.12, 3.27)));
+  el.style.filter = `blur(${(whip * 16 + z * 10).toFixed(1)}px)`;
+  TX.a.style.transform = `scale(${E.back(seg(r, 1.92, 2.04)) || .001})`;
+  const bOn = r >= 2.3; TX.b.style.visibility = bOn ? 'visible' : 'hidden';
+  TX.letters.forEach((s_, i) => { const u = seg(r, 2.33 + i * .06, 2.55 + i * .06), y = (1 - E.back(u)) * -160, rot = (1 - E.out(u)) * (i % 2 ? 18 : -22);
+    s_.style.transform = `translateY(${y.toFixed(1)}px) rotate(${rot.toFixed(1)}deg)`; s_.style.opacity = u > 0 ? 1 : 0; });
+  TX.br.forEach((b, i) => { const u = E.out(seg(r, 2.3, 2.45)); b.style.transform = `translateX(${(i ? 1 : -1) * (1 - u) * 60}px)`; b.style.opacity = u; });
+  TX.c.style.transform = `translateY(${((1 - E.out(seg(r, 2.83, 3.0))) * 210).toFixed(1)}px)`;
+  const w = E.io(seg(r, 3.05, 3.38)); TX.d.style.clipPath = `inset(-40px ${((1 - w) * 100).toFixed(1)}% -60px 0)`;
+}
+
+// ---------- Szene 3: Formen im Auswahlrahmen ----------
+const SH = [
+  th => 1,
+  th => .9 * Math.pow(Math.pow(Math.abs(Math.cos(th)), 4) + Math.pow(Math.abs(Math.sin(th)), 4), -.25),
+  th => { const k = 2 * Math.PI / 3, a = ((th + Math.PI / 2) % k + k) % k - k / 2; return lerp(1.05 * Math.cos(Math.PI / 3) / Math.cos(a), .62, .14); },
+  th => .78 + .22 * Math.cos(6 * th),
+];
+const SHC = [[40, 120, 181], [234, 240, 245], [156, 203, 240], [63, 143, 205]];
+function shapeState(r) {
+  const st = [[3.75, 0], [4.15, 0], [4.3, 1], [4.65, 1], [4.8, 2], [5.1, 2], [5.25, 3]];
+  let a = 0, b = 0, u = 0; for (let i = 0; i < st.length - 1; i++) if (r >= st[i][0]) { a = st[i][1]; b = st[i + 1][1]; u = E.io(seg(r, st[i][0], st[i + 1][0])); }
+  if (r >= 5.25) { a = b = 3; u = 0; } return {a, b, u};
+}
+function shapes(r) {
+  const {a, b, u} = shapeState(r), R = 215 * E.back(seg(r, 3.75, 3.92)) * (1 - .35 * E.io(seg(r, 5.45, 5.72)));
+  const rot = (r < 4.15 ? 0 : r < 4.65 ? -16 - (r - 4.15) * 20 : r < 5.1 ? 22 + (r - 4.65) * 30 : 46 + (r - 5.1) * 60) * Math.PI / 180;
+  const rr = th => lerp(SH[a](th), SH[b](th), u), col = SHC[a].map((v, i) => Math.round(lerp(v, SHC[b][i], u)));
+  const path = (sc, ro) => { g.beginPath(); for (let i = 0; i <= 180; i++) { const th = i / 180 * 2 * Math.PI, q = rr(th - ro) * R * sc; g.lineTo(CX + Math.cos(th) * q, CY + Math.sin(th) * q); } g.closePath(); };
+  const morph = Math.sin(Math.PI * u);
+  if (morph > .02) { g.strokeStyle = `rgba(234,240,245,${.28 * morph})`; g.lineWidth = 2; [-.18, -.36].forEach(d => { path(1.04, rot + d); g.stroke(); }); }
+  const half = seg(r, 5.42, 5.6);
+  if (half < 1) { g.fillStyle = `rgba(${col},${1 - half})`; path(1, rot); g.fill(); }
+  if (half > 0) { g.strokeStyle = `rgb(${SHC[3]})`; g.lineWidth = 3.5; for (let k = 1; k <= 14; k++) { path(k / 14, rot + k * .06 * half); g.globalAlpha = half; g.stroke(); } g.globalAlpha = 1; }
+  // Rahmen mit Griffen, dreht mit
+  const bx = R * 1.18 * (1 + .04 * Math.sin(Math.PI * seg(r, 3.92, 4.1)));
+  g.save(); g.translate(CX, CY); g.rotate(rot); g.strokeStyle = 'rgba(234,240,245,.42)'; g.lineWidth = 2; g.strokeRect(-bx, -bx, 2 * bx, 2 * bx);
+  g.fillStyle = 'rgba(14,34,54,.9)'; [[-1, -1], [0, -1], [1, -1], [1, 0], [1, 1], [0, 1], [-1, 1], [-1, 0]].forEach(([i, j]) => { g.fillRect(i * bx - 7, j * bx - 7, 14, 14); g.strokeRect(i * bx - 7, j * bx - 7, 14, 14); });
+  g.beginPath(); g.moveTo(-10, 0); g.lineTo(10, 0); g.moveTo(0, -10); g.lineTo(0, 10); g.stroke(); g.restore();
+  const names = REEL.shapes || ['Kreis', 'Quadrat', 'Dreieck', 'Blüte'];
+  g.font = '700 24px "Open Sans Condensed"'; g.fillStyle = 'rgba(234,240,245,.7)'; g.textAlign = 'left';
+  const lx = CX + bx * 1.02 + 10, ly = CY - bx * 1.25;
+  g.fillText(`ROT ${(((rot * 180 / Math.PI) % 360 + 360) % 360).toFixed(1).padStart(5, '0')}°`, lx - 150, ly);
+  g.fillStyle = 'rgba(234,240,245,.45)'; g.fillText(`FORM ${names[u > .5 ? b : a].toUpperCase()}`, lx - 150, ly + 30);
+}
+
+// ---------- Szene 4: Punktraster (hell) und Szene 5: 3D-Punkte (navy) ----------
+const GS = 54, GC = Math.ceil(W / GS) + 1, GR = Math.ceil(H / GS) + 1, GRID = [];
+for (let j = 0; j < GR; j++) for (let i = 0; i < GC; i++) GRID.push({x: i * GS + 13, y: j * GS + 4, u: i / (GC - 1) * 2 - 1, v: j / (GR - 1) * 2 - 1});
+const RIP = [[1080, 1560, 5.95], [80, 380, 6.35], [600, 960, 6.75]];
+const wave = (x, y, r) => RIP.reduce((m, [cx, cy, t0]) => { if (r < t0) return m; const d = Math.hypot(x - cx, y - cy) - (r - t0) * 1300; return Math.max(m, Math.exp(-d * d / (2 * 70 * 70)) * clamp(1.6 - (r - t0))); }, 0);
+function grid(r) {
+  const sph = 1 - E.io(seg(r, 5.82, 6.08)), spin = (r - 5.75) * 2.2, tilt = E.io(seg(r, 7.05, 7.5)) * 1.08, yaw = E.io(seg(r, 7.05, 7.5)) * -.25;
+  GRID.forEach(p => {
+    let x = p.x, y = p.y, z = 0, w = wave(p.x, p.y, r), back = false;
+    if (sph > 0) { const lon = p.u * Math.PI + spin, lat = p.v * Math.PI / 2, R = 520;
+      const sx = R * Math.cos(lat) * Math.sin(lon), sy = R * Math.sin(lat), sz = R * Math.cos(lat) * Math.cos(lon), k = 1500 / (1500 - sz);
+      back = sz < 0 && sph > .5; x = lerp(x, CX + sx * k, sph); y = lerp(y, CY + sy * k, sph); }
+    if (tilt > 0) { let X = x - CX, Y = y - CY, Z = -w * 90;
+      const c = Math.cos(tilt), s = Math.sin(tilt); [Y, Z] = [Y * c - Z * s, Y * s + Z * c];
+      const cy_ = Math.cos(yaw), sy_ = Math.sin(yaw); [X, Z] = [X * cy_ + Z * sy_, -X * sy_ + Z * cy_];
+      const k = 1500 / (1500 + Z); x = CX + X * k; y = CY + 120 + Y * k; z = k; }
+    const rad = (2.6 + w * 6) * (z || 1) * (sph > 0 ? lerp(1, 1.5, sph) : 1);
+    if (back) { g.strokeStyle = 'rgba(23,50,77,.35)'; g.lineWidth = 2; g.beginPath(); g.moveTo(x - 5, y); g.lineTo(x + 5, y); g.stroke(); return; }
+    g.fillStyle = w > .12 || sph > .5 ? BLUE : 'rgba(23,50,77,.72)'; g.beginPath(); g.arc(x, y, rad, 0, 7); g.fill();
+  });
+}
+const N3 = 720, PTS = [];
+(() => { const ga = Math.PI * (3 - Math.sqrt(5));
+  for (let i = 0; i < N3; i++) {
+    const pl = [((i % 30) - 14.5) * 62, 260, (Math.floor(i / 30) - 12) * 62];
+    const y = 1 - 2 * (i + .5) / N3, rr = Math.sqrt(1 - y * y), th = ga * i, sp = [Math.cos(th) * rr * 300, y * 300, Math.sin(th) * rr * 300];
+    const a = (i / N3) * Math.PI * 2 * 1, b = (i * 7.31) % (Math.PI * 2), to = [(260 + 95 * Math.cos(b)) * Math.cos(a * 1), 95 * Math.sin(b), (260 + 95 * Math.cos(b)) * Math.sin(a)];
+    const n = Math.sin(i * 12.9898) * 43758.5453, rnd = n - Math.floor(n), n2 = Math.sin(i * 78.233) * 12543.1, rnd2 = n2 - Math.floor(n2);
+    const sc = sp.map((v, j) => v * (1.25 + .5 * rnd) + (j === 1 ? (rnd2 - .5) * 160 : 0));
+    const e = i % 12, f = (Math.floor(i / 12) % 60) / 59 * 2 - 1, C = 210;
+    const ED = [[f, -1, -1], [f, 1, -1], [f, -1, 1], [f, 1, 1], [-1, f, -1], [1, f, -1], [-1, f, 1], [1, f, 1], [-1, -1, f], [1, -1, f], [-1, 1, f], [1, 1, f]][e].map(v => v * C);
+    PTS.push([pl, sp, to, sc, ED]); } })();
+const CUBE = [[-1, -1, -1], [1, -1, -1], [1, 1, -1], [-1, 1, -1], [-1, -1, 1], [1, -1, 1], [1, 1, 1], [-1, 1, 1]].map(v => v.map(x => x * 210)), CE = [[0, 1], [1, 2], [2, 3], [3, 0], [4, 5], [5, 6], [6, 7], [7, 4], [0, 4], [1, 5], [2, 6], [3, 7]];
+function space(r) {
+  const ph = [[7.5, 0], [7.62, 0], [7.85, 1], [8.08, 1], [8.25, 2], [8.42, 2], [8.56, 3], [8.62, 3], [8.78, 4]];
+  let a = 0, b = 0, u = 0; for (let i = 0; i < ph.length - 1; i++) if (r >= ph[i][0]) { a = ph[i][1]; b = ph[i + 1][1]; u = E.io(seg(r, ph[i][0], ph[i + 1][0])); }
+  if (r >= 8.78) { a = b = 4; u = 0; }
+  const yaw = (r - 7.5) * 1.5, pitch = lerp(.95, .38, E.io(seg(r, 7.5, 7.85))), dolly = E.in(seg(r, 9.08, 9.48)), camZ = lerp(1300, 40, dolly), f = 1150;
+  const prj = ([x, y, z]) => { const cyw = Math.cos(yaw), syw = Math.sin(yaw); [x, z] = [x * cyw + z * syw, -x * syw + z * cyw];
+    const cp = Math.cos(pitch), sp = Math.sin(pitch); [y, z] = [y * cp - z * sp, y * sp + z * cp]; const d = z + camZ; return d < 5 ? null : [CX + x * f / d, CY + y * f / d, f / d]; };
+  const lineA = seg(r, 8.7, 8.82) * (1 - seg(r, 9.38, 9.48)), dotA = 1 - seg(r, 8.74, 8.86);
+  if (dotA > 0) { g.fillStyle = `rgba(234,240,245,${.92 * dotA})`; PTS.forEach(p => { const q = [0, 1, 2].map(j => lerp(p[a][j], p[b][j], u)), s = prj(q); if (!s) return; g.beginPath(); g.arc(s[0], s[1], Math.max(1, 3.4 * s[2]), 0, 7); g.fill(); }); }
+  if (lineA > 0) { CE.forEach(([i, j], n) => { const A = prj(CUBE[i]), B = prj(CUBE[j]); if (!A || !B) return;
+    g.strokeStyle = n === 5 ? `rgba(156,203,240,${lineA})` : `rgba(234,240,245,${.85 * lineA})`; g.lineWidth = 3 * Math.min(4, (A[2] + B[2]) / 2); g.beginPath(); g.moveTo(A[0], A[1]); g.lineTo(B[0], B[1]); g.stroke(); }); }
+}
+
+// ---------- Szene 6: Schlauch ----------
+const TUBE = [[-300, 1600], [100, 1480], [400, 1250], [600, 980], [690, 740], [660, 560], [520, 500], [410, 600], [440, 760], [600, 850], [780, 900], [930, 1060], [1010, 1300], [1160, 1460], [1550, 1540]];
+const TS = (() => { const out = []; for (let i = 0; i < TUBE.length - 1; i++) { const p0 = TUBE[Math.max(0, i - 1)], p1 = TUBE[i], p2 = TUBE[i + 1], p3 = TUBE[Math.min(TUBE.length - 1, i + 2)];
+  for (let k = 0; k < 24; k++) { const t = k / 24, t2 = t * t, t3 = t2 * t; out.push([0, 1].map(j => .5 * (2 * p1[j] + (-p0[j] + p2[j]) * t + (2 * p0[j] - 5 * p1[j] + 4 * p2[j] - p3[j]) * t2 + (-p0[j] + 3 * p1[j] - 3 * p2[j] + p3[j]) * t3))); } }
+  out.push(TUBE[TUBE.length - 1]); return out; })();
+function tube(r) {
+  const L = .6, hd = lerp(0, 1 + L, (u => u < .5 ? 2 * u * u * 1.0 + 0 : 1 - Math.pow(-2 * u + 2, 2) / 2)(seg(r, 9.5, 11.12))), n = TS.length - 1;
+  const i0 = Math.round(clamp(hd - L) * n), i1 = Math.round(clamp(hd) * n); if (i1 - i0 < 2) return;
+  const pts = TS.slice(i0, i1 + 1), line = (w, c, dx = 0, dy = 0) => { g.strokeStyle = c; g.lineWidth = w; g.lineCap = 'round'; g.lineJoin = 'round'; g.beginPath(); pts.forEach(([x, y], k) => k ? g.lineTo(x + dx, y + dy) : g.moveTo(x + dx, y + dy)); g.stroke(); };
+  line(78, 'rgba(14,34,54,.18)', 14, 22); line(78, INK); line(62, '#ffffff'); line(42, BLUE); line(26, '#ffffff'); line(10, NAVY);
+  const hit = seg(r, 10.18, 10.45); if (hit > 0 && hit < 1) { g.strokeStyle = `rgba(14,34,54,${1 - hit})`; g.lineWidth = 5; for (let k = 0; k < 7; k++) { const a = k / 7 * 6.283 + .3, d1 = 90 + hit * 60, d2 = d1 + 26; g.beginPath(); g.moveTo(655 + Math.cos(a) * d1, 830 + Math.sin(a) * d1); g.lineTo(655 + Math.cos(a) * d2, 830 + Math.sin(a) * d2); g.stroke(); } }
+}
+
+// ---------- Szene 7: Textringe ----------
+const RINGS = [[430, 46, 1], [345, 36, -1], [268, 32, 1], [196, 28, -1]];
+let RG = [];
+function buildRings() {
+  RG = RINGS.map(([R, fs, dir], i) => { g.font = `700 ${fs}px "Open Sans Condensed"`; const base = REEL.rings[i], C = 2 * Math.PI * R, sp = fs * .32;
+    let s = '', chars = []; while (true) { const tryS = s + base; if (g.measureText(tryS).width + tryS.length * sp > C && s) break; s = tryS; }
+    const scale = C / (g.measureText(s).width + s.length * sp); let acc = 0;
+    [...s].forEach(ch => { const w = (g.measureText(ch).width + sp) * scale; chars.push({ch, s: acc + w / 2}); acc += w; });
+    return {R, fs, dir, C, chars}; });
+}
+function rings(r) {
+  const k = E.io(seg(r, 11.85, 12.2)), blurIn = 1 - seg(r, 11.2, 11.42), out = E.in(seg(r, 12.58, 12.98)), alpha = (1 - blurIn * .6) * (1 - out);
+  const spin = r - 11.2 + out * out * 2.2;
+  g.save(); if (blurIn > 0 || out > 0) g.filter = `blur(${(blurIn * 10 + out * 8).toFixed(1)}px)`;
+  RG.forEach(({R, fs, dir, C, chars}, ri) => {
+    const Rr = R * lerp(1, .25, out), rowY = CY - R - 140 + 140 * k, scroll = dir * spin * (C / 6) + ri * 137;
+    g.font = `700 ${fs}px "Open Sans Condensed"`; g.textAlign = 'center'; g.textBaseline = 'middle';
+    chars.forEach(({ch, s}) => { let q = ((s + scroll) % C + C) % C - C / 2;
+      let x, y, a; if (k < .002) { x = CX + q; y = rowY; a = 0; if (x < -60 || x > W + 60) return; }
+      else { const Rk = Rr / k, th = q / Rk; if (Math.abs(th) > Math.PI + .01) return; x = CX + Rk * Math.sin(th); y = rowY + Rk - Rk * Math.cos(th); a = th; }
+      g.save(); g.translate(x, y); g.rotate(a); g.fillStyle = ch === '·' ? `rgba(76,159,224,${alpha})` : `rgba(234,240,245,${alpha * (ri % 2 ? .7 : 1)})`; g.fillText(ch, 0, 0); g.restore(); }); });
+  g.restore();
+  const d = E.back(seg(r, 11.9, 12.05)); if (d > 0) { const glow = 1 + .5 * Math.sin(Math.PI * seg(r, 12.9, 13.12)); g.fillStyle = DOT; g.shadowColor = DOT; g.shadowBlur = 30 * glow;
+    g.beginPath(); g.arc(CX, CY, 17 * d * glow, 0, 7); g.fill(); g.shadowBlur = 0; }
+}
+
+// ---------- Szene 8: Kreis öffnet, Punkt wird zum F ----------
+let OU = {};
+function buildOutro() {
+  const o = $('outro');
+  OU.iris = mk('div', 'position:absolute;left:0;top:0;width:1080px;height:1920px;background:#fff;clip-path:circle(0px at 540px 960px)');
+  OU.iris.appendChild(mk('div', 'position:absolute;inset:0;background:url(assets/bg-mist.jpg) center/cover;opacity:.4')); o.appendChild(OU.iris);
+  // Logo 760 px breit: Bildmarke links (146 px), Schriftzug steigt aus einer Maske
+  OU.wrap = mk('div', 'position:absolute;left:160px;top:805px;width:760px;height:190px'); o.appendChild(OU.wrap);
+  OU.word = mk('div', 'position:absolute;left:150px;top:0;width:610px;height:190px;overflow:hidden'); OU.wrap.appendChild(OU.word);
+  OU.img = mk('img', 'position:absolute;left:-150px;top:0;width:760px;height:190px'); OU.img.src = 'assets/logo-dunkel.svg'; OU.word.appendChild(OU.img);
+  OU.mark = mk('img', 'position:absolute;left:0;top:0;width:146px;height:190px;transform-origin:50% 50%'); OU.mark.src = 'assets/bildmarke-dunkel.svg'; OU.wrap.appendChild(OU.mark);
+  OU.dot = mk('div', `position:absolute;left:0;top:0;width:34px;height:34px;margin:-17px 0 0 -17px;border-radius:50%;background:${BLUE}`); o.appendChild(OU.dot);
+  OU.sub = mk('div', `position:absolute;left:0;width:1080px;top:1050px;text-align:center;font-size:36px;letter-spacing:.32em;font-weight:700;color:${NAVY}`, REEL.outro[0]); o.appendChild(OU.sub);
+  OU.meta = mk('div', `position:absolute;left:0;width:1080px;top:1110px;text-align:center;font-size:24px;letter-spacing:.24em;font-weight:700;color:#5b7088`, REEL.outro[1]); o.appendChild(OU.meta);
+}
+function outro(r) {
+  const on = r >= 13.15; $('outro').style.display = on ? 'block' : 'none'; if (!on) return;
+  OU.iris.style.clipPath = `circle(${(E.io(seg(r, 13.15, 13.42)) * 1250).toFixed(1)}px at 540px 960px)`;
+  const j = E.io(seg(r, 13.3, 13.58)), mx = 160 + 73, my = 805 + 95;            // Punkt springt im Bogen zur Bildmarke
+  const x = lerp(CX, mx, j), y = lerp(CY, my, j) - Math.sin(Math.PI * j) * 260, ds = 1 - E.in(seg(r, 13.55, 13.66));
+  OU.dot.style.transform = `translate(${x}px,${y}px) scale(${ds})`; OU.dot.style.opacity = ds > .01 ? 1 : 0;
+  OU.mark.style.transform = `scale(${E.back(seg(r, 13.56, 13.76)) || .001})`;
+  const w = E.out(seg(r, 13.38, 13.66)); OU.img.style.transform = `translateY(${((1 - w) * 200).toFixed(1)}px)`;
+  OU.sub.style.opacity = seg(r, 13.75, 13.9); OU.sub.style.transform = `translateY(${(1 - E.out(seg(r, 13.75, 13.95))) * 30}px)`;
+  OU.meta.style.opacity = seg(r, 14.0, 14.15);
+}
+
+// ---------- Ablauf ----------
+function seekAll(t) {
+  const [r, h] = toR(t), sc = sceneAt(r), kind = (SC[sc] || SC[7])[2];
+  $('bgDark').style.display = kind === 'dark' ? 'block' : 'none'; $('bgNavy').style.display = kind === 'navy' ? 'block' : 'none'; $('bgMist').style.display = kind === 'mist' ? 'block' : 'none';
+  $('wm').style.display = kind === 'dark' || kind === 'navy' ? 'block' : 'none';
+  g.clearRect(0, 0, W, H);
+  if (kind === 'light') { const gr = g.createLinearGradient(0, 0, W, H); gr.addColorStop(0, '#cfe5f7'); gr.addColorStop(1, LIGHT); g.fillStyle = gr; g.fillRect(0, 0, W, H); }
+  if (sc === 0) dots(r);
+  if (r >= 1.84 && r < 3.75) blockFill(r);
+  if (sc === 2) shapes(r);
+  if (sc === 3) grid(r);
+  if (sc === 4) space(r);
+  if (sc === 5) tube(r);
+  if (sc === 6 || (r >= 13.15 && r < 13.45)) rings(Math.min(r, 13.14));
+  text(r, h); outro(r);
+  drawHud(t, r, kind === 'mist' || kind === 'light' || r >= 13.3);
+}
+function events() {
+  for (let b = 0; b < 30; b++) if (b / 2 < 13.2 && ![3, 4, 5, 6].includes(b)) ev(b / 2, 'tick', 540, {f: 1300});   // Taktschlag
+  ev(.14, 'pop'); ev(.5, 'pop', 480); ev(.95, 'pop', 600); ev(1.4, 'pop', 540); ev(1.72, 'coin'); ev(1.84, 'swell', 540, {d: .5});
+  ev(1.93, 'pop'); ev(2.18, 'swish'); [0, 1, 2, 3].forEach(i => ev(2.36 + i * .06, 'key', 380 + i * 110)); ev(2.68, 'swish'); ev(2.85, 'pop', 300); ev(3.12, 'swish'); ev(3.06, 'sparkle', 700);
+  ev(3.44, 'whoosh', 540, {d: .7});
+  ev(3.76, 'thud'); ev(4.15, 'click', 560); ev(4.65, 'click', 520); ev(5.1, 'click', 560); ev(5.42, 'sparkle');
+  ev(5.76, 'swish'); ev(5.95, 'roll'); ev(6.35, 'tick', 200, {f: 2400}); ev(6.75, 'tick', 600, {f: 2400}); ev(7.05, 'whoosh', 540, {d: .7});
+  ev(7.52, 'swell', 540, {d: .6}); ev(7.85, 'pop'); ev(8.25, 'pop', 480); ev(8.56, 'pop', 600); ev(8.75, 'thud'); ev(9.08, 'whoosh', 540, {d: .8});
+  ev(9.5, 'roll'); ev(10.2, 'pop', 470); ev(10.22, 'thud', 470); ev(10.8, 'whoosh', 900, {d: .6});
+  ev(11.2, 'swish'); ev(11.85, 'swell', 540, {d: .6}); ev(11.92, 'pop'); ev(12.58, 'whoosh', 540, {d: .7}); ev(12.95, 'coin');
+  ev(13.15, 'swell', 540, {d: .5}); ev(13.3, 'swish', 300); ev(13.56, 'drop'); ev(13.62, 'ding', 240); ev(13.78, 'tick', 540, {f: 2200}); ev(14.02, 'tick', 540, {f: 2200});
+}
+window.FPS = FPS; window.seek = t => seekAll(t);
+window.ready = (async () => {
+  await new Promise((ok, no) => { const s = document.createElement('script'); s.src = P.get('post'); s.onload = ok; s.onerror = no; document.head.appendChild(s); });
+  REEL = window.REEL; await document.fonts.load('700 40px "Open Sans Condensed"'); await document.fonts.load('80px "Aesthetic Romance"'); await document.fonts.ready;
+  buildHud(); buildText(); buildRings(); buildOutro(); events();
+  await Promise.all([...document.images].map(i => i.decode().catch(() => {})));
+  const T = toT(END); window.T = T; window.TL = {T, events: EVENTS.sort((a, b) => a.t - b.t), name: REEL.name}; seekAll(0); return true; })();
+</script></body></html>
