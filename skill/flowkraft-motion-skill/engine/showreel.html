@@ -159,7 +159,7 @@ function scene3(r) {
   T3.env.root.style.transform = `scale(${lift(r, 3.76, .45, 1.7).toFixed(4)})`;
   T3.papers.forEach((p, i) => { const s = S3T[i], nx = S3T[i + 1]; const on = r >= s && (i === 2 || r < nx + .15); vis(p.root, on); if (!on) return;
     const x = lift(r, s, .4, 1.2), out = i < 2 ? E.in(seg(r, nx - .02, nx + .14)) : 0;
-    p.root.style.transform = `translateY(${(230 * (1 - x) - 420 * out).toFixed(1)}px) rotate(${(-22 * out).toFixed(1)}deg) translateZ(${on ? 6 : -40}px)`; p.root.style.opacity = 1 - out;
+    p.root.style.transform = `translate(${(-760 * out).toFixed(1)}px,${(230 * (1 - x) + 60 * out).toFixed(1)}px) rotate(${(-18 * out).toFixed(1)}deg) translateZ(${on ? 6 : -40}px)`; p.root.style.opacity = 1 - out;
     const sc = seg(r, s + .2, s + .42); p.sc.style.top = (sc * 100) + '%'; p.sc.style.opacity = sc > 0 && sc < 1 ? 1 : 0; });
   const bi = r < 4.32 ? 0 : r < 4.82 ? 1 : 2, br = [0, -7, 5][bi] + (r - S3T[bi]) * 6;
   vis(T3.box, r >= 3.86); T3.box.style.transform = `translateZ(30px) rotate(${br.toFixed(2)}deg) scale(${lift(r, 3.86, .3).toFixed(3)})`;
