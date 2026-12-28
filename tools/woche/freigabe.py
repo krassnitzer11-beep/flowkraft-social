@@ -39,7 +39,8 @@ KAN = {"instagram": "Instagram", "facebook": "Facebook", "linkedin": "LinkedIn p
 def media(urls):
     h = []
     for u in urls[:8]:
-        h.append(f'<video src="{u}" controls muted playsinline preload="metadata"></video>' if u.endswith(".mp4") else f'<img src="{u}" alt="" loading="lazy">')
+        el = f'<video src="{u}" controls muted playsinline preload="metadata"></video>' if u.endswith(".mp4") else f'<img src="{u}" alt="" loading="lazy">'
+        h.append(f'<div class="mi">{el}<button class="zoom" type="button" aria-label="Groß ansehen" title="Groß ansehen">⤢</button></div>')   # Daniel, 28.12.2026: Bild pro Post vergrößern
     return "".join(h)
 
 
@@ -98,7 +99,12 @@ details.rep{{margin:24px 0}} details.rep pre{{color:var(--ink)}}
 .row{{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}} .row .media video,.row .media img{{height:220px}}
 .js .tagsec{{display:none}} .js .tagsec.on{{display:block}}
 .uebersicht{{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:0 0 18px}} .uebersicht h2{{margin:0 0 8px;font-size:18px}} .uebersicht td{{color:var(--ink)}}
-</style></head><body><div class="wrap">
+.mi{{position:relative;flex:none}} .mi img{{cursor:zoom-in}} .zoom{{position:absolute;top:6px;right:6px;padding:4px 9px;font-size:18px;line-height:1;background:rgba(0,0,0,.55);color:#fff;border:0;border-radius:8px}}
+#lb{{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.92);display:none;align-items:center;justify-content:center}} #lb.on{{display:flex}}
+#lb img,#lb video{{max-width:96vw;max-height:92vh;width:auto;height:auto;object-fit:contain;border-radius:6px;background:#000}}
+#lb button{{position:absolute;background:rgba(255,255,255,.15);color:#fff;border:0;font-size:28px;line-height:1;padding:10px 16px;border-radius:10px}}
+#lb .x{{top:12px;right:12px}} #lb .prev{{left:10px;top:50%;transform:translateY(-50%)}} #lb .next{{right:10px;top:50%;transform:translateY(-50%)}} #lb .n{{position:absolute;bottom:12px;left:0;right:0;text-align:center;color:#ddd;font-size:14px}}
+</style></head><body><div id="lb"><button class="x" aria-label="Schließen">✕</button><button class="prev" aria-label="Zurück">‹</button><div id="lbin"></div><button class="next" aria-label="Weiter">›</button><div class="n"></div></div><div class="wrap">
 <h1>Freigabe KW {plan['kw']}</h1>
 <p class="lead">Tag antippen: links die Bewertung, rechts die Posts. Nur was du freigibst, wird eingeplant. Instagram-Karten sind nur Vorschau, solange Instagram in Zernio nicht verbunden ist.</p>
 <nav class="tabs">{"".join(tabs)}<button class="tab" data-t="mehr">Mehr</button></nav>
@@ -127,6 +133,20 @@ document.querySelectorAll('.card').forEach(c => {{ if (!c.querySelector('.ok')) 
   try {{ const v = localStorage.getItem('fk-' + c.dataset.id); if (v) {{ c.classList.add('done-' + v); c.querySelector('.st').textContent = v === 'ok' ? 'freigegeben ✓' : 'wird nicht gepostet'; }} }} catch (e) {{}}
 }});
 document.getElementById('allok').onclick = async () => {{ for (const c of [...document.querySelectorAll('.card:not(.done-ok):not(.done-stop)')].filter(c => c.querySelector('.ok'))) await send(c, 'ok'); document.getElementById('allst').textContent = 'alles freigegeben ✓'; }};
+// Großansicht: Bild antippen oder ⤢, Pfeile/Wischen blättern durch die Medien desselben Posts, Esc oder ✕ schließt
+const LB = document.getElementById('lb'), LBIN = document.getElementById('lbin'); let LBL = [], LBI = 0;
+function lbShow() {{ const m = LBL[LBI]; LBIN.innerHTML = ''; const e = document.createElement(m.tagName === 'VIDEO' ? 'video' : 'img'); e.src = m.currentSrc || m.src;
+  if (e.tagName === 'VIDEO') {{ e.controls = true; e.playsInline = true; e.autoplay = true; }} LBIN.appendChild(e);
+  LB.querySelector('.n').textContent = LBL.length > 1 ? (LBI + 1) + ' / ' + LBL.length : ''; LB.querySelector('.prev').style.display = LB.querySelector('.next').style.display = LBL.length > 1 ? '' : 'none'; }}
+function lbOpen(m) {{ const box = m.closest('.media') || m.parentElement.parentElement; LBL = [...box.querySelectorAll('.mi > img, .mi > video')]; LBI = Math.max(0, LBL.indexOf(m));
+  document.querySelectorAll('.wrap video').forEach(v => v.pause()); LB.classList.add('on'); lbShow(); }}
+function lbClose() {{ LB.classList.remove('on'); LBIN.innerHTML = ''; }}
+function lbGo(d) {{ LBI = (LBI + d + LBL.length) % LBL.length; lbShow(); }}
+document.querySelectorAll('.mi').forEach(mi => {{ const m = mi.querySelector('img,video'); mi.querySelector('.zoom').onclick = () => lbOpen(m); if (m.tagName === 'IMG') m.onclick = () => lbOpen(m); }});
+LB.querySelector('.x').onclick = lbClose; LB.querySelector('.prev').onclick = e => {{ e.stopPropagation(); lbGo(-1); }}; LB.querySelector('.next').onclick = e => {{ e.stopPropagation(); lbGo(1); }};
+LB.onclick = e => {{ if (e.target === LB || e.target === LBIN) lbClose(); }};
+document.addEventListener('keydown', e => {{ if (!LB.classList.contains('on')) return; if (e.key === 'Escape') lbClose(); if (e.key === 'ArrowLeft') lbGo(-1); if (e.key === 'ArrowRight') lbGo(1); }});
+let lbX = null; LB.addEventListener('touchstart', e => lbX = e.touches[0].clientX, {{passive: true}}); LB.addEventListener('touchend', e => {{ if (lbX === null) return; const dx = e.changedTouches[0].clientX - lbX; lbX = null; if (Math.abs(dx) > 50 && LBL.length > 1) lbGo(dx < 0 ? 1 : -1); }});
 </script></body></html>'''
 
 f = out / "freigabe.html"; f.write_text(page)
