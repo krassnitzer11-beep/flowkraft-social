@@ -3,13 +3,8 @@
   "tag": "Mo",
   "thema": "Werkstatt-Postfach nach dem Urlaub",
   "ampel": "gelb",
-  "grund": "Eingeplant ist noch die alte Fassung",
+  "grund": "Korrigierte Fassung wartet auf Freigabe",
   "punkte": [
-   {
-    "was": "Das Karussell ist schon eingeplant, und zwar mit der alten Slide 5 (drei Fächer). Die korrigierte Slide 5 („Deine Liste“) ist fertig, aber nicht eingeplant.",
-    "vorschlag": "Sag „Mo tauschen“, dann nehme ich die alte Fassung aus der Planung und lege die neue als Entwurf an. Sonst geht heute 18:00 die alte raus.",
-    "art": "info"
-   },
    {
     "was": "Die Story ist auf deine Entscheidung vom 28.12. produziert (Kunden Ø unter 7, Prüfer und Brand Voice ok).",
     "vorschlag": "Freigeben, wenn sie dir passt.",
@@ -18,7 +13,8 @@
   ],
   "erledigt": [
    "Slide 5 zeigt statt der drei Fächer (wie letzten Montag) jetzt die Liste „Deine Liste“ mit der Reklamation oben; der leere Kasten „Postfach“ ist weg.",
-   "Story neu: Postfach-Chaos mit Etikett, Problem und Nutzen, Motion Graphic darunter."
+   "Story neu: Postfach-Chaos mit Etikett, Problem und Nutzen, Motion Graphic darunter.",
+   "28.12.: Alte eingeplante Fassung auf dein Wort herausgenommen, die korrigierte liegt als Entwurf bereit."
   ]
  },
  {
@@ -59,13 +55,8 @@
   "tag": "Do",
   "thema": "Hausmeisterdienst: Fotonachweis im Chat",
   "ampel": "gelb",
-  "grund": "Eingeplant ist noch die alte Fassung",
+  "grund": "Korrigierte Fassung wartet auf Freigabe",
   "punkte": [
-   {
-    "was": "Der Post ist schon eingeplant, und zwar mit dem alten Bild (Textblatt). Das neue Bild mit Handyfoto ist fertig, aber nicht eingeplant.",
-    "vorschlag": "Sag „Do tauschen“, dann nehme ich die alte Fassung aus der Planung und lege die neue als Entwurf an.",
-    "art": "info"
-   },
    {
     "was": "LinkedIn privat (mit dem neuen Bild) und die Story sind auf deine Entscheidung vom 28.12. produziert (Kunden Ø unter 7, Prüfer und Brand Voice ok).",
     "vorschlag": "Freigeben, wenn sie dir passen.",
@@ -74,7 +65,8 @@
   ],
   "erledigt": [
    "Das Textblatt ist durch ein Handyfoto (Haus mit Kamera-Ecke) ersetzt, das an den Agenten geht. Damit ist auch das Motiv neu gegenüber letzter Woche.",
-   "Story übernimmt wörtlich den Vorschlag des Prüfers (Hausverwaltung will Nachweis, KI legt das Foto im Objektordner ab)."
+   "Story übernimmt wörtlich den Vorschlag des Prüfers (Hausverwaltung will Nachweis, KI legt das Foto im Objektordner ab).",
+   "28.12.: Alte eingeplante Fassung auf dein Wort herausgenommen, die korrigierte liegt als Entwurf bereit."
   ]
  },
  {
