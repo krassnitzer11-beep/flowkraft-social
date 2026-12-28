@@ -11,6 +11,7 @@ Lies `skill/flowkraft-motion-skill/SKILL.md` und `references/scenes.md` vollstä
 - Letzte Karussell-Slide: Button für beide Fassungen setzen, `cta_instagram: 'Kommentiere ROI'` und `cta: 'KI-ROI-Check auf flowkraft.at'` (`docs/lead-magnete.md`). Kontrollbilder beider Fassungen ansehen (`render.py … --stills --kanal instagram`).
 - Abwechslung ist Pflicht: Nachbar-Slides und Nachbar-Posts mit verschiedenen Szenen und Layouts.
 - Kontrollbilder rendern (`--stills`) und ansehen: nichts überlappt, nichts angeschnitten, Text nicht in Szenen.
+- **Prüfer-Vorschläge umsetzen (28.12.2026):** Jeder Punkt mit `"art": "bild"` in `ampel.json` wird vor dem Rendern in der Post-Datei umgesetzt (Motiv tauschen, Szene ändern, Abstand), dann neue Kontrollbilder. Szenen-Beschreibung in `texte.md` mitziehen, Bildschirmtexte nie ändern. Die Szene muss zeigen, was der Text sagt (Foto ist ein Foto, kein Textblatt).
 - Fehlt eine passende Szene, schlag eine neue vor statt einer unpassenden.
 - Die Animationshinweise pro Slide aus `texte.md` sind dein Ausgangspunkt. Weichst du ab, schreib kurz warum.
 

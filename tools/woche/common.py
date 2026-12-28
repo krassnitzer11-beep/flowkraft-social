@@ -170,7 +170,8 @@ def probleme_html(w, plan):
                      f"{'<br><span class=sub>Vorschlag: ' + H.escape(q['vorschlag'].replace('`', '')) + '</span>' if isinstance(q, dict) and q.get('vorschlag') else ''}</li>"
                      for q in x.get("punkte", []))
         items.append(f'<div class="prob" style="border-left:4px solid {c}"><b>{p["tag"]} · {FORMAT.get(p["format"], p["format"])}</b> '
-                     f'<span style="color:{c};font-weight:700">{lab}</span><p>{H.escape(x.get("grund", ""))}</p>{"<ul>" + pk + "</ul>" if pk else ""}</div>')
+                     f'<span style="color:{c};font-weight:700">{lab}</span><p>{H.escape(x.get("grund", ""))}</p>{"<ul>" + pk + "</ul>" if pk else ""}'
+                     + (f'<p style="color:#2e9e6a">Schon korrigiert: {H.escape(" ".join(x["erledigt"]))}</p>' if x.get("erledigt") else '') + '</div>')
     return "".join(items) or '<p>Alles grün, nichts offen.</p>'
 
 
@@ -282,6 +283,8 @@ def tag_feedback_html(w, plan, tag):
                      f'{"<br><span class=sub>Vorschlag: " + e(q["vorschlag"]) + "</span>" if isinstance(q, dict) and q.get("vorschlag") else ""}</li>'
                      for q in x.get("punkte", []))
         if pk: out.append(f'<p class="fb-h">Was nicht passt</p><ul class="fb-l">{pk}</ul>')
+        ek = "".join(f'<li>{e(s)}</li>' for s in x.get("erledigt", []))   # 28.12.2026: umgesetzte Prüfer-Vorschläge, das Bild zeigt schon die neue Fassung
+        if ek: out.append(f'<p class="fb-h" style="color:#2e9e6a">Schon korrigiert</p><ul class="fb-l">{ek}</ul>')
     f = w / "persona-check.json"
     posts = [p for p in json.loads(f.read_text(encoding="utf-8"))["posts"] if p["tag"] == tag] if f.exists() else []
     if posts: out.append('<p class="fb-h">Was die Kunden sagen</p>')
@@ -308,7 +311,7 @@ def persona_ideen_html(w):
     return "<ul>" + "".join(f"<li>{H.escape(i)}</li>" for i in ideen) + "</ul>" if ideen else '<p class="sub">Keine.</p>'
 
 
-def netlify_seite(prefix, html, behalten_von_prefix=1, ext_files=None, auch_entfernen=()):
+def netlify_seite(prefix, html, behalten_von_prefix=1, ext_files=None, auch_entfernen=(), slug=None):
     """Lädt eine Seite nach /<prefix>-<zufall>/ zu Netlify und BEHÄLT die anderen Seiten der Site (Digest-Deploy).
     Von älteren Seiten mit demselben Prefix bleiben nur die letzten `behalten_von_prefix` (Kommentare: 0 = nur die neue).
     Gibt die volle Adresse zurück. Braucht NETLIFY_TOKEN, NETLIFY_SITE_ID."""
@@ -327,7 +330,7 @@ def netlify_seite(prefix, html, behalten_von_prefix=1, ext_files=None, auch_entf
     for p in gleiche[:max(0, len(gleiche) - behalten_von_prefix)]: vorhanden.pop(p)
     # weitere Seiten entfernen, z. B. alle alten Freigabeseiten (kw…), damit dort keine Knöpfe mehr funktionieren
     for p in [p for p in vorhanden if any(p.startswith(f"/{x}") for x in auch_entfernen)]: vorhanden.pop(p)
-    slug = f"{prefix}-{secrets.token_urlsafe(9)}"
+    slug = slug if slug and slug.startswith(f"{prefix}-") else f"{prefix}-{secrets.token_urlsafe(9)}"   # slug: gleicher Link (freigabe.py --gleicher-link)
     neu = ({f"/{slug}/index.html": html.encode()} if html is not None else {}) | {
            "/robots.txt": b"User-agent: *\nDisallow: /\n",
            "/index.html": b"<!doctype html><meta name=robots content=noindex><title>flowkraft</title>",
