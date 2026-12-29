@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>flowkraft Reel dynamisch</title>
+<!--
+  Daniel, 28.12.2026: „Halte dich am aktuellen Stil, nur mach es viel dynamischer. Elemente können von oben, links,
+  rechts, unten eingeblendet werden … es soll interaktiver werden. Du belässt mein Design, Schriften, Hintergründe.
+  Du nutzt nur den Aufbau, die Übergänge.“
+  Design (Farben, Schriften, Hintergründe, Wasserzeichen, F-Ball, Karten) wie engine.html; neu sind nur Aufbau und Übergänge:
+  Takte mit Wort-für-Wort-Text, Elemente aus allen Richtungen, Finger tippt (Schalter, Knöpfe), Zähler, Tippen,
+  Übergänge Wischen / F-Ball / Zoom / Blatt von unten. Zeitachse deterministisch: window.seek(t) setzt jedes Bild.
+-->
+<style>
+@font-face{font-family:'Aesthetic Romance';src:url(assets/AestheticRomance.ttf) format('truetype');font-weight:400;font-display:block}
+@font-face{font-family:'Open Sans Condensed';src:url(assets/OpenSansCondensed-Regular.woff2) format('woff2');font-weight:400;font-display:block}
+@font-face{font-family:'Open Sans Condensed';src:url(assets/OpenSansCondensed-Bold.woff2) format('woff2');font-weight:700;font-display:block}
+html,body{margin:0;background:#07121e}
+body{width:1080px;height:1920px;overflow:hidden}
+#stage{position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:hidden;font-family:'Open Sans Condensed','Arial Narrow',sans-serif;color:var(--ink)}
+#bg{position:absolute;left:-90px;top:-110px;width:1260px;height:2140px}
+#mark{position:absolute;left:636px;top:980px;height:820px;width:624px;opacity:.1}
+#dots{position:absolute;inset:0}
+.beat{position:absolute;left:0;top:0;width:1080px;height:1920px;perspective:1700px;transform-origin:50% 48%}
+.sheet{overflow:hidden;border-radius:64px 64px 0 0;box-shadow:0 -40px 90px rgba(7,18,30,.45)}
+.sheet>.sbg{position:absolute;left:-90px;top:-110px;width:1260px;height:2140px}
+.a{position:absolute;box-sizing:border-box}
+.card{background:var(--tile);border-radius:28px;box-shadow:var(--shadow);border:2px solid var(--edge);overflow:hidden}
+.lab{font-size:24px;letter-spacing:.16em;text-transform:uppercase;color:var(--sub);font-weight:700;white-space:nowrap}
+.tx{position:absolute;left:88px;width:904px;font-weight:700;line-height:1.06;color:var(--ink)}
+.wm{display:inline-block;clip-path:inset(-30% -14% -10% -14%);vertical-align:top}
+.wm.free{clip-path:none}
+.w{display:inline-block;transform-origin:50% 80%}
+.ol{color:transparent;-webkit-text-stroke:3px var(--ink);background-image:linear-gradient(90deg,var(--ink) 0 50%,transparent 50% 100%);background-size:200% 100%;background-position:100% 0;-webkit-background-clip:text;background-clip:text;padding:0 .04em;margin:0 -.04em}
+.sc{font-family:'Aesthetic Romance',Georgia,serif;font-weight:400;color:var(--script);letter-spacing:0}
+.ball-in{width:100%;height:100%;border-radius:50%;background:#17324d;box-shadow:0 18px 40px rgba(7,18,30,.45),inset 0 0 0 2px rgba(234,240,245,.18);display:flex;align-items:center;justify-content:center}
+.ball-in img{height:58%;width:auto;margin-left:4%}
+.ico{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.touch{width:84px;height:84px;margin:-42px 0 0 -42px;border-radius:50%;background:rgba(255,255,255,.82);box-shadow:0 10px 30px rgba(7,18,30,.45),inset 0 0 0 3px rgba(40,120,181,.35)}
+.ripple{width:84px;height:84px;margin:-42px 0 0 -42px;border-radius:50%;border:4px solid #9CCBF0}
+.row{display:flex;align-items:center;gap:18px}
+.chip{border-radius:999px;font-weight:700;white-space:nowrap;display:inline-flex;align-items:center;gap:12px}
+</style>
+</head>
+<body>
+<div id="stage">
+  <div id="bg"></div>
+  <img id="mark" src="assets/bildmarke.svg" alt="">
+  <svg id="dots" width="1080" height="1920"></svg>
+  <div id="beats"></div>
+  <div id="over" style="position:absolute;inset:0;pointer-events:none"></div>
+</div>
+<script>document.write('<script src="' + new URLSearchParams(location.search).get('post') + '"><\/script>');</script>
+<script>
+const params = new URLSearchParams(location.search);
+const FPS = 30, W = 1080, H = 1920;
+const REEL = window.REEL;
+const V = params.get('v') || REEL.theme || 'navy';
+const TH = {
+  navy: {ink:'#eaf0f5', script:'#eaf0f5', sub:'#8C9DB0', tile:'rgba(9,19,31,.8)', edge:'rgba(234,240,245,.10)', screen:'#0f2236', stage:'#17324d', bg:'assets/aurora-navy.jpg', bgO:1, mark:true, logo:'assets/logo-hell.svg', fmark:'assets/bildmarke.svg', soft:'rgba(234,240,245,.10)', line:'rgba(234,240,245,.16)', shadow:'0 34px 70px -18px rgba(3,10,18,.75)'},
+  dark: {ink:'#eaf0f5', script:'#2878b5', sub:'#8C9DB0', tile:'rgba(9,19,31,.8)', edge:'rgba(234,240,245,.10)', screen:'#0c1a29', stage:'#07121e', bg:'assets/bg-nacht.png', bgO:1, mark:true, logo:'assets/logo-hell.svg', fmark:'assets/bildmarke.svg', soft:'rgba(234,240,245,.08)', line:'rgba(234,240,245,.14)', shadow:'0 34px 70px -18px rgba(0,0,0,.85)'},
+  mist: {ink:'#17324d', script:'#2878b5', sub:'#5b7088', tile:'#ffffff', edge:'rgba(23,50,77,.08)', screen:'#f6f9fb', stage:'#ffffff', bg:'assets/bg-mist.jpg', bgO:.4, mark:false, logo:'assets/logo-dunkel.svg', fmark:'assets/bildmarke-dunkel.svg', soft:'rgba(23,50,77,.06)', line:'rgba(23,50,77,.14)', shadow:'0 30px 60px -20px rgba(23,50,77,.35)'},
+}[V];
+const BLUE = '#2878B5', LIGHT = '#9CCBF0', GRAD = 'linear-gradient(120deg,#2878B5,#3F8FCD)', AMBER = '#E0A030';
+const stage = document.getElementById('stage');
+for (const [k, v] of Object.entries({'--ink':TH.ink, '--script':TH.script, '--sub':TH.sub, '--tile':TH.tile, '--edge':TH.edge, '--shadow':TH.shadow})) stage.style.setProperty(k, v);
+stage.style.background = TH.stage;
+const BGCSS = `${V === 'mist' ? '#fff' : TH.stage} url(${TH.bg}) center/cover no-repeat`;
+{ const b = document.getElementById('bg'); b.style.background = BGCSS; b.style.opacity = TH.bgO; }
+if (!TH.mark) document.getElementById('mark').style.display = 'none';
+
+// ---------------- Zeit und Bewegung ----------------
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const lerp = (a, b, u) => a + (b - a) * u;
+const E = {
+  lin: u => u,
+  out: u => 1 - Math.pow(1 - u, 3),
+  io: u => u < .5 ? 4 * u * u * u : 1 - Math.pow(-2 * u + 2, 3) / 2,
+  expo: u => u >= 1 ? 1 : 1 - Math.pow(2, -10 * u),
+  xio: u => u <= 0 ? 0 : u >= 1 ? 1 : u < .5 ? Math.pow(2, 20 * u - 10) / 2 : (2 - Math.pow(2, -20 * u + 10)) / 2,
+  back: u => { const c = 1.55, c3 = c + 1; return 1 + c3 * Math.pow(u - 1, 3) + c * Math.pow(u - 1, 2); },
+  soft: u => { const c = .9, c3 = c + 1; return 1 + c3 * Math.pow(u - 1, 3) + c * Math.pow(u - 1, 2); },
+  in: u => u * u * u,
+};
+const DEF = {x: 0, y: 0, s: 1, sx: 1, sy: 1, r: 0, rx: 0, ry: 0, o: 1, b: 0};
+const ANIMS = [], UPD = [], EVENTS = [];
+let T = 10;
+// Element mit Schlüsselbildern: k(t, {x,y,s,r,rx,ry,o,b}, ease) — Werte gelten ab t, Übergang vom vorigen Schlüsselbild
+function A(node) {
+  const a = {n: node, k: [], k_(t, p, ease = 'out') { this.k.push({t, p, e: ease}); this.k.sort((x, y) => x.t - y.t); return this; }};
+  a.k = []; ANIMS.push(a); return a;
+}
+function valAt(a, t) {
+  const v = {...DEF}; if (!a.k.length) return v;
+  const keys = Object.keys(DEF);
+  for (const key of keys) {
+    let prev = null, next = null;
+    for (const f of a.k) { if (!(key in f.p)) continue; if (f.t <= t) prev = f; else { next = f; break; } }
+    if (!prev && next) { v[key] = next.p[key]; continue; }
+    if (prev && !next) { v[key] = prev.p[key]; continue; }
+    if (prev && next) { const u = clamp((t - prev.t) / (next.t - prev.t)); v[key] = lerp(prev.p[key], next.p[key], E[next.e](u)); }
+  }
+  return v;
+}
+function apply(a, t) {
+  const v = valAt(a, t), s = a.n.style;
+  s.transform = `translate3d(${v.x.toFixed(2)}px,${v.y.toFixed(2)}px,0) rotateX(${v.rx.toFixed(2)}deg) rotateY(${v.ry.toFixed(2)}deg) rotate(${v.r.toFixed(2)}deg) scale(${(v.s * v.sx).toFixed(4)},${(v.s * v.sy).toFixed(4)})`;
+  s.opacity = clamp(v.o).toFixed(3);
+  s.filter = v.b > .05 ? `blur(${v.b.toFixed(2)}px)` : 'none';
+  s.visibility = v.o <= .002 ? 'hidden' : 'visible';
+}
+const ev = (t, k, x = 540, extra = {}) => EVENTS.push({t, k, x, ...extra});
+const upd = f => UPD.push(f);
+
+// ---------------- Bausteine ----------------
+const mk = (html, css, parent) => { const d = document.createElement('div'); d.className = 'a'; d.style.cssText = css || ''; d.innerHTML = html || ''; (parent || document.getElementById('beats')).appendChild(d); return d; };
+const box = (parent, x, y, w, h, html = '', cls = '', css = '') => { const d = mk(html, `left:${x}px;top:${y}px;${w != null ? `width:${w}px;` : ''}${h != null ? `height:${h}px;` : ''}${css}`, parent); if (cls) d.className = 'a ' + cls; return d; };
+const I = {
+  chat:'<path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/>', check:'<path d="M20 6 9 17l-5-5"/>', x:'<path d="M18 6 6 18M6 6l12 12"/>',
+  clock:'<circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>', calendar:'<path d="M8 2v4M16 2v4"/><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M3 10h18"/>',
+  phone:'<path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/>',
+  user:'<path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/>', mail:'<path d="M22 7l-9 5.7c-.6.4-1.4.4-2 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/>',
+  home:'<path d="m3 10 9-7 9 7v11a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1Z"/><path d="M9 22v-9h6v9"/>', moon:'<path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>',
+  play:'<path d="M7 4v16l13-8z"/>', send:'<path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/>', list:'<path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/>',
+  cup:'<path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><path d="M6 2v2M10 2v2M14 2v2"/>',
+  voicemail:'<circle cx="6" cy="12" r="4"/><circle cx="18" cy="12" r="4"/><path d="M6 16h12"/>', sun:'<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',
+  cake:'<path d="M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8"/><path d="M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2.5 2 4 2 2-1 2-1"/><path d="M2 21h20M7 8v3M12 8v3M17 8v3M7 4h.01M12 4h.01M17 4h.01"/>',
+  pin:'<path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/>', bell:'<path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.9 1.9 0 0 0 3.4 0"/>',
+};
+const ic = (n, size, color = TH.ink, sw = 1.8) => `<svg viewBox="0 0 24 24" width="${size}" height="${size}" class="ico" style="stroke:${color};stroke-width:${sw}">${I[n] || n}</svg>`;
+const ballHTML = () => `<div class="ball-in"><img src="assets/bildmarke.svg" alt=""></div>`;
+
+// Takte: eigener Container pro Takt, Übergänge bewegen die Container
+const BEATS = [];
+function beat(t0, t1, opt = {}) {
+  const n = mk('', '', document.getElementById('beats')); n.className = 'beat' + (opt.sheet ? ' sheet' : '');
+  if (opt.sheet) { const s = mk('', `background:${BGCSS};opacity:1`, n); s.className = 'sbg'; if (V === 'mist') { s.style.background = '#fff'; const s2 = mk('', `background:${BGCSS};opacity:${TH.bgO}`, n); s2.className = 'sbg'; } }
+  const b = {n, t0, t1, a: A(n)}; BEATS.push(b); return b;
+}
+
+// Text Wort für Wort. segs: [{t:'Bäckerei:', st:'ol'|'b'|'sc'}], Zeilen über '\n'
+function words(parent, segs, {x = 88, y = 330, size = 100, w = 904, align = 'left', t0 = 0, mode = 'rise', step = .075, lh = 1.06} = {}) {
+  const box_ = box(parent, x, y, w, null, '', 'tx', `font-size:${size}px;text-align:${align};line-height:${lh}`);
+  const list = []; let i = 0;
+  segs.forEach(sg => {
+    if (sg.t === '\n') { box_.appendChild(document.createElement('br')); return; }
+    sg.t.split(' ').forEach((wd, j, arr) => {
+      const m = document.createElement('span'); m.className = 'wm' + (sg.st === 'sc' || mode !== 'rise' ? ' free' : '');
+      const s = document.createElement('span'); s.className = 'w' + (sg.st === 'ol' ? ' ol' : sg.st === 'sc' ? ' sc' : ''); s.textContent = wd;
+      if (sg.st === 'sc') s.style.fontSize = '1.02em';
+      m.appendChild(s); box_.appendChild(m); box_.appendChild(document.createTextNode(' '));
+      list.push({m, s, st: sg.st, i: i++});
+    });
+  });
+  const anims = list.map(wd => {
+    const a = A(wd.s), t = t0 + wd.i * step;
+    if (wd.st === 'sc') {                                   // Schreibschrift: von links „geschrieben“
+      wd.m.style.clipPath = 'inset(-40% 100% -40% -10%)';
+      upd(tt => { const u = E.io(clamp((tt - t - .1) / .7)); wd.m.style.clipPath = `inset(-40% ${lerp(100, -10, u)}% -40% -10%)`; });
+      a.k_(t, {y: 10, o: 1}).k_(t + .8, {y: 0}, 'out');
+      ev(t + .1, 'sparkle');
+    } else if (mode === 'rise') a.k_(t, {y: size * 1.15, r: 4}).k_(t + .55, {y: 0, r: 0}, 'expo');
+    else if (mode === 'blur') a.k_(t, {o: 0, b: 18, s: 1.25}).k_(t + .5, {o: 1, b: 0, s: 1}, 'out');
+    else if (mode === 'drop') a.k_(t, {o: 0, y: -size * .9, r: -8}).k_(t + .5, {o: 1, y: 0, r: 0}, 'back');
+    if (wd.st !== 'sc') ev(t + .05, 'tick', x + 200, {f: 1700 + 90 * (wd.i % 8)});
+    return a;
+  });
+  const n = list.length, end = t0 + (n - 1) * step + .7;
+  return {el: box_, list, anims, n, end, read: Math.max(3, 1.2 + .38 * n) * 1.25};   // Lesezeit wie bisher (14.12.) und 25 % langsamer (22.12.)
+}
+
+// Einblenden aus einer Richtung, mit Überschwingen und Bewegungsunschärfe
+function enter(a, t, dir = 'bottom', {d = .7, dist = 700, rot = 0, ease = 'back', blur = 14, s0 = 1} = {}) {
+  const off = {top: {y: -dist}, bottom: {y: dist}, left: {x: -dist}, right: {x: dist}, scale: {s: .2}, zoom: {s: 1.8}}[dir] || {};
+  a.k_(t, {x: 0, y: 0, ...off, o: 0, b: blur, r: rot, s: off.s ?? s0}, 'lin')
+   .k_(t + d * .35, {o: 1}, 'lin')
+   .k_(t + d, {x: 0, y: 0, b: 0, r: 0, s: 1}, ease);
+  ev(t, 'whoosh', 540, {d: Math.min(.6, d)});
+  return a;
+}
+function leave(a, t, dir = 'left', {d = .5, dist = 900, ease = 'in'} = {}) {
+  const off = {top: {y: -dist}, bottom: {y: dist}, left: {x: -dist}, right: {x: dist}, scale: {s: .1}, zoom: {s: 2.2}}[dir] || {};
+  a.k_(t, {x: 0, y: 0, s: 1, o: 1, b: 0}).k_(t + d, {...off, o: 0, b: 12}, ease); return a;
+}
+const pop = (a, t, {d = .5, from = .3} = {}) => { a.k_(t, {s: from, o: 0}, 'lin').k_(t + d * .3, {o: 1}, 'lin').k_(t + d, {s: 1}, 'back'); ev(t, 'pop'); return a; };
+// leichtes Schweben, damit nichts stillsteht
+function bob(a, t0, t1, amp = 8, per = 3.2, ph = 0) { upd(t => { if (t < t0 || t > t1) return; }); a.bob = {t0, t1, amp, per, ph}; return a; }
+
+// Finger (Touch-Punkt): fährt Punkte an und tippt
+function finger(parent, path) {   // path: [{t, x, y, tap?}]
+  const f = box(parent, 0, 0, null, null, '', 'touch'), a = A(f);
+  const rp = box(parent, 0, 0, null, null, '', 'ripple'), ra = A(rp);
+  const P = path[0]; a.k_(P.t - .01, {o: 0, x: P.x + 160, y: P.y + 260, s: 1.3}).k_(P.t + .45, {o: 1, x: P.x, y: P.y, s: 1}, 'out');
+  ra.k_(0, {o: 0});
+  for (let i = 1; i < path.length; i++) { const p = path[i], q = path[i - 1]; a.k_(Math.max(q.t + .5, p.t - .5), {x: q.x, y: q.y}).k_(p.t, {x: p.x, y: p.y}, 'io'); }
+  path.forEach(p => { if (!p.tap) return; a.k_(p.t + .02, {s: 1}).k_(p.t + .12, {s: .78}, 'out').k_(p.t + .3, {s: 1}, 'out');
+    ra.k_(p.t + .1, {o: 0, x: p.x, y: p.y, s: .6}, 'lin').k_(p.t + .14, {o: .9}, 'lin').k_(p.t + .7, {o: 0, s: 2.6}, 'out'); ev(p.t + .1, 'click', p.x); });
+  const L = path[path.length - 1]; if (L.out) a.k_(L.out, {o: 1, x: L.x, y: L.y}).k_(L.out + .45, {o: 0, x: L.x + 200, y: L.y + 300}, 'in');
+  return a;
+}
+// Zähler, Tippen, Fortschritt
+const counter = (node, t0, d, from, to, fmt = v => Math.round(v)) => upd(t => { node.textContent = fmt(lerp(from, to, E.out(clamp((t - t0) / d)))); });
+function typeText(node, t0, text, cps = 22, caret = true) {
+  const n = text.length;
+  upd(t => { const k = Math.floor(clamp((t - t0) * cps, 0, n)); const on = caret && t >= t0 - .3 && (k < n ? true : Math.floor(t * 2.2) % 2 === 0) && t < t0 + n / cps + 1.6;
+    node.innerHTML = text.slice(0, k).replace(/ /g, '&nbsp;') + (on ? `<span style="display:inline-block;width:3px;height:1em;vertical-align:-.12em;margin-left:2px;background:${BLUE}"></span>` : ''); });
+  for (let i = 0; i < n; i += 2) ev(t0 + i / cps, 'key', 540, {v: .05});
+}
+const bar = (node, t0, d, prop = 'width', to = 100, ease = 'io') => upd(t => { node.style[prop] = lerp(0, to, E[ease](clamp((t - t0) / d))) + '%'; });
+
+// Telefon
+function phone(parent, x, y, w = 430, h = 880, {time = '', title = '', sub = ''} = {}) {
+  const p = box(parent, x, y, w, h, '', '', `border-radius:70px;background:#0b1624;padding:14px;box-shadow:${TH.shadow},0 0 0 2px rgba(234,240,245,.12) inset`);
+  const sc = box(p, 14, 14, w - 28, h - 28, '', '', `border-radius:58px;background:${TH.screen};overflow:hidden`);
+  box(sc, (w - 28) / 2 - 70, 18, 140, 40, '', '', 'border-radius:22px;background:#05090f');
+  box(sc, 40, 20, 120, 40, `<span style="font-size:26px;font-weight:700;color:${TH.ink}">${time}</span>`);
+  if (title) box(sc, 36, 98, w - 100, null, `<div style="font-size:40px;font-weight:700;color:${TH.ink}">${title}</div><div style="font-size:24px;color:${TH.sub};margin-top:2px">${sub}</div>`);
+  return {p, sc, a: A(p)};
+}
+// Karte mit Etikett
+function card(parent, x, y, w, h, label = '', css = '') {
+  const c = box(parent, x, y, w, h, '', 'card', css);
+  if (label) box(c, 34, 26, null, null, label, 'lab');
+  return {c, a: A(c)};
+}
+// Zeile in einer Liste
+function line(parent, x, y, w, {icon = null, text = '', sub = '', right = '', h = 96, bg = TH.soft, ink = TH.ink, size = 32} = {}) {
+  const r = box(parent, x, y, w, h, `<div class="row" style="height:100%;padding:0 24px;gap:20px">
+    ${icon ? `<div style="flex:none;width:58px;height:58px;border-radius:16px;background:${GRAD};display:flex;align-items:center;justify-content:center">${ic(icon, 32, '#eaf0f5', 2)}</div>` : ''}
+    <div style="flex:1;min-width:0"><div class="t1" style="font-size:${size}px;font-weight:700;color:${ink};white-space:nowrap">${text}</div>${sub ? `<div class="t2" style="font-size:24px;color:${TH.sub};white-space:nowrap">${sub}</div>` : ''}</div>
+    <div class="rt" style="flex:none">${right}</div></div>`, '', `border-radius:20px;background:${bg}`);
+  return {r, a: A(r)};
+}
+const okDot = (size = 52) => `<div style="width:${size}px;height:${size}px;border-radius:50%;background:${GRAD};display:flex;align-items:center;justify-content:center;box-shadow:0 8px 18px rgba(7,18,30,.35)">${ic('check', size * .55, '#eaf0f5', 3)}</div>`;
+const xDot = (size = 52) => `<div style="width:${size}px;height:${size}px;border-radius:50%;background:rgba(140,157,176,.25);display:flex;align-items:center;justify-content:center">${ic('x', size * .5, TH.sub, 3)}</div>`;
+const chip = (text, {bg = GRAD, ink = '#eaf0f5', size = 28, icon = null, pad = '14px 26px'} = {}) => `<div class="chip" style="background:${bg};color:${ink};font-size:${size}px;padding:${pad}">${icon ? ic(icon, size * 1.05, ink, 2.2) : ''}${text}</div>`;
+const wave = (n = 26, color = LIGHT, hgt = 44, seed = 1) => `<div class="row wv" style="gap:5px;height:${hgt}px">${Array.from({length: n}, (_, i) => `<i style="display:block;width:6px;border-radius:3px;background:${color};height:${Math.round(hgt * (.25 + .75 * Math.abs(Math.sin(i * 1.7 + seed * 2.3) * Math.cos(i * .45 + seed))))}px"></i>`).join('')}</div>`;
+
+// F-Ball
+function fball(parent, size = 132) { const b = box(parent, 0, 0, size, size, ballHTML(), '', `margin:${-size / 2}px 0 0 ${-size / 2}px`); return A(b); }
+
+// ---------------- Übergänge zwischen Takten ----------------
+// Block-Übergänge (Daniel 28.12.2026: „Übergänge blockartig … Slide 1 ist ein Block, der in 3D wegdreht, und Slide 2 öffnet“):
+// jede Seite bekommt den Hintergrund, damit der Takt wie die Fläche eines Würfels wirkt
+const beatsEl = document.getElementById('beats'); beatsEl.style.cssText = 'position:absolute;inset:0;perspective:2600px;transform-origin:50% 50%';
+const BEATS_A = A(beatsEl);
+function face(b) {
+  if (b.face) return; b.face = true; b.n.style.overflow = 'hidden';
+  const s = document.createElement('div'); s.className = 'sbg'; s.style.cssText = `position:absolute;left:-90px;top:-110px;width:1260px;height:2140px;background:${V === 'mist' ? '#fff' : BGCSS}`;
+  b.n.insertBefore(s, b.n.firstChild);
+  if (V === 'mist') { const s2 = s.cloneNode(); s2.style.background = BGCSS; s2.style.opacity = TH.bgO; s.after(s2); }
+  if (TH.mark) { const m = document.createElement('img'); m.src = 'assets/bildmarke.svg'; m.style.cssText = 'position:absolute;left:636px;top:980px;height:820px;width:624px;opacity:.1'; (V === 'mist' ? s.nextSibling : s).after(m); }
+  const sh = document.createElement('div'); sh.style.cssText = `position:absolute;inset:0;background:${V === 'mist' ? '#17324d' : '#03080e'};opacity:0;z-index:50;pointer-events:none`; b.n.appendChild(sh); b.shade = A(sh); b.shade.k_(0, {o: 0});
+}
+function cube(A_, B_, t, axis = 'y', dir = 1, d = 1.0) {
+  face(A_); face(B_);
+  const Y = axis === 'y', L = Y ? 1080 : 1920;
+  const oA = Y ? (dir > 0 ? '100% 50%' : '0% 50%') : (dir > 0 ? '50% 0%' : '50% 100%');   // gemeinsame Kante
+  const oB = Y ? (dir > 0 ? '0% 50%' : '100% 50%') : (dir > 0 ? '50% 100%' : '50% 0%');
+  upd(tt => { const on = tt >= t - .02 && tt <= t + d + .02; A_.n.style.transformOrigin = on ? oA : ''; B_.n.style.transformOrigin = on ? oB : ''; });
+  if (Y) { A_.a.k_(t, {x: 0, ry: 0, o: 1}).k_(t + d, {x: -L * dir, ry: -90 * dir}, 'io');
+           B_.a.k_(t, {x: L * dir, ry: 90 * dir, o: 1}, 'lin').k_(t + d, {x: 0, ry: 0}, 'io'); }
+  else   { A_.a.k_(t, {y: 0, rx: 0, o: 1}).k_(t + d, {y: L * dir, rx: -90 * dir}, 'io');
+           B_.a.k_(t, {y: -L * dir, rx: 90 * dir, o: 1}, 'lin').k_(t + d, {y: 0, rx: 0}, 'io'); }
+  const SO = V === 'mist' ? .3 : .75; A_.shade.k_(t, {o: 0}).k_(t + d, {o: SO}, 'io'); B_.shade.k_(t, {o: SO}, 'lin').k_(t + d, {o: 0}, 'io');
+  BEATS_A.k_(t, {s: 1}).k_(t + d * .5, {s: .72}, 'io').k_(t + d, {s: 1}, 'io');   // Block zoomt kurz heraus: man sieht die Kante
+  ev(t, 'whoosh', 540, {d: d * .9}); ev(t + d - .05, 'thud');
+  return t + d;
+}
+// Block fährt herein (wie im Vorbild „EVERY FRAME“): neuer Takt ist eine Fläche mit runden Ecken, gleitet leicht gedreht
+// aus der Seite über den alten, wird bildfüllend und eckig; der alte tritt dunkel zurück. Danach öffnet sich der Inhalt.
+function block(A_, B_, t, dir = 'right', d = .85) {
+  face(A_); face(B_);
+  const off = {right: {x: 1150, ry: -22}, left: {x: -1150, ry: 22}, bottom: {y: 2000, rx: 18}, top: {y: -2000, rx: -18}}[dir];
+  B_.a.k_(t, {...off, s: .82, o: 1}, 'lin').k_(t + d * .75, {x: 0, y: 0, rx: 0, ry: 0, s: .9}, 'expo').k_(t + d, {s: 1}, 'io');
+  upd(tt => { const u = clamp((tt - t - d * .6) / (d * .4)); B_.n.style.borderRadius = tt < t ? '' : `${(80 * (1 - E.io(u))).toFixed(1)}px`;
+    B_.n.style.boxShadow = tt >= t && tt < t + d ? '0 50px 120px rgba(3,8,14,.6)' : ''; });
+  const back = {right: {x: -140}, left: {x: 140}, bottom: {y: -200}, top: {y: 200}}[dir];
+  A_.a.k_(t, {x: 0, y: 0, s: 1}).k_(t + d, {...back, s: .9}, 'io');
+  A_.shade.k_(t, {o: 0}).k_(t + d, {o: V === 'mist' ? .3 : .7}, 'io');
+  ev(t, 'whoosh', 540, {d: .7}); ev(t + d * .75, 'thud');
+  return t + d;
+}
+// Zoom ins Wort (Vorbild „ON PURPOSE“ → „OSE.“): die Kamera fährt in das Schmuckwort, dahinter öffnet sich der nächste Takt
+function zoomWord(A_, B_, t, wordEl, d = .8) {
+  face(B_);
+  let cx = 540, cy = 600, got = false;
+  upd(tt => { if (tt < t - .02) { A_.n.style.transformOrigin = ''; return; }
+    if (!got) { const tr = A_.n.style.transform; A_.n.style.transform = 'none'; const r = wordEl.getBoundingClientRect(); A_.n.style.transform = tr; cx = r.left + r.width / 2; cy = r.top + r.height / 2; got = true; }
+    A_.n.style.transformOrigin = `${cx}px ${cy}px`; });
+  A_.a.k_(t, {s: 1, b: 0, o: 1}).k_(t + d, {s: 16, b: 10, o: 0}, 'in');
+  B_.a.k_(t + d * .55, {s: .55, o: 0, b: 16}, 'lin').k_(t + d * 1.3, {s: 1, o: 1, b: 0}, 'expo');
+  ev(t, 'whoosh', 540, {d: .9});
+  return t + d * 1.3;
+}
+const TR = {
+  cube, block, zoomWord,
+  whip(A_, B_, t, dir = 1) {   // Wischen: alter Takt fliegt mit Unschärfe raus, neuer kommt nach
+    A_.a.k_(t, {x: 0, b: 0, sx: 1}).k_(t + .42, {x: -1150 * dir, b: 26, sx: 1.06}, 'in');
+    B_.a.k_(t + .18, {x: 1150 * dir, b: 26, sx: 1.06, o: 1}, 'lin').k_(t + .7, {x: 0, b: 0, sx: 1}, 'expo');
+    ev(t + .05, 'swish'); return t + .7;
+  },
+  push(A_, B_, t) {   // Zoom durch: alter Takt wächst ins Bild, neuer kommt aus der Tiefe
+    A_.a.k_(t, {s: 1, o: 1, b: 0}).k_(t + .5, {s: 3.4, o: 0, b: 22}, 'in');
+    B_.a.k_(t + .25, {s: .55, o: 0, b: 18}, 'lin').k_(t + .85, {s: 1, o: 1, b: 0}, 'expo');
+    ev(t, 'whoosh', 540, {d: .8}); return t + .85;
+  },
+  sheet(A_, B_, t) {   // neuer Takt fährt als Blatt von unten hoch, alter tritt zurück
+    A_.a.k_(t, {s: 1, y: 0, o: 1, b: 0}).k_(t + .75, {s: .9, y: -60, o: .0, b: 6}, 'io');
+    B_.a.k_(t, {y: 1950}, 'lin').k_(t + .75, {y: 0}, 'xio');
+    ev(t, 'whoosh', 540, {d: .7}); return t + .75;
+  },
+  ball(A_, B_, t, over, from = {x: 1200, y: 1500}) {   // F-Ball rollt herein, deckt alles ab, gibt den neuen Takt frei
+    const b = fball(over, 140), c = {x: 540, y: 960};
+    b.k_(t - .01, {o: 0, x: from.x, y: from.y, s: 1, r: 0}).k_(t, {o: 1}, 'lin').k_(t + .45, {x: c.x, y: c.y, r: -200}, 'io')
+     .k_(t + .95, {s: 30}, 'in').k_(t + 1.2, {s: 30, o: 1}).k_(t + 1.65, {s: 0.001, o: 1}, 'xio');
+    A_.a.k_(t + .9, {o: 1}).k_(t + .91, {o: 0}, 'lin');
+    B_.a.k_(t + 1.15, {o: 0, s: .92}, 'lin').k_(t + 1.16, {o: 1}, 'lin').k_(t + 1.7, {s: 1}, 'out');
+    ev(t, 'swell', 540, {d: .95}); ev(t + 1.2, 'whoosh', 540, {d: .5}); return t + 1.6;
+  },
+};
+
+// Schluss: F-Ball rollt zur Mitte, das Logo setzt sich daneben zusammen
+function outro(t, parent) {
+  const o = beat(t, T + 1); const n = o.n;
+  const b = fball(n, 150); b.k_(t, {o: 0, x: -100, y: 900, r: -300}).k_(t + .05, {o: 1}, 'lin').k_(t + .7, {x: 540, y: 900, r: 0}, 'out').k_(t + 1.0, {s: 1.25}, 'out').k_(t + 1.25, {s: 0.001, o: 0}, 'in');
+  ev(t, 'roll'); ev(t + .7, 'drop');
+  const lg = box(n, 190, 830, 700, 140, `<img src="${TH.logo}" alt="flowkraft" style="height:140px;width:auto;display:block;margin:0 auto">`); const la = A(lg);
+  la.k_(t + 1.05, {o: 0, s: .6, b: 14}, 'lin').k_(t + 1.55, {o: 1, s: 1, b: 0}, 'back');
+  const url = box(n, 0, 1010, 1080, null, `<div style="text-align:center;font-family:'Aesthetic Romance',Georgia,serif;font-size:54px;color:${TH.ink};opacity:.75">flowkraft.at</div>`); A(url).k_(t + 1.5, {o: 0, y: 30}).k_(t + 2.0, {o: 1, y: 0}, 'out');
+  ev(t + 1.15, 'ding');
+  return o;
+}
+
+// Hintergrund-Punkte (dezent, wie in der Engine)
+{ const g = document.getElementById('dots'), pts = [];
+  for (let i = 0; i < 26; i++) { const c = document.createElementNS('http://www.w3.org/2000/svg', 'circle'); const r = 2 + (i * 7 % 5);
+    c.setAttribute('r', r); c.setAttribute('fill', V === 'mist' ? '#2878B5' : '#eaf0f5'); c.setAttribute('opacity', V === 'mist' ? .12 : .16); g.appendChild(c);
+    pts.push({c, x: (i * 397) % 1080, y: (i * 733) % 1920, sp: 6 + (i % 5) * 4, ph: i}); }
+  upd(t => pts.forEach(p => { p.c.setAttribute('cx', (p.x + Math.sin(t * .3 + p.ph) * 18).toFixed(1)); p.c.setAttribute('cy', ((p.y - t * p.sp + 3840) % 1920).toFixed(1)); })); }
+// Wasserzeichen: langsames Driften
+{ const m = A(document.getElementById('mark')); upd(t => {}); m.k_(0, {x: 30, y: 40, r: -2, o: .1}).k_(40, {x: -30, y: -40, r: 2, o: .1}, 'lin'); }
+
+// ---------------- Reel bauen ----------------
+const API = {W, H, TH, V, BLUE, LIGHT, GRAD, AMBER, E, A, box, mk, ic, ev, upd, words, enter, leave, pop, finger, counter, typeText, bar, phone, card, line, okDot, xDot, chip, wave, fball, beat, TR, outro,
+  over: document.getElementById('over'), setT: t => { T = t; }};
+REEL.build(API);
+
+// Takte ein- und ausblenden (nur sichtbar in ihrem Zeitfenster), dann Bild setzen
+function seekAll(t) {
+  BEATS.forEach(b => { b.n.style.display = (t >= b.t0 - .01 && t <= b.t1 + .01) ? 'block' : 'none'; });
+  ANIMS.forEach(a => { if (a.bob && t >= a.bob.t0 && t <= a.bob.t1) {} apply(a, t);
+    if (a.bob) { const u = Math.sin((t - a.bob.t0) / a.bob.per * 2 * Math.PI + a.bob.ph) * a.bob.amp; a.n.style.transform += ` translateY(${u.toFixed(2)}px)`; } });
+  UPD.forEach(f => f(t));
+}
+window.FPS = FPS;
+window.seek = t => seekAll(t);
+window.ready = (async () => { await document.fonts.ready; await Promise.all([...document.images].map(i => i.decode().catch(() => {})));
+  window.T = T; window.TL = {T, events: EVENTS.sort((a, b) => a.t - b.t), name: REEL.name}; seekAll(0); return true; })();
+</script>
+</body>
+</html>

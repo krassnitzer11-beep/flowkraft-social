@@ -1,0 +1,141 @@
+{
+ "tag": "Di",
+ "art": "story",
+ "status": "freigeben",
+ "grund": "Daniel hat entschieden (2026-12-28): „Montag Story, di komplett, mi linkedin und story, do linkedin und story, fr komplett, sa story neu produzieren!“, Kunden Ø 6,0",
+ "score_verlauf": [
+  5.5,
+  4.5,
+  5.0,
+  6.0
+ ],
+ "runden": [
+  {
+   "runde": 1,
+   "schnitt_handlung": 5.5,
+   "scores": {
+    "harald": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 8,
+     "relevanz": 7,
+     "vertrauen": 7,
+     "handlung": 6
+    },
+    "katrin": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 8,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 5
+    }
+   },
+   "aenderungsgrund": []
+  },
+  {
+   "runde": 2,
+   "schnitt_handlung": 4.5,
+   "scores": {
+    "harald": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 8,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 5
+    },
+    "katrin": {
+     "aufmerksamkeit": 5,
+     "verstaendnis": 8,
+     "relevanz": 6,
+     "vertrauen": 5,
+     "handlung": 4
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Di",
+     "art": "story",
+     "runde": 2,
+     "persona": "pruefer",
+     "einwand": "Thema wiederholte die letzten 4 Wochen (Prüfer)",
+     "aenderung": "Neu geschrieben: Reinigungsfirma, Krankmeldung um 6 Uhr, KI schlägt Ersatz aus dem Einsatzplan vor, du entscheidest und schickst ab; durchgehend du statt ihr."
+    }
+   ]
+  },
+  {
+   "runde": 3,
+   "schnitt_handlung": 5.0,
+   "scores": {
+    "harald": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 8,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 5
+    },
+    "katrin": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 8,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 5
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Di",
+     "art": "story",
+     "runde": 3,
+     "persona": "katrin",
+     "einwand": "Problem-Zeile neutraler, ohne Krankheit.",
+     "aenderung": "Problem jetzt „6 Uhr: Deine Mitarbeiterin fällt aus, ihre Objekte sind offen.“"
+    },
+    {
+     "tag": "Di",
+     "art": "story",
+     "runde": 3,
+     "persona": "harald",
+     "einwand": "Stunde vor dem Frühstück und Hinweis auf den Plan.",
+     "aenderung": "Teilweise: offene Objekte statt Frage; Stunde nicht umgesetzt (unbelegte Zeitangabe), Plan bleibt im Post."
+    }
+   ]
+  },
+  {
+   "runde": 4,
+   "schnitt_handlung": 6.0,
+   "scores": {
+    "harald": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 7,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 6
+    },
+    "katrin": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 7,
+     "relevanz": 7,
+     "vertrauen": 7,
+     "handlung": 6
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Di",
+     "art": "story",
+     "runde": 4,
+     "persona": "harald",
+     "einwand": "Nutzen ist nur „du entscheidest“.",
+     "aenderung": "Nutzen jetzt „Keine Telefonrunde um 6 Uhr. Du entscheidest per Klick.“"
+    },
+    {
+     "tag": "Di",
+     "art": "story",
+     "runde": 4,
+     "persona": "katrin",
+     "einwand": "Etikett Reinigungsfirma spricht andere nicht an.",
+     "aenderung": "Etikett „Ausfall um 6 Uhr“, die Problem-Zeile nennt weiter die Reinigungsfirma."
+    }
+   ]
+  }
+ ]
+}

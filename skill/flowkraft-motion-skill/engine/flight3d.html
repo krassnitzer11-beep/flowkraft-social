@@ -148,7 +148,7 @@ function buildLandscape() {
   scene.add(points(pt, 12, V === 'mist' ? .6 : .75));
   const ln = []; for (let z = zMax; z > zMin; z -= 420) for (let x = -7000; x < 7000; x += 85) ln.push(x, gy + hgt(x, z), z, x + 85, gy + hgt(x + 85, z), z);
   const lg = new THREE.BufferGeometry(); lg.setAttribute('position', new THREE.Float32BufferAttribute(ln, 3));
-  scene.add(new THREE.LineSegments(lg, new THREE.LineBasicMaterial({color: TH.dot, transparent: true, opacity: V === 'mist' ? .32 : .34, depthWrite: false})));
+  { const ls = new THREE.LineSegments(lg, new THREE.LineBasicMaterial({color: TH.dot, transparent: true, opacity: V === 'mist' ? .32 : .34, depthWrite: false})); ls.renderOrder = -3; scene.add(ls); }   // 28.12.2026: Hügel-Linien nie über Tablet oder Handy
   const NS = 44, NP = 700, strands = [];
   let seed = 9; const r = () => (seed = seed * 16807 % 2147483647) / 2147483647;
   for (let k = 0; k < NS; k++) {
@@ -173,7 +173,7 @@ function updateFlow(t) {
 }
 function dotTex() { return canvasTex(64, 64, (g) => { const r = g.createRadialGradient(32, 32, 0, 32, 32, 30); r.addColorStop(0, 'rgba(255,255,255,1)'); r.addColorStop(.5, 'rgba(255,255,255,.6)'); r.addColorStop(1, 'rgba(255,255,255,0)'); g.fillStyle = r; g.fillRect(0, 0, 64, 64); }); }
 function points(arr, size, opacity) { const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(arr, 3));
-  return new THREE.Points(g, new THREE.PointsMaterial({color: TH.dot, size, map: dotTex(), transparent: true, opacity, depthWrite: false, sizeAttenuation: true})); }
+  const m = new THREE.Points(g, new THREE.PointsMaterial({color: TH.dot, size, map: dotTex(), transparent: true, opacity, depthWrite: false, sizeAttenuation: true})); m.renderOrder = -3; return m; }   // 28.12.2026: Hintergrund nie vor einer Station
 
 // ---------- Flugpfad: weiche Kurve, Tempo nie null; Zeitplan aus den Szenen ----------
 let curve, Lc, SH = [], T = 0, SEGS = [], VMIN = 45;
@@ -314,7 +314,8 @@ function buildSplit() {
     const L = LAY[S.i]; S.L = L;
     S.tex = {}; S.cur = {}; ['h', 't'].forEach(k => { const x = new THREE.Texture(); x.colorSpace = THREE.SRGBColorSpace; x.minFilter = THREE.LinearFilter; x.generateMipmaps = false; S.tex[k] = x; S.cur[k] = -1; });
     // Läufe: aufeinanderfolgende Treffer derselben Art (Szene h:, Schrift sonst)
-    const runs = []; L.stops.forEach(st => { const kind = st.key.startsWith('h:') ? 'h' : 't', r = runs[runs.length - 1];
+    const TOG = S.sl.together ?? POST.together;   // 28.12.2026 (Daniel: „Neben den Icons kann auch ruhig Text stehen“): Text und Szene an EINER Station
+    const runs = []; L.stops.forEach(st => { const kind = TOG ? 'ht' : st.key.startsWith('h:') ? 'h' : 't', r = runs[runs.length - 1];
       if (!r || r.kind !== kind) runs.push({kind, stops: [st]}); else r.stops.push(st); });
     S.runs = runs;
     runs.forEach(r => {
@@ -327,7 +328,8 @@ function buildSplit() {
         box = [Math.max(hb[0], Math.min(...xs) - hx - hp), Math.max(hb[1], Math.min(...ys) - 310), Math.min(hb[2], Math.max(...xs) + hx + hp), Math.min(hb[3], Math.max(...ys) + 310)];
         const cyH = (box[1] + box[3]) / 2, cyT = (tb[1] + tb[3]) / 2;
         if (cyH < cyT) box[3] = Math.min(box[3], tb[1] - 24); else box[1] = Math.max(box[1], tb[3] + 24);
-      } else box = [tb[0] - pad, tb[1] - pad, tb[2] + pad, tb[3] + pad];
+      } else if (r.kind === 'ht') { const hb = L.heroBox || tb; box = [Math.min(tb[0], hb[0]) - pad, Math.min(tb[1], hb[1]) - pad, Math.max(tb[2], hb[2]) + pad, Math.max(tb[3], hb[3]) + pad]; }
+      else box = [tb[0] - pad, tb[1] - pad, tb[2] + pad, tb[3] + pad];
       box = [Math.max(0, box[0]), Math.max(0, box[1]), Math.min(1080, box[2]), Math.min(1920, box[3])];
       const xs = r.stops.map(q => q.x);
       const ysr = r.stops.map(q => q.y);
@@ -354,22 +356,27 @@ function buildSplit() {
       P.C = P.world(P.stops[0].x, P.stops[0].y); P.D = 880;   // Version, die dem Nutzer gefiel: nah, Kachel für Kachel von links nach rechts
       P.V = P.C.clone().add(new THREE.Vector3(0, 0, 1).applyQuaternion(G.root.quaternion).multiplyScalar(P.D));
       return; }
-    P.side = side; P.D = P.group ? Math.max(wW / 1.25, 460) : P.kind === 'h' ? Math.max(wW / .9, hW / 1.1, 800) : Math.max(wW / .8, hW / 1.0, 800);   // Szene füllt das Bild fast ganz   // Abstand beim besten Blick: Element füllt das Bild gut
-    const root = new THREE.Group(); P.root = root; root.rotation.y = -side * .42;
+    P.side = side; P.D = P.group ? Math.max(wW / 1.25, 460) : P.kind === 'h' ? Math.max(wW / .9, hW / 1.1, 800) : P.kind === 'ht' ? Math.max(wW / 1.0, hW / 1.12, 800) : Math.max(wW / .8, hW / 1.0, 800);   // Szene füllt das Bild fast ganz   // Abstand beim besten Blick: Element füllt das Bild gut
+    const WELT = (params.get('tempo') || POST.tempo) === 'welt';   // Daniel 28.12.2026: „Texte und Elemente in die Welt eingebaut, nicht so gerade“
+    const root = new THREE.Group(); P.root = root;
+    if (WELT) { root.rotation.order = 'YXZ'; root.rotation.y = -side * .38; root.rotation.x = -.2; root.rotation.z = side * .03; }   // schräg in der Landschaft, oben leicht zurückgelehnt
+    else root.rotation.y = P.kind === 'ht' ? -side * .2 : -side * .42;   // gemeinsame Station: flacher gedreht, wirkt gerader
     P.C = new THREE.Vector3(side * (P.group ? 430 + (P.gk % 2) * 90 : 470), P.group ? [0, 180, -140, 160, -120, 150][P.S.i % 6] + (P.gk % 2 ? 60 : -40) : [0, 180, -140, 160, -120, 150][P.j % 6], zc); root.position.copy(P.C); scene.add(root);
-    root.add(fullPlane(P.S.tex[P.kind], cx, cy, KS));
+    if (P.kind === 'ht') { root.add(fullPlane(P.S.tex.h, cx, cy, KS)); root.add(fullPlane(P.S.tex.t, cx, cy, KS)); } else root.add(fullPlane(P.S.tex[P.kind], cx, cy, KS));
     const cat = new THREE.Mesh(new THREE.PlaneGeometry(wW, hW), new THREE.ShadowMaterial({opacity: V === 'mist' ? .22 : .45})); cat.position.z = 1; cat.receiveShadow = true; root.add(cat);
     root.updateMatrixWorld(true);
     const loc = (X, Y, z = 10) => new THREE.Vector3((X - cx) * KS, (cy - Y) * KS, z);
     P.loc = loc; P.world = (X, Y) => root.localToWorld(loc(X, Y));
     const n = new THREE.Vector3(0, 0, 1).applyQuaternion(root.quaternion); P.V = P.C.clone().add(n.multiplyScalar(P.D));
+    if (WELT) { const arc = a => n.clone().normalize().applyAxisAngle(new THREE.Vector3(0, 1, 0), a).multiplyScalar(P.D * 1.04);   // Bogen um die Station: schräg hinein, fast frontal hinaus
+      P.Vin = P.C.clone().add(arc(side * .36).multiplyScalar(1.14)).add(new THREE.Vector3(0, 90, 0)); P.Vout = P.C.clone().add(arc(-side * .14)).add(new THREE.Vector3(0, -30, 0)); }
     P.words = [];
-    if (P.kind === 't') P.S.L.words.forEach(w => {
+    if (P.kind === 't' || P.kind === 'ht') P.S.L.words.forEach(w => {
       const f = w.script ? FONT.script : FONT.bold, mats = w.script ? [M.sfront, M.sside] : w.ol ? [M.glass, M.gside] : [M.front, M.side];
       const dep = w.script ? (P.S.sl.scriptDepth ?? P.S.sl.depth ?? POST.depth ?? .04) : (P.S.sl.depth ?? POST.depth ?? .04), fs = w.fs * KS;
       const mesh = dep > 0 ? text3d(w.txt, fs, f, mats, Math.max(2, Math.round(fs * dep)), fs * Math.min(.012, dep * .4)) : textFlat(w.txt, fs, f, mats[0]);
-      if (w.ol && w.w) { mesh.geometry.computeBoundingBox(); const bb = mesh.geometry.boundingBox, bw = bb.max.x - bb.min.x, tw = w.w * KS - .12 * fs; if (bw > tw) mesh.scale.x = tw / bw; }   // KW 52: Outline-Wörter kommen in Bold, das ist breiter als die Outline-Schrift der Engine; sonst kleben sie am nächsten Wort („Hausverwaltungim“)
-      mesh.castShadow = true; const piv = new THREE.Group(); piv.add(mesh); piv.position.copy(loc(w.x, w.base ?? (w.y + w.h * .785), 6)); root.add(piv);
+      if (w.w) { mesh.geometry.computeBoundingBox(); const bb = mesh.geometry.boundingBox, bw = bb.max.x - bb.min.x, tw = w.w * KS - (w.ol ? .12 : .02) * fs;   /* 28.12.2026: auch fette Wörter, sonst „Tortenbestellungim“ */ if (bw > tw) mesh.scale.x = tw / bw; }   // KW 52: Outline-Wörter kommen in Bold, das ist breiter als die Outline-Schrift der Engine; sonst kleben sie am nächsten Wort („Hausverwaltungim“)
+      mesh.castShadow = P.kind !== 'ht'; const piv = new THREE.Group(); piv.add(mesh); piv.position.copy(loc(w.x, w.base ?? (w.y + w.h * .785), 6)); root.add(piv);
       P.words.push({piv, t: w.t});
     });
   });
@@ -378,11 +385,17 @@ let TSs = [], SSs = [];
 function pathSplit() {
   const pts = [], idx = [], V0 = PARTS[0].V;
   pts.push(new THREE.Vector3(V0.x + 180, V0.y + 220, V0.z + 1800));
+  const WELT = (params.get('tempo') || POST.tempo) === 'welt';
+  if (WELT) {   // Daniel 28.12.2026: „mehr fliegen, bei den Stationen sanft“: Bogen um jede Station, dazwischen tief über die Lichtlinien
+    PARTS.forEach((P, j) => { idx.push(pts.length); pts.push(P.Vin.clone()); idx.push(pts.length); pts.push(P.Vout.clone());
+      if (j < PARTS.length - 1) { const A = P.Vout, N = PARTS[j + 1].Vin;
+        pts.push(new THREE.Vector3(A.x * .45 + N.x * .1, (j % 2 ? 420 : -380), A.z * .7 + N.z * .3), new THREE.Vector3(A.x * .1 + N.x * .45, (j % 2 ? -200 : 300), A.z * .3 + N.z * .7)); } });
+  } else
   PARTS.forEach((P, j) => { if (P.group && P.gk === 0) pts.push(P.V.clone().add(new THREE.Vector3(-650, 0, 420)));   // Panel: von links einfahren
     idx.push(pts.length); pts.push(P.V.clone());
     if (P.group && P.gk === P.G.n - 1) pts.push(P.V.clone().add(new THREE.Vector3(600, 0, -150)));   // rechts ausfahren
     if (j < PARTS.length - 1 && !(PARTS[j + 1].group && PARTS[j + 1].gk === 0)) { const N = PARTS[j + 1].V, g = PARTS[j + 1].group && PARTS[j + 1].gk > 0; pts.push(new THREE.Vector3((P.V.x + N.x) / 2 - P.side * (g ? 30 : 120), g ? (P.V.y + N.y) / 2 : (j % 2 ? 560 : -420), (P.V.z + N.z) / 2)); } });   // zwischen den Stationen: abwechselnd tief über die Hügel und hoch hinauf
-  const E = PARTS[PARTS.length - 1].V; pts.push(new THREE.Vector3(E.x, E.y + 40, E.z - 900));
+  const E = WELT ? PARTS[PARTS.length - 1].Vout : PARTS[PARTS.length - 1].V; pts.push(new THREE.Vector3(E.x, E.y + 40, E.z - 900));
   curve = new THREE.CatmullRomCurve3(pts, false, 'centripetal', .5);
   { // Bahn glätten: keine harten Kurven (gleitender Mittelwert über ~900 Einheiten), Stationen bleiben erhalten
     const M = 1600, raw = curve.getSpacedPoints(M), seg = curve.getLength() / M, R = Math.round(450 / seg), out = [];
@@ -403,6 +416,58 @@ function pathSplit() {
       const d = g ? clamp(ds / 420, .9, 1.6) : clamp(ds / 1000, 1.8, 2.5); keys.push({t: keys[keys.length - 1].t + d, s: SH[j], v: VA}); }
     keys.push({t: keys[keys.length - 1].t + .9, s: SH[SH.length - 1] + VA * .9, v: VA});
     const SLOW = +(params.get('slow') || POST.slow || 2);   // 1,6 × 1,25 (Daniel, 22.12.2026: 25 % langsamer) keys.forEach(k => { k.t *= SLOW; k.v /= SLOW; });
+  } else if (WELT) {
+    // An der Station: langsamer Bogen von SHin bis SHout (nie Stillstand). Dazwischen schneller, langer Flug.
+    // v(u) = v0 + (v1 − v0)(u − sin 2πu / 2π) + A sin²(πu): gleiche Geschwindigkeit und Beschleunigung null an jeder Naht.
+    const woerter = P => { const sl = POST.slides[P.S.i] || {};
+      return ['outline', 'title', 'script', 'p', 'cta', 'cta_instagram'].map(k => sl[k] || '').join(' ').split(/\s+/).filter(Boolean).length; };
+    const SLOW = +(params.get('slow') || POST.slow || 1.25);
+    const halt = P => Math.max(clamp(1.2 + .38 * woerter(P), 3, 7.5) * SLOW, (P.b - P.a) + 2.2);
+    const SI = PARTS.map((P, j) => SH[2 * j]), SO = PARTS.map((P, j) => SH[2 * j + 1]);
+    const VS = PARTS.map((P, j) => (SO[j] - SI[j]) / halt(P));
+    const segs = []; let t0 = 0;
+    PARTS.forEach((P, j) => {
+      if (j) { const D = SI[j] - SO[j - 1], d = clamp(D / 1500, 1.7, 2.6), v0 = VS[j - 1], v1 = VS[j]; segs.push({t0, d, s0: SO[j - 1], v0, v1, A: 2 * (D - d * (v0 + v1) / 2) / d}); t0 += d; }
+      segs.push({t0, d: halt(P), s0: SI[j], v0: VS[j], v1: VS[j], A: 0}); t0 += halt(P); });
+    const sOf = (g, td) => { const u = td / g.d; return g.s0 + g.v0 * td + (g.v1 - g.v0) * g.d * (u * u / 2 + (Math.cos(2 * Math.PI * u) - 1) / (4 * Math.PI * Math.PI)) + g.A * g.d * (u / 2 - Math.sin(2 * Math.PI * u) / (4 * Math.PI)); };
+    TSs = []; SSs = [];
+    segs.forEach(g => { for (let q = 0; q < 120 * g.d; q++) { const td = q / 120; TSs.push(g.t0 + td); SSs.push(sOf(g, td)); } });
+    const GL = segs[segs.length - 1]; TSs.push(GL.t0 + GL.d); SSs.push(sOf(GL, GL.d));
+    TS = TSs; SSv = SSs;
+    const tAt = x => { let lo = 0, hi = SSs.length - 1; while (hi - lo > 1) { const m = (lo + hi) >> 1; if (SSs[m] < x) lo = m; else hi = m; } return TSs[lo]; };
+    SH = PARTS.map((P, j) => (SI[j] + SO[j]) / 2);   // Blick-Gewichte der Kamera: Mitte des Bogens
+    PARTS.forEach((P, j) => { P.tView = tAt(SI[j]); P.rs = j ? P.tView - 2.0 : P.tView - .2; });   // die Station baut sich schon im Anflug auf: sie steht in der Welt, bevor die Drohne ankommt
+    ST.forEach(S => { S.R = S.runs.flatMap(r => r.parts); });
+    STOPS3 = []; PARTS.forEach(P => P.stops.forEach(st => STOPS3.push({t: P.rs + (st.t - P.a), p: P.world(st.x, st.y), P})));
+    STOPS3.sort((x, y) => x.t - y.t);
+    T = Math.round((GL.t0 + GL.d) * FPS) / FPS; window.T = T; return;
+  } else if ((params.get('tempo') || POST.tempo) === 'gleiten') {
+    // Daniel 28.12.2026: „flüssig fliegen, ohne Ruckeln, schnell zwischen den Stationen und flüssig und langsam bei der Station“.
+    // An der Station gleitet die Drohne langsam weiter (nie Stillstand), dazwischen ein schneller Zug. Geschwindigkeit v = VH + A·sin²(πu):
+    // an jeder Naht gleiche Geschwindigkeit UND Beschleunigung null, daher kein Ruck beim Bremsen oder Anfahren.
+    const woerter = P => { const sl = POST.slides[P.S.i] || {};
+      return ['outline', 'title', 'script', 'p', 'cta', 'cta_instagram'].map(k => sl[k] || '').join(' ').split(/\s+/).filter(Boolean).length; };
+    const SLOW = +(params.get('slow') || POST.slow || 1.25);   // nur auf das Lesen an der Station, die Züge bleiben schnell
+    const halt = P => Math.max(clamp(1.2 + .38 * woerter(P), 3, 7.5) * SLOW, (P.b - P.a) + 2.2);
+    const VH = 24; HW = PARTS.map(P => VH * halt(P) / 2);   // langsam: die Station bleibt ganz im Bild
+    keys.push({t: 0, s: SH[0] - HW[0], v: VH, k: 'hold'});
+    keys.push({t: halt(PARTS[0]), s: SH[0] + HW[0], v: VH, k: 'hold'});
+    for (let j = 1; j < PARTS.length; j++) { const ds = (SH[j] - HW[j]) - (SH[j - 1] + HW[j - 1]), d = clamp(ds / 2200, 1.1, 1.7);
+      keys.push({t: keys[keys.length - 1].t + d, s: SH[j] - HW[j], v: VH, k: 'zug'});
+      keys.push({t: keys[keys.length - 1].t + halt(PARTS[j]), s: SH[j] + HW[j], v: VH, k: 'hold'}); }
+    TSs = []; SSs = [];
+    for (let k = 0; k < keys.length - 1; k++) { const A = keys[k], B = keys[k + 1], d = B.t - A.t, D = B.s - A.s, Am = 2 * (D - VH * d) / d;
+      for (let q = 0; q < 120 * d; q++) { const u = q / (120 * d); TSs.push(A.t + u * d);
+        SSs.push(B.k === 'zug' ? A.s + VH * d * u + Am * d * (u / 2 - Math.sin(2 * Math.PI * u) / (4 * Math.PI)) : A.s + D * u); } }
+    const KL = keys[keys.length - 1]; TSs.push(KL.t); SSs.push(KL.s);
+    TS = TSs; SSv = SSs;
+    const tAt = x => { let lo = 0, hi = SSs.length - 1; while (hi - lo > 1) { const m = (lo + hi) >> 1; if (SSs[m] < x) lo = m; else hi = m; } return TSs[lo]; };
+    // Ankunft = Beginn des Gleitens; die Animation der Station startet kurz davor und läuft an der Station fertig
+    PARTS.forEach((P, j) => { P.tView = tAt(SH[j] - HW[j]); P.rs = j ? P.tView - .5 : P.tView - .2; });
+    ST.forEach(S => { S.R = S.runs.flatMap(r => r.parts); });
+    STOPS3 = []; PARTS.forEach(P => P.stops.forEach(st => STOPS3.push({t: P.rs + (st.t - P.a), p: P.world(st.x, st.y), P})));
+    STOPS3.sort((x, y) => x.t - y.t);
+    T = Math.round(KL.t * FPS) / FPS; window.T = T; return;
   } else {
   // Tempo (Daniel 14.12.2026): an jeder Station fast STEHEN, bis man lesen kann, dazwischen kurz und flüssig fliegen.
   // Text-Station: 1,2 s + 0,38 s pro Wort, mindestens 3 s, höchstens 7,5 s. Szenen-Station: 2,4 s. Panel-Zwischenstopps: 1 s.
@@ -448,7 +513,8 @@ function camSplit(t) {   // Blick und Neigung zeitlich geglättet: weiche Kurven
   for (let k = -8; k <= 8; k++) { const q = camSplitRaw(clamp(t + k * .08, 0, T)), wk = Math.exp(-(k * k) / 28); L.addScaledVector(q.look, wk); r += q.roll * wk; w += wk; }
   const sNow = sAt(t), ws = Math.max(0, ...SH.map(h => 1 - ss(clamp(Math.abs(sNow - h) / 900))));   // an den Stationen exakt mittig
   const look = L.multiplyScalar(1 / w); look.y = c0.p.y + (look.y - c0.p.y) * .5;   // Horizont ruhig halten: nur halb so stark nicken
-  return {p: c0.p, look: look.lerp(c0.look, ws), roll: lerp(r / w, c0.roll, ws) * .8};
+  const GL = (params.get('tempo') || POST.tempo) === 'gleiten';   // 28.12.2026: an der Station gerade (Daniel 21.12.: „alles ist schief“), Neigung nur im Zug
+  return {p: c0.p, look: look.lerp(c0.look, ws), roll: GL ? lerp(r / w * .8, 0, ss(clamp(ws * 1.6))) : lerp(r / w, c0.roll, ws) * .8};
 }
 function camSplitRaw(t) {
   // weit vorausschauen: ruhiger Blick
@@ -470,6 +536,7 @@ function ballSplit(t) {
       const e = A.P === B.P ? u : ss(u), p = A.p.clone().lerp(B.p, e); p.y += Math.min(650, (110 + .32 * d) * (A.P === B.P ? 1 : .6)) * 4 * e * (1 - e) / 1; return {p, s: KS, show: true}; } }
   const Z = STOPS3[STOPS3.length - 1], h = t - Z.t, u = ss(clamp((h - .1) / .5)), dn = Z.P && Z.P.kind === 't' ? -1.6 : 1;   // KW 52: endet das Reel auf einer Schrift-Station, weicht der Ball nach unten aus statt in die Zeile darüber
   const q = Z.p.clone().add(new THREE.Vector3((dn < 0 ? 260 : 150) * u, 200 * u * dn + Math.sin(Math.PI * u) * 90, 30 * u));   // zum Schluss vom Wort weg
+  if (Z.P && Z.P.kind === 'ht') return {p: Z.p.clone().add(new THREE.Vector3(0, 60 * u, 40 * u)), s: KS * lerp(1, .001, u), show: u < .99};   // 28.12.2026: gemeinsame Station: Ball verschwindet, statt über der Zeile zu stehen
   return {p: q, s: KS * lerp(1, .7, u), show: true};
 }
 async function seekSplit(t) {
@@ -481,6 +548,11 @@ async function seekSplit(t) {
   PARTS.forEach((P, j) => { if (P.group && P.gk < P.G.n - 1) return;   // vorbei: Element poppt weg, statt angeschnitten aus dem Bild zu laufen
     const q = j === PARTS.length - 1 ? 0 : clamp((sNow - SH[j] + 60) / 300), e = q * q * (2.7 * q - 1.7), sc = Math.max(0.0001, 1 - Math.max(0, e));
     P.root.scale.setScalar(sc); P.gone = q >= 1; });
+  if ((params.get('tempo') || POST.tempo) === 'welt') { camera.updateMatrixWorld();   // 28.12.2026 (Daniel: nichts angeschnitten): im Anflug wächst eine Station erst auf, wenn sie ganz im Bild ist
+    PARTS.forEach(P => { if (P.group || t >= P.tView) return; const s0 = P.root.scale.x; P.root.scale.setScalar(1); P.root.updateMatrixWorld(true);
+      const [x0, y0, x1, y1] = P.box; let m = 0;
+      [[x0, y0], [x1, y0], [x0, y1], [x1, y1]].forEach(([X, Y]) => { const v = P.world(X, Y).project(camera); m = v.z > 1 ? 1 : Math.max(m, Math.abs(v.x) - .94, Math.abs(v.y) - .94); });
+      P.root.scale.setScalar(Math.max(.0001, s0 * ss(clamp(1 - m / .25)))); P.root.updateMatrixWorld(true); }); }
   ST.forEach((S, i) => {
     const tau = tauOf(S, t); let vis = false;
     S.R.forEach(P => { const dz = camera.position.z - P.C.z, nrm = new THREE.Vector3(0, 0, 1).applyQuaternion(P.root.quaternion), front = camera.position.clone().sub(P.C).dot(nrm);
@@ -492,7 +564,8 @@ async function seekSplit(t) {
   await Promise.all(jobs);
   ST.forEach((S, i) => { if (S.kNow !== undefined) ['h', 't'].forEach(kd => frameImg(i, clamp(S.kNow + 1, 0, S.L.frames - 1), kd)); });
   Object.keys(IMG).forEach(key => { const i = parseInt(key), k = +key.split('_')[1]; if (ST[i].kNow === undefined || Math.abs(k - ST[i].kNow) > 6) delete IMG[key]; });
-  const b = ballSplit(t); ball.visible = b.show; ball.position.copy(b.p); ball.scale.set(200 * b.s, 200 * b.s, 1);
+  const b = ballSplit(t); ball.visible = b.show; ball.position.copy(b.p);
+  { const toCam = camera.position.clone().sub(b.p), dc = toCam.length(); const off = dc > 1 ? Math.min(700, dc * .45) : 0; if (off) ball.position.addScaledVector(toCam, off / dc); camera.updateMatrixWorld(); const pv = ball.position.clone().project(camera), me = pv.z > 1 ? 1 : Math.max(Math.abs(pv.x) - .86, Math.abs(pv.y) - .9), ks = (dc > 1 ? (dc - off) / dc : 1) * ss(clamp(1 - me / .08)); ball.scale.set(200 * b.s * ks, 200 * b.s * ks, 1); ball.visible = ball.visible && ks > .01; }   // 28.12.2026 (Daniel: „der F-Kreis ist abgeschnitten“): Ball schwebt vor der schrägen Station, nie halb dahinter
   // Ringe beim Aufprall in 3D (wie in der Engine: zwei Ringe, 132 -> 392 px, verblassen)
   RINGS3.forEach(r => r.visible = false); let ri = 0;
   STOPS3.forEach(st => { for (let k = 0; k < 2; k++) { const x = prog(t, st.t + k * .12, .75); if (x <= 0 || x >= 1 || ri >= RINGS3.length) continue;

@@ -1,0 +1,110 @@
+{
+ "tag": "Sa",
+ "art": "instagram_post",
+ "status": "freigeben",
+ "grund": "",
+ "score_verlauf": [
+  7.0,
+  6.5,
+  7.0
+ ],
+ "runden": [
+  {
+   "runde": 1,
+   "schnitt_handlung": 7.0,
+   "scores": {
+    "wolfgang": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 8,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 7
+    },
+    "harald": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 8,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 7
+    }
+   },
+   "aenderungsgrund": []
+  },
+  {
+   "runde": 2,
+   "schnitt_handlung": 6.5,
+   "scores": {
+    "harald": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 8,
+     "relevanz": 8,
+     "vertrauen": 6,
+     "handlung": 7
+    },
+    "wolfgang": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 7,
+     "relevanz": 8,
+     "vertrauen": 5,
+     "handlung": 6
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Sa",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "pruefer",
+     "einwand": "Thema wiederholte die letzten 4 Wochen (Prüfer)",
+     "aenderung": "Neu geschrieben: Installateur, Material laut Lieferschein nie verrechnet, gekennzeichnete Beispielrechnung 2 × 60 € × 12 = 1.440 €, KI trägt Lieferscheine beim Auftrag ein."
+    }
+   ]
+  },
+  {
+   "runde": 3,
+   "schnitt_handlung": 7.0,
+   "scores": {
+    "wolfgang": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 8,
+     "relevanz": 8,
+     "vertrauen": 6,
+     "handlung": 6
+    },
+    "harald": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 8,
+     "relevanz": 9,
+     "vertrauen": 7,
+     "handlung": 8
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Sa",
+     "art": "instagram_post",
+     "runde": 3,
+     "persona": "pruefer",
+     "einwand": "„spart damit nichts“ verwirrt, Caption zu lang, „Setz deine eigenen Zahlen ein.“ doppelt.",
+     "aenderung": "Satz jetzt „Ordnest du heute schon jeden Lieferschein zu, bringt dir das nichts.“, „Setz deine eigenen Zahlen ein.“ und „nicht gemessen“ gestrichen, „oder in der Mappe“ gestrichen."
+    },
+    {
+     "tag": "Sa",
+     "art": "instagram_post",
+     "runde": 3,
+     "persona": "harald",
+     "einwand": "Satz streichen, „Rechne mit deinen eigenen Lieferscheinen“, erklären, was die KI tut.",
+     "aenderung": "KI-Schritt in einem Satz: liest Positionen und Baustelle, sucht den Auftrag, trägt das Material ein; „Rechne mit deinen eigenen Lieferscheinen“ steht in der Facebook-ROI-Zeile; die ehrliche Grenze bleibt umformuliert (Prüfer, recherche.md)."
+    },
+    {
+     "tag": "Sa",
+     "art": "instagram_post",
+     "runde": 3,
+     "persona": "wolfgang",
+     "einwand": "Statt Beispielrechnung nach der eigenen Zahl fragen.",
+     "aenderung": "nicht umgesetzt: Säule 4 braucht die gekennzeichnete Beispielrechnung; die eigene Zahl holt der ROI-Check."
+    }
+   ]
+  }
+ ]
+}

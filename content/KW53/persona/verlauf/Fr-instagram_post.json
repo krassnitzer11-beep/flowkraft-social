@@ -1,0 +1,111 @@
+{
+ "tag": "Fr",
+ "art": "instagram_post",
+ "status": "freigeben",
+ "grund": "Daniel hat entschieden (2026-12-28): „Montag Story, di komplett, mi linkedin und story, do linkedin und story, fr komplett, sa story neu produzieren!“, Kunden Ø 6,0",
+ "score_verlauf": [
+  6.0,
+  5.0,
+  6.0,
+  6.0
+ ],
+ "runden": [
+  {
+   "runde": 1,
+   "schnitt_handlung": 6.0,
+   "scores": {
+    "wolfgang": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 7,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 6
+    },
+    "sabine": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 7,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 6
+    }
+   },
+   "aenderungsgrund": []
+  },
+  {
+   "runde": 2,
+   "schnitt_handlung": 5.0,
+   "scores": {
+    "sabine": {
+     "aufmerksamkeit": 5,
+     "verstaendnis": 7,
+     "relevanz": 6,
+     "vertrauen": 6,
+     "handlung": 5
+    },
+    "wolfgang": {
+     "aufmerksamkeit": 5,
+     "verstaendnis": 7,
+     "relevanz": 6,
+     "vertrauen": 6,
+     "handlung": 5
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Fr",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "pruefer",
+     "einwand": "Thema wiederholte die letzten 4 Wochen (Prüfer)",
+     "aenderung": "Neu geschrieben: Gasthaus, Allergen-Fragen per Mail, KI bereitet Antworten aus der Allergenliste der Küche vor, Unklares geht an Wirtin oder Küche."
+    }
+   ]
+  },
+  {
+   "runde": 3,
+   "schnitt_handlung": 6.0,
+   "scores": {
+    "sabine": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 8,
+     "relevanz": 8,
+     "vertrauen": 5,
+     "handlung": 6
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Fr",
+     "art": "instagram_post",
+     "runde": 3,
+     "persona": "pruefer",
+     "einwand": "Allergen-Thema trägt nicht, Gesundheitsrisiko, passt nicht zu den Zielkunden.",
+     "aenderung": "Komplett neu: Friseursalon, Gutschein-Anfragen nach Weihnachten; KI schlägt die Gutscheinnummer im Kassensystem nach, sucht freie Termine, legt die Antwort zum Abschicken hin; Zielkundin Sabine."
+    }
+   ]
+  },
+  {
+   "runde": 4,
+   "schnitt_handlung": 6.0,
+   "scores": {
+    "sabine": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 8,
+     "relevanz": 7,
+     "vertrauen": 7,
+     "handlung": 6
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Fr",
+     "art": "instagram_post",
+     "runde": 4,
+     "persona": "sabine",
+     "einwand": "Ohne Kassensystem geht das bei mir nicht (Salon-Gutschein).",
+     "aenderung": "Thema nach Prüfer ersetzt: Bäckerei-Konditorei, Bestellungen aus Mail und WhatsApp, KI liest und trägt in die Backstuben-Liste ein, Unklares an die Inhaberin; keine Kassensystem-Voraussetzung mehr."
+    }
+   ]
+  }
+ ]
+}

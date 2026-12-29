@@ -21,7 +21,7 @@ Den Status setzt ausschließlich Daniel. Agenten lesen hier, welcher nächste Sc
 | Story | **Frage plus ein kurzer Satz, keine ROI-Zeile** (Daniel, 14.12.2026). Die Geschichte des Posts komprimiert: Etikett über dem Problem, Problem groß, darunter Folge, Lösung, Nutzen je eine kurze Zeile, alles linksbündig. Selbsterklärend, ohne Sticker. Antworten kommen als Antwort auf die Story per DM. |
 | Reel, letzte Station | **Kein Button** (Daniel, 14.12.2026): Die letzte Station zeigt groß den Nutzen. Der ROI-Schritt steht nur in der Caption. |
 | Karussell, letzte Slide | Button zweimal setzen: `cta_instagram: 'Kommentiere ROI'` (Instagram-Fassung) und `cta: 'KI-ROI-Check auf flowkraft.at'` (Facebook-Galerie, LinkedIn). `build.py` rendert Instagram mit `--kanal instagram`. |
-| Reel, letzte Station | wie Karussell. Das Drohnenflug-Reel ist die Instagram-Fassung und läuft auch auf Facebook (dort steht der Link in der Caption, ein „ROI“-Kommentar wird mit Link beantwortet). LinkedIn bekommt die neutrale 4:5-Fassung. |
+| Reel, letzte Station | wie Karussell. Das Reel ist die Instagram-Fassung und läuft auch auf Facebook (dort steht der Link in der Caption, ein „ROI“-Kommentar wird mit Link beantwortet). LinkedIn bekommt die neutrale 4:5-Fassung. |
 | Standbild-Post (`clean: true`) | im Bild kein CTA, nur in der Caption |
 
 Formulierungen dürfen variieren (außer dem festen Instagram-Satz), aber nicht von Woche zu Woche gleich klingen; der Inhalt (Keyword, Adresse) bleibt genau so.

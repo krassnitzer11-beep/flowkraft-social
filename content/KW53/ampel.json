@@ -1,0 +1,101 @@
+[
+ {
+  "tag": "Mo",
+  "thema": "Werkstatt-Postfach nach dem Urlaub",
+  "ampel": "gelb",
+  "grund": "Korrigierte Fassung wartet auf Freigabe",
+  "punkte": [
+   {
+    "was": "Die Story ist auf deine Entscheidung vom 28.12. produziert (Kunden Ø unter 7, Prüfer und Brand Voice ok).",
+    "vorschlag": "Freigeben, wenn sie dir passt.",
+    "art": "info"
+   }
+  ],
+  "erledigt": [
+   "Slide 5 zeigt statt der drei Fächer (wie letzten Montag) jetzt die Liste „Deine Liste“ mit der Reklamation oben; der leere Kasten „Postfach“ ist weg.",
+   "Story neu: Postfach-Chaos mit Etikett, Problem und Nutzen, Motion Graphic darunter.",
+   "28.12.: Alte eingeplante Fassung auf dein Wort herausgenommen, die korrigierte liegt als Entwurf bereit."
+  ]
+ },
+ {
+  "tag": "Di",
+  "thema": "Reinigungsfirma: Ausfall um 6 Uhr",
+  "ampel": "gelb",
+  "grund": "Komplett neu produziert, Ø unter 7",
+  "punkte": [
+   {
+    "was": "Reel, LinkedIn privat (Video 4:5) und Story sind auf deine Entscheidung vom 28.12. produziert (Kunden Ø unter 7, Prüfer und Brand Voice ok).",
+    "vorschlag": "Freigeben, wenn sie dir passen.",
+    "art": "info"
+   }
+  ],
+  "erledigt": [
+   "Reel als gerade Slides (Problem, Folge, Lösung, Nutzen) und zusätzlich das Drohnen-Reel zum Vergleich, beide auf Überlagerungen und Anschnitt geprüft."
+  ]
+ },
+ {
+  "tag": "Mi",
+  "thema": "Kosmetikerin: Mailbox während der Behandlung",
+  "ampel": "gelb",
+  "grund": "Post eingeplant, Firmenseite und Story neu",
+  "punkte": [
+   {
+    "was": "LinkedIn-Firmenseite und Story sind auf deine Entscheidung vom 28.12. produziert (Kunden Ø unter 7, Prüfer und Brand Voice ok).",
+    "vorschlag": "Freigeben, wenn sie dir passen.",
+    "art": "info"
+   },
+   {
+    "was": "Uhr, Kurznachricht an die Kundin, Ordner und Feierabend-Lampe kamen alle schon letzte Woche vor.",
+    "vorschlag": "Ab nächster Woche diese vier Motive eine Weile ruhen lassen.",
+    "art": "info"
+   }
+  ]
+ },
+ {
+  "tag": "Do",
+  "thema": "Hausmeisterdienst: Fotonachweis im Chat",
+  "ampel": "gelb",
+  "grund": "Korrigierte Fassung wartet auf Freigabe",
+  "punkte": [
+   {
+    "was": "LinkedIn privat (mit dem neuen Bild) und die Story sind auf deine Entscheidung vom 28.12. produziert (Kunden Ø unter 7, Prüfer und Brand Voice ok).",
+    "vorschlag": "Freigeben, wenn sie dir passen.",
+    "art": "info"
+   }
+  ],
+  "erledigt": [
+   "Das Textblatt ist durch ein Handyfoto (Haus mit Kamera-Ecke) ersetzt, das an den Agenten geht. Damit ist auch das Motiv neu gegenüber letzter Woche.",
+   "Story übernimmt wörtlich den Vorschlag des Prüfers (Hausverwaltung will Nachweis, KI legt das Foto im Objektordner ab).",
+   "28.12.: Alte eingeplante Fassung auf dein Wort herausgenommen, die korrigierte liegt als Entwurf bereit."
+  ]
+ },
+ {
+  "tag": "Fr",
+  "thema": "Bäckerei: Tortenbestellung per WhatsApp",
+  "ampel": "gelb",
+  "grund": "Komplett neu produziert, Ø unter 7",
+  "punkte": [
+   {
+    "was": "Reel und Story sind auf deine Entscheidung vom 28.12. produziert (Kunden Ø unter 7, Prüfer und Brand Voice ok). Freitag ist Neujahr, der Ton ist ruhig.",
+    "vorschlag": "Freigeben, wenn sie dir passen.",
+    "art": "info"
+   }
+  ],
+  "erledigt": [
+   "Reel als gerade Slides und zusätzlich das Drohnen-Reel zum Vergleich, beide auf Überlagerungen und Anschnitt geprüft."
+  ]
+ },
+ {
+  "tag": "Sa",
+  "thema": "Installateur: Lieferschein nie verrechnet",
+  "ampel": "gruen",
+  "grund": "Bild eingeplant, Story neu",
+  "punkte": [
+   {
+    "was": "Die Story ist auf deine Entscheidung vom 28.12. produziert (Kunden Ø unter 7, Prüfer und Brand Voice ok).",
+    "vorschlag": "Freigeben, wenn sie dir passt.",
+    "art": "info"
+   }
+  ]
+ }
+]

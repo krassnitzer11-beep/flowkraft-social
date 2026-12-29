@@ -1,0 +1,111 @@
+{
+ "tag": "Fr",
+ "art": "story",
+ "status": "freigeben",
+ "grund": "Daniel hat entschieden (2026-12-28): „Montag Story, di komplett, mi linkedin und story, do linkedin und story, fr komplett, sa story neu produzieren!“, Kunden Ø 6,0",
+ "score_verlauf": [
+  5.0,
+  5.0,
+  6.0,
+  6.0
+ ],
+ "runden": [
+  {
+   "runde": 1,
+   "schnitt_handlung": 5.0,
+   "scores": {
+    "wolfgang": {
+     "aufmerksamkeit": 5,
+     "verstaendnis": 7,
+     "relevanz": 6,
+     "vertrauen": 6,
+     "handlung": 5
+    },
+    "sabine": {
+     "aufmerksamkeit": 5,
+     "verstaendnis": 7,
+     "relevanz": 5,
+     "vertrauen": 6,
+     "handlung": 5
+    }
+   },
+   "aenderungsgrund": []
+  },
+  {
+   "runde": 2,
+   "schnitt_handlung": 5.0,
+   "scores": {
+    "sabine": {
+     "aufmerksamkeit": 5,
+     "verstaendnis": 7,
+     "relevanz": 6,
+     "vertrauen": 6,
+     "handlung": 5
+    },
+    "wolfgang": {
+     "aufmerksamkeit": 5,
+     "verstaendnis": 8,
+     "relevanz": 6,
+     "vertrauen": 6,
+     "handlung": 5
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Fr",
+     "art": "story",
+     "runde": 2,
+     "persona": "pruefer",
+     "einwand": "Thema wiederholte die letzten 4 Wochen (Prüfer)",
+     "aenderung": "Neu geschrieben: Gasthaus, Allergen-Fragen per Mail, KI bereitet Antworten aus der Allergenliste der Küche vor, Unklares geht an Wirtin oder Küche."
+    }
+   ]
+  },
+  {
+   "runde": 3,
+   "schnitt_handlung": 6.0,
+   "scores": {
+    "sabine": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 9,
+     "relevanz": 8,
+     "vertrauen": 5,
+     "handlung": 6
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Fr",
+     "art": "story",
+     "runde": 3,
+     "persona": "pruefer",
+     "einwand": "Story folgt dem neuen Salon-Thema.",
+     "aenderung": "Neu: Etikett „Salon nach Weihnachten“, Problem „Deine Kundinnen fragen: Gilt mein Gutschein noch?“, Nutzen „KI sucht die Nummer im Kassensystem, du schickst ab.“"
+    }
+   ]
+  },
+  {
+   "runde": 4,
+   "schnitt_handlung": 6.0,
+   "scores": {
+    "sabine": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 7,
+     "relevanz": 7,
+     "vertrauen": 7,
+     "handlung": 6
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Fr",
+     "art": "story",
+     "runde": 4,
+     "persona": "sabine",
+     "einwand": "Salons ohne Kassensystem sehen keinen Nutzen.",
+     "aenderung": "Story zum neuen Thema: Etikett „Bestellung im WhatsApp“, Nutzen „Statt abends abzuschreiben, prüfst du nur, was unklar ist.“"
+    }
+   ]
+  }
+ ]
+}

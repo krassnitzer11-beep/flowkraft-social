@@ -62,7 +62,7 @@ def pruefen(w, plan):
         x = pc.get((tag, art))
         if not x: return False, "keine Textfreigabe (Persona-Check fehlt)"
         return (True, "") if x.get("freigegeben") else (False, f"Text nicht freigegeben: {x.get('grund') or x.get('urteil')}")
-    res = {"posts": {}, "storys": {}, "linkedin": {}, "linkedin_firma": {}}
+    res = {"posts": {}, "storys": {}, "linkedin": {}, "linkedin_firma": {}, "flug": {}}
     storys = w / plan["storys"] if plan.get("storys") else None
     for p in plan["posts"]:
         ok, grund = frei(p["tag"], "instagram_post")
@@ -72,6 +72,14 @@ def pruefen(w, plan):
             ab = abweichungen(texte_der_datei(w / p["post"]), abschnitt(w, p["texte"]))
             if ab: ok, grund = False, "Bildschirmtext weicht vom freigegebenen Text ab: " + "; ".join(f"„{a}“" for a in ab[:3])
         res["posts"][p["tag"]] = (ok, grund)
+        # Drohnen-Reel zusätzlich (Daniel 21.12.2026): eigene Post-Datei, Texte wie das freigegebene Slide-Reel
+        if p.get("flug"):
+            fok, fgrund = ok, grund
+            if fok and not (w / p["flug"]).exists(): fok, fgrund = False, "Drohnen-Datei fehlt"
+            if fok:
+                ab = abweichungen(texte_der_datei(w / p["flug"]), abschnitt(w, p["texte"]))
+                if ab: fok, fgrund = False, "Drohnen-Text weicht vom freigegebenen Text ab: " + "; ".join(f"„{a}“" for a in ab[:3])
+            res["flug"][p["tag"]] = (fok, fgrund)
         if p.get("story"):
             ok, grund = frei(p["tag"], "story")
             if ok and storys and storys.exists():
@@ -89,7 +97,7 @@ if __name__ == "__main__":
     sys.path.insert(0, str(Path(__file__).parent))
     from common import week
     w, plan, _ = week(sys.argv[1]); r = pruefen(w, plan); gesperrt = 0
-    for teil, name in (("posts", "Post"), ("storys", "Story"), ("linkedin", "LI privat"), ("linkedin_firma", "LI Firma")):
+    for teil, name in (("posts", "Post"), ("storys", "Story"), ("linkedin", "LI privat"), ("linkedin_firma", "LI Firma"), ("flug", "Drohne")):
         for k, (ok, grund) in r[teil].items():
             print(f"{name:8} {k:3} {'wird gerendert' if ok else 'GESPERRT: ' + grund}"); gesperrt += not ok
     sys.exit(1 if gesperrt else 0)

@@ -1,0 +1,187 @@
+{
+ "kw": 53,
+ "jahr": 2026,
+ "theme_default": "dark",
+ "posts": [
+  {
+   "tag": "Mo",
+   "datum": "2026-12-28",
+   "zeit": "18:00",
+   "format": "karussell",
+   "saeule": "1 Zeitfresser",
+   "post": "posts/mo-karussell-postfach.js",
+   "texte": "Mo 28.12.",
+   "story": 1,
+   "thema": "KFZ-Werkstatt nach dem Betriebsurlaub: voller Posteingang mit Anfragen, Reklamationen und Werbung durcheinander",
+   "quelle_typ": "saison",
+   "quellen": [],
+   "persona_ziel": [
+    "wolfgang"
+   ],
+   "hook_idee": "Erster Arbeitstag: Werkstatt-Postfach voll, alles durcheinander.",
+   "kernaussage": {
+    "zielkunde": "Inhaber einer KFZ-Werkstatt mit 12 Mitarbeitern.",
+    "problem": "Nach dem Betriebsurlaub liegen Terminanfragen, Reklamationen, Angebote von Lieferanten und Werbung im Postfach wild durcheinander.",
+    "folge": "Der erste Arbeitstag geht mit Sortieren drauf, und die verärgerte Reklamation findest du erst am Nachmittag.",
+    "loesung": "Die KI liest während des Urlaubs jede Mail samt Anhang, erkennt Terminanfrage, Reklamation oder Werbung, ordnet Kennzeichen und Kunde zu und legt dir eine Liste an, das Dringende oben, je ein Satz Zusammenfassung; beantwortet wird nichts ohne dich.",
+    "nutzen": "Am ersten Arbeitstag weißt du beim ersten Kaffee, was zuerst dran ist, und arbeitest eine Liste ab statt einen Stapel."
+   },
+   "szene_vorschlag": "dark: chaos (Hook, a '@' E-Mail, count true), none (Folge), mailscan (tag 'Reklamation ✓'), extract (fields Kunde / Kennzeichen / Anliegen), beforeafter (Nutzen), none (CTA)",
+   "linkedin": null
+  },
+  {
+   "tag": "Di",
+   "datum": "2026-12-29",
+   "zeit": "18:00",
+   "format": "reel",
+   "saeule": "2 Vorher/Nachher",
+   "post": "posts/di-reel-krankmeldung.js",
+   "texte": "Di 29.12.",
+   "story": 2,
+   "thema": "Einwand „Wo prüft ein Mensch?“: Reinigungsfirma, Krankmeldung um 6 Uhr früh, Einsatzplan umbauen; die KI schlägt Ersatz vor, die Chefin entscheidet",
+   "quelle_typ": "einwand",
+   "quellen": [],
+   "persona_ziel": [
+    "harald",
+    "katrin"
+   ],
+   "hook_idee": "Reinigungsfirma: Krankmeldung um sechs Uhr früh.",
+   "kernaussage": {
+    "zielkunde": "Inhaberin einer Reinigungsfirma mit 25 Mitarbeiterinnen.",
+    "problem": "Um sechs Uhr früh schreibt mir eine Mitarbeiterin per WhatsApp, dass sie krank ist, und ihre Objekte müssen heute trotzdem geputzt werden.",
+    "folge": "Ich suche vor dem Frühstück im Einsatzplan, wer Zeit hat und in der Nähe ist, und telefoniere herum, bis jemand zusagt.",
+    "loesung": "Die KI liest die Krankmeldung, erkennt, welche Objekte heute betroffen sind, sucht im Einsatzplan, wer frei ist und in der Nähe arbeitet, und legt dir einen Vorschlag mit fertiger Nachricht an die Kollegin hin. Entscheiden und absenden tust du, die KI schickt nichts selbst.",
+    "nutzen": "Du entscheidest beim ersten Kaffee mit einem Klick, statt eine Stunde herumzutelefonieren, und behältst die Kontrolle über jede Einteilung."
+   },
+   "szene_vorschlag": "mist: team (Problem: eine Person fällt aus), calendar (Folge: Einsatzplan mit Lücken), flowpanel (Krankmeldung → F → Einsatzplan → Vorschlag, status 'Wartet auf deine Entscheidung'), Nutzen als Textstation ohne Szene; LinkedIn-Fassung 4:5",
+   "linkedin": {
+    "datum": "2026-12-29",
+    "zeit": "18:00",
+    "typ": "video",
+    "quelle": "Di",
+    "texte": "Di 29.12."
+   },
+   "flug": "posts/di-flug-ausfall.js"
+  },
+  {
+   "tag": "Mi",
+   "datum": "2026-12-30",
+   "zeit": "18:00",
+   "format": "karussell",
+   "saeule": "3 Haltung",
+   "post": "posts/mi-karussell-mailbox.js",
+   "texte": "Mi 30.12.",
+   "story": 3,
+   "thema": "Einwand „Für mich allein lohnt sich das nicht“: Kosmetikerin ohne Angestellte, Sprachnachrichten auf der Mailbox während der Behandlung",
+   "quelle_typ": "einwand",
+   "quellen": [],
+   "persona_ziel": [
+    "andrea"
+   ],
+   "hook_idee": "Kosmetikerin allein: Mailbox voll, Kundin wartet.",
+   "kernaussage": {
+    "zielkunde": "Kosmetikerin mit eigenem Studio, ohne Angestellte.",
+    "problem": "Während ich behandle, sprechen Kundinnen auf die Mailbox, und abends höre ich mir alles einzeln an und rufe zurück.",
+    "folge": "Der Abend geht fürs Abhören und Zurückrufen drauf, und wer zu lange wartet, bucht woanders.",
+    "loesung": "Die KI hört jede Sprachnachricht ab, schreibt Name, Anliegen und Rückrufnummer heraus, schickt der Kundin eine kurze Nachricht, dass ihr Anruf angekommen ist, und legt dir eine Rückrufliste an, Terminwünsche oben.",
+    "nutzen": "Du behandelst in Ruhe weiter und rufst am Abend nur noch die zurück, die wirklich ein Gespräch brauchen."
+   },
+   "szene_vorschlag": "navy: clock (Folge), extract (fields Name / Anliegen / Rückruf, file 'Rückrufliste'), folders (out 'Rückrufliste'), feierabend (Nutzen), none (CTA); Hook als Textslide",
+   "linkedin": null,
+   "linkedin_firma": {
+    "datum": "2026-12-30",
+    "zeit": "18:00",
+    "quelle": "Mi",
+    "texte": "Mi 30.12."
+   }
+  },
+  {
+   "tag": "Do",
+   "datum": "2026-12-31",
+   "zeit": "18:00",
+   "format": "post",
+   "saeule": "1 Zeitfresser",
+   "post": "posts/do-post-objektfotos.js",
+   "texte": "Do 31.12.",
+   "story": 4,
+   "thema": "Hausmeisterservice: Fotos der Mitarbeiter per WhatsApp, niemand weiß mehr, zu welchem Objekt sie gehören",
+   "quelle_typ": "saison",
+   "quellen": [],
+   "persona_ziel": [
+    "katrin",
+    "harald"
+   ],
+   "hook_idee": "Hausmeisterservice: Fotos im Handy, Objekt unbekannt.",
+   "kernaussage": {
+    "zielkunde": "Geschäftsführerin eines Hausmeister- und Reinigungsdienstes mit 30 Mitarbeitern.",
+    "problem": "Meine Leute schicken Fotos von Schäden und erledigten Arbeiten per WhatsApp, und im Büro weiß keiner mehr, zu welchem Haus welches Foto gehört.",
+    "folge": "Fragt eine Hausverwaltung nach einem Nachweis, sucht das Büro eine halbe Ewigkeit im Handy und fragt die Mitarbeiter nach.",
+    "loesung": "Die Automatisierung nimmt jedes Foto aus dem WhatsApp-Chat, die KI erkennt aus der Nachricht Objekt und Anlass, legt das Foto mit Datum im Ordner des Objekts ab und fragt beim Mitarbeiter selbst nach, wenn das Objekt fehlt.",
+    "nutzen": "Ein Nachweis für die Hausverwaltung ist mit einem Griff im Ordner des Objekts gefunden, und der Vorsatz für 2027 hält ohne Zusatzarbeit."
+   },
+   "szene_vorschlag": "dark: dochub (chips Foto / Objekt / Datum / Anlass), ruhiger Silvester-Ton, clean: true",
+   "linkedin": {
+    "datum": "2026-12-31",
+    "zeit": "18:00",
+    "typ": "bild",
+    "quelle": "Do",
+    "texte": "Do 31.12."
+   }
+  },
+  {
+   "tag": "Fr",
+   "datum": "2027-01-01",
+   "zeit": "18:00",
+   "format": "reel",
+   "saeule": "2 Vorher/Nachher",
+   "post": "posts/fr-reel-bestellungen.js",
+   "texte": "Fr 01.01.",
+   "story": 5,
+   "thema": "Bäckerei/Konditorei: Torten- und Brötchenbestellungen für Feiern kommen per Mail, WhatsApp und Zettel; die KI liest sie und trägt sie nach Abholtag in die Liste der Backstube ein",
+   "quelle_typ": "eigen",
+   "quellen": [],
+   "persona_ziel": [
+    "sabine"
+   ],
+   "hook_idee": "Bäckerei: Tortenbestellung im WhatsApp, Backstube weiß nichts.",
+   "kernaussage": {
+    "zielkunde": "Inhaberin einer Bäckerei-Konditorei mit 12 Mitarbeiterinnen.",
+    "problem": "Kundinnen bestellen Torten und Brötchen für Feiern per Mail, WhatsApp und am Telefon, und die Bestellungen stecken in drei Kanälen und auf Zetteln.",
+    "folge": "Abends schreibe ich alles für die Backstube zusammen, und wenn ich eine Bestellung übersehe, steht morgens die Kundin ohne Torte da.",
+    "loesung": "Die KI liest jede Bestellung aus Mail und WhatsApp, erkennt Produkt, Menge und Abholtag und trägt sie in die Bestellliste der Backstube ein; was sie nicht eindeutig versteht, legt sie dir zur Kontrolle vor.",
+    "nutzen": "Die Backstube hat jeden Morgen die vollständige Liste für den Tag, und du schreibst abends nichts mehr zusammen."
+   },
+   "szene_vorschlag": "navy: freie Szenen der Woche (z. B. datenweg, waechter, ranking, sterne, waage, calculator, hourglass), Nutzen als Textstation ohne Szene; ruhiger Neujahrs-Ton",
+   "linkedin": null,
+   "flug": "posts/fr-flug-bestellungen.js"
+  },
+  {
+   "tag": "Sa",
+   "datum": "2027-01-02",
+   "zeit": "18:00",
+   "format": "post",
+   "saeule": "4 Rechnet sich das?",
+   "post": "posts/sa-post-lieferscheine.js",
+   "texte": "Sa 02.01.",
+   "story": 6,
+   "thema": "Installateur/Werkstatt: Material laut Lieferschein verbaut, aber nie verrechnet (Beispielrechnung in Euro)",
+   "quelle_typ": "eigen",
+   "quellen": [],
+   "persona_ziel": [
+    "harald",
+    "wolfgang"
+   ],
+   "hook_idee": "Material verbaut. Auf keiner Rechnung.",
+   "kernaussage": {
+    "zielkunde": "Inhaber eines Installationsbetriebs mit 12 Mitarbeitern.",
+    "problem": "Meine Monteure holen Material beim Großhändler, die Lieferscheine liegen im Auto oder in der Mappe, und manches landet nie auf der Kundenrechnung.",
+    "folge": "Material, das ich bezahlt habe, verrechne ich nicht weiter, und ich merke es erst bei der Nachkalkulation oder gar nicht.",
+    "loesung": "Die Monteure fotografieren den Lieferschein, die KI liest Positionen und Baustelle, ordnet sie dem richtigen Auftrag zu und trägt sie dort ein; was sie keinem Auftrag zuordnen kann, legt sie dem Büro vor.",
+    "nutzen": "Verbautes Material steht beim richtigen Auftrag, bevor die Rechnung rausgeht; was das wert sein kann, zeigt eine gekennzeichnete Beispielrechnung."
+   },
+   "szene_vorschlag": "dark: calculator (Beispielrechnung in Euro, Annahmen sichtbar, 'Beispielrechnung'), clean: true",
+   "linkedin": null
+  }
+ ],
+ "storys": "posts/storys.js"
+}

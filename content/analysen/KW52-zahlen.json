@@ -1,0 +1,213 @@
+{
+ "kw": 52,
+ "von": "2026-12-19",
+ "bis": "2026-12-26",
+ "follower": [
+  {
+   "kanal": "linkedin",
+   "aktuell": 38,
+   "zuwachs": 10
+  },
+  {
+   "kanal": "facebook",
+   "aktuell": 1,
+   "zuwachs": 1
+  },
+  {
+   "kanal": "instagram",
+   "aktuell": 6,
+   "zuwachs": 5
+  }
+ ],
+ "posts": 9,
+ "summe": {
+  "impressionen": 93,
+  "reichweite": 48,
+  "aufrufe": 24,
+  "interaktionen": 9,
+  "speichern_teilen": 0
+ },
+ "top": {
+  "datum": "2026-12-22",
+  "kanal": "linkedin",
+  "text": "Eine Frage, im Dezember dutzendfach: Wen ruft der Mieter an, wenn über",
+  "impressionen": 39,
+  "reichweite": 16,
+  "aufrufe": 18,
+  "interaktionen": 6,
+  "speichern_teilen": 0,
+  "rate": 37.5
+ },
+ "flop": {
+  "datum": "2026-12-23",
+  "kanal": "linkedin",
+  "text": "Vor der Eigentümerversammlung beginnt in der Hausverwaltung das Suchen",
+  "impressionen": 3,
+  "reichweite": 1,
+  "aufrufe": 0,
+  "interaktionen": 0,
+  "speichern_teilen": 0,
+  "rate": 0.0
+ },
+ "zeilen": [
+  {
+   "datum": "2026-12-21",
+   "kanal": "facebook",
+   "text": "",
+   "impressionen": 0,
+   "reichweite": 0,
+   "aufrufe": 0,
+   "interaktionen": 0,
+   "speichern_teilen": 0,
+   "rate": null
+  },
+  {
+   "datum": "2026-12-22",
+   "kanal": "facebook",
+   "text": "",
+   "impressionen": 0,
+   "reichweite": 0,
+   "aufrufe": 0,
+   "interaktionen": 0,
+   "speichern_teilen": 0,
+   "rate": null
+  },
+  {
+   "datum": "2026-12-22",
+   "kanal": "linkedin",
+   "text": "Eine Frage, im Dezember dutzendfach: Wen ruft der Mieter an, wenn über",
+   "impressionen": 39,
+   "reichweite": 16,
+   "aufrufe": 18,
+   "interaktionen": 6,
+   "speichern_teilen": 0,
+   "rate": 37.5
+  },
+  {
+   "datum": "2026-12-23",
+   "kanal": "facebook",
+   "text": "",
+   "impressionen": 0,
+   "reichweite": 0,
+   "aufrufe": 0,
+   "interaktionen": 0,
+   "speichern_teilen": 0,
+   "rate": null
+  },
+  {
+   "datum": "2026-12-23",
+   "kanal": "linkedin",
+   "text": "Vor der Eigentümerversammlung beginnt in der Hausverwaltung das Suchen",
+   "impressionen": 3,
+   "reichweite": 1,
+   "aufrufe": 0,
+   "interaktionen": 0,
+   "speichern_teilen": 0,
+   "rate": 0.0
+  },
+  {
+   "datum": "2026-12-24",
+   "kanal": "facebook",
+   "text": "",
+   "impressionen": 0,
+   "reichweite": 0,
+   "aufrufe": 0,
+   "interaktionen": 0,
+   "speichern_teilen": 0,
+   "rate": null
+  },
+  {
+   "datum": "2026-12-24",
+   "kanal": "linkedin",
+   "text": "Beispielrechnung: 3 Stunden pro Woche nur für Stundenzettel.",
+   "impressionen": 45,
+   "reichweite": 26,
+   "aufrufe": 0,
+   "interaktionen": 3,
+   "speichern_teilen": 0,
+   "rate": 11.5
+  },
+  {
+   "datum": "2026-12-25",
+   "kanal": "facebook",
+   "text": "",
+   "impressionen": 0,
+   "reichweite": 0,
+   "aufrufe": 0,
+   "interaktionen": 0,
+   "speichern_teilen": 0,
+   "rate": null
+  },
+  {
+   "datum": "2026-12-25",
+   "kanal": "instagram",
+   "text": "",
+   "impressionen": 6,
+   "reichweite": 5,
+   "aufrufe": 6,
+   "interaktionen": 0,
+   "speichern_teilen": 0,
+   "rate": 0.0
+  }
+ ],
+ "ohne_zahlen": [
+  {
+   "text": "Physiopraxis, 7:40 Uhr: Absage per WhatsApp.",
+   "grund": "nach 6 Versuchen noch nicht synchronisiert (Post zu neu oder auf der Plattform gelöscht)"
+  },
+  {
+   "text": "Physiopraxis, 7:40 Uhr: Absage per WhatsApp.",
+   "grund": "nach 6 Versuchen noch nicht synchronisiert (Post zu neu oder auf der Plattform gelöscht)"
+  },
+  {
+   "text": "Elektrobetrieb: Stundenzettel abtippen kostet dein Büro Stunden.",
+   "grund": "nach 6 Versuchen noch nicht synchronisiert (Post zu neu oder auf der Plattform gelöscht)"
+  },
+  {
+   "text": "Elektrobetrieb: Stundenzettel abtippen kostet dein Büro Stunden.",
+   "grund": "nach 6 Versuchen noch nicht synchronisiert (Post zu neu oder auf der Plattform gelöscht)"
+  },
+  {
+   "text": "",
+   "grund": "nach 6 Versuchen noch nicht synchronisiert (Post zu neu oder auf der Plattform gelöscht)"
+  },
+  {
+   "text": "Auto ist fertig. Kunde bekommt automatisch WhatsApp.",
+   "grund": "nach 6 Versuchen noch nicht synchronisiert (Post zu neu oder auf der Plattform gelöscht)"
+  },
+  {
+   "text": "Auto ist fertig. Kunde bekommt automatisch WhatsApp.",
+   "grund": "nach 6 Versuchen noch nicht synchronisiert (Post zu neu oder auf der Plattform gelöscht)"
+  },
+  {
+   "text": "",
+   "grund": "nach 6 Versuchen noch nicht synchronisiert (Post zu neu oder auf der Plattform gelöscht)"
+  },
+  {
+   "text": "",
+   "grund": "nach 6 Versuchen noch nicht synchronisiert (Post zu neu oder auf der Plattform gelöscht)"
+  },
+  {
+   "text": "Hausverwaltung: Alle Mieter fragen nach dem Notdienst.",
+   "grund": "nach 6 Versuchen noch nicht synchronisiert (Post zu neu oder auf der Plattform gelöscht)"
+  },
+  {
+   "text": "Hausverwaltung: Alle Mieter fragen nach dem Notdienst.",
+   "grund": "nach 6 Versuchen noch nicht synchronisiert (Post zu neu oder auf der Plattform gelöscht)"
+  },
+  {
+   "text": "",
+   "grund": "nach 6 Versuchen noch nicht synchronisiert (Post zu neu oder auf der Plattform gelöscht)"
+  },
+  {
+   "text": "22 Uhr: Salonkundinnen fragen per WhatsApp Preise.",
+   "grund": "nach 6 Versuchen noch nicht synchronisiert (Post zu neu oder auf der Plattform gelöscht)"
+  },
+  {
+   "text": "22 Uhr: Salonkundinnen fragen per WhatsApp Preise.",
+   "grund": "nach 6 Versuchen noch nicht synchronisiert (Post zu neu oder auf der Plattform gelöscht)"
+  }
+ ],
+ "zu_wenig_daten": false,
+ "lernpunkt": "Konkrete Alltagsfälle brachten auf LinkedIn mehr Reaktion als ein enges Branchenthema, und die Fragen drehen sich darum, wo ein Mensch kontrolliert; das greifen wir nächste Woche auf."
+}

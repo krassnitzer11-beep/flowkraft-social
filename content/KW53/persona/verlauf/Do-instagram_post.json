@@ -1,0 +1,157 @@
+{
+ "tag": "Do",
+ "art": "instagram_post",
+ "status": "freigeben",
+ "grund": "",
+ "score_verlauf": [
+  7.0,
+  5.5,
+  6.0,
+  7.0
+ ],
+ "runden": [
+  {
+   "runde": 1,
+   "schnitt_handlung": 7.0,
+   "scores": {
+    "harald": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 7,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 7
+    },
+    "katrin": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 7,
+     "relevanz": 8,
+     "vertrauen": 6,
+     "handlung": 7
+    }
+   },
+   "aenderungsgrund": []
+  },
+  {
+   "runde": 2,
+   "schnitt_handlung": 5.5,
+   "scores": {
+    "harald": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 7,
+     "relevanz": 8,
+     "vertrauen": 5,
+     "handlung": 5
+    },
+    "katrin": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 7,
+     "relevanz": 8,
+     "vertrauen": 4,
+     "handlung": 6
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Do",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "pruefer",
+     "einwand": "WhatsApp-Voraussetzung unrealistisch, aus Gruppen und der normalen Business-App holt keine Automatisierung Fotos.",
+     "aenderung": "Lösung jetzt: Fotos an eine eigene Firmennummer statt in die Gruppe, Voraussetzung „Die Firmennummer läuft über die WhatsApp-Business-Plattform“; „Deine Leute schicken weiter per WhatsApp“ gestrichen."
+    },
+    {
+     "tag": "Do",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "harald",
+     "einwand": "Baustelle und Regiebericht fehlen als Beispiel.",
+     "aenderung": "nicht umgesetzt: Zielkunde ist der Hausmeisterdienst, keine Branchenaufzählung; Hook auf seinen und Katrins Sieger C umgestellt („Nachweis gefragt, Foto irgendwo im Chat“), der Nachweis-Moment gilt auch für ihn."
+    },
+    {
+     "tag": "Do",
+     "art": "instagram_post",
+     "runde": 2,
+     "persona": "katrin",
+     "einwand": "Unklar, wo die Fotos liegen und wer Zugriff hat.",
+     "aenderung": "Caption sagt jetzt „im Objektordner im Büro“ statt im Handy; Zugriffs- und Datenschutzaussage nicht umgesetzt, weil unbelegt."
+    }
+   ]
+  },
+  {
+   "runde": 3,
+   "schnitt_handlung": 6.0,
+   "scores": {
+    "harald": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 8,
+     "relevanz": 8,
+     "vertrauen": 6,
+     "handlung": 6
+    },
+    "katrin": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 8,
+     "relevanz": 9,
+     "vertrauen": 5,
+     "handlung": 6
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Do",
+     "art": "instagram_post",
+     "runde": 3,
+     "persona": "katrin",
+     "einwand": "Wo die Fotos liegen und wer Zugriff hat.",
+     "aenderung": "Caption: Foto liegt im Objektordner im Büro, Zugriff wie bisher; keine weitergehende Rechte- oder Datenschutzaussage (unbelegt)."
+    },
+    {
+     "tag": "Do",
+     "art": "instagram_post",
+     "runde": 3,
+     "persona": "harald",
+     "einwand": "Wie der Mitarbeiter das Foto schickt und der Nachweis-Moment.",
+     "aenderung": "Caption: Deine Leute schreiben im selben WhatsApp nur eine andere Nummer an; neu: „Will die Hausverwaltung einen Nachweis, öffnest du den Ordner.“"
+    }
+   ]
+  },
+  {
+   "runde": 4,
+   "schnitt_handlung": 7.0,
+   "scores": {
+    "harald": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 7,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 7
+    },
+    "katrin": {
+     "aufmerksamkeit": 8,
+     "verstaendnis": 8,
+     "relevanz": 9,
+     "vertrauen": 6,
+     "handlung": 7
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Do",
+     "art": "instagram_post",
+     "runde": 4,
+     "persona": "harald",
+     "einwand": "Umstellung für die Mitarbeiter, Ausstieg bei WhatsApp-Business-Plattform.",
+     "aenderung": "Voraussetzungs-Satz gestrichen; Mitarbeiter-Schritt in einem Satz: Foto an die Firmennummer statt in die Gruppe, ein Satz zum Haus dazu, fertig; Nachweis-Moment steht jetzt am Anfang."
+    },
+    {
+     "tag": "Do",
+     "art": "instagram_post",
+     "runde": 4,
+     "persona": "katrin",
+     "einwand": "Ausstieg bei „Zugriff wie bisher“, wer sieht den Ordner?",
+     "aenderung": "„Zugriff wie bisher“ gestrichen; jetzt konkret: Will die Hausverwaltung einen Nachweis, öffnet dein Büro den Ordner; nichts Weiteres zu Datenschutz versprochen."
+    }
+   ]
+  }
+ ]
+}

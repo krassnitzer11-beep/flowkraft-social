@@ -1,0 +1,97 @@
+{
+ "tag": "Mo",
+ "art": "story",
+ "status": "freigeben",
+ "grund": "Daniel hat entschieden (2026-12-28): „Montag Story, di komplett, mi linkedin und story, do linkedin und story, fr komplett, sa story neu produzieren!“, Kunden Ø 6,0",
+ "score_verlauf": [
+  6.0,
+  5.0,
+  6.0,
+  6.0
+ ],
+ "runden": [
+  {
+   "runde": 1,
+   "schnitt_handlung": 6.0,
+   "scores": {
+    "wolfgang": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 8,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 6
+    }
+   },
+   "aenderungsgrund": []
+  },
+  {
+   "runde": 2,
+   "schnitt_handlung": 5.0,
+   "scores": {
+    "wolfgang": {
+     "aufmerksamkeit": 6,
+     "verstaendnis": 8,
+     "relevanz": 5,
+     "vertrauen": 6,
+     "handlung": 5
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Mo",
+     "art": "story",
+     "runde": 2,
+     "persona": "wolfgang",
+     "einwand": "Eine Zeile reicht nicht, es fehlt, dass nichts ohne ihn rausgeht.",
+     "aenderung": "Nutzen-Zeile jetzt „KI sortiert dein Postfach, du entscheidest, was rausgeht.“"
+    }
+   ]
+  },
+  {
+   "runde": 3,
+   "schnitt_handlung": 6.0,
+   "scores": {
+    "wolfgang": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 8,
+     "relevanz": 7,
+     "vertrauen": 6,
+     "handlung": 6
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Mo",
+     "art": "story",
+     "runde": 3,
+     "persona": "wolfgang",
+     "einwand": "Terminanfragen fehlen in der Problem-Zeile.",
+     "aenderung": "Problem-Zeile nennt jetzt Reklamationen und Terminwünsche zwischen Werbung, „nach Urlaub“ steht im Etikett; Telefon und WhatsApp nicht ergänzt, der Post handelt vom Postfach."
+    }
+   ]
+  },
+  {
+   "runde": 4,
+   "schnitt_handlung": 6.0,
+   "scores": {
+    "wolfgang": {
+     "aufmerksamkeit": 7,
+     "verstaendnis": 6,
+     "relevanz": 8,
+     "vertrauen": 6,
+     "handlung": 6
+    }
+   },
+   "aenderungsgrund": [
+    {
+     "tag": "Mo",
+     "art": "story",
+     "runde": 4,
+     "persona": "wolfgang",
+     "einwand": "Eine Zeile zur Einrichtung fehlt.",
+     "aenderung": "nicht umgesetzt: Story hat nur Etikett, Problem, Nutzen; Etikett jetzt „Postfach nach dem Urlaub“, Nutzen greifbar „Kein Sortier-Vormittag“."
+    }
+   ]
+  }
+ ]
+}
