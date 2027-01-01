@@ -1,0 +1,19 @@
+{
+ "datum": "2027-01-01",
+ "offen": 1,
+ "nach_absicht": {
+  "lob": 1
+ },
+ "nach_stimmung": {
+  "positiv": 1
+ },
+ "nach_post": {
+  "urn:li:share:7544447703280140289": {
+   "kanal": "linkedin",
+   "fragen": 0,
+   "kaufsignale": 0,
+   "kommentare": 1
+  }
+ },
+ "fragen_themen": []
+}
