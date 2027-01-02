@@ -1,0 +1,354 @@
+{
+ "kw": 53,
+ "von": "2026-12-26",
+ "bis": "2027-01-02",
+ "follower": [
+  {
+   "kanal": "linkedin",
+   "aktuell": 52,
+   "zuwachs": 12
+  },
+  {
+   "kanal": "facebook",
+   "aktuell": 2,
+   "zuwachs": 1
+  },
+  {
+   "kanal": "instagram",
+   "aktuell": 52,
+   "zuwachs": 46
+  }
+ ],
+ "posts": 27,
+ "summe": {
+  "impressionen": 1076,
+  "reichweite": 675,
+  "aufrufe": 736,
+  "interaktionen": 109,
+  "speichern_teilen": 82
+ },
+ "top": {
+  "datum": "2026-12-26",
+  "kanal": "instagram",
+  "text": "Tischlerei: Jede Anfrage wartet tagelang auf dein Angebot.",
+  "impressionen": 69,
+  "reichweite": 35,
+  "aufrufe": 69,
+  "interaktionen": 90,
+  "speichern_teilen": 81,
+  "rate": 257.1
+ },
+ "flop": {
+  "datum": "2026-12-30",
+  "kanal": "linkedin",
+  "text": "Wer mit den Händen beim Kunden ist, kann nicht abheben. Am Abend heißt",
+  "impressionen": 3,
+  "reichweite": 1,
+  "aufrufe": 0,
+  "interaktionen": 0,
+  "speichern_teilen": 0,
+  "rate": 0.0
+ },
+ "zeilen": [
+  {
+   "datum": "2026-12-26",
+   "kanal": "facebook",
+   "text": "",
+   "impressionen": 0,
+   "reichweite": 0,
+   "aufrufe": 0,
+   "interaktionen": 0,
+   "speichern_teilen": 0,
+   "rate": null
+  },
+  {
+   "datum": "2026-12-26",
+   "kanal": "facebook",
+   "text": "Tischlerei: Jede Anfrage wartet tagelang auf dein Angebot.",
+   "impressionen": 25,
+   "reichweite": 2,
+   "aufrufe": 0,
+   "interaktionen": 0,
+   "speichern_teilen": 0,
+   "rate": 0.0
+  },
+  {
+   "datum": "2026-12-26",
+   "kanal": "instagram",
+   "text": "",
+   "impressionen": 47,
+   "reichweite": 43,
+   "aufrufe": 47,
+   "interaktionen": 0,
+   "speichern_teilen": 0,
+   "rate": 0.0
+  },
+  {
+   "datum": "2026-12-26",
+   "kanal": "instagram",
+   "text": "Tischlerei: Jede Anfrage wartet tagelang auf dein Angebot.",
+   "impressionen": 69,
+   "reichweite": 35,
+   "aufrufe": 69,
+   "interaktionen": 90,
+   "speichern_teilen": 81,
+   "rate": 257.1
+  },
+  {
+   "datum": "2026-12-28",
+   "kanal": "facebook",
+   "text": "KFZ-Werkstatt: Reklamation erst am Nachmittag gefunden.",
+   "impressionen": 18,
+   "reichweite": 5,
+   "aufrufe": 0,
+   "interaktionen": 1,
+   "speichern_teilen": 0,
+   "rate": 20.0
+  },
+  {
+   "datum": "2026-12-28",
+   "kanal": "facebook",
+   "text": "",
+   "impressionen": 0,
+   "reichweite": 0,
+   "aufrufe": 0,
+   "interaktionen": 0,
+   "speichern_teilen": 0,
+   "rate": null
+  },
+  {
+   "datum": "2026-12-28",
+   "kanal": "instagram",
+   "text": "KFZ-Werkstatt: Reklamation erst am Nachmittag gefunden.",
+   "impressionen": 102,
+   "reichweite": 30,
+   "aufrufe": 102,
+   "interaktionen": 4,
+   "speichern_teilen": 0,
+   "rate": 13.3
+  },
+  {
+   "datum": "2026-12-28",
+   "kanal": "instagram",
+   "text": "",
+   "impressionen": 38,
+   "reichweite": 36,
+   "aufrufe": 38,
+   "interaktionen": 0,
+   "speichern_teilen": 0,
+   "rate": 0.0
+  },
+  {
+   "datum": "2026-12-29",
+   "kanal": "facebook",
+   "text": "",
+   "impressionen": 0,
+   "reichweite": 0,
+   "aufrufe": 0,
+   "interaktionen": 0,
+   "speichern_teilen": 0,
+   "rate": null
+  },
+  {
+   "datum": "2026-12-29",
+   "kanal": "facebook",
+   "text": "Reinigungsfirma, 6 Uhr: Mitarbeiterin fällt heute aus.",
+   "impressionen": 19,
+   "reichweite": 14,
+   "aufrufe": 19,
+   "interaktionen": 0,
+   "speichern_teilen": 0,
+   "rate": 0.0
+  },
+  {
+   "datum": "2026-12-29",
+   "kanal": "instagram",
+   "text": "",
+   "impressionen": 42,
+   "reichweite": 34,
+   "aufrufe": 42,
+   "interaktionen": 0,
+   "speichern_teilen": 0,
+   "rate": 0.0
+  },
+  {
+   "datum": "2026-12-29",
+   "kanal": "instagram",
+   "text": "Reinigungsfirma, 6 Uhr: Mitarbeiterin fällt heute aus.",
+   "impressionen": 66,
+   "reichweite": 40,
+   "aufrufe": 66,
+   "interaktionen": 4,
+   "speichern_teilen": 0,
+   "rate": 10.0
+  },
+  {
+   "datum": "2026-12-29",
+   "kanal": "linkedin",
+   "text": "Eine Mitarbeiterin fällt um 6 Uhr aus, und statt herumzutelefonieren p",
+   "impressionen": 34,
+   "reichweite": 25,
+   "aufrufe": 6,
+   "interaktionen": 1,
+   "speichern_teilen": 0,
+   "rate": 4.0
+  },
+  {
+   "datum": "2026-12-30",
+   "kanal": "facebook",
+   "text": "",
+   "impressionen": 0,
+   "reichweite": 0,
+   "aufrufe": 0,
+   "interaktionen": 0,
+   "speichern_teilen": 0,
+   "rate": null
+  },
+  {
+   "datum": "2026-12-30",
+   "kanal": "facebook",
+   "text": "Kosmetikerin behandelt, Kundinnen sprechen auf die Mailbox.",
+   "impressionen": 8,
+   "reichweite": 3,
+   "aufrufe": 0,
+   "interaktionen": 0,
+   "speichern_teilen": 0,
+   "rate": 0.0
+  },
+  {
+   "datum": "2026-12-30",
+   "kanal": "instagram",
+   "text": "",
+   "impressionen": 26,
+   "reichweite": 24,
+   "aufrufe": 26,
+   "interaktionen": 0,
+   "speichern_teilen": 0,
+   "rate": 0.0
+  },
+  {
+   "datum": "2026-12-30",
+   "kanal": "instagram",
+   "text": "Kosmetikerin behandelt, Kundinnen sprechen auf die Mailbox.",
+   "impressionen": 85,
+   "reichweite": 24,
+   "aufrufe": 85,
+   "interaktionen": 2,
+   "speichern_teilen": 0,
+   "rate": 8.3
+  },
+  {
+   "datum": "2026-12-30",
+   "kanal": "linkedin",
+   "text": "Wer mit den Händen beim Kunden ist, kann nicht abheben. Am Abend heißt",
+   "impressionen": 3,
+   "reichweite": 1,
+   "aufrufe": 0,
+   "interaktionen": 0,
+   "speichern_teilen": 0,
+   "rate": 0.0
+  },
+  {
+   "datum": "2026-12-31",
+   "kanal": "facebook",
+   "text": "Hausmeisterdienst: Nachweis gefragt, Foto irgendwo im Chat.",
+   "impressionen": 9,
+   "reichweite": 3,
+   "aufrufe": 0,
+   "interaktionen": 0,
+   "speichern_teilen": 0,
+   "rate": 0.0
+  },
+  {
+   "datum": "2026-12-31",
+   "kanal": "facebook",
+   "text": "",
+   "impressionen": 0,
+   "reichweite": 0,
+   "aufrufe": 0,
+   "interaktionen": 0,
+   "speichern_teilen": 0,
+   "rate": null
+  },
+  {
+   "datum": "2026-12-31",
+   "kanal": "instagram",
+   "text": "Hausmeisterdienst: Nachweis gefragt, Foto irgendwo im Chat.",
+   "impressionen": 38,
+   "reichweite": 16,
+   "aufrufe": 38,
+   "interaktionen": 1,
+   "speichern_teilen": 0,
+   "rate": 6.2
+  },
+  {
+   "datum": "2026-12-31",
+   "kanal": "instagram",
+   "text": "",
+   "impressionen": 21,
+   "reichweite": 20,
+   "aufrufe": 21,
+   "interaktionen": 0,
+   "speichern_teilen": 0,
+   "rate": 0.0
+  },
+  {
+   "datum": "2026-12-31",
+   "kanal": "linkedin",
+   "text": "Die Hausverwaltung will einen Nachweis, und dein Büro öffnet den Ordne",
+   "impressionen": 249,
+   "reichweite": 195,
+   "aufrufe": 0,
+   "interaktionen": 3,
+   "speichern_teilen": 0,
+   "rate": 1.5
+  },
+  {
+   "datum": "2027-01-01",
+   "kanal": "facebook",
+   "text": "",
+   "impressionen": 0,
+   "reichweite": 0,
+   "aufrufe": 0,
+   "interaktionen": 0,
+   "speichern_teilen": 0,
+   "rate": null
+  },
+  {
+   "datum": "2027-01-01",
+   "kanal": "facebook",
+   "text": "Bäckerei: Tortenbestellung im WhatsApp, Backstube weiß nichts.",
+   "impressionen": 5,
+   "reichweite": 4,
+   "aufrufe": 5,
+   "interaktionen": 0,
+   "speichern_teilen": 0,
+   "rate": 0.0
+  },
+  {
+   "datum": "2027-01-01",
+   "kanal": "instagram",
+   "text": "",
+   "impressionen": 21,
+   "reichweite": 18,
+   "aufrufe": 21,
+   "interaktionen": 0,
+   "speichern_teilen": 0,
+   "rate": 0.0
+  },
+  {
+   "datum": "2027-01-01",
+   "kanal": "instagram",
+   "text": "Bäckerei: Tortenbestellung im WhatsApp, Backstube weiß nichts.",
+   "impressionen": 151,
+   "reichweite": 103,
+   "aufrufe": 151,
+   "interaktionen": 3,
+   "speichern_teilen": 1,
+   "rate": 2.9
+  }
+ ],
+ "ohne_zahlen": [],
+ "zu_wenig_daten": false,
+ "lernpunkt": "Instagram wächst am stärksten (+46), konkrete Betriebe mit einem klaren Alltagsproblem kommen an, deshalb bleibt das der Kern nächste Woche."
+}
